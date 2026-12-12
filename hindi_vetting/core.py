@@ -2,7 +2,7 @@
 import argparse, json, re, sys, unicodedata
 from pathlib import Path
 
-__version__ = "1.6.0"
+__version__ = "1.6.1"
 
 DEV_BOUND_L = r"(?<![\u0900-\u097F])"
 DEV_BOUND_R = r"(?![\u0900-\u097F])"

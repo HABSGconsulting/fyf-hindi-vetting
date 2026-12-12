@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.1
+- Reusable workflow accepts several space-separated pathspecs (for example `content/hi/**/*.md i18n/hi.yaml`).
+- v1.6.0 only accepts a single pathspec; use 1.6.1 or later.
+
 ## 1.6.0
 - Packaged as `fyf-hindi-vetting` (pip-installable, `hindi-vet` command, reusable GitHub workflow).
 - Per-repo exceptions via `hindi_register.local.json` (keep_as_is, exact_only, extra rules).

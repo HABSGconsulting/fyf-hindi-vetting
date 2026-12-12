@@ -14,10 +14,10 @@ on:
     paths: ['**/*.hi.md']
 jobs:
   hindi:
-    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.6.0
+    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.6.1
     with:
       paths: 'content/**/*.hi.md'   # where your Hindi files live
-      version: 'v1.6.0'             # keep the same as the tag above
+      version: 'v1.6.1'             # keep the same as the tag above
 ```
 
 Only Hindi files changed in the pull request are checked, so older files do not block new work.
@@ -26,7 +26,7 @@ Pin the tag: a register update reaches a repo only when you change the tag.
 **2. Locally.**
 
 ```bash
-pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@v1.6.0"
+pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@v1.6.1"
 hindi-vet content/guides/my-guide.hi.md        # files or folders
 hindi-vet content --json                       # machine-readable
 ```
