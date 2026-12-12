@@ -14,7 +14,7 @@ on:
   workflow_call:
     inputs:
       paths:
-        description: 'Git pathspec for Hindi files'
+        description: 'Git pathspecs for Hindi files, space-separated (for example: content/hi/**/*.md i18n/hi.yaml)'
         type: string
         default: '**/*.hi.md'
       version:
@@ -37,11 +37,17 @@ jobs:
       - name: Install the vetting tool
         run: pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@${{ inputs.version }}"
       - name: Vet Hindi files
+        env:
+          PATHS: ${{ inputs.paths }}
+          ALL_FILES: ${{ inputs.all_files }}
+          EVENT: ${{ github.event_name }}
+          BASE_REF: ${{ github.base_ref }}
         run: |
-          if [ "${{ inputs.all_files }}" = "true" ] || [ "${{ github.event_name }}" != "pull_request" ]; then
-            FILES=$(git ls-files -- '${{ inputs.paths }}')
+          read -ra PATHSPECS <<< "$PATHS"
+          if [ "$ALL_FILES" = "true" ] || [ "$EVENT" != "pull_request" ]; then
+            FILES=$(git ls-files -- "${PATHSPECS[@]}")
           else
-            FILES=$(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- '${{ inputs.paths }}')
+            FILES=$(git diff --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- "${PATHSPECS[@]}")
           fi
           if [ -z "$FILES" ]; then echo "No Hindi files to vet."; exit 0; fi
           hindi-vet $FILES
