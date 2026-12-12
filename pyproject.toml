@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fyf-hindi-vetting"
+dynamic = ["version"]
+description = "Flags Urdu/Persian-origin and stiff academic words in Hindi text, with a finance-term register."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+hindi-vet = "hindi_vetting.core:main"
+
+[tool.setuptools]
+packages = ["hindi_vetting"]
+
+[tool.setuptools.package-data]
+hindi_vetting = ["hindi_register.json"]
+
+[tool.setuptools.dynamic]
+version = { attr = "hindi_vetting.core.__version__" }

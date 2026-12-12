@@ -1,0 +1,47 @@
+name: Vet Hindi (reusable)
+
+# Call this from any repo:
+#
+#   jobs:
+#     hindi:
+#       uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.6.0
+#       with:
+#         paths: 'content/**/*.hi.md'
+#
+# Only Hindi files changed in the pull request are checked. Pin the tag so a register
+# update never breaks a repo until you choose to upgrade.
+on:
+  workflow_call:
+    inputs:
+      paths:
+        description: 'Git pathspec for Hindi files'
+        type: string
+        default: '**/*.hi.md'
+      version:
+        description: 'Tag of fyf-hindi-vetting to install (match the tag in the uses: line)'
+        type: string
+        default: 'v1.6.0'
+      all_files:
+        description: 'Vet every matching file instead of only changed ones'
+        type: boolean
+        default: false
+
+jobs:
+  vet:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install the vetting tool
+        run: pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@${{ inputs.version }}"
+      - name: Vet Hindi files
+        run: |
+          if [ "${{ inputs.all_files }}" = "true" ] || [ "${{ github.event_name }}" != "pull_request" ]; then
+            FILES=$(git ls-files -- '${{ inputs.paths }}')
+          else
+            FILES=$(git diff --name-only --diff-filter=AM origin/${{ github.base_ref }}...HEAD -- '${{ inputs.paths }}')
+          fi
+          if [ -z "$FILES" ]; then echo "No Hindi files to vet."; exit 0; fi
+          hindi-vet $FILES
