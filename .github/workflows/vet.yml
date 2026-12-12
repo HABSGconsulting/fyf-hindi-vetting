@@ -4,7 +4,7 @@ name: Vet Hindi (reusable)
 #
 #   jobs:
 #     hindi:
-#       uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.6.1
+#       uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1
 #       with:
 #         paths: 'content/**/*.hi.md'
 #
@@ -20,7 +20,7 @@ on:
       version:
         description: 'Tag of fyf-hindi-vetting to install (match the tag in the uses: line)'
         type: string
-        default: 'v1.6.1'
+        default: 'v1'
       all_files:
         description: 'Vet every matching file instead of only changed ones'
         type: boolean
