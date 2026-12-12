@@ -12,12 +12,13 @@ license = { text = "MIT" }
 
 [project.scripts]
 hindi-vet = "hindi_vetting.core:main"
+hindi-learn = "hindi_vetting.learn:main"
 
 [tool.setuptools]
 packages = ["hindi_vetting"]
 
 [tool.setuptools.package-data]
-hindi_vetting = ["hindi_register.json"]
+hindi_vetting = ["hindi_register.json", "hindi_register.pending.json"]
 
 [tool.setuptools.dynamic]
 version = { attr = "hindi_vetting.core.__version__" }

@@ -1,2 +1,3 @@
 [console_scripts]
+hindi-learn = hindi_vetting.learn:main
 hindi-vet = hindi_vetting.core:main

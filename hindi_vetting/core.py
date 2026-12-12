@@ -2,7 +2,7 @@
 import argparse, json, re, sys, unicodedata
 from pathlib import Path
 
-__version__ = "1.6.1"
+__version__ = "1.7.0"
 
 DEV_BOUND_L = r"(?<![\u0900-\u097F])"
 DEV_BOUND_R = r"(?![\u0900-\u097F])"
@@ -168,13 +168,30 @@ def main():
         elif t.is_dir():
             found.update(vet_directory(t, reg, suffix=args.suffix))
     total = sum(len(v) for v in found.values())
+    warned = {}
+    try:
+        from . import learn
+        preg = learn.pending_register(reg)
+    except Exception:
+        preg = None
+    if preg:
+        for target in args.targets:
+            t = Path(target)
+            if t.is_file():
+                w = vet_file(t, preg)
+                if w: warned[str(t)] = w
+            elif t.is_dir():
+                warned.update(vet_directory(t, preg, suffix=args.suffix))
     if args.json:
-        print(json.dumps({"version": __version__, "total": total, "files": found}, ensure_ascii=False, indent=1))
+        print(json.dumps({"version": __version__, "total": total, "files": found, "pending_warnings": warned}, ensure_ascii=False, indent=1))
     else:
         for fp, issues in found.items():
             for it in issues:
                 shown = it.get("found", it["term"])
                 print(f"{fp}:{it['line']} [{it['category']}] '{shown}' -> '{it['suggestion']}'")
+        for fp, issues in warned.items():
+            for it in issues:
+                print(f"{fp}:{it['line']} [WARNING: new word awaiting review] '{it.get('found', it['term'])}' (not failing the build)")
         print(f"FAILED: {total} issue(s)" if total else "PASSED: 0 flagged terms")
     sys.exit(1 if total else 0)
 

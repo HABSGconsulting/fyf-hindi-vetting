@@ -1,0 +1,80 @@
+name: Learn new words
+
+# Weekly: scan the Hindi text of every consumer repo, look up the origin of words the register has
+# never seen (Wiktionary), and open a pull request listing Persian/Arabic/Urdu/Turkic ones.
+# Reviewing that PR (add a Hindi suggestion, or keep=true) is the only manual step.
+on:
+  schedule:
+    - cron: '30 4 * * 1'   # Monday 10:00 IST
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  learn:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -e .
+
+      - name: Fetch consumer repos (read-only token)
+        env:
+          TOKEN: ${{ secrets.HINDI_CORPUS_TOKEN }}
+        run: |
+          if [ -z "$TOKEN" ]; then echo "::error::Secret HINDI_CORPUS_TOKEN is not set (read-only fine-grained token with Contents:read on the consumer repos)"; exit 1; fi
+          mkdir -p /tmp/corpus
+          python - <<'PY'
+          import json, subprocess, os
+          for c in json.load(open('consumers.json'))['consumers']:
+              name = c['repo'].split('/')[1]
+              url = f"https://x-access-token:{os.environ['TOKEN']}@github.com/{c['repo']}.git"
+              subprocess.run(['git','clone','--depth','1','-q',url,f'/tmp/corpus/{name}'], check=True)
+          PY
+
+      - name: Discover new words
+        run: |
+          python - <<'PY'
+          import json, glob
+          from pathlib import Path
+          from hindi_vetting import learn
+          files = []
+          for c in json.load(open('consumers.json'))['consumers']:
+              base = '/tmp/corpus/' + c['repo'].split('/')[1]
+              for g in c['globs']:
+                  files += [Path(p) for p in glob.glob(base + '/' + g, recursive=True) if Path(p).is_file()]
+          print(len(files), 'files')
+          print(learn.discover(files))
+          PY
+
+      - name: Bump version when something new was found
+        id: bump
+        run: |
+          if git diff --quiet -- hindi_vetting/hindi_register.pending.json; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "version=$(hindi-learn bump)" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open pull request
+        if: steps.bump.outputs.changed == 'true'
+        uses: peter-evans/create-pull-request@v6
+        with:
+          branch: learn/new-words
+          title: "Review new Persian/Arabic/Urdu-origin words (v${{ steps.bump.outputs.version }})"
+          commit-message: "learn: new candidate words (v${{ steps.bump.outputs.version }})"
+          body: |
+            Words found in the consumer repos that are not in the register and whose origin is Persian, Arabic, Urdu or Turkic (per Wiktionary).
+
+            For each entry in `hindi_vetting/hindi_register.pending.json`:
+            - set `"suggestion"` to a pure Hindi/Sanskrit word, or
+            - set `"keep": true` to approve the word, or
+            - delete the entry if Wiktionary got it wrong.
+
+            Then run `hindi-learn promote` (or leave entries untouched: they only produce warnings, never failures).
+            Merging this PR publishes a new release automatically and repos on `@v1` pick it up.

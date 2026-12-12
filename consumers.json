@@ -1,0 +1,9 @@
+{
+  "consumers": [
+    {"repo": "HABSGconsulting/fyf-nifty-ui", "globs": ["content/**/*.hi.md"]},
+    {"repo": "HABSGconsulting/fyf-main",     "globs": ["content/hi/**/*.md", "i18n/hi.yaml"]},
+    {"repo": "HABSGconsulting/learn09",      "globs": ["content/**/*.hi.md"]},
+    {"repo": "HABSGconsulting/fyf-blog",     "globs": ["content/**/*.hi.md"]},
+    {"repo": "HABSGconsulting/Valuation",    "globs": ["custom/**/index.html", "custom/**/calc.json", "calculators.json", "index.html", "shared/v1/*.hi.html", "shared/v1/site-config.js", "shared/v1/calc-runtime.js", "fyf-ui/fyf-chrome.js", "fyf-ui/compliance.json"]}
+  ]
+}

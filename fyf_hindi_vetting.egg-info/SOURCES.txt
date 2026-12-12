@@ -10,4 +10,7 @@ hindi_vetting/__init__.py
 hindi_vetting/__main__.py
 hindi_vetting/core.py
 hindi_vetting/hindi_register.json
+hindi_vetting/hindi_register.pending.json
+hindi_vetting/learn.py
 tests/test_hindi_vetting.py
+tests/test_learn.py

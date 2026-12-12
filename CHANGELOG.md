@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.7.0
+- `hindi-learn discover|promote|bump`: finds new Persian/Arabic/Urdu/Turkic-origin words (Wiktionary etymology, cached) and keeps them in `hindi_register.pending.json`.
+- Pending words appear as warnings in `hindi-vet`, never failures.
+- Weekly `learn.yml` opens a review pull request; `release.yml` tags releases and moves the floating `v1` tag.
+
 ## 1.6.1
 - Reusable workflow accepts several space-separated pathspecs (for example `content/hi/**/*.md i18n/hi.yaml`).
 - v1.6.0 only accepts a single pathspec; use 1.6.1 or later.

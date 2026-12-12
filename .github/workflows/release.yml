@@ -1,0 +1,28 @@
+name: Release
+
+# When main carries a version with no tag yet, tag it, publish a release and move the floating v1 tag.
+on:
+  push:
+    branches: [main]
+    paths: ['hindi_vetting/**', 'pyproject.toml']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Tag and release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          V=$(sed -n 's/^__version__ = "\(.*\)"/\1/p' hindi_vetting/core.py)
+          MAJOR=${V%%.*}
+          if git rev-parse "v$V" >/dev/null 2>&1; then echo "v$V already exists"; exit 0; fi
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git tag "v$V" && git push origin "v$V"
+          git tag -f "v$MAJOR" && git push -f origin "v$MAJOR"
+          gh release create "v$V" --title "v$V" --generate-notes
