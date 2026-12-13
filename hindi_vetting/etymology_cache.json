@@ -1,1 +1,52 @@
-{}
+{
+ "केवल": {
+  "checked": "2026-12-13",
+  "class": "unknown",
+  "origin": null
+ },
+ "कोई": {
+  "checked": "2026-12-13",
+  "class": "native",
+  "origin": "pra"
+ },
+ "नहीं": {
+  "checked": "2026-12-13",
+  "class": "native",
+  "origin": "pra"
+ },
+ "मूल्य": {
+  "checked": "2026-12-13",
+  "class": "unknown",
+  "origin": null
+ },
+ "में": {
+  "checked": "2026-12-13",
+  "class": "native",
+  "origin": "inc-ohi"
+ },
+ "लिए": {
+  "checked": "2026-12-13",
+  "class": "unknown",
+  "origin": null
+ },
+ "वर्ष": {
+  "checked": "2026-12-13",
+  "class": "unknown",
+  "origin": null
+ },
+ "हैं": {
+  "checked": "2026-12-13",
+  "class": "unknown",
+  "origin": null
+ },
+ "हैं।": {
+  "checked": "2026-12-13",
+  "class": "unknown",
+  "origin": null
+ },
+ "है।": {
+  "checked": "2026-12-13",
+  "class": "unknown",
+  "origin": null
+ }
+}

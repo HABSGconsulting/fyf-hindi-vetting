@@ -68,3 +68,20 @@ Supported keys: `keep_as_is`, `exact_only` (lists) and `urdu_to_hindi`, `stiff_a
 - Ignores the nukta, so ज़्यादा, ज्यादा and the single-character form all match.
 - Catches common inflections (सालों, नुकसानों) except for words listed in `exact_only`.
 - Skips front matter, link targets and approved multi-word phrases.
+
+## Self-updating register
+
+New words are found automatically; a human only reviews them.
+
+1. **Weekly** (`learn.yml`, Mondays) the workflow clones every repo in `consumers.json`, collects Devanagari words the register has
+   never seen, looks up their origin on Wiktionary (cached in `etymology_cache.json`, up to 1,500 lookups per run) and records
+   Persian/Arabic/Urdu/Turkic ones in `hindi_register.pending.json`, then opens a pull request.
+2. Until reviewed, pending words are shown by `hindi-vet` as **warnings** and never fail a build.
+3. In the pull request, add a `suggestion` (pure Hindi/Sanskrit word) or set `"keep": true`, then run `hindi-learn promote`.
+4. On merge, `release.yml` tags the new version and moves the floating `v1` tag. Repos that call the workflow with `@v1` get the
+   new words with no change on their side.
+
+Setup (once): add repository secret `HINDI_CORPUS_TOKEN` (fine-grained token, **Contents: read** on the consumer repos) and enable
+*Settings > Actions > General > Allow GitHub Actions to create and approve pull requests*. To add a repo, add it to `consumers.json`.
+
+Limits: the origin comes from Wiktionary, so rare words may be `unknown` (never flagged) and a few can be wrong; that is why a person reviews every pull request.
