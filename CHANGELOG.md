@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.8.0
+- Flags common Urdu/Persian words the register missed: फ़ायदेमंद, हालांकि (anusvara spelling), माहौल, तलाश, बावजूद, चूंकि, हालात, मामले, ख़बरें, आमतौर, मुक़ाबले, हद, पेश, जल्द, बारीकी, ताकि, शुरुआत, शुरुआती, पैदा, चीज़, तरफ़, साफ़.
+- पेश, हद, जल्द and साफ़ match exactly only (so पेशेवर, हदें-like forms are not caught by inflection).
+- हिस्सेदारी and हिस्सेदार kept as finance terms (stake, shareholder).
+
 ## 1.7.0
 - `hindi-learn discover|promote|bump`: finds new Persian/Arabic/Urdu/Turkic-origin words (Wiktionary etymology, cached) and keeps them in `hindi_register.pending.json`.
 - Pending words appear as warnings in `hindi-vet`, never failures.
