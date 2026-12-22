@@ -6,131 +6,162 @@
    "word": "खराब",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "कमी",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "खाली",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "रोज़",
    "verdict": "loan",
    "origin": "fa",
-   "evidence": "editorial-unverified"
+   "evidence": "editorial-unverified",
+   "etymology_verified": false
   },
   {
    "word": "बंद",
    "verdict": "loan",
    "origin": "fa",
-   "evidence": "editorial-unverified"
+   "evidence": "editorial-unverified",
+   "etymology_verified": false
   },
   {
    "word": "ऐनक",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "आदत",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "तरह",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "हद",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "शर्ट",
    "verdict": "loan",
    "origin": "en",
-   "evidence": "editorial-unverified"
+   "evidence": "editorial-unverified",
+   "etymology_verified": false
   },
   {
    "word": "घटिया",
    "verdict": "indic",
    "origin": "inc",
-   "evidence": "editorial-unverified"
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "कारोबारियाँ",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "मौसमियों",
    "verdict": "loan",
    "origin": "fa-cls",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "किराना",
    "verdict": "indic",
    "origin": "pra",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "तिजोरी",
-   "verdict": "unknown"
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "दिवालिया",
-   "verdict": "unknown"
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "बही-खाता",
-   "verdict": "unknown"
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "बहीखाता",
    "verdict": "indic",
    "origin": "inc",
-   "evidence": "editorial-unverified"
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "बारात",
    "verdict": "indic",
    "origin": "inc",
-   "evidence": "editorial-unverified"
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "मलबा",
-   "verdict": "unknown"
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "रूपी",
    "verdict": "indic",
    "origin": "inc",
-   "evidence": "editorial-unverified"
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
   },
   {
    "word": "सहारा",
    "verdict": "indic",
    "origin": "pra",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   },
   {
    "word": "साख",
    "verdict": "indic",
    "origin": "pra-sau",
-   "evidence": "kaikki"
+   "evidence": "kaikki",
+   "etymology_verified": true
   }
  ],
  "loanword_suggestions": [

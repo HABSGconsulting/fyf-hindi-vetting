@@ -1,700 +1,3689 @@
 [
  {
-  "lemma": "बैंक",
-  "english": "Bank",
-  "term_found": true,
-  "matched": []
+  "lemma": "OTM",
+  "english": "out of the money",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "लोन",
-  "english": "Loan",
-  "term_found": false,
-  "matched": []
+  "lemma": "अंडरलाइंग",
+  "english": "underlying",
+  "level": "exact",
+  "cstt_ocr": [
+   "अधःस्थ",
+   "अधःशायी"
+  ],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "रिटर्न",
-  "english": "Return",
-  "term_found": true,
-  "matched": []
+  "lemma": "अकाउंटेंट",
+  "english": "accountant",
+  "level": "exact",
+  "cstt_ocr": [
+   "लेखापाल",
+   "कनिष्ठ लेखापाल"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अनइंस्टॉल",
+  "english": "uninstall",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अनक्लेम्ड",
+  "english": "unclaimed",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अनफ़िल्टर्ड",
+  "english": "unfiltered",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अनबॉक्सिंग",
+  "english": "unboxing",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अनसब्सक्राइब",
+  "english": "unsubscribe",
+  "level": "normalized",
+  "cstt_ocr": [
+   "ग्राहकी बंद करना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अनसिक्योर्ड",
+  "english": "unsecured",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अपडेट",
+  "english": "update",
+  "level": "exact",
+  "cstt_ocr": [
+   "संपूरणन",
+   "अद्यतन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अलर्ट",
+  "english": "alert",
+  "level": "normalized",
+  "cstt_ocr": [
+   "सचेत"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "अल्गोरिदम",
+  "english": "algorithm",
+  "level": "exact",
+  "cstt_ocr": [
+   "कलन विधि",
+   "एल्गोरिथ्म",
+   "कलनविधि प्रतीकगणित",
+   "कलनविधि",
+   "ऐल्गोरिथ्म",
+   "प्रतीकगणित"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "आईपीओ",
+  "english": "initial public offering",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "आर्काइव",
+  "english": "archive",
+  "level": "normalized",
+  "cstt_ocr": [
+   "पुरालेख",
+   "शासकीय आलेखागार"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "आर्किटेक्चर",
+  "english": "architecture",
+  "level": "exact",
+  "cstt_ocr": [
+   "वास्तुकला",
+   "स्थापत्यकला"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "आर्डर",
+  "english": "order",
+  "level": "exact",
+  "cstt_ocr": [
+   "आदेश क्रम",
+   "क्रम"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "आर्बिट्रेज",
+  "english": "arbitrage",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "इंजीनियर",
+  "english": "engineer",
+  "level": "exact",
+  "cstt_ocr": [
+   "भभियंता",
+   "इंजीनियर",
+   "अभियंता",
+   "इंजी नियर"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "इंटरनेट",
+  "english": "internet",
+  "level": "normalized",
+  "cstt_ocr": [
+   "इंटरनेट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "इंटरफ़ेस",
+  "english": "interface",
+  "level": "exact",
+  "cstt_ocr": [
+   "अंतरापृष्ठ",
+   "पार्थक्य पृष्ठ"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "इंटरव्यू",
+  "english": "interview",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
   "lemma": "इंटरेस्ट",
-  "english": "Interest",
-  "term_found": true,
-  "matched": [
+  "english": "interest",
+  "level": "exact",
+  "cstt_ocr": [
+   "ग्रंतर्गु बद ब्याज",
+   "सूद",
+   "ब्याज",
+   "सुद",
+   "विसंबंधकारी हित"
+  ],
+  "drafted": true,
+  "draft_matched": [
    "ब्याज"
   ]
  },
  {
-  "lemma": "इक्विटी",
-  "english": "Equity",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "शेयर",
-  "english": "Share",
-  "term_found": true,
-  "matched": [
-   "अंश"
-  ]
- },
- {
-  "lemma": "फंड",
-  "english": "Fund",
-  "term_found": true,
-  "matched": [
-   "निधि"
-  ]
- },
- {
-  "lemma": "म्यूचुअल फंड",
-  "english": "Mutual Fund",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "म्यूच्यूअल",
-  "english": "Mutual",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "म्यूचुअल",
-  "english": "Mutual",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "एसआईपी",
-  "english": "SIP",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "ईएमआई",
-  "english": "EMI",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "एनएवी",
-  "english": "NAV",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "आईपीओ",
-  "english": "IPO",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "ज़ीएमपी",
-  "english": "Grey Market Premium",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "इश्यू",
-  "english": "Issue",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "लिस्टिंग",
-  "english": "Listing",
-  "term_found": true,
-  "matched": [
-   "सूचीकरण"
-  ]
- },
- {
-  "lemma": "प्रीमियम",
-  "english": "Premium",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "टर्म इंश्योरेंस",
-  "english": "Term Insurance",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "पॉलिसी",
-  "english": "Policy",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "पोर्टफोलियो",
-  "english": "Portfolio",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "बॉन्ड",
-  "english": "Bond",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "डेरिवेटिव",
-  "english": "Derivative",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "ऑप्शन",
-  "english": "Option",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "कॉल ऑप्शन",
-  "english": "Call Option",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "पुट ऑप्शन",
-  "english": "Put Option",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "फ्यूचर्स",
-  "english": "Futures",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "हेज",
-  "english": "Hedge",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "हेजिंग",
-  "english": "Hedging",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "आर्बिट्रेज",
-  "english": "Arbitrage",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "लीवरेज",
-  "english": "Leverage",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "मार्जिन",
-  "english": "Margin",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "मार्जिन कॉल",
-  "english": "Margin Call",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "स्टॉप-लॉस",
-  "english": "Stop-loss",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "स्टॉपलॉस",
-  "english": "Stop-loss",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "स्ट्राइक प्राइस",
-  "english": "Strike Price",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "एक्सपायरी",
-  "english": "Expiry",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "ओपन इंटरेस्ट",
-  "english": "Open Interest",
-  "term_found": false,
-  "matched": []
- },
- {
   "lemma": "इंट्राडे",
-  "english": "Intraday",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "ट्रेडर",
-  "english": "Trader",
-  "term_found": true,
-  "matched": [
-   "व्यापारी"
-  ]
- },
- {
-  "lemma": "ब्रोकर",
-  "english": "Broker",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "ब्रोकिंग",
-  "english": "Broking",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "डीमैट",
-  "english": "Demat",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "इंडेक्स",
-  "english": "Index",
-  "term_found": true,
-  "matched": []
+  "english": "intraday",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
  },
  {
   "lemma": "इंडिकेटर",
-  "english": "Indicator",
-  "term_found": true,
-  "matched": [
+  "english": "indicator",
+  "level": "exact",
+  "cstt_ocr": [
+   "सकेतक",
+   "सूचक",
+   "सुचक",
+   "स्तरिक सूचक"
+  ],
+  "drafted": true,
+  "draft_matched": [
    "सूचक"
   ]
  },
  {
-  "lemma": "कैंडलस्टिक",
-  "english": "Candlestick",
-  "term_found": false,
-  "matched": []
+  "lemma": "इंडेक्स",
+  "english": "index",
+  "level": "exact",
+  "cstt_ocr": [
+   "घातांक",
+   "शब्द सूची",
+   "सूचक",
+   "घातांक सूचक सूचकांक",
+   "सामाजिक स्थिति सूचकांक"
+  ],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "चार्ट",
-  "english": "Chart",
-  "term_found": true,
-  "matched": []
+  "lemma": "इंसुला",
+  "english": "insula",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "सपोर्ट",
-  "english": "Support",
-  "term_found": true,
-  "matched": []
+  "lemma": "इंसेंटिव",
+  "english": "incentive",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रोत्साहन",
+   "प्रेरणा"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "रेजिस्टेंस",
-  "english": "Resistance",
-  "term_found": true,
-  "matched": []
+  "lemma": "इकोनॉमिक्स",
+  "english": "economics",
+  "level": "exact",
+  "cstt_ocr": [
+   "अर्थशास्त्र अर्थतंत्न",
+   "अर्थशास्त्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "ब्रेकआउट",
-  "english": "Breakout",
-  "term_found": false,
-  "matched": []
+  "lemma": "इक्विटी",
+  "english": "equity",
+  "level": "exact",
+  "cstt_ocr": [
+   "ईक्विटी साम्या"
+  ],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "करेक्शन",
-  "english": "Correction",
-  "term_found": true,
-  "matched": []
+  "lemma": "इनपुट",
+  "english": "input",
+  "level": "exact",
+  "cstt_ocr": [
+   "निविष्ट",
+   "निवेश"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "क्रैश",
-  "english": "Crash",
-  "term_found": true,
-  "matched": []
+  "lemma": "इन्स्टॉल",
+  "english": "install",
+  "level": "normalized",
+  "cstt_ocr": [
+   "पदारूढ़ करना",
+   "संस्थापित करना"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "रैली",
-  "english": "Rally",
-  "term_found": true,
-  "matched": []
+  "lemma": "इन्स्ट्रूमेंट",
+  "english": "instrument",
+  "level": "exact",
+  "cstt_ocr": [
+   "लिखत",
+   "प्रपत्न",
+   "यंत्र",
+   "उपकरण",
+   "साधित्र",
+   "औजार"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "रिकवरी",
-  "english": "Recovery",
-  "term_found": true,
-  "matched": []
+  "lemma": "इमोजी",
+  "english": "emoji",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "वॉल्यूम",
-  "english": "Volume",
-  "term_found": true,
-  "matched": []
+  "lemma": "इम्प्लाइड",
+  "english": "implied",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "स्मॉलकैप",
-  "english": "Smallcap",
-  "term_found": false,
-  "matched": []
+  "lemma": "इलिक्विडिटी",
+  "english": "illiquidity",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "लार्जकैप",
-  "english": "Largecap",
-  "term_found": false,
-  "matched": []
+  "lemma": "इल्यूजन",
+  "english": "illusion",
+  "level": "exact",
+  "cstt_ocr": [
+   "श्रम"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "ब्लू-चिप",
-  "english": "Blue-chip",
-  "term_found": false,
-  "matched": []
+  "lemma": "इवेंट",
+  "english": "event",
+  "level": "exact",
+  "cstt_ocr": [
+   "M1१ घटना",
+   "अनुवृत्त"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "पेनी स्टॉक",
-  "english": "Penny Stock",
-  "term_found": false,
-  "matched": []
+  "lemma": "इश्यू",
+  "english": "issue",
+  "level": "exact",
+  "cstt_ocr": [
+   "वाद-पद",
+   "प्रश्‍न"
+  ],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "मल्टीबैगर्स",
-  "english": "Multibaggers",
-  "term_found": false,
-  "matched": []
+  "lemma": "ईएमआई",
+  "english": "equated monthly instalment",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "प्रमोटर",
-  "english": "Promoter",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "शेयरहोल्डिंग",
-  "english": "Shareholding",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "सेक्टर",
-  "english": "Sector",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "ग्रोथ",
-  "english": "Growth",
-  "term_found": true,
-  "matched": [
-   "वृद्धि"
-  ]
- },
- {
-  "lemma": "बोनस",
-  "english": "Bonus",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "कमीशन",
-  "english": "Commission",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "चार्ज",
-  "english": "Charge",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "कस्टम",
-  "english": "Custom",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "ड्यूटी",
-  "english": "Duty",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "बजट",
-  "english": "Budget",
-  "term_found": true,
-  "matched": [
-   "आय-व्ययक"
-  ]
- },
- {
-  "lemma": "ऑडिट",
-  "english": "Audit",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "अकाउंटेंट",
-  "english": "Accountant",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "जर्नल",
-  "english": "Journal",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "लेजर",
-  "english": "Ledger",
-  "term_found": true,
-  "matched": []
+  "lemma": "ईमेल",
+  "english": "email",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
   "lemma": "एंट्री",
-  "english": "Entry",
-  "term_found": true,
-  "matched": [
+  "english": "entry",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रविष्टि"
+  ],
+  "drafted": true,
+  "draft_matched": [
    "प्रविष्टि"
   ]
  },
  {
-  "lemma": "बैलेंस शीट",
-  "english": "Balance Sheet",
-  "term_found": true,
-  "matched": []
+  "lemma": "एंसिलरी",
+  "english": "ancillary",
+  "level": "exact",
+  "cstt_ocr": [
+   "अनुषंगी",
+   "आनुषंगिक",
+   "ग्रानुषंगिक लेपत्न"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "इलिक्विडिटी",
-  "english": "Illiquidity",
-  "term_found": false,
-  "matched": []
+  "lemma": "एक्जीक्यूट",
+  "english": "execute",
+  "level": "exact",
+  "cstt_ocr": [
+   "निष्पादन करना कार्यान्वयन करना फांसी देना",
+   "निष्पादन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "एक्सचेंज",
+  "english": "exchange",
+  "level": "exact",
+  "cstt_ocr": [
+   "केंद्र",
+   "विनिमय"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "एक्सपायरी",
+  "english": "expiry",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "एनएवी",
+  "english": "net asset value",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "एलोकेशन",
+  "english": "allocation",
+  "level": "exact",
+  "cstt_ocr": [
+   "नियतन",
+   "विनिधान",
+   "बंटवारा",
+   "संबंध विभक्ति"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "एसआईपी",
+  "english": "systematic investment plan",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "एस्टीमेट",
+  "english": "estimate",
+  "level": "exact",
+  "cstt_ocr": [
+   "की आकलन",
+   "प्राक्कलन (vb.) आंकना",
+   "कूतना",
+   "आंकलन करना",
+   "आकलित",
+   "आकल"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऐप",
+  "english": "application",
+  "level": "exact",
+  "cstt_ocr": [
+   "आच्छा पृष्ठ अनुप्रयोग",
+   "शेयर आवेदन घौर आबंटन पंजी",
+   "शेयर भावेदन और आवंटन रजिस्टर शेयर पूंजी शेयर पूजी लेखापरीक्षा नकद वटाईदार शेयर पत्र",
+   "मुख्यार्थ अनुप्रयोग",
+   "अनुप्रयोग"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "अनुप्रयोग"
+  ]
+ },
+ {
+  "lemma": "ऐल्गोरिदम",
+  "english": "algorithm",
+  "level": "exact",
+  "cstt_ocr": [
+   "कलन विधि",
+   "एल्गोरिथ्म",
+   "कलनविधि प्रतीकगणित",
+   "कलनविधि",
+   "ऐल्गोरिथ्म",
+   "प्रतीकगणित"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑक्सीजन",
+  "english": "oxygen",
+  "level": "exact",
+  "cstt_ocr": [
+   "ऑक्सीजन",
+   "ऑक्सीजन उपभोग"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑटो",
+  "english": "auto",
+  "level": "exact",
+  "cstt_ocr": [
+   "स्व",
+   "स्वतः"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑटो-पायलट",
+  "english": "auto pilot",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑडिट",
+  "english": "audit",
+  "level": "exact",
+  "cstt_ocr": [
+   "लेखापरीक्षा"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑनलाइन",
+  "english": "online",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑपरेटर",
+  "english": "operator",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रचालक ऑपरेटर",
+   "संकारक",
+   "प्रचालक",
+   "निपात (उलमन)",
+   "संकारक निपात (उलमन)",
+   "संवेग संकारक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑपरेटिंग",
+  "english": "operating",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रचालन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑप्शन",
+  "english": "option",
+  "level": "exact",
+  "cstt_ocr": [
+   "विकल्प"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ऑफ़लाइन",
+  "english": "offline",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ओपन इंटरेस्ट",
+  "english": "open interest",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कंपनी",
+  "english": "company",
+  "level": "exact",
+  "cstt_ocr": [
+   "कंपनी"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कमीशन",
+  "english": "commission",
+  "level": "exact",
+  "cstt_ocr": [
+   "आयोग",
+   "लोटाऊ कमीशन",
+   "कमीशन",
+   "भूल विकर्म-दोष"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कमेटियाँ",
+  "english": "committee",
+  "level": "exact",
+  "cstt_ocr": [
+   "समिति"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कम्पेरिजन",
+  "english": "comparison",
+  "level": "exact",
+  "cstt_ocr": [
+   "तुलना",
+   "मिलान",
+   "लघुतावादी तुलना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "करेक्शन",
+  "english": "correction",
+  "level": "exact",
+  "cstt_ocr": [
+   "संशोधन",
+   "सुधार",
+   "शोधन",
+   "शुद्धि",
+   "भूल-सुधार",
+   "संशुदधि"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कसीनो",
+  "english": "casino",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कस्टम",
+  "english": "customs",
+  "level": "exact",
+  "cstt_ocr": [
+   "सीमा शुल्क",
+   "सीमाशुल्क"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कस्टमाइज़ेशन",
+  "english": "customisation",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कस्टमाइज़्ड",
+  "english": "customised",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "काउंटर",
+  "english": "counter",
+  "level": "exact",
+  "cstt_ocr": [
+   "गणित्र",
+   "प्रत्यपाय",
+   "काउंटर"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कीबोर्ड",
+  "english": "keyboard",
+  "level": "exact",
+  "cstt_ocr": [
+   "न्यूनन क्षमता कुंजीपटल",
+   "कुंजीपटल अवषिद्रित्र",
+   "कुंजीपटल प्रेषण प्राप्ति"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "केस",
+  "english": "case",
+  "level": "exact",
+  "cstt_ocr": [
+   "कारक",
+   "विभक्ति",
+   "कारक विभमक्ति"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "केस स्टडी",
+  "english": "case study",
+  "level": "exact",
+  "cstt_ocr": [
+   "व्यक्ति अध्ययन",
+   "केस अध्ययन",
+   "वस्तुस्थिति अध्ययन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कैंडल",
+  "english": "candle",
+  "level": "exact",
+  "cstt_ocr": [
+   "मोमबत्ती",
+   "कैंडल"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कैंडलस्टिक",
+  "english": "candlestick",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कैपिटुलेशन",
+  "english": "capitulation",
+  "level": "exact",
+  "cstt_ocr": [
+   "आत्मसमपंण"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कैफ़े",
+  "english": "cafe",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कॉकपिट",
+  "english": "cockpit",
+  "level": "exact",
+  "cstt_ocr": [
+   "कोकपिट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कॉन्टैक्ट",
+  "english": "contact",
+  "level": "exact",
+  "cstt_ocr": [
+   "संस्पर्श",
+   "संपर्क",
+   "स्पर्श",
+   "संपर्क संस्पर्श"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कॉफ़ी",
+  "english": "coffee",
+  "level": "exact",
+  "cstt_ocr": [
+   "कॉफी"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कॉर्टिसोल",
+  "english": "cortisol",
+  "level": "exact",
+  "cstt_ocr": [
+   "कॉर्टिसॉल"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कॉल",
+  "english": "call",
+  "level": "exact",
+  "cstt_ocr": [
+   "मांग",
+   "आह्वान",
+   "उपस्थिति लेना",
+   "उद्घोष आह्वान कॉल",
+   "वार्ता"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कॉल ऑप्शन",
+  "english": "call option",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "कॉलम",
+  "english": "column",
+  "level": "exact",
+  "cstt_ocr": [
+   "स्तंभ",
+   "खाना",
+   "कॉलम",
+   "कालम"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
   "lemma": "क्रेडिट स्कोर",
-  "english": "Credit Score",
-  "term_found": false,
-  "matched": []
+  "english": "credit score",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "अनसिक्योर्ड",
-  "english": "Unsecured",
-  "term_found": false,
-  "matched": []
+  "lemma": "क्रैश",
+  "english": "crash",
+  "level": "exact",
+  "cstt_ocr": [
+   "क्रैश (खेस)"
+  ],
+  "drafted": true,
+  "draft_matched": []
  },
  {
-  "lemma": "अनक्लेम्ड",
-  "english": "Unclaimed",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "लॉक-इन",
-  "english": "Lock-in",
-  "term_found": false,
-  "matched": []
+  "lemma": "क्लिक",
+  "english": "click",
+  "level": "exact",
+  "cstt_ocr": [
+   "क्लिक"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
   "lemma": "गारंटी",
-  "english": "Guarantee",
-  "term_found": true,
-  "matched": [
+  "english": "guarantee",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रत्याभूति",
+   "गारन्टी"
+  ],
+  "drafted": true,
+  "draft_matched": [
    "प्रत्याभूति"
   ]
  },
  {
   "lemma": "गारंटीड",
-  "english": "Guaranteed",
-  "term_found": true,
-  "matched": [
+  "english": "guaranteed",
+  "level": "exact",
+  "cstt_ocr": [
+   "गारन्टित",
+   "प्रत्याभूत"
+  ],
+  "drafted": true,
+  "draft_matched": [
    "प्रत्याभूत"
   ]
  },
  {
-  "lemma": "लाइसेंस",
-  "english": "Licence",
-  "term_found": true,
-  "matched": []
+  "lemma": "गार्डन",
+  "english": "garden",
+  "level": "exact",
+  "cstt_ocr": [
+   "उपान"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "रेगुलेशन",
-  "english": "Regulation",
-  "term_found": true,
-  "matched": []
+  "lemma": "गियर",
+  "english": "gear",
+  "level": "exact",
+  "cstt_ocr": [
+   "भू-अपनति गिअर",
+   "गिअर"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "सर्कुलर",
-  "english": "Circular",
-  "term_found": true,
-  "matched": []
+  "lemma": "गुड्स",
+  "english": "goods",
+  "level": "exact",
+  "cstt_ocr": [
+   "माल",
+   "पण्य",
+   "वस्तु",
+   "पदार्थ"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "फाइलिंग",
-  "english": "Filing",
-  "term_found": true,
-  "matched": []
+  "lemma": "गेंस",
+  "english": "gains",
+  "level": "normalized",
+  "cstt_ocr": [
+   "लाभ",
+   "लब्धि"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "सर्किट ब्रेकर",
-  "english": "Circuit Breaker",
-  "term_found": true,
-  "matched": []
+  "lemma": "गेट्स",
+  "english": "gates",
+  "level": "normalized",
+  "cstt_ocr": [
+   "द्वार इलैक्ट्रोड द्वार",
+   "कपाट",
+   "गेट दहन परिसर",
+   "द्वार",
+   "पिछला द्वार टि",
+   "गेट नलिका"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "शॉर्ट सेलिंग",
-  "english": "Short Selling",
-  "term_found": false,
-  "matched": []
+  "lemma": "गेन",
+  "english": "gain",
+  "level": "exact",
+  "cstt_ocr": [
+   "लाभ",
+   "लब्धि"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "स्लिपेज",
-  "english": "Slippage",
-  "term_found": true,
-  "matched": []
+  "lemma": "गेम",
+  "english": "game",
+  "level": "exact",
+  "cstt_ocr": [
+   "खल्‌",
+   "आखेट",
+   "शिकार",
+   "खेल"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "अंडरलाइंग",
-  "english": "Underlying",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "एक्सचेंज",
-  "english": "Exchange",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "कंपनी",
-  "english": "Company",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "मैनेजर",
-  "english": "Manager",
-  "term_found": true,
-  "matched": [
-   "प्रबंधक"
-  ]
- },
- {
-  "lemma": "मैनेजमेंट",
-  "english": "Management",
-  "term_found": true,
-  "matched": [
-   "प्रबंधन"
-  ]
- },
- {
-  "lemma": "मार्केटिंग",
-  "english": "Marketing",
-  "term_found": true,
-  "matched": [
-   "विपणन"
-  ]
- },
- {
-  "lemma": "मैन्युफैक्चरिंग",
-  "english": "Manufacturing",
-  "term_found": true,
-  "matched": [
-   "विनिर्माण"
-  ]
- },
- {
-  "lemma": "टेक्सटाइल",
-  "english": "Textile",
-  "term_found": true,
-  "matched": []
- },
- {
-  "lemma": "फार्मा",
-  "english": "Pharma",
-  "term_found": false,
-  "matched": []
+  "lemma": "गैप",
+  "english": "gap",
+  "level": "exact",
+  "cstt_ocr": [
+   "अंतराल",
+   "लुप्तांश",
+   "रिक्ति",
+   "अंतराल रिक्ति"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
   "lemma": "गोल्ड",
-  "english": "Gold",
-  "term_found": false,
-  "matched": []
- },
- {
-  "lemma": "डेटा",
-  "english": "Data",
-  "term_found": true,
-  "matched": [
-   "आँकड़े"
+  "english": "gold",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": [
+   "स्वर्ण"
   ]
  },
  {
-  "lemma": "रिकॉर्ड",
-  "english": "Record",
-  "term_found": true,
-  "matched": [
-   "अभिलेख"
+  "lemma": "ग्राफ़िक्स",
+  "english": "graphics",
+  "level": "exact",
+  "cstt_ocr": [
+   "लेखविज्ञान"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ग्रुप",
+  "english": "group",
+  "level": "exact",
+  "cstt_ocr": [
+   "समूह",
+   "गुप",
+   "वर्ग",
+   "ग्रुप",
+   "समूह अन्योन्य क्रिया",
+   "ग्रावासी बंधु-समूह्‌"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ग्रेजुएशन",
+  "english": "graduation",
+  "level": "exact",
+  "cstt_ocr": [
+   "अंशांकन समानयन निशान",
+   "अंश-चिह्न",
+   "स्नातकता स्नातकोत्सव"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ग्रेवी",
+  "english": "gravy",
+  "level": "exact",
+  "cstt_ocr": [
+   "रसा",
+   "शोरवा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ग्रोथ",
+  "english": "growth",
+  "level": "exact",
+  "cstt_ocr": [
+   "वृदधि"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ग्लिच",
+  "english": "glitch",
+  "level": "exact",
+  "cstt_ocr": [
+   "घ्वनिक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "चार्ज",
+  "english": "charge",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रभार",
+   "खर्च",
+   "प्रथम प्रभार",
+   "आवेश",
+   "चार्ज भरण प्रभार"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "चार्ट",
+  "english": "chart",
+  "level": "exact",
+  "cstt_ocr": [
+   "चार्ट",
+   "संचित्र"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "चार्ट्स",
+  "english": "charts",
+  "level": "normalized",
+  "cstt_ocr": [
+   "चार्ट",
+   "संचित्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "चेकलिस्ट",
+  "english": "checklist",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "जर्नल",
+  "english": "journal",
+  "level": "exact",
+  "cstt_ocr": [
+   "नकल बही",
+   "जनल",
+   "यथारूप",
+   "जर्नल"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ज़ीएमपी",
+  "english": "grey market premium",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ज़ोन",
+  "english": "zone",
+  "level": "exact",
+  "cstt_ocr": [
+   "खंड",
+   "प्रदेश",
+   "क्षेत्र",
+   "मंडल",
+   "जोन संस्तर",
+   "स्थिति"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टर्म",
+  "english": "term",
+  "level": "exact",
+  "cstt_ocr": [
+   "पद शब्द",
+   "पारिभाषिक शब्द पद शब्द",
+   "पशु चित्र",
+   "पशु. चित्रण",
+   "पशु रूप",
+   "जीवाकृति जीवारोपित शब्द"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टर्म इंश्योरेंस",
+  "english": "term insurance",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टाइमर",
+  "english": "timer",
+  "level": "exact",
+  "cstt_ocr": [
+   "कालद",
+   "कालमापित्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टाइमिंग",
+  "english": "timing",
+  "level": "exact",
+  "cstt_ocr": [
+   "काल मापन",
+   "काल-संयोजन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टिकर",
+  "english": "ticker",
+  "level": "exact",
+  "cstt_ocr": [
+   "टिकर स योजन",
+   "टिकर कनेक्शन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टिप",
+  "english": "tip",
+  "level": "exact",
+  "cstt_ocr": [
+   "टिप"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टी",
+  "english": "tea",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टेक्सटाइल",
+  "english": "textile",
+  "level": "exact",
+  "cstt_ocr": [
+   "वस्त्र"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टेक्स्ट",
+  "english": "text",
+  "level": "normalized",
+  "cstt_ocr": [
+   "टैक्सट",
+   "पाठ्य/सामग्री"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टेम्प्लेट",
+  "english": "template",
+  "level": "exact",
+  "cstt_ocr": [
+   "फर्मा",
+   "टेम्पलेट",
+   "रूपदा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टेलीविज़न",
+  "english": "television",
+  "level": "exact",
+  "cstt_ocr": [
+   "दूरदर्शन",
+   "टेलीविजन",
+   "दुरदर्शन",
+   "टेलीविजन रेडियोवीक्षणं",
+   "टेलिविजन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टेस्ट",
+  "english": "test",
+  "level": "exact",
+  "cstt_ocr": [
+   "परीक्षण",
+   "वाल्ड-वुल्फोवित्स परीक्षण"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टैक्स-हार्वेस्टिंग",
+  "english": "tax harvesting",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "टैब",
+  "english": "tab",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ट्रांसफर",
+  "english": "transfer",
+  "level": "exact",
+  "cstt_ocr": [
+   "स्थानांतरण",
+   "अंतरण",
+   "अनिवार्यं स्थानांतरण",
+   "बदली",
+   "विपरिणाम"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ट्रिगर",
+  "english": "trigger",
+  "level": "exact",
+  "cstt_ocr": [
+   "टिगर",
+   "विमोचक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ट्रिप",
+  "english": "trip",
+  "level": "exact",
+  "cstt_ocr": [
+   "फेरा",
+   "फैरा",
+   "चालू करना",
+   "प्रवृत्त करना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ट्रेडर",
+  "english": "trader",
+  "level": "exact",
+  "cstt_ocr": [
+   "व्यापारी"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "व्यापारी"
   ]
  },
  {
-  "lemma": "अलर्ट",
-  "english": "Alert",
-  "term_found": true,
-  "matched": []
+  "lemma": "ट्रेडर्स",
+  "english": "traders",
+  "level": "normalized",
+  "cstt_ocr": [
+   "व्यापारी"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "पासवर्ड",
-  "english": "Password",
-  "term_found": true,
-  "matched": []
+  "lemma": "ट्रैफिक",
+  "english": "traffic",
+  "level": "exact",
+  "cstt_ocr": [
+   "बाधा",
+   "गड़बड़ अंत:आमान यातायात",
+   "यातायात"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "पासबुक",
-  "english": "Passbook",
-  "term_found": false,
-  "matched": []
+  "lemma": "डंप",
+  "english": "dump",
+  "level": "exact",
+  "cstt_ocr": [
+   "सन्निक्षेप",
+   "इम्प"
+  ],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "ऑनलाइन",
-  "english": "Online",
-  "term_found": false,
-  "matched": []
+  "lemma": "डाइनिंग",
+  "english": "dining",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डायनामिक",
+  "english": "dynamic",
+  "level": "exact",
+  "cstt_ocr": [
+   "गतिशील",
+   "गतिक",
+   "गत्यात्मक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डायरी",
+  "english": "diary",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
   "lemma": "डिजिटल",
-  "english": "Digital",
-  "term_found": true,
-  "matched": [
+  "english": "digital",
+  "level": "exact",
+  "cstt_ocr": [
+   "अंकीय"
+  ],
+  "drafted": true,
+  "draft_matched": [
    "अंकीय"
   ]
  },
  {
-  "lemma": "ऐप",
-  "english": "App",
-  "term_found": false,
-  "matched": []
+  "lemma": "डिटॉक्स",
+  "english": "detox",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
  },
  {
-  "lemma": "स्क्रीनशॉट",
-  "english": "Screenshot",
-  "term_found": false,
-  "matched": []
+  "lemma": "डिलीवरी",
+  "english": "delivery",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रसव",
+   "सुपुदेगी"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डिस्पोज़िशन",
+  "english": "disposition",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डीकपलिंग",
+  "english": "decoupling",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डीमैट",
+  "english": "dematerialisation",
+  "level": "exact",
+  "cstt_ocr": [
+   "विद्रव्यी भवन",
+   "द्रव्य विलोपन"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डेटा",
+  "english": "data",
+  "level": "exact",
+  "cstt_ocr": [
+   "दत्त",
+   "उपात्त",
+   "आंकड़े",
+   "खड",
+   "अपूर्ण सेट का प्रंक खंडात्मक आंकडे",
+   "आधार-सामग्री"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "आँकड़े"
+  ]
+ },
+ {
+  "lemma": "डेरिवेटिव",
+  "english": "derivative",
+  "level": "exact",
+  "cstt_ocr": [
+   "व्युत्पन्न",
+   "व्युत्पन्न (शब्द)",
+   "साधित (शब्द) 2-ब्युत्पादी",
+   "साधक",
+   "(शब्द)",
+   "साधित (शब्द) व्युत्पादी"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डेली",
+  "english": "daily",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "डेस्क",
+  "english": "desk",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ड्यूटी",
+  "english": "duty",
+  "level": "normalized",
+  "cstt_ocr": [
+   "ड्यूटी"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ड्राफ्ट",
+  "english": "draft",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रारूप",
+   "मसौदा",
+   "संविधि मसौदा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "थीमैटिक",
+  "english": "thematic",
+  "level": "exact",
+  "cstt_ocr": [
+   "विकरणयुक्त",
+   "सविकरण",
+   "विकरणयुक्‍त",
+   "युक्त"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "थ्रेड्स",
+  "english": "threads",
+  "level": "normalized",
+  "cstt_ocr": [
+   "सूत्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "नोटबुक",
+  "english": "notebook",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "नोटिफिकेशन",
+  "english": "notification",
+  "level": "exact",
+  "cstt_ocr": [
+   "अधिसूचना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "परफेक्ट",
+  "english": "perfect",
+  "level": "exact",
+  "cstt_ocr": [
+   "यथातथ",
+   "परिपूर्ण क्षेत्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पवेलियन",
+  "english": "pavilion",
+  "level": "exact",
+  "cstt_ocr": [
+   "मंडप"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पाइपलाइन",
+  "english": "pipeline",
+  "level": "exact",
+  "cstt_ocr": [
+   "संपंक्ति संसाधन",
+   "पाइप लाइन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पार्टी",
+  "english": "party",
+  "level": "exact",
+  "cstt_ocr": [
+   "पार्दी"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पावर",
+  "english": "power",
+  "level": "exact",
+  "cstt_ocr": [
+   "सामर्थ्य",
+   "क्षमता",
+   "शक्ति",
+   "प्रभावी देश",
+   "प्रभावी शक्ति प्रभावी गुण",
+   "अधिकार"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पासबुक",
+  "english": "passbook",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पासवर्ड",
+  "english": "password",
+  "level": "exact",
+  "cstt_ocr": [
+   "पारण शब्द"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पी/ई रेश्यो",
+  "english": "price earnings ratio",
+  "level": "normalized",
+  "cstt_ocr": [
+   "मूल्य आय अनुपात"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पुट ऑप्शन",
+  "english": "put option",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पेनी स्टॉक",
+  "english": "penny stock",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पेपर",
+  "english": "paper",
+  "level": "exact",
+  "cstt_ocr": [
+   "विस्फोटन",
+   "कागज",
+   "पत्र लेख समाचारपत्न",
+   "पत्र-पद्भिका",
+   "रोधी कागज",
+   "विद्युतू- रोधी कागज"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पॉकेट",
+  "english": "pocket",
+  "level": "exact",
+  "cstt_ocr": [
+   "संचयिका",
+   "कोटरिका"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पॉज़",
+  "english": "pause",
+  "level": "exact",
+  "cstt_ocr": [
+   "विराम",
+   "यति",
+   "विश्राम"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पॉलिसी",
+  "english": "policy",
+  "level": "exact",
+  "cstt_ocr": [
+   "(बीमा) पॉलिसी"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पोजीशन",
+  "english": "position",
+  "level": "exact",
+  "cstt_ocr": [
+   "स्थिति",
+   "स्थान",
+   "स्थल",
+   "थीटा स्थान",
+   "स्थल अंगस्थिति"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पोर्टफोलियो",
+  "english": "portfolio",
+  "level": "normalized",
+  "cstt_ocr": [
+   "पोर्टफोलियो",
+   "/पदभार"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "पोस्टपार्टम",
+  "english": "postpartum",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "प्रमोटर",
+  "english": "promoter",
+  "level": "exact",
+  "cstt_ocr": [
+   "वर्धक"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "प्री",
+  "english": "pre",
+  "level": "normalized",
+  "cstt_ocr": [
+   "प्रति विनिमय"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "प्रीमियम",
+  "english": "premium",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": [
+   "अधिमूल्य"
+  ]
+ },
+ {
+  "lemma": "प्रेजेंटेशन",
+  "english": "presentation",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "प्लेटफॉर्म",
+  "english": "platform",
+  "level": "exact",
+  "cstt_ocr": [
+   "वेदी",
+   "प्लेटफार्म",
+   "मंच"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फंड",
+  "english": "fund",
+  "level": "exact",
+  "cstt_ocr": [
+   "निधि"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "निधि"
+  ]
+ },
+ {
+  "lemma": "फ़िल्टर",
+  "english": "filter",
+  "level": "exact",
+  "cstt_ocr": [
+   "फिल्टर",
+   "निस्यंदक",
+   "छन्ना (सं.)",
+   "सूक्ष्म तरंगे फिल्टर",
+   "मूर फिल्टर"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फ़ोन",
+  "english": "telephone",
+  "level": "exact",
+  "cstt_ocr": [
+   "टेलीफोन",
+   "टः"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फ़्रीक्वेंसी",
+  "english": "frequency",
+  "level": "exact",
+  "cstt_ocr": [
+   "आवृत्ति परीक्षण",
+   "मध्य आवृत्ति",
+   "आवृति",
+   "बारंबारता",
+   "आवृत्ति",
+   "पौनःपुन्य"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फाइलिंग",
+  "english": "filing",
+  "level": "exact",
+  "cstt_ocr": [
+   "रतन संचिकायन"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फार्मा",
+  "english": "pharmaceutical",
+  "level": "exact",
+  "cstt_ocr": [
+   "औषध",
+   "औषधि",
+   "भैषजिक"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फिक्स्ड",
+  "english": "fixed",
+  "level": "exact",
+  "cstt_ocr": [
+   "यौगिकीकृत",
+   "संयुक्त स्थिर",
+   "निश्‍चित",
+   "नियत अवाष्पशील बदध"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फिक्स्ड डिपॉजिट",
+  "english": "fixed deposit",
+  "level": "exact",
+  "cstt_ocr": [
+   "सावधि जमा लेखा",
+   "सावधि जमा",
+   "ग्रावधिक निक्षेप",
+   "मियादी जमा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फीडबैक",
+  "english": "feedback",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फीलिंग",
+  "english": "feeling",
+  "level": "exact",
+  "cstt_ocr": [
+   "भाव",
+   "भावना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फेडरल",
+  "english": "federal",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फॉर्मूला",
+  "english": "formula",
+  "level": "exact",
+  "cstt_ocr": [
+   "सूत्र सूत्रोक्ति",
+   "सूत्रवत्‌ उक्ति",
+   "सूत्रोक्ति",
+   "सूत्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फ्यूचर्स",
+  "english": "futures",
+  "level": "normalized",
+  "cstt_ocr": [
+   "भविष्यत्‌"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फ्री",
+  "english": "free",
+  "level": "exact",
+  "cstt_ocr": [
+   "मुक्त",
+   "निर्वाध",
+   "स्वतंत्र",
+   "अलग्न",
+   "मुकत"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फ्लैश",
+  "english": "flash",
+  "level": "exact",
+  "cstt_ocr": [
+   "क्षणदीप्ति",
+   "दमक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "फ्लो",
+  "english": "flow",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रवाह",
+   "प्रवाहिका"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बजट",
+  "english": "budget",
+  "level": "exact",
+  "cstt_ocr": [
+   "दोहूरान पुराद न्ती क्‌ पुनरीक्षण करता",
+   "परिशोधित प्रू पुतरीक्षित री वन जट",
+   "संशोधित आय व्यक",
+   "बजट",
+   "आय-व्ययक",
+   "संतुलित बजट"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "आय-व्ययक"
+  ]
+ },
+ {
+  "lemma": "बटन",
+  "english": "button",
+  "level": "exact",
+  "cstt_ocr": [
+   "बटन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बफ़र",
+  "english": "buffer",
+  "level": "exact",
+  "cstt_ocr": [
+   "चयक",
+   "बफर",
+   "प्रतिरोधी अंतर्रोधी",
+   "अंतःस्थ",
+   "उभयप्रतिरोधी",
+   "ला. उभय प्रतिरोधी"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बफ़े",
+  "english": "buffet",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बल्कहेड्स",
+  "english": "bulkhead",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बाइनरी",
+  "english": "binary",
+  "level": "exact",
+  "cstt_ocr": [
+   "द्विक",
+   "द्विआधारी",
+   "द्विचर"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बाउंड्री",
+  "english": "boundary",
+  "level": "exact",
+  "cstt_ocr": [
+   "परिसीमा",
+   "सीमा (सं.)",
+   "सीमांत",
+   "सीमा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बायोमेट्रिक",
+  "english": "biometric",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बास्केट",
+  "english": "basket",
+  "level": "exact",
+  "cstt_ocr": [
+   "चटाई बुनती",
+   "बास्केट",
+   "कंड",
+   "करंड"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बुक",
+  "english": "book",
+  "level": "exact",
+  "cstt_ocr": [
+   "पृष्ठित स्मृति",
+   "पुस्तक बजट पुस्तक खरीद पुस्तक-धारिता पुस्तक वाहन पुस्तक कार्ड पुस्तक वाहन पुस्तक केस पुस्तक सूची",
+   "निषिद्ध पुस्तक",
+   "काष्ठब्लॉक-मुद्रित ।क्‍ पुस्तक",
+   "नाट कक मुद्रित"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बेस",
+  "english": "base",
+  "level": "exact",
+  "cstt_ocr": [
+   "आधार",
+   "प्रकृति",
+   "अंग प्रातिपदिक आधार रूप",
+   "अंग प्रातिपदिक आधार रुप",
+   "आधार बेस क्षारक मूल"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बैंक",
+  "english": "bank",
+  "level": "exact",
+  "cstt_ocr": [
+   "व्यूह",
+   "पुंज"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बैरियर",
+  "english": "barrier",
+  "level": "exact",
+  "cstt_ocr": [
+   "रोध",
+   "रोधिका",
+   "रोक",
+   "अवरोध",
+   "नाका बैरिस्टर"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बैलेंस शीट",
+  "english": "balance sheet",
+  "level": "exact",
+  "cstt_ocr": [
+   "तुलनपत्र",
+   "वित्तीय स्थिति-विवरंण",
+   "पक्का चिट्ठा",
+   "बैलेन्स शीट"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बॉटलनेक",
+  "english": "bottleneck",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बॉन्ड",
+  "english": "bond",
+  "level": "exact",
+  "cstt_ocr": [
+   "बंध",
+   "बंधन आबन्ध बन्ध पत्र",
+   "बॉण्ड",
+   "ब॑ बंधन",
+   "उपबंध"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "बोनस",
+  "english": "bonus",
+  "level": "exact",
+  "cstt_ocr": [
+   "बोनस"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ब्रेक",
+  "english": "break",
+  "level": "exact",
+  "cstt_ocr": [
+   "विच्छेद",
+   "तोड़",
+   "भंग",
+   "विच्छेद)"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ब्रेकआउट",
+  "english": "breakout",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ब्रोकर",
+  "english": "broker",
+  "level": "exact",
+  "cstt_ocr": [
+   "दलाल"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ब्रोकिंग",
+  "english": "broking",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ब्लू-चिप",
+  "english": "blue chip",
+  "level": "exact",
+  "cstt_ocr": [
+   "ब्लू चिप"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "ब्लैंक-स्लेट",
+  "english": "blank slate",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मर्चेंट",
+  "english": "merchant",
+  "level": "exact",
+  "cstt_ocr": [
+   "वणिक्‌",
+   "व्यापारी",
+   "सोदाग"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मर्चेंडाइज",
+  "english": "merchandise",
+  "level": "exact",
+  "cstt_ocr": [
+   "वाणिज्य वस्तु",
+   "माल",
+   "सौदा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मल्टीबैगर्स",
+  "english": "multibagger",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मशीन",
+  "english": "machine",
+  "level": "exact",
+  "cstt_ocr": [
+   "मशीन",
+   "यंत्र",
+   "कल"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "माउस",
+  "english": "mouse",
+  "level": "exact",
+  "cstt_ocr": [
+   "मूषक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मायोपिक",
+  "english": "myopic",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मार्केटिंग",
+  "english": "marketing",
+  "level": "exact",
+  "cstt_ocr": [
+   "विपणन",
+   "क्रय-विक्रय"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "विपणन"
+  ]
+ },
+ {
+  "lemma": "मार्जिन",
+  "english": "margin",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रांत पट्टी",
+   "सीमा",
+   "तट",
+   "कोर",
+   "उप",
+   "उपांत"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मार्जिन कॉल",
+  "english": "margin call",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मास्क",
+  "english": "mask",
+  "level": "exact",
+  "cstt_ocr": [
+   "मुखच्छद",
+   "नकाब",
+   "परदा",
+   "मास्क",
+   "आवरण"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मास्टर्स",
+  "english": "masters",
+  "level": "normalized",
+  "cstt_ocr": [
+   "प्रधान अध्यापक",
+   "अध्यापक मास्टर",
+   "प्रधान",
+   "अध्यापक निष्णात"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मैकेनिक",
+  "english": "mechanic",
+  "level": "exact",
+  "cstt_ocr": [
+   "मिस्त्री"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मैक्रो",
+  "english": "macro",
+  "level": "exact",
+  "cstt_ocr": [
+   "स्थूल",
+   "महा",
+   "दीर्घ",
+   "गुरु",
+   "स्थूल अनुदेश",
+   "बृहत्‌"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मैनुअल",
+  "english": "manual",
+  "level": "exact",
+  "cstt_ocr": [
+   "शारीरिक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मैनेजमेंट",
+  "english": "management",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रबंध",
+   "प्रबंध विज्ञान भैन्चेस्टर कूटलेखन अनिवार्य गूढ़लेखी सत्र",
+   "सहभागी प्रबंध"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मैनेजर",
+  "english": "manager",
+  "level": "normalized",
+  "cstt_ocr": [
+   "प्रबंधक",
+   "मैनेजर",
+   "व्यवस्थापक"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "प्रबंधक"
+  ]
+ },
+ {
+  "lemma": "मैन्युफैक्चरिंग",
+  "english": "manufacturing",
+  "level": "exact",
+  "cstt_ocr": [
+   "विनिर्माण",
+   "निर्माण-नगर"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "विनिर्माण"
+  ]
+ },
+ {
+  "lemma": "मैप",
+  "english": "map",
+  "level": "exact",
+  "cstt_ocr": [
+   "नक्शा",
+   "मानचित्र",
+   "प्रतिचित्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मैरिज",
+  "english": "marriage",
+  "level": "exact",
+  "cstt_ocr": [
+   "विवाह"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मैसेज",
+  "english": "message",
+  "level": "exact",
+  "cstt_ocr": [
+   "संदेश",
+   "बैरंग संदेश बरंग प्रेस ता",
+   "संदिश"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मॉडल्स",
+  "english": "models",
+  "level": "normalized",
+  "cstt_ocr": [
+   "प्रतिरूप",
+   "मॉडल",
+   "नमूना",
+   "आदर्श प्रतिरूप",
+   "निदर्श",
+   "माडल"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "मॉर्टम",
+  "english": "mortem",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "म्यूचुअल",
+  "english": "mutual",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "म्यूचुअल फंड",
+  "english": "mutual fund",
+  "level": "normalized",
+  "cstt_ocr": [
+   "साझा कोष",
+   "म्यूचुअल फंड"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "म्यूच्यूअल",
+  "english": "mutual",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "यूनिट्स",
+  "english": "units",
+  "level": "normalized",
+  "cstt_ocr": [
+   "एकक",
+   "इकाई",
+   "मरात्रक",
+   "यूनिट",
+   "ऐंकांश इकाई",
+   "माक यूतिट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रडार",
+  "english": "radar",
+  "level": "exact",
+  "cstt_ocr": [
+   "रेडार",
+   "रैडार",
+   "निकट नियंत्रण रेडार"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रिकवरी",
+  "english": "recovery",
+  "level": "exact",
+  "cstt_ocr": [
+   "पुनः प्राप्ति उपलब्धि"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रिकॉर्ड",
+  "english": "record",
+  "level": "exact",
+  "cstt_ocr": [
+   "रिकार्ड",
+   "अभिलेख (सं.)",
+   "दर्ज"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रिजल्टिंग",
+  "english": "resulting",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रिटर्न",
+  "english": "return",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रतिध्वनि प्रतिगमन",
+   "प्रतिधाव",
+   "प्रतिगमन",
+   "निवल प्रतिफल"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रियल",
+  "english": "real",
+  "level": "exact",
+  "cstt_ocr": [
+   "वास्तविक",
+   "सत्‌"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रीटेस्ट",
+  "english": "retest",
+  "level": "normalized",
+  "cstt_ocr": [
+   "वियर्षण"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रीडिंग",
+  "english": "reading",
+  "level": "exact",
+  "cstt_ocr": [
+   "मृस्तेदी ला",
+   "पठन",
+   "पाठ्यांक",
+   "पाठ्यांक पठन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रीसेट",
+  "english": "reset",
+  "level": "exact",
+  "cstt_ocr": [
+   "पुनः आरंभन",
+   "पुनः नियोजन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रूम",
+  "english": "room",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रूले",
+  "english": "roulette",
+  "level": "exact",
+  "cstt_ocr": [
+   "वेललज",
+   "सलेट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रेगुलेशन",
+  "english": "regulation",
+  "level": "exact",
+  "cstt_ocr": [
+   "नियामक नियमन"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रेजिस्टेंस",
+  "english": "resistance",
+  "level": "exact",
+  "cstt_ocr": [
+   "रासायनिक प्रतिरोध",
+   "प्रतिरोधक",
+   "प्रतिरोध",
+   "त्राटक चपंण प्रतिरोध"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रेश्यो",
+  "english": "ratio",
+  "level": "exact",
+  "cstt_ocr": [
+   "अनुपात"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रेसिपी",
+  "english": "recipe",
+  "level": "exact",
+  "cstt_ocr": [
+   "पाकयोग",
+   "रैसीपी"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रैंडम",
+  "english": "random",
+  "level": "exact",
+  "cstt_ocr": [
+   "यादृच्छिक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रैली",
+  "english": "rally",
+  "level": "exact",
+  "cstt_ocr": [
+   "रैली संमिलन"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "रैशनल",
+  "english": "rational",
+  "level": "exact",
+  "cstt_ocr": [
+   "तर्कगापरक",
+   "बुद्धिवादी",
+   "परिमेय"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लग्ज़री",
+  "english": "luxury",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लाइन",
+  "english": "line",
+  "level": "exact",
+  "cstt_ocr": [
+   "व्यवसाय",
+   "धंधा",
+   "निजी तार",
+   "गर-सरकारी तार निजी टेलीफोन लाइन",
+   "लाइन 2-रेखा",
+   "वापसी लाइन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लाइव",
+  "english": "live",
+  "level": "exact",
+  "cstt_ocr": [
+   "जीवंत",
+   "सजीव",
+   "सशक्त",
+   "सक्रिय साक्षात्‌"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लाइसेंस",
+  "english": "licence",
+  "level": "exact",
+  "cstt_ocr": [
+   "सामुदायिक रेडियो"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लार्ज",
+  "english": "large",
+  "level": "exact",
+  "cstt_ocr": [
+   "दीघंतम स्वर"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लार्जकैप",
+  "english": "large cap",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
  },
  {
   "lemma": "लिंक",
-  "english": "Link",
-  "term_found": true,
-  "matched": [
+  "english": "link",
+  "level": "exact",
+  "cstt_ocr": [
+   "कड़ी",
+   "बंध",
+   "कडी",
+   "शृंखला",
+   "ग्रंथिका"
+  ],
+  "drafted": true,
+  "draft_matched": [
    "कड़ी"
   ]
+ },
+ {
+  "lemma": "लिफ्ट",
+  "english": "lift",
+  "level": "exact",
+  "cstt_ocr": [
+   "लिफ्ट",
+   "उत्थापक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लिवर",
+  "english": "liver",
+  "level": "exact",
+  "cstt_ocr": [
+   "यकृत",
+   "जिगर"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लिविंग",
+  "english": "living",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लिस्ट",
+  "english": "list",
+  "level": "exact",
+  "cstt_ocr": [
+   "लिस्ट",
+   "सूची"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लिस्टिंग",
+  "english": "listing",
+  "level": "exact",
+  "cstt_ocr": [
+   "सूचीकरण"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "सूचीकरण"
+  ]
+ },
+ {
+  "lemma": "लीग",
+  "english": "league",
+  "level": "exact",
+  "cstt_ocr": [
+   "संघ लीग"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लीवरेज",
+  "english": "leverage",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लेजर",
+  "english": "ledger",
+  "level": "exact",
+  "cstt_ocr": [
+   "जमा खाता"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लैपटॉप",
+  "english": "laptop",
+  "level": "normalized",
+  "cstt_ocr": [
+   "लैपटॉप"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लॉक",
+  "english": "lock",
+  "level": "exact",
+  "cstt_ocr": [
+   "लॉक",
+   "जलपाश",
+   "तालकन तालक",
+   "ताला",
+   "पाशन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लॉक-इन",
+  "english": "lock in",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लॉकआउट",
+  "english": "lockout",
+  "level": "exact",
+  "cstt_ocr": [
+   "तालाबंदी",
+   "लॉकआउट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "लोन",
+  "english": "loan",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "वाई-फाई",
+  "english": "wifi",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "विंडो",
+  "english": "window",
+  "level": "exact",
+  "cstt_ocr": [
+   "गवाक्ष"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "वीडियो",
+  "english": "video",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "वेबसाइट",
+  "english": "website",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "वैरिएंस",
+  "english": "variance",
+  "level": "exact",
+  "cstt_ocr": [
+   "प्रसरण"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "वॉटरटाइट",
+  "english": "watertight",
+  "level": "exact",
+  "cstt_ocr": [
+   "जलरोधी",
+   "जलरुद्ध"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "वॉल्यूम",
+  "english": "volume",
+  "level": "exact",
+  "cstt_ocr": [
+   "भायतन परिमाण",
+   "माता",
+   "आयतन",
+   "प्रबलता आयतन"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "व्यू",
+  "english": "view",
+  "level": "normalized",
+  "cstt_ocr": [
+   "दृश्य"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "व्हाइटबोर्ड",
+  "english": "whiteboard",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शटडाउन",
+  "english": "shutdown",
+  "level": "exact",
+  "cstt_ocr": [
+   "काम-बंद"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शर्ट",
+  "english": "shirt",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शेड्यूल",
+  "english": "schedule",
+  "level": "exact",
+  "cstt_ocr": [
+   "दृश्य गुणता कार्यक्रम"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शेप",
+  "english": "shape",
+  "level": "exact",
+  "cstt_ocr": [
+   "आकृति",
+   "आकार"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शेयर",
+  "english": "share",
+  "level": "exact",
+  "cstt_ocr": [
+   "अंश",
+   "भाग (सं.) भागी होना",
+   "साझी होना (क्रि.)"
+  ],
+  "drafted": true,
+  "draft_matched": [
+   "अंश"
+  ]
+ },
+ {
+  "lemma": "शेयरहोल्डिंग",
+  "english": "shareholding",
+  "level": "exact",
+  "cstt_ocr": [
+   "शेयर-धारण"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शेल्फ",
+  "english": "shelf",
+  "level": "exact",
+  "cstt_ocr": [
+   "उपतट",
+   "खाना",
+   "शेल्फ"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शॉट",
+  "english": "shot",
+  "level": "exact",
+  "cstt_ocr": [
+   "शॉट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शॉर्ट सेलिंग",
+  "english": "short selling",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शॉर्टकट",
+  "english": "shortcut",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शॉर्टफॉल",
+  "english": "shortfall",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "शोरूम",
+  "english": "showroom",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सपोर्ट",
+  "english": "support",
+  "level": "exact",
+  "cstt_ocr": [
+   "टैक",
+   "आधार"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सबमिट",
+  "english": "submit",
+  "level": "normalized",
+  "cstt_ocr": [
+   "प्रस्तुत करना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सर्किट",
+  "english": "circuit",
+  "level": "exact",
+  "cstt_ocr": [
+   "परिपथ",
+   "परिषथ"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सर्किट ब्रेकर",
+  "english": "circuit breaker",
+  "level": "exact",
+  "cstt_ocr": [
+   "परिपथ विच्छेदक",
+   "परिषथ विच्छेदक",
+   "परिपथ वियोजक"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सर्कुलर",
+  "english": "circular",
+  "level": "exact",
+  "cstt_ocr": [
+   "गएती चिट्ठी",
+   "कालानुक्रम",
+   "कालक्रम चक्रिल",
+   "चक्रिल",
+   "वृत्तीय",
+   "वृत्ताकार"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सर्जरी",
+  "english": "surgery",
+  "level": "exact",
+  "cstt_ocr": [
+   "रूपविघायी दृश्यावली प्लास्टिक शल्य- चिकित्सा",
+   "शल्यकर्म",
+   "शल्यविज्ञान"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सर्वर",
+  "english": "server",
+  "level": "exact",
+  "cstt_ocr": [
+   "परिसेकक"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "साइज़िंग",
+  "english": "sizing",
+  "level": "exact",
+  "cstt_ocr": [
+   "सञज्जीकरण",
+   "आमापन"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सिस्टम",
+  "english": "system",
+  "level": "exact",
+  "cstt_ocr": [
+   "अशक्षुब्ध तंत्र",
+   "तंत्र क्रमादेशक",
+   "तंत्र क्रमादेशन भाषा",
+   "निकाय",
+   "पद्धति",
+   "अनुरेख-समोच्च रेखा प्रणाती"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सिस्टमैटिक",
+  "english": "systematic",
+  "level": "exact",
+  "cstt_ocr": [
+   "क्रमबद्ध",
+   "वर्गीकरणी"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सील",
+  "english": "seal",
+  "level": "exact",
+  "cstt_ocr": [
+   "बंद करना",
+   "मोहर लगाना",
+   "सील",
+   "मोहर बंद करना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सेंटर",
+  "english": "centre",
+  "level": "exact",
+  "cstt_ocr": [
+   "केन्द्र*",
+   "केंद्र",
+   "मध्य"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सेक्टर",
+  "english": "sector",
+  "level": "exact",
+  "cstt_ocr": [
+   "अवखंड",
+   "त्रिज्यखंड",
+   "सेक्टर"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सेटअप",
+  "english": "setup",
+  "level": "normalized",
+  "cstt_ocr": [
+   "व्यवस्था"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "सोशल मीडिया",
+  "english": "social media",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्कूल",
+  "english": "school",
+  "level": "exact",
+  "cstt_ocr": [
+   "सर्वेजनीन विद्यालय",
+   "सामान्य विद्यालय",
+   "विद्यालय",
+   "स्तू क",
+   "विद्यालय सहायता",
+   "महानगर-राजनीति मेटरनिख राजनय विचारधारा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्केल",
+  "english": "scale",
+  "level": "exact",
+  "cstt_ocr": [
+   "समरूप समय-मान",
+   "एकरूप समय-मान",
+   "मापनी",
+   "स्केल",
+   "पैमाना",
+   "मापनी पना"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्क्रीन",
+  "english": "screen",
+  "level": "exact",
+  "cstt_ocr": [
+   "छन्‍नी",
+   "चालनी सं.)",
+   "प्रपट्ट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्क्रीनशॉट",
+  "english": "screenshot",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्क्रॉल",
+  "english": "scroll",
+  "level": "exact",
+  "cstt_ocr": [
+   "कुंडलित अलंकार",
+   "स्क्रॉल",
+   "अविकासनीय पृष्ठ"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्टीयरिंग",
+  "english": "steering",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्टेटस",
+  "english": "status",
+  "level": "exact",
+  "cstt_ocr": [
+   "हेसियत",
+   "स्थिति",
+   "अवस्थिति",
+   "स्तर",
+   "स्थिति प्रतिष्ठा",
+   "प्रतिष्ठा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्टेशन",
+  "english": "station",
+  "level": "exact",
+  "cstt_ocr": [
+   "स्टेशन",
+   "केंद्र",
+   "स्थल",
+   "प्रेक्षणस्थल",
+   "स्टेशन डाक-थला"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्टॉप-लॉस",
+  "english": "stop loss",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्टॉपलॉस",
+  "english": "stop loss",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्ट्राइक",
+  "english": "strike",
+  "level": "normalized",
+  "cstt_ocr": [
+   "अनुद्दैर्ध्य दिशा",
+   "नतिलंब"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्ट्राइक प्राइस",
+  "english": "strike price",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्प्रेडशीट",
+  "english": "spreadsheet",
+  "level": "normalized",
+  "cstt_ocr": [
+   "विस्तृत स्प्रेडशीट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्मार्टफोन",
+  "english": "smartphone",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्मॉल",
+  "english": "small",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्मॉलकैप",
+  "english": "small cap",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्लिपेज",
+  "english": "slippage",
+  "level": "exact",
+  "cstt_ocr": [
+   "विसर्पण",
+   "फिसलन"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्लेट",
+  "english": "slate",
+  "level": "exact",
+  "cstt_ocr": [
+   "स्लेट"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "स्वाइप",
+  "english": "swipe",
+  "level": "none",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हाइड",
+  "english": "hide",
+  "level": "exact",
+  "cstt_ocr": [
+   "जोत पशुचम"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हेज",
+  "english": "hedge",
+  "level": "exact",
+  "cstt_ocr": [
+   "बाइ"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हेजिंग",
+  "english": "hedging",
+  "level": "exact",
+  "cstt_ocr": [
+   "बाड़ पंक्ति",
+   "क्षुपावलि वाइ रोपण"
+  ],
+  "drafted": true,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हेडलाइन",
+  "english": "headline",
+  "level": "exact",
+  "cstt_ocr": [
+   "ताळा"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हेरिंग",
+  "english": "herring",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हैंडल",
+  "english": "handle",
+  "level": "exact",
+  "cstt_ocr": [
+   "दस्ता",
+   "मूठ",
+   "हत्या संभालना",
+   "हत्त्या"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हॉट",
+  "english": "hot",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "हॉल",
+  "english": "hall",
+  "level": "substring",
+  "cstt_ocr": [],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "होल्ड",
+  "english": "hold",
+  "level": "exact",
+  "cstt_ocr": [
+   "धारण"
+  ],
+  "drafted": false,
+  "draft_matched": []
+ },
+ {
+  "lemma": "होल्डिंग",
+  "english": "holding",
+  "level": "exact",
+  "cstt_ocr": [
+   "धारित सामग्री ण",
+   "जोत",
+   "जोत-क्षेत्र"
+  ],
+  "drafted": false,
+  "draft_matched": []
  }
 ]

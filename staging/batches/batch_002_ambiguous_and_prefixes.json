@@ -79,9 +79,9 @@
     "examples": [
      "अनावश्यक खर्च कम करें।"
     ],
-    "counterexamples": [
-     "अनावश्यक खर्च घटाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "verb not regular"
    },
    {
     "id": "कम.3",
@@ -109,6 +109,26 @@
      [
       "कम हुए",
       "घटे"
+     ],
+     [
+      "कम होता",
+      "घटता"
+     ],
+     [
+      "कम होती",
+      "घटती"
+     ],
+     [
+      "कम होते",
+      "घटते"
+     ],
+     [
+      "कम हों",
+      "घटें"
+     ],
+     [
+      "कम हो",
+      "घटो"
      ]
     ],
     "alternatives": [
@@ -118,9 +138,8 @@
     "examples": [
      "जोखिम कम हुआ।"
     ],
-    "counterexamples": [
-     "जोखिम घटा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "कम.4",
@@ -145,15 +164,16 @@
     "examples": [
      "कम से कम ₹500 बचाएँ।"
     ],
-    "counterexamples": [
-     "न्यूनतम ₹500 बचाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "postposition phrase: inflect by hand"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -224,15 +244,16 @@
     "examples": [
      "आम तौर पर भाव धीरे बढ़ते हैं।"
     ],
-    "counterexamples": [
-     "प्रायः भाव धीरे बढ़ते हैं।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "postposition phrase: inflect by hand"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -265,6 +286,10 @@
      [
       "सामान",
       "वस्तुएँ"
+     ],
+     [
+      "सामानों",
+      "वस्तुएँों"
      ]
     ],
     "alternatives": [
@@ -297,6 +322,10 @@
      [
       "सामान",
       "गठरी-पेटी"
+     ],
+     [
+      "सामानों",
+      "गठरी-पेटियों"
      ]
     ],
     "alternatives": [
@@ -312,10 +341,11 @@
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -361,7 +391,8 @@
     ],
     "counterexamples": [
      "वह माल घूमने गया।"
-    ]
+    ],
+    "inflection_gap": "gender unknown: माल"
    },
    {
     "id": "माल.2",
@@ -381,6 +412,14 @@
      [
       "माल ढुलाई",
       "भार ढुलाई"
+     ],
+     [
+      "मालगाड़ियाँ",
+      "भार-गाड़ियाँ"
+     ],
+     [
+      "मालगाड़ियों",
+      "भार-गाड़ियों"
      ]
     ],
     "alternatives": [
@@ -390,15 +429,15 @@
     "examples": [
      "माल ढुलाई महँगी हुई।"
     ],
-    "counterexamples": [
-     "भार ढुलाई महँगी हुई।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -444,9 +483,8 @@
     "examples": [
      "मोहल्ले की दुकान पर उधार चलता है।"
     ],
-    "counterexamples": [
-     "मोहल्ले की हट्टी पर उधार चलता है।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    },
    {
@@ -476,15 +514,15 @@
     "examples": [
      "दुकानदार ने भाव बढ़ाया।"
     ],
-    "counterexamples": [
-     "विक्रेता ने भाव बढ़ाया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -526,9 +564,8 @@
     "examples": [
      "हर आदमी को बचत करनी चाहिए।"
     ],
-    "counterexamples": [
-     "हर व्यक्ति को बचत करनी चाहिए।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "आदमी.2",
@@ -544,6 +581,10 @@
      [
       "आम आदमी",
       "साधारण जन"
+     ],
+     [
+      "आम आदमियों",
+      "साधारण जनों"
      ]
     ],
     "alternatives": [
@@ -553,11 +594,11 @@
     "examples": [
      "आम आदमी पर महँगाई का बोझ पड़ा।"
     ],
-    "counterexamples": [
-     "साधारण जन पर महँगाई का बोझ पड़ा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -598,9 +639,8 @@
     "examples": [
      "वह रोज़ हिसाब लिखता है।"
     ],
-    "counterexamples": [
-     "वह प्रतिदिन हिसाब लिखता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "रोज़.2",
@@ -616,6 +656,14 @@
      [
       "रोज़ाना",
       "प्रतिदिन"
+     ],
+     [
+      "रोज़ाने",
+      "प्रतिदिन"
+     ],
+     [
+      "रोज़ानी",
+      "प्रतिदिन"
      ]
     ],
     "alternatives": [
@@ -625,9 +673,8 @@
     "examples": [
      "रोज़ाना के खर्च देखें।"
     ],
-    "counterexamples": [
-     "प्रतिदिन के खर्च देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "रोज़.3",
@@ -643,6 +690,10 @@
      [
       "रोज़गार",
       "आजीविका"
+     ],
+     [
+      "रोज़गारों",
+      "आजीविकाओं"
      ]
     ],
     "alternatives": [
@@ -652,11 +703,11 @@
     "examples": [
      "गाँव में रोज़गार घटा।"
     ],
-    "counterexamples": [
-     "गाँव में आजीविका घटा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -693,6 +744,14 @@
      [
       "तेज़ी",
       "उछाल"
+     ],
+     [
+      "तेज़ियाँ",
+      "उछाल"
+     ],
+     [
+      "तेज़ियों",
+      "उछालों"
      ]
     ],
     "alternatives": [
@@ -730,11 +789,12 @@
     "examples": [
      "खर्च तेज़ी से बढ़ा।"
     ],
-    "counterexamples": [
-     "खर्च तीव्रता से बढ़ा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "postposition phrase: inflect by hand"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -821,15 +881,16 @@
     "examples": [
      "एक भूल से लेखा ख़राब हो सकता है।"
     ],
-    "counterexamples": [
-     "एक भूल से लेखा बिगड़ सकता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "verb not regular"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -866,9 +927,8 @@
     "examples": [
      "यह समय नाज़ुक है।"
     ],
-    "counterexamples": [
-     "यह समय संवेदनशील है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "नाज़ुक.2",
@@ -893,15 +953,15 @@
     "examples": [
      "एक नाज़ुक सी टहनी टूट गई।"
     ],
-    "counterexamples": [
-     "एक कोमल सी टहनी टूट गई।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1015,15 +1075,15 @@
     "examples": [
      "निवेश की ग़लती महँगी पड़ती है।"
     ],
-    "counterexamples": [
-     "निवेश की भूल महँगी पड़ती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1068,9 +1128,8 @@
     "examples": [
      "उसने बड़ी बाज़ी लगाई।"
     ],
-    "counterexamples": [
-     "उसने बड़ी दाँव लगाई।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "बाज़ी.2",
@@ -1099,15 +1158,16 @@
     "examples": [
      "छोटी कंपनियों ने बाज़ी मारी।"
     ],
-    "counterexamples": [
-     "छोटी कंपनियों ने आगे निकला।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: आगे निकल"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1152,9 +1212,8 @@
     "examples": [
      "परिवार की ज़िम्मेदारी निभाएँ।"
     ],
-    "counterexamples": [
-     "परिवार की उत्तरदायित्व निभाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "ज़िम्मेदारी.2",
@@ -1181,16 +1240,16 @@
     "examples": [
      "इस हानि के लिए कौन ज़िम्मेदार है?"
     ],
-    "counterexamples": [
-     "इस हानि के लिए कौन उत्तरदायी है?"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1231,9 +1290,8 @@
     "examples": [
      "घर के लिए ख़रीदार नहीं मिला।"
     ],
-    "counterexamples": [
-     "घर के लिए क्रेता नहीं मिला।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "ख़रीदार.2",
@@ -1253,6 +1311,10 @@
      [
       "ख़रीदारियाँ",
       "क्रय"
+     ],
+     [
+      "ख़रीदारियों",
+      "क्रयों"
      ]
     ],
     "alternatives": [
@@ -1262,15 +1324,15 @@
     "examples": [
      "त्योहार की ख़रीदारी सोचकर करें।"
     ],
-    "counterexamples": [
-     "त्योहार की क्रय सोचकर करें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1313,15 +1375,15 @@
     "examples": [
      "क़लम से हिसाब लिखें।"
     ],
-    "counterexamples": [
-     "लेखनी से हिसाब लिखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1349,6 +1411,10 @@
      [
       "रुख़",
       "दृष्टिकोण"
+     ],
+     [
+      "रुख़ों",
+      "दृष्टिकोणों"
      ]
     ],
     "alternatives": [
@@ -1359,15 +1425,15 @@
     "examples": [
      "बैंक का रुख़ बदल गया।"
     ],
-    "counterexamples": [
-     "बैंक का दृष्टिकोण बदल गया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1404,15 +1470,15 @@
     "examples": [
      "ठगी होने पर फौरन सूचना दें।"
     ],
-    "counterexamples": [
-     "ठगी होने पर तुरंत सूचना दें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1444,6 +1510,14 @@
      [
       "दराज़",
       "खिसकन-पेटिका"
+     ],
+     [
+      "दराजें",
+      "खिसकन-पेटिकाएँ"
+     ],
+     [
+      "दराजों",
+      "खिसकन-पेटिकाओं"
      ]
     ],
     "alternatives": [],
@@ -1451,16 +1525,16 @@
     "examples": [
      "पासबुक दराज में रखी है।"
     ],
-    "counterexamples": [
-     "पासबुक खिसकन-पेटिका में रखी है।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1495,11 +1569,11 @@
     "examples": [
      "वह गैर-सरकारी संस्था में है।"
     ],
-    "counterexamples": [
-     "वह अशासकीय संस्था में है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1540,11 +1614,11 @@
     "examples": [
      "गैर-कानूनी योजना से बचें।"
     ],
-    "counterexamples": [
-     "अवैध योजना से बचें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1583,11 +1657,11 @@
     "examples": [
      "गैर-निष्पादित परिसंपत्ति बढ़ी।"
     ],
-    "counterexamples": [
-     "अनर्जक परिसंपत्ति बढ़ी।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1626,12 +1700,12 @@
     "examples": [
      "गैर-बैंकिंग वित्तीय कंपनी से ऋण लिया।"
     ],
-    "counterexamples": [
-     "बैंकेतर वित्तीय कंपनी से ऋण लिया।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1670,11 +1744,11 @@
     "examples": [
      "गैर-ज़रूरी खर्च रोकें।"
     ],
-    "counterexamples": [
-     "अनावश्यक खर्च रोकें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1719,9 +1793,8 @@
     "examples": [
      "बेरोज़गार युवा के लिए योजना है।"
     ],
-    "counterexamples": [
-     "आजीविकाहीन युवा के लिए योजना है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "बेरोज़गार.2",
@@ -1737,6 +1810,14 @@
      [
       "बेरोज़गारी",
       "आजीविकाहीनता"
+     ],
+     [
+      "बेरोज़गारियाँ",
+      "आजीविकाहीनताएँ"
+     ],
+     [
+      "बेरोज़गारियों",
+      "आजीविकाहीनताओं"
      ]
     ],
     "alternatives": [
@@ -1746,11 +1827,11 @@
     "examples": [
      "बेरोज़गारी की दर बढ़ी।"
     ],
-    "counterexamples": [
-     "आजीविकाहीनता की दर बढ़ी।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1791,11 +1872,11 @@
     "examples": [
      "बेकार खर्च घटाएँ।"
     ],
-    "counterexamples": [
-     "व्यर्थ खर्च घटाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1840,15 +1921,15 @@
     "examples": [
      "बेईमान दलाल से बचें।"
     ],
-    "counterexamples": [
-     "कपटी दलाल से बचें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -1885,11 +1966,11 @@
     "examples": [
      "नासमझ निवेशक जल्दी ठगा जाता है।"
     ],
-    "counterexamples": [
-     "अबोध निवेशक जल्दी ठगा जाता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1930,11 +2011,11 @@
     "examples": [
      "योजना नाकाम रही।"
     ],
-    "counterexamples": [
-     "योजना विफल रही।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1975,15 +2056,15 @@
     "examples": [
      "नाजायज़ शुल्क न दें।"
     ],
-    "counterexamples": [
-     "अनुचित शुल्क न दें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -2020,15 +2101,15 @@
     "examples": [
      "रुपया कमज़ोर हुआ।"
     ],
-    "counterexamples": [
-     "रुपया दुर्बल हुआ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -2065,11 +2146,11 @@
     "examples": [
      "कम-आय वाले परिवार बचत कैसे करें?"
     ],
-    "counterexamples": [
-     "अल्प-आय वाले परिवार बचत कैसे करें?"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2110,15 +2191,15 @@
     "examples": [
      "वह कंपनी बदनाम है।"
     ],
-    "counterexamples": [
-     "वह कंपनी कुख्यात है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -2155,11 +2236,11 @@
     "examples": [
      "किसान बदहाल हैं।"
     ],
-    "counterexamples": [
-     "किसान दुर्दशाग्रस्त हैं।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2200,9 +2281,8 @@
     "examples": [
      "लापरवाह निवेशक हानि उठाता है।"
     ],
-    "counterexamples": [
-     "असावधान निवेशक हानि उठाता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    },
    {
     "id": "लापरवाह.2",
@@ -2218,6 +2298,14 @@
      [
       "लापरवाही",
       "असावधानी"
+     ],
+     [
+      "लापरवाहियाँ",
+      "असावधानियाँ"
+     ],
+     [
+      "लापरवाहियों",
+      "असावधानियों"
      ]
     ],
     "alternatives": [
@@ -2227,11 +2315,11 @@
     "examples": [
      "थोड़ी लापरवाही भारी पड़ती है।"
     ],
-    "counterexamples": [
-     "थोड़ी असावधानी भारी पड़ती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2272,11 +2360,11 @@
     "examples": [
      "यह सुझाव लाजवाब है।"
     ],
-    "counterexamples": [
-     "यह सुझाव अनुपम है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",

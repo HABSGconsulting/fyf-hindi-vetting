@@ -1,0 +1,122 @@
+# Review index
+
+Every entry is an unreviewed draft. Start at the top.
+
+## Needs review (48)
+
+| Batch | Source | Suggestion | Alternatives |
+|---|---|---|---|
+| batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) |  |
+| batch_001a_existing_fixes_and_unsure | रेकरिंग डिपॉजिट | आवर्ती निक्षेप (Recurring Deposit) |  |
+| batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | खाता-बही |
+| batch_001a_existing_fixes_and_unsure | चश्मा | उपनेत्र |  |
+| batch_001a_existing_fixes_and_unsure | कमीज़ | अंगरखा |  |
+| batch_001a_existing_fixes_and_unsure | तिजोरी | कोष-पेटी | धन-पेटी |
+| batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | टूट-फूट का ढेर |
+| batch_001b_keep_as_is | आदत | बान | स्वभाव; अभ्यास |
+| batch_001b_keep_as_is | किश्त | भाग-भुगतान | अंशिका |
+| batch_001b_keep_as_is | किस्त | भाग-भुगतान | अंशिका |
+| batch_001b_keep_as_is | जमा | निक्षेप |  |
+| batch_001b_keep_as_is | ज़ब्त | अधिहृत | राज्यसात |
+| batch_001b_keep_as_is | नक़द | रोकड़ |  |
+| batch_001b_keep_as_is | बहाना | टालमटोल | मिस |
+| batch_001b_keep_as_is | शेयर बाज़ार | अंश विपणि | प्रतिभूति विपणि |
+| batch_001b_keep_as_is | बीमा | आश्वासन पत्र |  |
+| batch_001b_keep_as_is | लिफाफा | पत्र-कोष |  |
+| batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला |  |
+| batch_001c_keep_as_is_and_mixed | जबकि | परंतु | वहीं; यद्यपि |
+| batch_001c_keep_as_is_and_mixed | बाजार व्यापकता | विपणि-विस्तार |  |
+| batch_001c_keep_as_is_and_mixed | लालफीताशाही | कार्यालयी विलंब | लालफीता-तंत्र |
+| batch_001c_keep_as_is_and_mixed | सट्टेबाज़ | परिकल्पी | दाँव लगाने वाला |
+| batch_001c_keep_as_is_and_mixed | सट्टेबाज़ी | परिकल्पना-व्यापार | दाँव लगाना |
+| batch_002_ambiguous_and_prefixes | सामान | गठरी-पेटी | यात्रा-सामग्री |
+| batch_002_ambiguous_and_prefixes | दुकान | हट्टी | विक्रय-केंद्र; पण्यशाला |
+| batch_002_ambiguous_and_prefixes | ज़िम्मेदार | उत्तरदायी |  |
+| batch_002_ambiguous_and_prefixes | दराज | खिसकन-पेटिका |  |
+| batch_002_ambiguous_and_prefixes | गैर-बैंकिंग | बैंकेतर |  |
+| batch_english_bracketed | बैंक | अधिकोष (Bank) |  |
+| batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | साम्या |
+| batch_english_bracketed | म्यूचुअल फंड | पारस्परिक निधि (Mutual Fund) | साझा निधि |
+| batch_english_bracketed | ईएमआई | मासिक भाग-भुगतान (EMI) | समान मासिक अंशिका |
+| batch_english_bracketed | ज़ीएमपी | अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) |  |
+| batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | आश्वासन-अंशिका |
+| batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन आश्वासन (Term Insurance) |  |
+| batch_english_bracketed | पॉलिसी | बीमापत्र (Policy) | नीति |
+| batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध |
+| batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | अंतर |
+| batch_english_bracketed | कैंडलस्टिक | दीपवर्तिका-आरेख (Candlestick) |  |
+| batch_english_bracketed | बोनस | अधिलाभ (Bonus) |  |
+| batch_english_bracketed | कमीशन | आढ़त (Commission) | आढ़त |
+| batch_english_bracketed | कस्टम | सीमा-शुल्क (Custom) |  |
+| batch_english_bracketed | ड्यूटी | शुल्क (Duty) | कर्तव्य |
+| batch_english_bracketed | जर्नल | पंजी (Journal) | दैनिकी |
+| batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | न माँगी गई राशि |
+| batch_english_bracketed | कंपनी | समवाय (Company) | प्रमंडल |
+| batch_english_bracketed | ऑनलाइन | जालस्थ (Online) | अंतर्जाल पर |
+| batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
+
+## Context-dependent senses (61)
+
+| Batch | Source | Suggestion | Alternatives |
+|---|---|---|---|
+| batch_001a_existing_fixes_and_unsure | इस कदर | इतना | इस सीमा तक |
+| batch_001a_existing_fixes_and_unsure | कदर | सम्मान | आदर; महत्त्व |
+| batch_001a_existing_fixes_and_unsure | कैद | कारावास | बंदीगृह |
+| batch_001a_existing_fixes_and_unsure | कैद | बँधा | अवरुद्ध |
+| batch_001b_keep_as_is | औसत | माध्य | मध्यमान |
+| batch_001b_keep_as_is | औसत | सामान्य | साधारण |
+| batch_001b_keep_as_is | जमा करना | डालना | एकत्र करना |
+| batch_001b_keep_as_is | बाज़ार | हाट | पण्य-क्षेत्र |
+| batch_001b_keep_as_is | शर्त | प्रतिबंध | अनुबंध-नियम |
+| batch_001b_keep_as_is | शर्त लगाना | दाँव लगाना | होड़ करना |
+| batch_001c_keep_as_is_and_mixed | शिकार | आखेट |  |
+| batch_001c_keep_as_is_and_mixed | का शिकार | से पीड़ित | की चपेट में |
+| batch_001c_keep_as_is_and_mixed | सफ़ाई | स्वच्छता |  |
+| batch_001c_keep_as_is_and_mixed | सफ़ाई देना | स्पष्टीकरण देना |  |
+| batch_002_ambiguous_and_prefixes | कम | थोड़ा | अल्प |
+| batch_002_ambiguous_and_prefixes | कम करना | घटाना | न्यून करना |
+| batch_002_ambiguous_and_prefixes | कम होना | घटना | गिरना |
+| batch_002_ambiguous_and_prefixes | कम से कम | न्यूनतम | अल्पतम |
+| batch_002_ambiguous_and_prefixes | आम | साधारण | सामान्य |
+| batch_002_ambiguous_and_prefixes | आम तौर पर | प्रायः | सामान्यतः |
+| batch_002_ambiguous_and_prefixes | सामान | वस्तुएँ | सामग्री |
+| batch_002_ambiguous_and_prefixes | माल | वस्तु-भंडार | सामग्री |
+| batch_002_ambiguous_and_prefixes | मालगाड़ी | भार-गाड़ी | वस्तु-परिवहन |
+| batch_002_ambiguous_and_prefixes | दुकानदार | विक्रेता | व्यापारी |
+| batch_002_ambiguous_and_prefixes | आदमी | व्यक्ति | जन; मनुष्य |
+| batch_002_ambiguous_and_prefixes | आम आदमी | साधारण जन | सामान्य व्यक्ति |
+| batch_002_ambiguous_and_prefixes | रोज़ | प्रतिदिन | नित्य |
+| batch_002_ambiguous_and_prefixes | रोज़ाना | प्रतिदिन | दैनिक |
+| batch_002_ambiguous_and_prefixes | रोज़गार | आजीविका | काम-धंधा |
+| batch_002_ambiguous_and_prefixes | तेज़ी | उछाल | तीव्र वृद्धि |
+| batch_002_ambiguous_and_prefixes | तेज़ी से | तीव्रता से | शीघ्रता से; फुर्ती से |
+| batch_002_ambiguous_and_prefixes | ख़राब | बुरा | निकृष्ट |
+| batch_002_ambiguous_and_prefixes | ख़राब हो | बिगड़ | क्षतिग्रस्त होना |
+| batch_002_ambiguous_and_prefixes | नाज़ुक | संवेदनशील | संकटपूर्ण |
+| batch_002_ambiguous_and_prefixes | नाज़ुक सी | कोमल सी | सुकुमार |
+| batch_002_ambiguous_and_prefixes | ग़लत | अशुद्ध | त्रुटिपूर्ण |
+| batch_002_ambiguous_and_prefixes | ग़लत | अनुचित | अधर्मपूर्ण |
+| batch_002_ambiguous_and_prefixes | ग़लती | भूल | त्रुटि; चूक |
+| batch_002_ambiguous_and_prefixes | बाज़ी | दाँव | होड़ |
+| batch_002_ambiguous_and_prefixes | बाज़ी मार | आगे निकल | विजय पाना |
+| batch_002_ambiguous_and_prefixes | ज़िम्मेदारी | उत्तरदायित्व | दायित्व |
+| batch_002_ambiguous_and_prefixes | ख़रीदार | क्रेता | ग्राहक |
+| batch_002_ambiguous_and_prefixes | ख़रीदारी | क्रय | मोल लेना |
+| batch_002_ambiguous_and_prefixes | बेरोज़गार | आजीविकाहीन | कामहीन |
+| batch_002_ambiguous_and_prefixes | बेरोज़गारी | आजीविकाहीनता | कामहीनता |
+| batch_002_ambiguous_and_prefixes | लापरवाह | असावधान | अचेत |
+| batch_002_ambiguous_and_prefixes | लापरवाही | असावधानी | चूक |
+| batch_003 | ज़रूरी | आवश्यक | अनिवार्य |
+| batch_003 | ज़रूरत | आवश्यकता |  |
+| batch_003 | गरीब | निर्धन | दीन |
+| batch_003 | गरीबी | निर्धनता | दरिद्रता |
+| batch_003 | मुश्किल | कठिन | दुष्कर |
+| batch_003 | मुश्किल में | संकट में | कठिनाई में |
+| batch_003 | हिसाब | लेखा-जोखा | गणना |
+| batch_003 | के हिसाब से | के अनुसार | के अनुपात में |
+| batch_003 | ख़र्च | व्यय | लागत |
+| batch_003 | ख़र्च करना | व्यय करना | लगाना |
+| batch_004 | जल्दी | शीघ्र | तुरंत |
+| batch_004 | जल्दबाज़ी | हड़बड़ी | उतावली |
+| batch_004 | शुरू | आरंभ | प्रारंभ |
+| batch_004 | शुरुआत | आरंभ | श्रीगणेश |

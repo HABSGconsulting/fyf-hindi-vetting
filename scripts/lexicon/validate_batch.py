@@ -3,7 +3,7 @@
 import json
 import sys
 
-from common import BATCHES, GAP_TOKENS, folded, loan_hit, origin_indexes, tokens
+from common import BATCHES, GAP_TOKENS, STAGING, folded, loan_hit, origin_indexes, tokens, write_json
 
 ENTRY_KEYS = ("lemma", "origin", "homograph", "domain", "status", "senses", "provenance")
 SENSE_KEYS = ("id", "when", "pos", "replace", "alternatives", "agreement_check", "examples", "counterexamples")
@@ -50,6 +50,18 @@ def sense_matches(sense, text):
             if _side_ok(words, end, 1, cond["not_next_any"], gaps):
                 continue
             return True
+    return False
+
+
+def trivial_counterexample(sense, text):
+    """True when the text is an example with a replacement swapped in, or nearly so."""
+    words = set(tokens(text))
+    for example in sense.get("examples", []):
+        for source, target in sense.get("replace", []):
+            if source in example:
+                swapped = set(tokens(example.replace(source, target)))
+                if swapped and len(words & swapped) / len(words | swapped) >= 0.6:
+                    return True
     return False
 
 
@@ -114,11 +126,15 @@ def validate(batches, loan, indic):
                     errors.append(f"{here}: no replace pairs")
                 for key_name, expected in (("examples", True), ("counterexamples", False)):
                     if not sense.get(key_name):
-                        errors.append(f"{here}: no {key_name}")
+                        conditional = any(k != "allow_gap_tokens" for k in sense.get("when", {}))
+                        if expected or conditional or not sense.get("counterexample_needed"):
+                            errors.append(f"{here}: no {key_name}")
                     for text in sense.get(key_name, []):
                         if sense_matches(sense, text) != expected:
                             problem = "does not match" if expected else "matches"
                             errors.append(f"{here}: {key_name[:-1]} {problem}: {text}")
+                        if not expected and trivial_counterexample(sense, text):
+                            errors.append(f"{here}: trivial counterexample: {text}")
     errors += ["cycle: " + " -> ".join(c) for c in find_cycles(edges)]
     return errors
 
@@ -133,6 +149,10 @@ def main():
     for error in errors:
         print(error)
     entries = sum(len(v) for v in batches.values())
+    gaps = [{"batch": n, "lemma": e["lemma"], "sense": s["id"], "reason": s["inflection_gap"]}
+            for n, v in batches.items() for e in v for s in e["senses"] if s.get("inflection_gap")]
+    write_json(STAGING / "inflection_report.json", gaps)
+    print(f"inflection warnings: {len(gaps)} sense(s), see staging/inflection_report.json")
     print(f"{len(batches)} batch file(s), {entries} entries, {len(errors)} failure(s)")
     raise SystemExit(1 if errors else 0)
 

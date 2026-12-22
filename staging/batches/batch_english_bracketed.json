@@ -22,6 +22,10 @@
      [
       "बैंक",
       "अधिकोष (Bank)"
+     ],
+     [
+      "बैंकों",
+      "अधिकोषों (Bank)"
      ]
     ],
     "alternatives": [],
@@ -29,12 +33,12 @@
     "examples": [
      "बैंक में खाता खोलें।"
     ],
-    "counterexamples": [
-     "अधिकोष (Bank) में खाता खोलें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -65,6 +69,10 @@
      [
       "लोन",
       "ऋण (Loan)"
+     ],
+     [
+      "लोनों",
+      "ऋणों (Loan)"
      ]
     ],
     "alternatives": [
@@ -74,15 +82,15 @@
     "examples": [
      "घर के लिए लोन लिया।"
     ],
-    "counterexamples": [
-     "घर के लिए ऋण (Loan) लिया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -109,6 +117,10 @@
      [
       "रिटर्न",
       "प्रतिफल (Return)"
+     ],
+     [
+      "रिटर्नों",
+      "प्रतिफलों (Return)"
      ]
     ],
     "alternatives": [
@@ -118,11 +130,11 @@
     "examples": [
      "सालाना रिटर्न देखें।"
     ],
-    "counterexamples": [
-     "सालाना प्रतिफल (Return) देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -153,6 +165,10 @@
      [
       "इंटरेस्ट",
       "ब्याज (Interest)"
+     ],
+     [
+      "इंटरेस्टों",
+      "ब्याजों (Interest)"
      ]
     ],
     "alternatives": [],
@@ -160,11 +176,11 @@
     "examples": [
      "इस पर इंटरेस्ट मिलता है।"
     ],
-    "counterexamples": [
-     "इस पर ब्याज (Interest) मिलता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -195,6 +211,14 @@
      [
       "इक्विटी",
       "अंश-पूँजी (Equity)"
+     ],
+     [
+      "इक्विटियाँ",
+      "अंश-पूँजियाँ (Equity)"
+     ],
+     [
+      "इक्विटियों",
+      "अंश-पूँजियों (Equity)"
      ]
     ],
     "alternatives": [
@@ -204,12 +228,12 @@
     "examples": [
      "इक्विटी में जोखिम अधिक है।"
     ],
-    "counterexamples": [
-     "अंश-पूँजी (Equity) में जोखिम अधिक है।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -240,6 +264,10 @@
      [
       "शेयर",
       "अंश (Share)"
+     ],
+     [
+      "शेयरों",
+      "अंशों (Share)"
      ]
     ],
     "alternatives": [],
@@ -247,11 +275,11 @@
     "examples": [
      "कंपनी का शेयर गिरा।"
     ],
-    "counterexamples": [
-     "कंपनी का अंश (Share) गिरा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -282,20 +310,24 @@
      [
       "फंड",
       "निधि (Fund)"
+     ],
+     [
+      "फंडों",
+      "निधियों (Fund)"
      ]
     ],
     "alternatives": [
      "कोष"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "यह फंड पुराना है।"
     ],
-    "counterexamples": [
-     "यह निधि (Fund) पुराना है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -326,21 +358,25 @@
      [
       "म्यूचुअल फंड",
       "पारस्परिक निधि (Mutual Fund)"
+     ],
+     [
+      "म्यूचुअल फंडों",
+      "पारस्परिक निधियों (Mutual Fund)"
      ]
     ],
     "alternatives": [
      "साझा निधि"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "म्यूचुअल फंड में निवेश करें।"
     ],
-    "counterexamples": [
-     "पारस्परिक निधि (Mutual Fund) में निवेश करें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -380,11 +416,12 @@
     "examples": [
      "म्यूच्यूअल निवेश समझें।"
     ],
-    "counterexamples": [
-     "पारस्परिक (Mutual) निवेश समझें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: पारस्परिक (Mutual)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -424,11 +461,12 @@
     "examples": [
      "म्यूचुअल योजना चुनें।"
     ],
-    "counterexamples": [
-     "पारस्परिक (Mutual) योजना चुनें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: पारस्परिक (Mutual)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -459,6 +497,14 @@
      [
       "एसआईपी",
       "नियमित निवेश योजना (SIP)"
+     ],
+     [
+      "एसआईपियाँ",
+      "नियमित निवेश योजनाएँ (SIP)"
+     ],
+     [
+      "एसआईपियों",
+      "नियमित निवेश योजनाओं (SIP)"
      ]
     ],
     "alternatives": [
@@ -468,11 +514,11 @@
     "examples": [
      "एसआईपी हर महीने कटती है।"
     ],
-    "counterexamples": [
-     "नियमित निवेश योजना (SIP) हर महीने कटती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -503,21 +549,29 @@
      [
       "ईएमआई",
       "मासिक भाग-भुगतान (EMI)"
+     ],
+     [
+      "ईएमआईें",
+      "मासिक भाग-भुगतान (EMI)"
+     ],
+     [
+      "ईएमआईों",
+      "मासिक भाग-भुगतानों (EMI)"
      ]
     ],
     "alternatives": [
      "समान मासिक अंशिका"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "ईएमआई समय पर भरें।"
     ],
-    "counterexamples": [
-     "मासिक भाग-भुगतान (EMI) समय पर भरें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -548,18 +602,26 @@
      [
       "एनएवी",
       "प्रति इकाई शुद्ध संपत्ति-मूल्य (NAV)"
+     ],
+     [
+      "एनएवियाँ",
+      "प्रति इकाई शुद्ध संपत्ति-मूल्य (NAV)"
+     ],
+     [
+      "एनएवियों",
+      "प्रति इकाई शुद्ध संपत्ति-मूल्यों (NAV)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "आज की एनएवी देखें।"
     ],
-    "counterexamples": [
-     "आज की प्रति इकाई शुद्ध संपत्ति-मूल्य (NAV) देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -590,6 +652,10 @@
      [
       "आईपीओ",
       "प्रथम सार्वजनिक निर्गम (IPO)"
+     ],
+     [
+      "आईपीओों",
+      "प्रथम सार्वजनिक निर्गमों (IPO)"
      ]
     ],
     "alternatives": [
@@ -599,11 +665,11 @@
     "examples": [
      "आईपीओ में आवेदन किया।"
     ],
-    "counterexamples": [
-     "प्रथम सार्वजनिक निर्गम (IPO) में आवेदन किया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -634,19 +700,27 @@
      [
       "ज़ीएमपी",
       "अनौपचारिक विपणि अधिमूल्य (Grey Market Premium)"
+     ],
+     [
+      "ज़ीएमपियाँ",
+      "अनौपचारिक विपणि अधिमूल्य (Grey Market Premium)"
+     ],
+     [
+      "ज़ीएमपियों",
+      "अनौपचारिक विपणि अधिमूल्यों (Grey Market Premium)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "ज़ीएमपी पर भरोसा न करें।"
     ],
-    "counterexamples": [
-     "अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) पर भरोसा न करें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -677,6 +751,10 @@
      [
       "इश्यू",
       "निर्गम (Issue)"
+     ],
+     [
+      "इश्युओं",
+      "निर्गमों (Issue)"
      ]
     ],
     "alternatives": [],
@@ -684,11 +762,11 @@
     "examples": [
      "यह इश्यू कल खुलेगा।"
     ],
-    "counterexamples": [
-     "यह निर्गम (Issue) कल खुलेगा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -719,18 +797,26 @@
      [
       "लिस्टिंग",
       "सूचीकरण (Listing)"
+     ],
+     [
+      "लिस्टिंगें",
+      "सूचीकरण (Listing)"
+     ],
+     [
+      "लिस्टिंगों",
+      "सूचीकरणों (Listing)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "लिस्टिंग पर भाव गिरा।"
     ],
-    "counterexamples": [
-     "सूचीकरण (Listing) पर भाव गिरा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -761,6 +847,10 @@
      [
       "प्रीमियम",
       "अधिमूल्य (Premium)"
+     ],
+     [
+      "प्रीमियमों",
+      "अधिमूल्यों (Premium)"
      ]
     ],
     "alternatives": [
@@ -770,12 +860,12 @@
     "examples": [
      "बीमे का प्रीमियम भरें।"
     ],
-    "counterexamples": [
-     "बीमे का अधिमूल्य (Premium) भरें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -806,6 +896,10 @@
      [
       "टर्म इंश्योरेंस",
       "सावधि जीवन आश्वासन (Term Insurance)"
+     ],
+     [
+      "टर्म इंश्योरेंसों",
+      "सावधि जीवन आश्वासनों (Term Insurance)"
      ]
     ],
     "alternatives": [],
@@ -813,12 +907,12 @@
     "examples": [
      "टर्म इंश्योरेंस सस्ता होता है।"
     ],
-    "counterexamples": [
-     "सावधि जीवन आश्वासन (Term Insurance) सस्ता होता है।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -858,12 +952,13 @@
     "examples": [
      "पॉलिसी के नियम पढ़ें।"
     ],
-    "counterexamples": [
-     "बीमापत्र (Policy) के नियम पढ़ें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: बीमापत्र (Policy)",
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -894,6 +989,10 @@
      [
       "पोर्टफोलियो",
       "निवेश-संग्रह (Portfolio)"
+     ],
+     [
+      "पोर्टफोलियोों",
+      "निवेश-संग्रहों (Portfolio)"
      ]
     ],
     "alternatives": [
@@ -903,11 +1002,11 @@
     "examples": [
      "अपना पोर्टफोलियो जाँचें।"
     ],
-    "counterexamples": [
-     "अपना निवेश-संग्रह (Portfolio) जाँचें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -938,6 +1037,10 @@
      [
       "बॉन्ड",
       "ऋणपत्र (Bond)"
+     ],
+     [
+      "बॉन्डों",
+      "ऋणपत्रों (Bond)"
      ]
     ],
     "alternatives": [
@@ -947,11 +1050,11 @@
     "examples": [
      "बॉन्ड पर निश्चित ब्याज मिलता है।"
     ],
-    "counterexamples": [
-     "ऋणपत्र (Bond) पर निश्चित ब्याज मिलता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -982,6 +1085,10 @@
      [
       "डेरिवेटिव",
       "व्युत्पन्न अनुबंध (Derivative)"
+     ],
+     [
+      "डेरिवेटिवों",
+      "व्युत्पन्न अनुबंधों (Derivative)"
      ]
     ],
     "alternatives": [],
@@ -989,11 +1096,11 @@
     "examples": [
      "डेरिवेटिव जटिल होते हैं।"
     ],
-    "counterexamples": [
-     "व्युत्पन्न अनुबंध (Derivative) जटिल होते हैं।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1024,6 +1131,10 @@
      [
       "ऑप्शन",
       "विकल्प अनुबंध (Option)"
+     ],
+     [
+      "ऑप्शनों",
+      "विकल्प अनुबंधों (Option)"
      ]
     ],
     "alternatives": [],
@@ -1031,11 +1142,11 @@
     "examples": [
      "ऑप्शन में हानि तेज़ होती है।"
     ],
-    "counterexamples": [
-     "विकल्प अनुबंध (Option) में हानि तेज़ होती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1066,6 +1177,10 @@
      [
       "कॉल ऑप्शन",
       "क्रय-विकल्प (Call Option)"
+     ],
+     [
+      "कॉल ऑप्शनों",
+      "क्रय-विकल्पों (Call Option)"
      ]
     ],
     "alternatives": [],
@@ -1073,11 +1188,11 @@
     "examples": [
      "कॉल ऑप्शन ख़रीदा।"
     ],
-    "counterexamples": [
-     "क्रय-विकल्प (Call Option) ख़रीदा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1108,6 +1223,10 @@
      [
       "पुट ऑप्शन",
       "विक्रय-विकल्प (Put Option)"
+     ],
+     [
+      "पुट ऑप्शनों",
+      "विक्रय-विकल्पों (Put Option)"
      ]
     ],
     "alternatives": [],
@@ -1115,11 +1234,11 @@
     "examples": [
      "पुट ऑप्शन बेचा।"
     ],
-    "counterexamples": [
-     "विक्रय-विकल्प (Put Option) बेचा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1159,12 +1278,13 @@
     "examples": [
      "फ्यूचर्स में मार्जिन लगता है।"
     ],
-    "counterexamples": [
-     "अग्रिम अनुबंध (Futures) में मार्जिन लगता है।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: फ्यूचर्स",
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1195,20 +1315,24 @@
      [
       "हेज",
       "जोखिम-रक्षा (Hedge)"
+     ],
+     [
+      "हेजों",
+      "जोखिम-रक्षाओं (Hedge)"
      ]
     ],
     "alternatives": [
      "बचाव"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "सोना एक हेज है।"
     ],
-    "counterexamples": [
-     "सोना एक जोखिम-रक्षा (Hedge) है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1239,6 +1363,14 @@
      [
       "हेजिंग",
       "जोखिम-रक्षण (Hedging)"
+     ],
+     [
+      "हेजिंगें",
+      "जोखिम-रक्षणें (Hedging)"
+     ],
+     [
+      "हेजिंगों",
+      "जोखिम-रक्षणों (Hedging)"
      ]
     ],
     "alternatives": [],
@@ -1246,11 +1378,11 @@
     "examples": [
      "हेजिंग से हानि घटती है।"
     ],
-    "counterexamples": [
-     "जोखिम-रक्षण (Hedging) से हानि घटती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1281,6 +1413,10 @@
      [
       "आर्बिट्रेज",
       "अंतरपणन (Arbitrage)"
+     ],
+     [
+      "आर्बिट्रेजों",
+      "अंतरपणनों (Arbitrage)"
      ]
     ],
     "alternatives": [],
@@ -1288,11 +1424,11 @@
     "examples": [
      "आर्बिट्रेज में भाव-अंतर से लाभ होता है।"
     ],
-    "counterexamples": [
-     "अंतरपणन (Arbitrage) में भाव-अंतर से लाभ होता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1332,11 +1468,11 @@
     "examples": [
      "लीवरेज से हानि भी बढ़ती है।"
     ],
-    "counterexamples": [
-     "उधार-बल (Leverage) से हानि भी बढ़ती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1367,6 +1503,10 @@
      [
       "मार्जिन",
       "अग्रिम-धन (Margin)"
+     ],
+     [
+      "मार्जिनों",
+      "अग्रिम-धनों (Margin)"
      ]
     ],
     "alternatives": [
@@ -1376,12 +1516,12 @@
     "examples": [
      "मार्जिन जमा करें।"
     ],
-    "counterexamples": [
-     "अग्रिम-धन (Margin) जमा करें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1419,11 +1559,12 @@
     "examples": [
      "मार्जिन कॉल आ गया।"
     ],
-    "counterexamples": [
-     "अतिरिक्त अग्रिम-धन की माँग (Margin Call) आ गया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "postposition phrase: inflect by hand"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1454,18 +1595,22 @@
      [
       "स्टॉप-लॉस",
       "हानि-रोक सीमा (Stop-loss)"
+     ],
+     [
+      "स्टॉप-लॉसों",
+      "हानि-रोक सीमाओं (Stop-loss)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "स्टॉप-लॉस लगाएँ।"
     ],
-    "counterexamples": [
-     "हानि-रोक सीमा (Stop-loss) लगाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1496,18 +1641,22 @@
      [
       "स्टॉपलॉस",
       "हानि-रोक सीमा (Stop-loss)"
+     ],
+     [
+      "स्टॉपलॉसों",
+      "हानि-रोक सीमाओं (Stop-loss)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "स्टॉपलॉस लगाएँ।"
     ],
-    "counterexamples": [
-     "हानि-रोक सीमा (Stop-loss) लगाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1538,6 +1687,10 @@
      [
       "स्ट्राइक प्राइस",
       "निर्धारित प्रयोग-मूल्य (Strike Price)"
+     ],
+     [
+      "स्ट्राइक प्राइसों",
+      "निर्धारित प्रयोग-मूल्यों (Strike Price)"
      ]
     ],
     "alternatives": [],
@@ -1545,11 +1698,11 @@
     "examples": [
      "स्ट्राइक प्राइस चुनें।"
     ],
-    "counterexamples": [
-     "निर्धारित प्रयोग-मूल्य (Strike Price) चुनें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1580,6 +1733,14 @@
      [
       "एक्सपायरी",
       "समाप्ति-तिथि (Expiry)"
+     ],
+     [
+      "एक्सपायरियाँ",
+      "समाप्ति-तिथियाँ (Expiry)"
+     ],
+     [
+      "एक्सपायरियों",
+      "समाप्ति-तिथियों (Expiry)"
      ]
     ],
     "alternatives": [],
@@ -1587,11 +1748,11 @@
     "examples": [
      "गुरुवार को एक्सपायरी है।"
     ],
-    "counterexamples": [
-     "गुरुवार को समाप्ति-तिथि (Expiry) है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1629,11 +1790,12 @@
     "examples": [
      "ओपन इंटरेस्ट बढ़ा।"
     ],
-    "counterexamples": [
-     "खुले अनुबंधों की संख्या (Open Interest) बढ़ा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "postposition phrase: inflect by hand"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1673,11 +1835,12 @@
     "examples": [
      "इंट्राडे में हानि होती है।"
     ],
-    "counterexamples": [
-     "उसी दिन का व्यापार (Intraday) में हानि होती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "postposition phrase: inflect by hand"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1708,6 +1871,10 @@
      [
       "ट्रेडर",
       "व्यापारी (Trader)"
+     ],
+     [
+      "ट्रेडरों",
+      "व्यापारियों (Trader)"
      ]
     ],
     "alternatives": [],
@@ -1715,11 +1882,11 @@
     "examples": [
      "यह ट्रेडर रोज़ सौदा करता है।"
     ],
-    "counterexamples": [
-     "यह व्यापारी (Trader) रोज़ सौदा करता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1750,6 +1917,10 @@
      [
       "ब्रोकर",
       "मध्यस्थ (Broker)"
+     ],
+     [
+      "ब्रोकरों",
+      "मध्यस्थों (Broker)"
      ]
     ],
     "alternatives": [],
@@ -1757,11 +1928,11 @@
     "examples": [
      "ब्रोकर शुल्क लेता है।"
     ],
-    "counterexamples": [
-     "मध्यस्थ (Broker) शुल्क लेता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1799,11 +1970,12 @@
     "examples": [
      "ब्रोकिंग शुल्क देखें।"
     ],
-    "counterexamples": [
-     "मध्यस्थता (Broking) शुल्क देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: मध्यस्थता (Broking)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1834,6 +2006,10 @@
      [
       "डीमैट",
       "अभौतिक अंश-खाता (Demat)"
+     ],
+     [
+      "डीमैटों",
+      "अभौतिक अंश-खातों (Demat)"
      ]
     ],
     "alternatives": [],
@@ -1841,11 +2017,11 @@
     "examples": [
      "डीमैट खाता खोलें।"
     ],
-    "counterexamples": [
-     "अभौतिक अंश-खाता (Demat) खाता खोलें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1876,6 +2052,10 @@
      [
       "इंडेक्स",
       "सूचकांक (Index)"
+     ],
+     [
+      "इंडेक्सों",
+      "सूचकांकों (Index)"
      ]
     ],
     "alternatives": [],
@@ -1883,11 +2063,11 @@
     "examples": [
      "इंडेक्स ऊपर गया।"
     ],
-    "counterexamples": [
-     "सूचकांक (Index) ऊपर गया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1918,6 +2098,10 @@
      [
       "इंडिकेटर",
       "सूचक (Indicator)"
+     ],
+     [
+      "इंडिकेटरों",
+      "सूचकों (Indicator)"
      ]
     ],
     "alternatives": [
@@ -1927,11 +2111,11 @@
     "examples": [
      "यह इंडिकेटर भ्रामक है।"
     ],
-    "counterexamples": [
-     "यह सूचक (Indicator) भ्रामक है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1962,6 +2146,10 @@
      [
       "कैंडलस्टिक",
       "दीपवर्तिका-आरेख (Candlestick)"
+     ],
+     [
+      "कैंडलस्टिकों",
+      "दीपवर्तिका-आरेखों (Candlestick)"
      ]
     ],
     "alternatives": [],
@@ -1969,12 +2157,12 @@
     "examples": [
      "कैंडलस्टिक देखें।"
     ],
-    "counterexamples": [
-     "दीपवर्तिका-आरेख (Candlestick) देखें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2005,6 +2193,10 @@
      [
       "चार्ट",
       "आरेख (Chart)"
+     ],
+     [
+      "चार्टों",
+      "आरेखों (Chart)"
      ]
     ],
     "alternatives": [
@@ -2014,11 +2206,11 @@
     "examples": [
      "चार्ट में गिरावट है।"
     ],
-    "counterexamples": [
-     "आरेख (Chart) में गिरावट है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2049,6 +2241,10 @@
      [
       "सपोर्ट",
       "आधार-स्तर (Support)"
+     ],
+     [
+      "सपोर्टों",
+      "आधार-स्तरों (Support)"
      ]
     ],
     "alternatives": [
@@ -2058,11 +2254,11 @@
     "examples": [
      "भाव सपोर्ट पर रुका।"
     ],
-    "counterexamples": [
-     "भाव आधार-स्तर (Support) पर रुका।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2093,6 +2289,10 @@
      [
       "रेजिस्टेंस",
       "प्रतिरोध-स्तर (Resistance)"
+     ],
+     [
+      "रेजिस्टेंसों",
+      "प्रतिरोध-स्तरों (Resistance)"
      ]
     ],
     "alternatives": [],
@@ -2100,11 +2300,11 @@
     "examples": [
      "भाव रेजिस्टेंस से लौटा।"
     ],
-    "counterexamples": [
-     "भाव प्रतिरोध-स्तर (Resistance) से लौटा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2135,6 +2335,10 @@
      [
       "ब्रेकआउट",
       "सीमा-भेदन (Breakout)"
+     ],
+     [
+      "ब्रेकआउटों",
+      "सीमा-भेदनों (Breakout)"
      ]
     ],
     "alternatives": [],
@@ -2142,11 +2346,11 @@
     "examples": [
      "ब्रेकआउट के बाद भाव बढ़ा।"
     ],
-    "counterexamples": [
-     "सीमा-भेदन (Breakout) के बाद भाव बढ़ा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2177,6 +2381,10 @@
      [
       "करेक्शन",
       "भाव-सुधार (Correction)"
+     ],
+     [
+      "करेक्शनों",
+      "भाव-सुधारों (Correction)"
      ]
     ],
     "alternatives": [
@@ -2186,11 +2394,11 @@
     "examples": [
      "विपणि में करेक्शन आया।"
     ],
-    "counterexamples": [
-     "विपणि में भाव-सुधार (Correction) आया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2221,20 +2429,24 @@
      [
       "क्रैश",
       "भारी गिरावट (Crash)"
+     ],
+     [
+      "क्रैशों",
+      "भारी गिरावटों (Crash)"
      ]
     ],
     "alternatives": [
      "धराशायी होना"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "विपणि क्रैश हो गई।"
     ],
-    "counterexamples": [
-     "विपणि भारी गिरावट (Crash) हो गई।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2265,18 +2477,26 @@
      [
       "रैली",
       "तीव्र चढ़ाव (Rally)"
+     ],
+     [
+      "रैलियाँ",
+      "तीव्र चढ़ाव (Rally)"
+     ],
+     [
+      "रैलियों",
+      "तीव्र चढ़ावों (Rally)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "अंशों में रैली आई।"
     ],
-    "counterexamples": [
-     "अंशों में तीव्र चढ़ाव (Rally) आई।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2307,20 +2527,28 @@
      [
       "रिकवरी",
       "पुनरुत्थान (Recovery)"
+     ],
+     [
+      "रिकवरियाँ",
+      "पुनरुत्थान (Recovery)"
+     ],
+     [
+      "रिकवरियों",
+      "पुनरुत्थानों (Recovery)"
      ]
     ],
     "alternatives": [
      "पुनर्प्राप्ति"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "धीरे-धीरे रिकवरी हुई।"
     ],
-    "counterexamples": [
-     "धीरे-धीरे पुनरुत्थान (Recovery) हुई।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2351,18 +2579,22 @@
      [
       "वॉल्यूम",
       "व्यापार-मात्रा (Volume)"
+     ],
+     [
+      "वॉल्यूमों",
+      "व्यापार-मात्राओं (Volume)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "आज वॉल्यूम कम है।"
     ],
-    "counterexamples": [
-     "आज व्यापार-मात्रा (Volume) कम है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2393,6 +2625,10 @@
      [
       "स्मॉलकैप",
       "लघु-पूँजी समवाय (Smallcap)"
+     ],
+     [
+      "स्मॉलकैपों",
+      "लघु-पूँजी समवायों (Smallcap)"
      ]
     ],
     "alternatives": [],
@@ -2400,11 +2636,11 @@
     "examples": [
      "स्मॉलकैप में उतार-चढ़ाव अधिक है।"
     ],
-    "counterexamples": [
-     "लघु-पूँजी समवाय (Smallcap) में उतार-चढ़ाव अधिक है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2435,6 +2671,10 @@
      [
       "लार्जकैप",
       "बृहत्-पूँजी समवाय (Largecap)"
+     ],
+     [
+      "लार्जकैपों",
+      "बृहत्-पूँजी समवायों (Largecap)"
      ]
     ],
     "alternatives": [],
@@ -2442,11 +2682,11 @@
     "examples": [
      "लार्जकैप अपेक्षाकृत स्थिर है।"
     ],
-    "counterexamples": [
-     "बृहत्-पूँजी समवाय (Largecap) अपेक्षाकृत स्थिर है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2477,6 +2717,10 @@
      [
       "ब्लू-चिप",
       "प्रतिष्ठित बड़ा समवाय (Blue-chip)"
+     ],
+     [
+      "ब्लू-चिपों",
+      "प्रतिष्ठित बड़ा समवायों (Blue-chip)"
      ]
     ],
     "alternatives": [],
@@ -2484,11 +2728,11 @@
     "examples": [
      "ब्लू-चिप अंश चुनें।"
     ],
-    "counterexamples": [
-     "प्रतिष्ठित बड़ा समवाय (Blue-chip) अंश चुनें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2519,6 +2763,10 @@
      [
       "पेनी स्टॉक",
       "अल्पमूल्य अंश (Penny Stock)"
+     ],
+     [
+      "पेनी स्टॉकों",
+      "अल्पमूल्य अंशों (Penny Stock)"
      ]
     ],
     "alternatives": [],
@@ -2526,11 +2774,11 @@
     "examples": [
      "पेनी स्टॉक से सावधान रहें।"
     ],
-    "counterexamples": [
-     "अल्पमूल्य अंश (Penny Stock) से सावधान रहें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2561,6 +2809,10 @@
      [
       "मल्टीबैगर्स",
       "कई गुना बढ़ने वाले अंश (Multibaggers)"
+     ],
+     [
+      "मल्टीबैगर्सों",
+      "कई गुना बढ़ने वाले अंशों (Multibaggers)"
      ]
     ],
     "alternatives": [],
@@ -2568,11 +2820,11 @@
     "examples": [
      "मल्टीबैगर्स का लालच न करें।"
     ],
-    "counterexamples": [
-     "कई गुना बढ़ने वाले अंश (Multibaggers) का लालच न करें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2603,6 +2855,10 @@
      [
       "प्रमोटर",
       "प्रवर्तक (Promoter)"
+     ],
+     [
+      "प्रमोटरों",
+      "प्रवर्तकों (Promoter)"
      ]
     ],
     "alternatives": [],
@@ -2610,11 +2866,11 @@
     "examples": [
      "प्रमोटर ने अंश बेचे।"
     ],
-    "counterexamples": [
-     "प्रवर्तक (Promoter) ने अंश बेचे।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2652,11 +2908,12 @@
     "examples": [
      "शेयरहोल्डिंग देखें।"
     ],
-    "counterexamples": [
-     "अंशधारिता (Shareholding) देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: अंशधारिता (Shareholding)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2687,6 +2944,10 @@
      [
       "सेक्टर",
       "क्षेत्र (Sector)"
+     ],
+     [
+      "सेक्टरों",
+      "क्षेत्रों (Sector)"
      ]
     ],
     "alternatives": [],
@@ -2694,11 +2955,11 @@
     "examples": [
      "बैंक सेक्टर गिरा।"
     ],
-    "counterexamples": [
-     "बैंक क्षेत्र (Sector) गिरा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2729,6 +2990,14 @@
      [
       "ग्रोथ",
       "वृद्धि (Growth)"
+     ],
+     [
+      "ग्रोथें",
+      "वृद्धियाँ (Growth)"
+     ],
+     [
+      "ग्रोथों",
+      "वृद्धियों (Growth)"
      ]
     ],
     "alternatives": [],
@@ -2736,11 +3005,11 @@
     "examples": [
      "कंपनी की ग्रोथ धीमी है।"
     ],
-    "counterexamples": [
-     "कंपनी की वृद्धि (Growth) धीमी है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2771,6 +3040,10 @@
      [
       "बोनस",
       "अधिलाभ (Bonus)"
+     ],
+     [
+      "बोनसों",
+      "अधिलाभों (Bonus)"
      ]
     ],
     "alternatives": [],
@@ -2778,12 +3051,12 @@
     "examples": [
      "कंपनी ने बोनस दिया।"
     ],
-    "counterexamples": [
-     "कंपनी ने अधिलाभ (Bonus) दिया।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2814,25 +3087,29 @@
      [
       "कमीशन",
       "आढ़त (Commission)"
+     ],
+     [
+      "कमीशनों",
+      "आढ़तों (Commission)"
      ]
     ],
     "alternatives": [
      "आढ़त"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "बिक्री पर कमीशन कटता है।"
     ],
-    "counterexamples": [
-     "बिक्री पर आढ़त (Commission) कटता है।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -2859,6 +3136,10 @@
      [
       "चार्ज",
       "शुल्क (Charge)"
+     ],
+     [
+      "चार्जों",
+      "शुल्कों (Charge)"
      ]
     ],
     "alternatives": [],
@@ -2866,11 +3147,11 @@
     "examples": [
      "सालाना चार्ज देखें।"
     ],
-    "counterexamples": [
-     "सालाना शुल्क (Charge) देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2901,6 +3182,10 @@
      [
       "कस्टम",
       "सीमा-शुल्क (Custom)"
+     ],
+     [
+      "कस्टमों",
+      "सीमा-शुल्कों (Custom)"
      ]
     ],
     "alternatives": [],
@@ -2908,12 +3193,12 @@
     "examples": [
      "कस्टम विभाग ने जाँच की।"
     ],
-    "counterexamples": [
-     "सीमा-शुल्क (Custom) विभाग ने जाँच की।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2944,21 +3229,29 @@
      [
       "ड्यूटी",
       "शुल्क (Duty)"
+     ],
+     [
+      "ड्यूटियाँ",
+      "शुल्क (Duty)"
+     ],
+     [
+      "ड्यूटियों",
+      "शुल्कों (Duty)"
      ]
     ],
     "alternatives": [
      "कर्तव्य"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "आयात पर ड्यूटी लगती है।"
     ],
-    "counterexamples": [
-     "आयात पर शुल्क (Duty) लगती है।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2989,6 +3282,10 @@
      [
       "बजट",
       "आय-व्यय लेखा (Budget)"
+     ],
+     [
+      "बजटों",
+      "आय-व्यय लेखों (Budget)"
      ]
     ],
     "alternatives": [
@@ -2998,15 +3295,15 @@
     "examples": [
      "महीने का बजट बनाएँ।"
     ],
-    "counterexamples": [
-     "महीने का आय-व्यय लेखा (Budget) बनाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -3033,18 +3330,22 @@
      [
       "ऑडिट",
       "लेखा-परीक्षा (Audit)"
+     ],
+     [
+      "ऑडिटों",
+      "लेखा-परीक्षाओं (Audit)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "खातों का ऑडिट हुआ।"
     ],
-    "counterexamples": [
-     "खातों का लेखा-परीक्षा (Audit) हुआ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3075,6 +3376,10 @@
      [
       "अकाउंटेंट",
       "लेखाकार (Accountant)"
+     ],
+     [
+      "अकाउंटेंटों",
+      "लेखाकारों (Accountant)"
      ]
     ],
     "alternatives": [],
@@ -3082,11 +3387,11 @@
     "examples": [
      "अकाउंटेंट से पूछें।"
     ],
-    "counterexamples": [
-     "लेखाकार (Accountant) से पूछें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3126,12 +3431,13 @@
     "examples": [
      "जर्नल में प्रविष्टि करें।"
     ],
-    "counterexamples": [
-     "पंजी (Journal) में प्रविष्टि करें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: जर्नल, पंजी (Journal)",
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3162,18 +3468,22 @@
      [
       "लेजर",
       "खाता-बही (Ledger)"
+     ],
+     [
+      "लेजरों",
+      "खाता-बहियों (Ledger)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "लेजर में राशि देखें।"
     ],
-    "counterexamples": [
-     "खाता-बही (Ledger) में राशि देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3204,6 +3514,14 @@
      [
       "एंट्री",
       "प्रविष्टि (Entry)"
+     ],
+     [
+      "एंट्रियाँ",
+      "प्रविष्टियाँ (Entry)"
+     ],
+     [
+      "एंट्रियों",
+      "प्रविष्टियों (Entry)"
      ]
     ],
     "alternatives": [],
@@ -3211,11 +3529,11 @@
     "examples": [
      "यह एंट्री जाँचें।"
     ],
-    "counterexamples": [
-     "यह प्रविष्टि (Entry) जाँचें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3246,18 +3564,26 @@
      [
       "बैलेंस शीट",
       "तुलन-पत्र (Balance Sheet)"
+     ],
+     [
+      "बैलेंस शीटें",
+      "तुलन-पत्र (Balance Sheet)"
+     ],
+     [
+      "बैलेंस शीटों",
+      "तुलन-पत्रों (Balance Sheet)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "बैलेंस शीट पढ़ें।"
     ],
-    "counterexamples": [
-     "तुलन-पत्र (Balance Sheet) पढ़ें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3288,6 +3614,14 @@
      [
       "इलिक्विडिटी",
       "अतरलता (Illiquidity)"
+     ],
+     [
+      "इलिक्विडिटियाँ",
+      "अतरलताएँ (Illiquidity)"
+     ],
+     [
+      "इलिक्विडिटियों",
+      "अतरलताओं (Illiquidity)"
      ]
     ],
     "alternatives": [],
@@ -3295,11 +3629,11 @@
     "examples": [
      "इलिक्विडिटी से बेचना कठिन होता है।"
     ],
-    "counterexamples": [
-     "अतरलता (Illiquidity) से बेचना कठिन होता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3330,6 +3664,10 @@
      [
       "क्रेडिट स्कोर",
       "ऋण-साख अंक (Credit Score)"
+     ],
+     [
+      "क्रेडिट स्कोरों",
+      "ऋण-साख अंकों (Credit Score)"
      ]
     ],
     "alternatives": [],
@@ -3337,11 +3675,11 @@
     "examples": [
      "क्रेडिट स्कोर सुधारें।"
     ],
-    "counterexamples": [
-     "ऋण-साख अंक (Credit Score) सुधारें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3379,11 +3717,12 @@
     "examples": [
      "अनसिक्योर्ड ऋण महँगा होता है।"
     ],
-    "counterexamples": [
-     "अप्रतिभूत (Unsecured) ऋण महँगा होता है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: अनसिक्योर्ड, अप्रतिभूत (Unsecured)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3423,12 +3762,13 @@
     "examples": [
      "अनक्लेम्ड राशि जाँचें।"
     ],
-    "counterexamples": [
-     "अयाचित (Unclaimed) राशि जाँचें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: अनक्लेम्ड, अयाचित (Unclaimed)",
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3459,18 +3799,22 @@
      [
       "लॉक-इन",
       "अनिवार्य रोक-अवधि (Lock-in)"
+     ],
+     [
+      "लॉक-इनों",
+      "अनिवार्य रोक-अवधियों (Lock-in)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "तीन वर्ष का लॉक-इन है।"
     ],
-    "counterexamples": [
-     "तीन वर्ष का अनिवार्य रोक-अवधि (Lock-in) है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3501,6 +3845,14 @@
      [
       "गारंटी",
       "प्रत्याभूति (Guarantee)"
+     ],
+     [
+      "गारंटियाँ",
+      "प्रत्याभूतियाँ (Guarantee)"
+     ],
+     [
+      "गारंटियों",
+      "प्रत्याभूतियों (Guarantee)"
      ]
     ],
     "alternatives": [
@@ -3510,11 +3862,11 @@
     "examples": [
      "लाभ की कोई गारंटी नहीं है।"
     ],
-    "counterexamples": [
-     "लाभ की कोई प्रत्याभूति (Guarantee) नहीं है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3554,11 +3906,12 @@
     "examples": [
      "गारंटीड लाभ का दावा झूठा है।"
     ],
-    "counterexamples": [
-     "प्रत्याभूत (Guaranteed) लाभ का दावा झूठा है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: गारंटीड, प्रत्याभूत (Guaranteed)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3589,6 +3942,10 @@
      [
       "लाइसेंस",
       "अनुज्ञापत्र (Licence)"
+     ],
+     [
+      "लाइसेंसों",
+      "अनुज्ञापत्रों (Licence)"
      ]
     ],
     "alternatives": [
@@ -3598,15 +3955,15 @@
     "examples": [
      "सलाहकार का लाइसेंस देखें।"
     ],
-    "counterexamples": [
-     "सलाहकार का अनुज्ञापत्र (Licence) देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -3633,6 +3990,10 @@
      [
       "रेगुलेशन",
       "विनियम (Regulation)"
+     ],
+     [
+      "रेगुलेशनों",
+      "विनियमों (Regulation)"
      ]
     ],
     "alternatives": [],
@@ -3640,11 +4001,11 @@
     "examples": [
      "नया रेगुलेशन लागू हुआ।"
     ],
-    "counterexamples": [
-     "नया विनियम (Regulation) लागू हुआ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3682,11 +4043,12 @@
     "examples": [
      "सेबी का सर्कुलर पढ़ें।"
     ],
-    "counterexamples": [
-     "सेबी का परिपत्र (Circular) पढ़ें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: परिपत्र (Circular)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3717,6 +4079,14 @@
      [
       "फाइलिंग",
       "विवरणी प्रस्तुति (Filing)"
+     ],
+     [
+      "फाइलिंगें",
+      "विवरणी प्रस्तुतियाँ (Filing)"
+     ],
+     [
+      "फाइलिंगों",
+      "विवरणी प्रस्तुतियों (Filing)"
      ]
     ],
     "alternatives": [],
@@ -3724,11 +4094,11 @@
     "examples": [
      "फाइलिंग की अंतिम तिथि देखें।"
     ],
-    "counterexamples": [
-     "विवरणी प्रस्तुति (Filing) की अंतिम तिथि देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3759,18 +4129,22 @@
      [
       "सर्किट ब्रेकर",
       "व्यापार-विराम सीमा (Circuit Breaker)"
+     ],
+     [
+      "सर्किट ब्रेकरों",
+      "व्यापार-विराम सीमाओं (Circuit Breaker)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "सर्किट ब्रेकर लग गया।"
     ],
-    "counterexamples": [
-     "व्यापार-विराम सीमा (Circuit Breaker) लग गया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3810,11 +4184,12 @@
     "examples": [
      "शॉर्ट सेलिंग जोखिम भरी है।"
     ],
-    "counterexamples": [
-     "उधार अंश बेचना (Short Selling) जोखिम भरी है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: उधार अंश बेचना (Short Selling)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3845,6 +4220,14 @@
      [
       "स्लिपेज",
       "भाव-फिसलन (Slippage)"
+     ],
+     [
+      "स्लिपेजें",
+      "भाव-फिसलनें (Slippage)"
+     ],
+     [
+      "स्लिपेजों",
+      "भाव-फिसलनों (Slippage)"
      ]
     ],
     "alternatives": [],
@@ -3852,11 +4235,11 @@
     "examples": [
      "स्लिपेज से लागत बढ़ती है।"
     ],
-    "counterexamples": [
-     "भाव-फिसलन (Slippage) से लागत बढ़ती है।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3887,18 +4270,22 @@
      [
       "अंडरलाइंग",
       "आधारभूत संपत्ति (Underlying)"
+     ],
+     [
+      "अंडरलाइंगों",
+      "आधारभूत संपत्तियों (Underlying)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "अंडरलाइंग का भाव देखें।"
     ],
-    "counterexamples": [
-     "आधारभूत संपत्ति (Underlying) का भाव देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3929,6 +4316,10 @@
      [
       "एक्सचेंज",
       "विनिमय-केंद्र (Exchange)"
+     ],
+     [
+      "एक्सचेंजों",
+      "विनिमय-केंद्रों (Exchange)"
      ]
     ],
     "alternatives": [],
@@ -3936,11 +4327,11 @@
     "examples": [
      "एक्सचेंज बंद था।"
     ],
-    "counterexamples": [
-     "विनिमय-केंद्र (Exchange) बंद था।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -3971,25 +4362,33 @@
      [
       "कंपनी",
       "समवाय (Company)"
+     ],
+     [
+      "कंपनियाँ",
+      "समवाय (Company)"
+     ],
+     [
+      "कंपनियों",
+      "समवायों (Company)"
      ]
     ],
     "alternatives": [
      "प्रमंडल"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "कंपनी ने परिणाम घोषित किए।"
     ],
-    "counterexamples": [
-     "समवाय (Company) ने परिणाम घोषित किए।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -4016,6 +4415,10 @@
      [
       "मैनेजर",
       "प्रबंधक (Manager)"
+     ],
+     [
+      "मैनेजरों",
+      "प्रबंधकों (Manager)"
      ]
     ],
     "alternatives": [],
@@ -4023,15 +4426,15 @@
     "examples": [
      "निधि मैनेजर बदल गया।"
     ],
-    "counterexamples": [
-     "निधि प्रबंधक (Manager) बदल गया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -4058,6 +4461,10 @@
      [
       "मैनेजमेंट",
       "प्रबंधन (Management)"
+     ],
+     [
+      "मैनेजमेंटों",
+      "प्रबंधनों (Management)"
      ]
     ],
     "alternatives": [],
@@ -4065,11 +4472,11 @@
     "examples": [
      "धन का मैनेजमेंट सीखें।"
     ],
-    "counterexamples": [
-     "धन का प्रबंधन (Management) सीखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4100,18 +4507,26 @@
      [
       "मार्केटिंग",
       "विपणन (Marketing)"
+     ],
+     [
+      "मार्केटिंगें",
+      "विपणन (Marketing)"
+     ],
+     [
+      "मार्केटिंगों",
+      "विपणनों (Marketing)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "मार्केटिंग से भ्रमित न हों।"
     ],
-    "counterexamples": [
-     "विपणन (Marketing) से भ्रमित न हों।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4142,18 +4557,26 @@
      [
       "मैन्युफैक्चरिंग",
       "विनिर्माण (Manufacturing)"
+     ],
+     [
+      "मैन्युफैक्चरिंगें",
+      "विनिर्माण (Manufacturing)"
+     ],
+     [
+      "मैन्युफैक्चरिंगों",
+      "विनिर्माणों (Manufacturing)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "मैन्युफैक्चरिंग क्षेत्र बढ़ा।"
     ],
-    "counterexamples": [
-     "विनिर्माण (Manufacturing) क्षेत्र बढ़ा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4184,6 +4607,10 @@
      [
       "टेक्सटाइल",
       "वस्त्र उद्योग (Textile)"
+     ],
+     [
+      "टेक्सटाइलों",
+      "वस्त्र उद्योगों (Textile)"
      ]
     ],
     "alternatives": [],
@@ -4191,11 +4618,11 @@
     "examples": [
      "टेक्सटाइल अंश चढ़े।"
     ],
-    "counterexamples": [
-     "वस्त्र उद्योग (Textile) अंश चढ़े।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4226,6 +4653,14 @@
      [
       "फार्मा",
       "औषधि उद्योग (Pharma)"
+     ],
+     [
+      "फार्मे",
+      "औषधि उद्योग (Pharma)"
+     ],
+     [
+      "फार्मों",
+      "औषधि उद्योगों (Pharma)"
      ]
     ],
     "alternatives": [],
@@ -4233,11 +4668,11 @@
     "examples": [
      "फार्मा क्षेत्र स्थिर रहा।"
     ],
-    "counterexamples": [
-     "औषधि उद्योग (Pharma) क्षेत्र स्थिर रहा।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4268,6 +4703,10 @@
      [
       "गोल्ड",
       "स्वर्ण (Gold)"
+     ],
+     [
+      "गोल्डों",
+      "स्वर्णों (Gold)"
      ]
     ],
     "alternatives": [
@@ -4277,11 +4716,11 @@
     "examples": [
      "गोल्ड में निवेश करें।"
     ],
-    "counterexamples": [
-     "स्वर्ण (Gold) में निवेश करें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4312,6 +4751,14 @@
      [
       "डेटा",
       "आँकड़े (Data)"
+     ],
+     [
+      "डेटे",
+      "आँकड़े (Data)"
+     ],
+     [
+      "डेटों",
+      "आँकड़ेों (Data)"
      ]
     ],
     "alternatives": [],
@@ -4319,15 +4766,15 @@
     "examples": [
      "पिछले डेटा देखें।"
     ],
-    "counterexamples": [
-     "पिछले आँकड़े (Data) देखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -4354,6 +4801,10 @@
      [
       "रिकॉर्ड",
       "अभिलेख (Record)"
+     ],
+     [
+      "रिकॉर्डों",
+      "अभिलेखों (Record)"
      ]
     ],
     "alternatives": [
@@ -4363,15 +4814,15 @@
     "examples": [
      "लेन-देन का रिकॉर्ड रखें।"
     ],
-    "counterexamples": [
-     "लेन-देन का अभिलेख (Record) रखें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -4398,20 +4849,24 @@
      [
       "अलर्ट",
       "चेतावनी (Alert)"
+     ],
+     [
+      "अलर्टों",
+      "चेतावनियों (Alert)"
      ]
     ],
     "alternatives": [
      "सूचना"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "बैंक से अलर्ट आया।"
     ],
-    "counterexamples": [
-     "बैंक से चेतावनी (Alert) आया।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4442,6 +4897,10 @@
      [
       "पासवर्ड",
       "गुप्त-शब्द (Password)"
+     ],
+     [
+      "पासवर्डों",
+      "गुप्त-शब्दों (Password)"
      ]
     ],
     "alternatives": [
@@ -4451,11 +4910,11 @@
     "examples": [
      "पासवर्ड किसी को न बताएँ।"
     ],
-    "counterexamples": [
-     "गुप्त-शब्द (Password) किसी को न बताएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4486,6 +4945,14 @@
      [
       "पासबुक",
       "खाता-पुस्तिका (Passbook)"
+     ],
+     [
+      "पासबुकें",
+      "खाता-पुस्तिकाएँ (Passbook)"
+     ],
+     [
+      "पासबुकों",
+      "खाता-पुस्तिकाओं (Passbook)"
      ]
     ],
     "alternatives": [],
@@ -4493,11 +4960,11 @@
     "examples": [
      "पासबुक भरवाएँ।"
     ],
-    "counterexamples": [
-     "खाता-पुस्तिका (Passbook) भरवाएँ।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4537,12 +5004,13 @@
     "examples": [
      "ऑनलाइन भुगतान करें।"
     ],
-    "counterexamples": [
-     "जालस्थ (Online) भुगतान करें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: ऑनलाइन",
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4580,15 +5048,16 @@
     "examples": [
      "डिजिटल लेन-देन बढ़े।"
     ],
-    "counterexamples": [
-     "अंकीय (Digital) लेन-देन बढ़े।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: डिजिटल, अंकीय (Digital)"
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": false,
+   "etymology_verified": true,
    "date": "2026-12-22"
   }
  },
@@ -4615,6 +5084,10 @@
      [
       "ऐप",
       "अनुप्रयोग (App)"
+     ],
+     [
+      "ऐपों",
+      "अनुप्रयोगों (App)"
      ]
     ],
     "alternatives": [],
@@ -4622,11 +5095,11 @@
     "examples": [
      "ऐप से निवेश करें।"
     ],
-    "counterexamples": [
-     "अनुप्रयोग (App) से निवेश करें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4657,19 +5130,23 @@
      [
       "स्क्रीनशॉट",
       "पटल-छवि (Screenshot)"
+     ],
+     [
+      "स्क्रीनशॉटों",
+      "पटल-छवियों (Screenshot)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "स्क्रीनशॉट रख लें।"
     ],
-    "counterexamples": [
-     "पटल-छवि (Screenshot) रख लें।"
-    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -4700,18 +5177,22 @@
      [
       "लिंक",
       "कड़ी (Link)"
+     ],
+     [
+      "लिंकों",
+      "कड़ियों (Link)"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "अनजान लिंक न खोलें।"
     ],
-    "counterexamples": [
-     "अनजान कड़ी (Link) न खोलें।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
+  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",

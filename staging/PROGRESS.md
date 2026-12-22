@@ -18,7 +18,9 @@ it cannot judge whether a suggestion reads well. Its loanword lists are partial 
 ## Batches
 | Batch | Entries | Validator |
 |---|---:|---|
-| batch_001_existing_fixes_and_keep_as_is | 72 | pass |
+| batch_001a_existing_fixes_and_unsure | 21 | pass |
+| batch_001b_keep_as_is | 30 | pass |
+| batch_001c_keep_as_is_and_mixed | 23 | pass |
 | batch_002_ambiguous_and_prefixes | 35 | pass |
 | batch_003 | 28 | pass |
 | batch_004 | 30 | pass |

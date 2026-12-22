@@ -3,13 +3,17 @@
 
 Line: lemma|origin|pos|source>target;...|alternatives;...|flags|conditions|example|counterexample
 `@a,b` sets the domain. Lines with the same lemma become senses of one entry.
-Flags: A = check agreement, R = needs human review. Conditions: next=a,b prev= !next= !prev=
-An empty counterexample is the example with the replacement applied.
+Flags: A = check agreement, R = needs human review, N = do not generate inflections.
+Conditions: next=a,b prev= !next= !prev=. The counterexample must be a different sense, idiom or neighbouring
+phrase. Leave it empty when there is none: the sense is then marked counterexample_needed.
+Source spelling variants are separated with `~` in the lemma field.
 """
-from common import BATCHES, GAP_TOKENS, STAGING, folded, write_json
+from common import BATCHES, DATA, GAP_TOKENS, STAGING, folded, origin_indexes, write_json
+from inflect import expand
 
 KEYS = {"next": "next_any", "prev": "prev_any", "!next": "not_next_any", "!prev": "not_prev_any"}
 TODAY = "2026-12-22"
+UNCONFIRMED = {folded(w) for w in "तिजोरी दिवालिया मलबा घटिया बहीखाता बही-खाता बारात रूपी".split()}
 
 
 def compile_file(path):
@@ -29,25 +33,34 @@ def compile_file(path):
         for condition in conditions.split():
             key, words = condition.split("=")
             when[KEYS[key]] = words.split(",")
-        if not counter:
-            counter = example
-            for source, target in sorted(pairs, key=lambda p: -len(p[0])):
-                if source in counter:
-                    counter = counter.replace(source, target)
-                    break
+        lemma, *variants = lemma.split("~")
+        reason, changes = None, False
+        if "N" not in flags:
+            pairs, changes, reason = expand(pos, pairs)
         entry = entries.setdefault(folded(lemma), {
             "lemma": lemma, "origin": origin, "homograph": False, "domain": domain, "status": "draft",
-            "senses": [],
+            "senses": [], "variants": variants,
             "provenance": {"source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
                            "license": "MIT; internally written text", "etymology_verified": False,
                            "date": TODAY}})
         sense = {"id": f"{lemma}.{len(entry['senses']) + 1}", "when": when, "pos": pos, "replace": pairs,
-                 "alternatives": [a for a in alts.split(";") if a], "agreement_check": "A" in flags,
-                 "examples": [example], "counterexamples": [counter]}
+                 "alternatives": [a for a in alts.split(";") if a], "agreement_check": "A" in flags or changes,
+                 "examples": [example], "counterexamples": [counter] if counter else []}
+        if not counter:
+            sense["counterexample_needed"] = True
+        if reason:
+            sense["inflection_gap"] = reason
         if "R" in flags:
             sense["needs_review"] = True
         entry["senses"].append(sense)
         entry["homograph"] = len(entry["senses"]) > 1
+    loan, indic = origin_indexes()
+    for key, entry in entries.items():
+        confirmed = (indic.get(key) or loan.get(key) or (None, ""))[1] == "kaikki"
+        entry["provenance"]["etymology_verified"] = confirmed and key not in UNCONFIRMED
+        if key in UNCONFIRMED and not confirmed:
+            for sense in entry["senses"]:
+                sense["needs_review"] = True
     return list(entries.values())
 
 

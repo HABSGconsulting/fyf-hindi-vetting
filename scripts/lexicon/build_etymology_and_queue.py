@@ -5,6 +5,9 @@ from common import STAGING, folded, loan_hit, origin_indexes, policy_groups, rea
 FLAGGED = "खराब कमी खाली रोज़ बंद ऐनक आदत तरह हद शर्ट".split()
 ALSO_CHECK = "घटिया कारोबारियाँ मौसमियों".split()
 UNSURE = "Origin unsure: check a dictionary first"
+# One lemma per word, with its other spellings listed.
+VARIANTS = {"बहीखाता": "बही-खाता"}
+UNCONFIRMED = "घटिया तिजोरी दिवालिया मलबा बही-खाता बहीखाता बारात रूपी".split()
 AMBIGUOUS = "कम आम सामान तेज़ी दराज ख़राब नाज़ुक ग़लत घटिया बाज़ी ज़िम्मेदारी ख़रीदार क़लम रुख़ फौरन माल दुकान रोज़ आदमी".split()
 PREFIXES = ["गैर-", "बे-", "ना-", "कम-", "बद-", "ला-"]
 
@@ -42,6 +45,12 @@ def main():
                                          "evidence": sorted({loan[h][1] for h in hits})})
     groups = policy_groups()
     checked = [describe(word, loan, indic) for word in [*FLAGGED, *ALSO_CHECK, *groups.get(UNSURE, [])]]
+    assert groups.get(UNSURE), "unsure group heading changed"
+    for item in checked:
+        confirmed = item.get("evidence") == "kaikki"
+        item["etymology_verified"] = confirmed
+        if not confirmed and item["word"] in UNCONFIRMED:
+            item["needs_review"] = True
     write_json(STAGING / "existing_register_audit.json", {
         "note": "Without Kaikki data, verdicts rest on etymology_cache.json and unverified editorial word lists.",
         "kaikki_used": any(e == "kaikki" for _, e in [*loan.values(), *indic.values()]),
@@ -53,10 +62,14 @@ def main():
     queue, seen = [], set()
 
     def add(priority, word, reason):
+        word = VARIANTS.get(word, word)
         key = folded(word)
         if key not in seen and key not in rejected:
             seen.add(key)
             queue.append({"priority": priority, "word": word, "reason": reason, "status": "draft"})
+            spellings = [other for other, main in VARIANTS.items() if main == word]
+            if spellings:
+                queue[-1]["variants"] = spellings
 
     for item in loanword_suggestions:
         add("a", item["source"], "register suggestion contains " + ", ".join(item["loanwords"]))
