@@ -370,5 +370,17 @@
   "lemma": "मसख़रा",
   "sense": "मसख़रा.1",
   "reason": "gender unknown: विदूषक"
+ },
+ {
+  "batch": "batch_wave2_019.json",
+  "lemma": "सिफ़ारिश",
+  "sense": "सिफ़ारिश.1",
+  "reason": "gender unknown: अनुशंसा"
+ },
+ {
+  "batch": "batch_wave2_020.json",
+  "lemma": "औलाद",
+  "sense": "औलाद.1",
+  "reason": "gender unknown: संतान"
  }
 ]
