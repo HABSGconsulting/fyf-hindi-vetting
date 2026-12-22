@@ -179,8 +179,7 @@
      "आय बढ़ी, लेकिन बचत नहीं।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1054,6 +1053,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "लिखना"
      ]
     },
     "pos": "adjective",
@@ -1070,8 +1072,9 @@
     "examples": [
      "लक्ष्य हासिल करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "जोड़ में हासिल लिखना न भूलें।"
+    ]
    }
   ],
   "variants": [],
@@ -1205,6 +1208,11 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "ली",
+      "लेना",
+      "ले"
      ]
     },
     "pos": "noun",
@@ -1229,8 +1237,9 @@
     "examples": [
      "हर ख़बर पर सौदा न करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पिता ने बेटे की ख़बर ली।"
+    ]
    }
   ],
   "variants": [],
@@ -1409,6 +1418,11 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "सफ़र",
+      "दूरी",
+      "रास्ता"
      ]
     },
     "pos": "adjective",
@@ -1425,8 +1439,9 @@
     "examples": [
      "ब्याज दर पहले से तय है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "हमने लंबा सफ़र तय किया।"
+    ]
    }
   ],
   "variants": [],
