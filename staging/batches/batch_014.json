@@ -110,7 +110,7 @@
  {
   "lemma": "मज़ाक",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -125,6 +125,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "उड़ाना",
+      "उड़ाता",
+      "उड़ाती",
+      "उड़ाते",
+      "उड़ाया",
+      "उड़ाई",
+      "उड़ाए",
+      "उड़ाएँ",
+      "उड़ाओ"
      ]
     },
     "pos": "noun",
@@ -145,8 +156,35 @@
     "examples": [
      "कर्ज़ मज़ाक नहीं है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "किसी की हानि का मज़ाक उड़ाना ठीक नहीं।"
+    ]
+   },
+   {
+    "id": "मज़ाक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मज़ाक उड़ाना",
+      "उपहास करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किसी की हानि का मज़ाक उड़ाना ठीक नहीं।"
+    ],
+    "counterexamples": [
+     "कर्ज़ मज़ाक नहीं है।"
+    ]
    }
   ],
   "variants": [],
@@ -267,6 +305,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -283,8 +332,9 @@
     "examples": [
      "भुगतान की मोहलत मिली।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बैंक ने मोहलत देना स्वीकार किया।"
+    ]
    },
    {
     "id": "मोहलत.2",
@@ -311,6 +361,32 @@
     "counterexamples": [
      "भुगतान की मोहलत मिली।"
     ]
+   },
+   {
+    "id": "मोहलत.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मोहलत देना",
+      "अतिरिक्त समय देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक ने मोहलत देना स्वीकार किया।"
+    ],
+    "counterexamples": [
+     "भुगतान की मोहलत मिली।"
+    ]
    }
   ],
   "variants": [],
@@ -324,7 +400,7 @@
  {
   "lemma": "मुद्दत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -339,6 +415,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "पूरी"
      ]
     },
     "pos": "noun",
@@ -355,8 +434,36 @@
     "examples": [
      "मुद्दत बाद धन मिला।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पॉलिसी की मुद्दत पूरी होना बाकी है।"
+    ]
+   },
+   {
+    "id": "मुद्दत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मुद्दत पूरी होना",
+      "अवधि पूरी होना (Maturity)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पॉलिसी की मुद्दत पूरी होना बाकी है।"
+    ],
+    "counterexamples": [
+     "मुद्दत बाद धन मिला।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -462,7 +569,7 @@
  {
   "lemma": "ख़ुलासा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -477,6 +584,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -493,8 +611,35 @@
     "examples": [
      "घोटाले का ख़ुलासा हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कंपनी को जोखिम का ख़ुलासा करना होता है।"
+    ]
+   },
+   {
+    "id": "ख़ुलासा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़ुलासा करना",
+      "प्रकट करना (Disclosure)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी को जोखिम का ख़ुलासा करना होता है।"
+    ],
+    "counterexamples": [
+     "घोटाले का ख़ुलासा हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -1069,7 +1214,7 @@
  {
   "lemma": "तलाश",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1084,6 +1229,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "में"
      ]
     },
     "pos": "noun",
@@ -1108,8 +1256,35 @@
     "examples": [
      "सस्ते ऋण की तलाश है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह काम की तलाश में है।"
+    ]
+   },
+   {
+    "id": "तलाश.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "की तलाश में",
+      "की खोज में"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह काम की तलाश में है।"
+    ],
+    "counterexamples": [
+     "सस्ते ऋण की तलाश है।"
+    ]
    }
   ],
   "variants": [],
@@ -1232,7 +1407,11 @@
       "तो"
      ],
      "not_next_any": [
-      "से"
+      "से",
+      "तक"
+     ],
+     "not_prev_any": [
+      "की"
      ]
     },
     "pos": "noun",
@@ -1255,7 +1434,7 @@
     ],
     "agreement_check": false,
     "examples": [
-     "छूट की हद तय है।"
+     "लालच की कोई हद नहीं।"
     ],
     "counterexamples": [
      "हद से ज़्यादा कर्ज़ न लें।"
@@ -1286,7 +1465,60 @@
      "हद से ज़्यादा कर्ज़ न लें।"
     ],
     "counterexamples": [
-     "छूट की हद तय है।"
+     "लालच की कोई हद नहीं।"
+    ]
+   },
+   {
+    "id": "हद.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "उधार की हद",
+      "उधार सीमा (Credit Limit)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पत्रक पर उधार की हद लिखी है।"
+    ],
+    "counterexamples": [
+     "लालच की कोई हद नहीं।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "हद.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "हद तक",
+      "सीमा तक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कुछ हद तक जोखिम ठीक है।"
+    ],
+    "counterexamples": [
+     "लालच की कोई हद नहीं।"
     ]
    }
   ],
