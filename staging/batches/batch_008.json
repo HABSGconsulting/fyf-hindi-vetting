@@ -2,7 +2,7 @@
  {
   "lemma": "दिल",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -39,6 +39,32 @@
     "agreement_check": false,
     "examples": [
      "हृदय रोग से अलग, दिल का बीमा नहीं होता।"
+    ],
+    "counterexamples": [
+     "दिल से धन्यवाद।"
+    ]
+   },
+   {
+    "id": "दिल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दिल का दौरा",
+      "हृदयाघात"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दिल का दौरा पड़ने पर बीमा काम आता है।"
     ],
     "counterexamples": [
      "दिल से धन्यवाद।"
@@ -502,7 +528,7 @@
  {
   "lemma": "मामला",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -517,6 +543,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "में"
      ]
     },
     "pos": "noun",
@@ -541,8 +570,37 @@
     "examples": [
      "यह पैसे का मामला है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कर के मामले में जानकार से पूछें।"
+    ]
+   },
+   {
+    "id": "मामला.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "के मामले में",
+      "के विषय में"
+     ]
+    ],
+    "alternatives": [
+     "के संबंध में"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "कर के मामले में जानकार से पूछें।"
+    ],
+    "counterexamples": [
+     "यह पैसे का मामला है।"
+    ]
    }
   ],
   "variants": [],
@@ -788,6 +846,34 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true
+   },
+   {
+    "id": "अंदाज़.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अंदाज़न",
+      "अनुमानतः"
+     ]
+    ],
+    "alternatives": [
+     "लगभग"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "अंदाज़न पाँच साल लगेंगे।"
+    ],
+    "counterexamples": [
+     "उसका समझाने का अंदाज़ सरल है।"
+    ]
    }
   ],
   "variants": [],
@@ -1537,7 +1623,7 @@
  {
   "lemma": "बहस",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -1552,6 +1638,18 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो",
+      "कर"
      ]
     },
     "pos": "noun",
@@ -1576,8 +1674,70 @@
     "examples": [
      "इस पर लंबी बहस हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "एजेंट से बहस करना व्यर्थ है।"
+    ]
+   },
+   {
+    "id": "बहस.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बहस करना",
+      "वाद-विवाद करना"
+     ],
+     [
+      "बहस करता",
+      "वाद-विवाद करता"
+     ],
+     [
+      "बहस करती",
+      "वाद-विवाद करती"
+     ],
+     [
+      "बहस करते",
+      "वाद-विवाद करते"
+     ],
+     [
+      "बहस किया",
+      "वाद-विवाद किया"
+     ],
+     [
+      "बहस की",
+      "वाद-विवाद की"
+     ],
+     [
+      "बहस किए",
+      "वाद-विवाद किए"
+     ],
+     [
+      "बहस करें",
+      "वाद-विवाद करें"
+     ],
+     [
+      "बहस करो",
+      "वाद-विवाद करो"
+     ]
+    ],
+    "alternatives": [
+     "वाद-विवाद करना",
+     "विवाद करना"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "एजेंट से बहस करना व्यर्थ है।"
+    ],
+    "counterexamples": [
+     "इस पर लंबी बहस हुई।"
+    ]
    }
   ],
   "variants": [],

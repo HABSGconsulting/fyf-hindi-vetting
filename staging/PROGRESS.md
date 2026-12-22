@@ -78,3 +78,7 @@ OTM, इंसेंटिव, इन्स्ट्रूमेंट, इम�
 
 ### batch_008: 35 entries, 37 senses, 0 need review
 दिल, मेहमान, गवाह, जायज़, इलाज, कंगाल, कारोबार, ज़हर, तमाशा, पहलु, मामला, नफ़ा, वसीयत, हुनर, अंदाज़, कमाल, करिश्मा, लायक, सदमा, सलीका, साज़िश, हैसियत, होशियार, होशियारी, दरसअल, शानदार, तारीख, नज़रअंदाज़, बर्बाद, बहस, मामूली, वाजिब, आईना, ज़िंदा, बगल
+
+## Context pass 1
+45 senses added to high-value entries (light-verb phrases, postposition and idiom uses), each with a
+different-sense counterexample. Base senses now skip those phrases. See `staging/context_depth.json` for the rest.
