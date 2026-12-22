@@ -91,7 +91,7 @@ def compile_file(path):
     for entry in entries.values():
             # Every suggestion built on the बीमा placeholder waits for the same IRDAI check.
             insurance = any("सुरक्षा-अ" in target for sense in entry["senses"] for _, target in sense["replace"])
-            if insurance or entry["lemma"] in ("बीमा", "अल्फ़ा", "कंपनी", "म्यूचुअल फंड", "स्टेशन", "टी-बिल", "बुक") or ("english" in path.stem and entry["lemma"] in MANUAL_CHECK):
+            if insurance or entry["lemma"] in ("बीमा", "अल्फ़ा", "कंपनी", "म्यूचुअल फंड", "स्टेशन", "टी-बिल", "बुक", "इक्विटी") or ("english" in path.stem and entry["lemma"] in MANUAL_CHECK):
                 entry["gov_glossary_check"] = "pending_manual_rbi_tax_legal"
     return list(entries.values())
 

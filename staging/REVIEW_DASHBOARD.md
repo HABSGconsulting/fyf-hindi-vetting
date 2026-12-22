@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1053, senses: 1562 (1.48 per entry)
+- Entries: 1053, senses: 1568 (1.49 per entry)
 - Senses with a different-sense counterexample: 812
-- Senses marked `counterexample_needed`: 750
+- Senses marked `counterexample_needed`: 756
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ glossaries. A missing CSTT match here is not a failed check.
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (282 senses)
+## 1. Needs review (288 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) | marked |
@@ -39,6 +39,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_001b_keep_as_is | ख़ाली हाथ | रीते हाथ | marked |
 | batch_001b_keep_as_is | प्याला ख़ाली करना | प्याला रिक्त करना | marked |
 | batch_001b_keep_as_is | जमा | निक्षेप | marked |
+| batch_001b_keep_as_is | जमा की गई | डाली गई | marked |
 | batch_001b_keep_as_is | ज़ब्त | अधिहृत | marked |
 | batch_001b_keep_as_is | नक़द | रोकड़ | marked |
 | batch_001b_keep_as_is | राज्य बनाम | राज्य विरुद्ध | marked |
@@ -119,6 +120,9 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_bracketed | बैंक | अधिकोष (Bank) | marked |
 | batch_english_bracketed | पावर बैंक | सुवाह्य विद्युत-भंडार (Power Bank) | marked |
 | batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | marked |
+| batch_english_bracketed | इक्विटी शेयर | साम्य अंश (Equity Share) | marked |
+| batch_english_bracketed | शेयर की गई | साझा की गई | marked |
+| batch_english_bracketed | फंड ऑफ फंड्स | निधियों की निधि (Fund of Funds) | marked |
 | batch_english_bracketed | म्यूचुअल फंड | पारस्परिक निधि (Mutual Fund) | marked |
 | batch_english_bracketed | ईएमआई | मासिक भाग-भुगतान (EMI) | marked |
 | batch_english_bracketed | ज़ीएमपी | अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) | marked |
@@ -141,6 +145,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_bracketed | बीमा कंपनी | सुरक्षा-अनुबंध संस्थान (Insurance Company) | marked |
 | batch_english_bracketed | रिकॉर्ड तोड़ना | कीर्तिमान तोड़ना | marked |
 | batch_english_bracketed | रिकॉर्ड करना | ध्वनि अथवा चित्र अंकित करना | marked |
+| batch_english_bracketed | रिकॉर्ड की गई | अंकित की गई | marked |
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | marked |
 | batch_english_bracketed | डिजिटल गिरफ़्तारी | अंकीय बंदीकरण का छल (Digital Arrest) | marked |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) | marked |
@@ -165,6 +170,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_general_01 | पार्टी | पक्ष (Party) | marked |
 | batch_english_general_01 | बुक करना | पहले से आरक्षित करना | marked |
 | batch_english_general_01 | ऑर्डर बुक | आदेश बही (Order Book) | marked |
+| batch_english_general_01 | बुक की गई | आरक्षित की गई | marked |
 | batch_english_general_01 | मास्क | मुखावरण (Mask) | marked |
 | batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) | marked |
 | batch_english_general_02 | लाइव | सीधा प्रसारण (Live) | marked |

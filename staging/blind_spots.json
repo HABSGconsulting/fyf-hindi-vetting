@@ -534,16 +534,6 @@
  },
  {
   "batch": "batch_english_bracketed.json",
-  "sense": "शेयर.1",
-  "side": "before",
-  "words": [
-   "करें"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: यह संदेश सबको शेयर करें।"
- },
- {
-  "batch": "batch_english_bracketed.json",
   "sense": "इश्यू.1",
   "side": "before",
   "words": [
