@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (413)
+## Needs review (443)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -419,8 +419,38 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_016 | रिआया | प्रजा | जनता |
 | batch_wave2_016 | हुज़ूर | श्रीमान | महोदय |
 | batch_wave2_016 | दोग़ला | दोमुँहा | कपटी |
+| batch_wave2_017 | अदा | भंगिमा | हाव-भाव |
+| batch_wave2_017 | अदा करना | चुकाना |  |
+| batch_wave2_017 | उम्र | आयु | अवस्था |
+| batch_wave2_017 | के एवज़ में | के स्थान पर |  |
+| batch_wave2_017 | वसीक़ा | विलेख | लिखित अनुबंध |
+| batch_wave2_017 | इजमाली | साझा | अविभाजित |
+| batch_wave2_017 | मजहब | धर्म | पंथ |
+| batch_wave2_017 | रोज़ी | जीविका | आजीविका |
+| batch_wave2_017 | हज़्म करना | पचाना |  |
+| batch_wave2_017 | ज़ुकाम | प्रतिश्याय |  |
+| batch_wave2_017 | क़ब्ज़ | मलावरोध |  |
+| batch_wave2_017 | क़ब्र | समाधि |  |
+| batch_wave2_017 | जिगर | यकृत | कलेजा |
+| batch_wave2_017 | बड़े जिगर | बड़े साहस |  |
+| batch_wave2_017 | तपिश | ताप | गर्माहट |
+| batch_wave2_018 | आगाही | चेतावनी | पूर्व-सूचना |
+| batch_wave2_018 | आतिश | अग्नि | ज्वाला |
+| batch_wave2_018 | आलम | दशा | स्थिति |
+| batch_wave2_018 | इख़लास | निष्कपटता | सच्ची निष्ठा |
+| batch_wave2_018 | उर्फ़ | उपनाम |  |
+| batch_wave2_018 | ख़ुराफ़ात | उपद्रव |  |
+| batch_wave2_018 | गिला | उलाहना |  |
+| batch_wave2_018 | दामन | आँचल | पल्लू |
+| batch_wave2_018 | नक़ाब | मुखावरण | घूँघट |
+| batch_wave2_018 | नख़रा | चोंचला |  |
+| batch_wave2_018 | प्यादा | पैदल सैनिक |  |
+| batch_wave2_018 | मशरिक़ | पूर्व दिशा |  |
+| batch_wave2_018 | मसख़रा | विदूषक | भाँड |
+| batch_wave2_018 | मसलहत | औचित्य | हित-विचार |
+| batch_wave2_018 | लब | होंठ | अधर |
 
-## Context-dependent senses (745)
+## Context-dependent senses (746)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -1169,3 +1199,4 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_011 | नक्शा | मानचित्र |  |
 | batch_wave2_011 | मकान का नक्शा | भवन का रेखाचित्र |  |
 | batch_wave2_013 | आसमानी रंग | नीला रंग |  |
+| batch_wave2_017 | उम्र क़ैद | आजीवन कारावास |  |
