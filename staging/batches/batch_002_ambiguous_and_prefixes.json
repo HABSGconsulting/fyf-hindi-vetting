@@ -228,6 +228,11 @@
       "लोग",
       "बात",
       "जनता"
+     ],
+     "not_next_any": [
+      "बजट",
+      "बजटों",
+      "का"
      ]
     },
     "pos": "adjective",
@@ -274,6 +279,59 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true
+   },
+   {
+    "id": "आम.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आम बजट",
+      "सामान्य आय-व्ययक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आम बजट संसद में आया।"
+    ],
+    "counterexamples": [
+     "आम निवेशक घबरा जाता है।"
+    ]
+   },
+   {
+    "id": "आम.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आम का पेड़",
+      "आम्र वृक्ष"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आँगन में आम का पेड़ है।"
+    ],
+    "counterexamples": [
+     "आम निवेशक घबरा जाता है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -403,6 +461,12 @@
       "गोदाम",
       "तैयार",
       "कच्चा"
+     ],
+     "not_next_any": [
+      "ढुलाई",
+      "ढुलाइयाँ",
+      "ढुलाइयों",
+      "और"
      ]
     },
     "pos": "noun",
@@ -465,6 +529,59 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true
+   },
+   {
+    "id": "माल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "माल ढुलाई",
+      "वस्तु परिवहन"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "माल ढुलाई महँगी हुई।"
+    ],
+    "counterexamples": [
+     "कच्चा माल महँगा हुआ।"
+    ]
+   },
+   {
+    "id": "माल.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "माल और सेवा कर",
+      "वस्तु एवं सेवा कर (GST)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "माल और सेवा कर हर बिल पर लगता है।"
+    ],
+    "counterexamples": [
+     "कच्चा माल महँगा हुआ।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1075,6 +1192,9 @@
       "वर्तनी",
       "उत्तर",
       "अंक"
+     ],
+     "not_next_any": [
+      "फहमी"
      ]
     },
     "pos": "adjective",
@@ -1165,6 +1285,33 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true
+   },
+   {
+    "id": "ग़लत.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ग़लत फ़हमी",
+      "भ्रम"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह ग़लत फ़हमी दूर करें।"
+    ],
+    "counterexamples": [
+     "आपका हिसाब ग़लत है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1378,6 +1525,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "बार"
      ]
     },
     "pos": "noun",
@@ -1398,8 +1548,9 @@
     "examples": [
      "घर के लिए ख़रीदार नहीं मिला।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पहली बार ख़रीदार को छूट मिलती है।"
+    ]
    },
    {
     "id": "ख़रीदार.2",
@@ -1435,6 +1586,33 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true
+   },
+   {
+    "id": "ख़रीदार.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पहली बार ख़रीदार",
+      "नया क्रेता"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पहली बार ख़रीदार को छूट मिलती है।"
+    ],
+    "counterexamples": [
+     "घर के लिए ख़रीदार नहीं मिला।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -2270,7 +2448,8 @@
       "पड़ी",
       "पड़े",
       "पड़ें",
-      "पड़ो"
+      "पड़ो",
+      "वर्ग"
      ]
     },
     "pos": "adjective",
@@ -2312,6 +2491,32 @@
     "agreement_check": false,
     "examples": [
      "तेजी का ज़ोर कमज़ोर पड़ना संकेत है।"
+    ],
+    "counterexamples": [
+     "रुपया कमज़ोर हुआ।"
+    ]
+   },
+   {
+    "id": "कमज़ोर.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "कमज़ोर वर्ग",
+      "निर्बल वर्ग"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कमज़ोर वर्ग को सहायता मिलती है।"
     ],
     "counterexamples": [
      "रुपया कमज़ोर हुआ।"
