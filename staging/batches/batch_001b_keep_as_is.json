@@ -388,7 +388,7 @@
  {
   "lemma": "कानूनी",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "policy",
    "everyday"
@@ -403,6 +403,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "नोटिस",
+      "नोटिसें",
+      "नोटिसों"
      ]
     },
     "pos": "adjective",
@@ -419,8 +424,35 @@
     "examples": [
      "यह कानूनी अधिकार है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वसूली के लिए कानूनी नोटिस भेजा।"
+    ]
+   },
+   {
+    "id": "कानूनी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कानूनी नोटिस",
+      "विधिक सूचना-पत्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "वसूली के लिए कानूनी नोटिस भेजा।"
+    ],
+    "counterexamples": [
+     "यह कानूनी अधिकार है।"
+    ]
    }
   ],
   "variants": [],
@@ -434,7 +466,7 @@
  {
   "lemma": "किराया",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -449,6 +481,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "का"
      ]
     },
     "pos": "noun",
@@ -475,8 +510,36 @@
     "examples": [
      "हर महीने किराया देना पड़ता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह किराये का मकान खोज रहा है।"
+    ]
+   },
+   {
+    "id": "किराया.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "किराये का मकान",
+      "भाटक का घर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह किराये का मकान खोज रहा है।"
+    ],
+    "counterexamples": [
+     "हर महीने किराया देना पड़ता है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -658,7 +721,7 @@
  {
   "lemma": "ख़रीद",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -673,6 +736,16 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "फरोख्त",
+      "ले",
+      "लेना",
+      "लेने",
+      "लेते",
+      "लिया",
+      "लें",
+      "लूँ"
      ]
     },
     "pos": "noun",
@@ -689,8 +762,35 @@
     "examples": [
      "घर की ख़रीद बड़ा निर्णय है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अंशों की ख़रीद फ़रोख़्त बढ़ी।"
+    ]
+   },
+   {
+    "id": "ख़रीद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़रीद फ़रोख़्त",
+      "क्रय-विक्रय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अंशों की ख़रीद फ़रोख़्त बढ़ी।"
+    ],
+    "counterexamples": [
+     "घर की ख़रीद बड़ा निर्णय है।"
+    ]
    }
   ],
   "variants": [],
@@ -704,7 +804,7 @@
  {
   "lemma": "ख़रीदना",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -767,8 +867,35 @@
     "examples": [
      "सोना ख़रीदना महँगा पड़ा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "घबराकर कुछ भी ख़रीद लेना ठीक नहीं।"
+    ]
+   },
+   {
+    "id": "ख़रीदना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़रीद लेना",
+      "मोल ले लेना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "घबराकर कुछ भी ख़रीद लेना ठीक नहीं।"
+    ],
+    "counterexamples": [
+     "सोना ख़रीदना महँगा पड़ा।"
+    ]
    }
   ],
   "variants": [],
@@ -1437,7 +1564,7 @@
  {
   "lemma": "बनाम",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -1451,6 +1578,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "राज्य"
      ]
     },
     "pos": "postposition",
@@ -1467,8 +1597,36 @@
     "examples": [
      "सावधि निक्षेप बनाम सोना"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "राज्य बनाम रमेश का वाद चला।"
+    ]
+   },
+   {
+    "id": "बनाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "राज्य बनाम",
+      "राज्य विरुद्ध"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "राज्य बनाम रमेश का वाद चला।"
+    ],
+    "counterexamples": [
+     "सावधि निक्षेप बनाम सोना"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1633,7 +1791,7 @@
  {
   "lemma": "बीमा",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "economy"
@@ -1648,6 +1806,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "कराना",
+      "कराता",
+      "कराती",
+      "कराते",
+      "कराया",
+      "कराई",
+      "कराए",
+      "कराएँ",
+      "कराओ"
      ]
     },
     "pos": "noun",
@@ -1670,8 +1839,36 @@
     "examples": [
      "स्वास्थ्य बीमा अवश्य लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "हर वाहन का बीमा कराना अनिवार्य है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बीमा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बीमा कराना",
+      "आश्वासन पत्र लेना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर वाहन का बीमा कराना अनिवार्य है।"
+    ],
+    "counterexamples": [
+     "स्वास्थ्य बीमा अवश्य लें।"
+    ],
     "needs_review": true
    }
   ],

@@ -48,6 +48,7 @@ it cannot judge whether a suggestion reads well. Its loanword lists are partial 
 | batch_017 | 27 | pass |
 | batch_wave2_001 | 30 | pass |
 | batch_wave2_002 | 30 | pass |
+| batch_001b_keep_as_is | 30 | pass |
 
 ### batch_001 words
 Fixed Deposit, Recurring Deposit, बिल्कुल, चश्मा, रोज़मर्रा, अक़लमंदी, कदर, कमीज़, कैद, फुर्सत, बदतर, ख़ामी, बावजूद, संज्ञानात्मक, विवेकपूर्ण, प्रवृत्ति, पूर्णतः, तिजोरी, मलबा, अफ़वाह, आदत, आराम, आवाज़, औसत, कानूनी, किराया, किश्त, किस्त, कुर्सी, ख़रीद, ख़रीदना, ख़ाली, गिरवी, जमा, ज़ब्त, दस्तावेज़, नक़द, नशा, नीयत, नौकरी, पेशेवर, बजाय, बनाम, बहाना, बाज़ार, बीमा, लिफाफा, शतरंज, शर्त, शहर, शामिल, शिकंजा, शिकार, शोर, संगमरमर, सफ़ाई, सरकार, सलाहकार, सौदा, सौदेबाज़ी, कारोबारी दिन, जबकि, नकदी-प्रवाह, बाजार व्यापकता, मुनाफ़ावसूली, लालफीताशाही, सट्टेबाज़, सट्टेबाज़ी, सरल चलता औसत, हिस्सेदार, हिस्सेदारी, शेयरधारक
@@ -148,3 +149,6 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 - `staging/queue.jsonl` and the English keep_as_is list are finished (drafted or logged in `skipped_low_value.jsonl`).
 - Next: `staging/authoring/batch_wave2_003.txt`, from queue_wave2 rank 1, `मोर्चा`.
   Words passed over in wave2_001/002 above that rank were not logged; re-run the miner after adding batches.
+
+### batch_001b_keep_as_is: 30 entries, 42 senses, 12 need review
+अफ़वाह, आदत, आराम, आवाज़, औसत, कानूनी, किराया, किश्त, किस्त, कुर्सी, ख़रीद, ख़रीदना, ख़ाली, गिरवी, जमा, ज़ब्त, दस्तावेज़, नक़द, नशा, नीयत, नौकरी, पेशेवर, बजाय, बनाम, बहाना, बाज़ार, बीमा, लिफाफा, शतरंज, शर्त
