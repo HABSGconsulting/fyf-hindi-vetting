@@ -2,7 +2,7 @@
  {
   "lemma": "सबूत",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -17,6 +17,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "पेश"
      ]
     },
     "pos": "noun",
@@ -37,8 +40,35 @@
     "examples": [
      "भुगतान का सबूत रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ग्राहक को सबूत पेश करना होगा।"
+    ]
+   },
+   {
+    "id": "सबूत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सबूत पेश करना",
+      "प्रमाण प्रस्तुत करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ग्राहक को सबूत पेश करना होगा।"
+    ],
+    "counterexamples": [
+     "भुगतान का सबूत रखें।"
+    ]
    }
   ],
   "variants": [],
@@ -52,7 +82,7 @@
  {
   "lemma": "फ़िक्र",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -67,6 +97,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -89,8 +130,35 @@
     "examples": [
      "भविष्य की फ़िक्र बचत से घटती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "रोज़ भाव की फ़िक्र करना बेकार है।"
+    ]
+   },
+   {
+    "id": "फ़िक्र.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "फ़िक्र करना",
+      "चिंता करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "रोज़ भाव की फ़िक्र करना बेकार है।"
+    ],
+    "counterexamples": [
+     "भविष्य की फ़िक्र बचत से घटती है।"
+    ]
    }
   ],
   "variants": [],
@@ -463,7 +531,7 @@
  {
   "lemma": "इरादा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -478,6 +546,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "रखना",
+      "रखता",
+      "रखती",
+      "रखते",
+      "रखा",
+      "रखी",
+      "रखे",
+      "रखें",
+      "रखो"
      ]
     },
     "pos": "noun",
@@ -502,8 +581,37 @@
     "examples": [
      "घर लेने का इरादा है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह घर लेने का इरादा रखना चाहता है।"
+    ]
+   },
+   {
+    "id": "इरादा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इरादा रखना",
+      "विचार रखना"
+     ]
+    ],
+    "alternatives": [
+     "संकल्प रखना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "वह घर लेने का इरादा रखना चाहता है।"
+    ],
+    "counterexamples": [
+     "घर लेने का इरादा है।"
+    ]
    }
   ],
   "variants": [],
@@ -517,7 +625,7 @@
  {
   "lemma": "इज़्ज़त",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -532,6 +640,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -556,8 +675,35 @@
     "examples": [
      "पैसे से अधिक इज़्ज़त कमाएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ग्राहक की इज़्ज़त करना सीखें।"
+    ]
+   },
+   {
+    "id": "इज़्ज़त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इज़्ज़त करना",
+      "आदर करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ग्राहक की इज़्ज़त करना सीखें।"
+    ],
+    "counterexamples": [
+     "पैसे से अधिक इज़्ज़त कमाएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -724,7 +870,7 @@
  {
   "lemma": "शादी",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -739,6 +885,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "का"
      ]
     },
     "pos": "noun",
@@ -763,8 +912,35 @@
     "examples": [
      "शादी के लिए अलग बचत करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "शादी का खर्च पहले आँकें।"
+    ]
+   },
+   {
+    "id": "शादी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शादी का खर्च",
+      "विवाह का व्यय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शादी का खर्च पहले आँकें।"
+    ],
+    "counterexamples": [
+     "शादी के लिए अलग बचत करें।"
+    ]
    }
   ],
   "variants": [],
@@ -778,7 +954,7 @@
  {
   "lemma": "मेहनत",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -793,6 +969,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "की"
      ]
     },
     "pos": "noun",
@@ -815,10 +994,37 @@
     ],
     "agreement_check": true,
     "examples": [
-     "मेहनत की कमाई सँभालकर रखें।"
+     "मेहनत से सब संभव है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यह मेहनत की कमाई है।"
+    ]
+   },
+   {
+    "id": "मेहनत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मेहनत की कमाई",
+      "परिश्रम की कमाई"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह मेहनत की कमाई है।"
+    ],
+    "counterexamples": [
+     "मेहनत से सब संभव है।"
+    ]
    }
   ],
   "variants": [],
@@ -1309,7 +1515,7 @@
  {
   "lemma": "कामयाब",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1324,6 +1530,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "होना",
+      "होता",
+      "होती",
+      "होते",
+      "हुआ",
+      "हुई",
+      "हुए",
+      "हों",
+      "हो"
      ]
     },
     "pos": "adjective",
@@ -1336,10 +1553,37 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "धैर्य रखने वाला कामयाब होता है।"
+     "उसकी योजना कामयाब रही।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "योजना से ही कामयाब होना संभव है।"
+    ]
+   },
+   {
+    "id": "कामयाब.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "कामयाब होना",
+      "सफल होना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "योजना से ही कामयाब होना संभव है।"
+    ],
+    "counterexamples": [
+     "उसकी योजना कामयाब रही।"
+    ]
    }
   ],
   "variants": [],
@@ -1489,7 +1733,7 @@
  {
   "lemma": "क़िस्मत",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1504,6 +1748,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "आजमाना"
      ]
     },
     "pos": "noun",
@@ -1528,8 +1775,35 @@
     "examples": [
      "धन केवल क़िस्मत से नहीं बनता।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "लोग आईपीओ में क़िस्मत आज़माना चाहते हैं।"
+    ]
+   },
+   {
+    "id": "क़िस्मत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़िस्मत आज़माना",
+      "भाग्य परखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "लोग आईपीओ में क़िस्मत आज़माना चाहते हैं।"
+    ],
+    "counterexamples": [
+     "धन केवल क़िस्मत से नहीं बनता।"
+    ]
    }
   ],
   "variants": [],
@@ -1744,7 +2018,7 @@
  {
   "lemma": "काबू",
   "origin": "trk",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1759,6 +2033,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "पाना",
+      "पाता",
+      "पाती",
+      "पाते",
+      "पाया",
+      "पाई",
+      "पाए",
+      "पाएँ",
+      "पाओ"
      ]
     },
     "pos": "noun",
@@ -1779,8 +2064,35 @@
     "examples": [
      "खर्च पर काबू रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "खर्च पर काबू पाना पहला कदम है।"
+    ]
+   },
+   {
+    "id": "काबू.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "काबू पाना",
+      "नियंत्रण पाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "खर्च पर काबू पाना पहला कदम है।"
+    ],
+    "counterexamples": [
+     "खर्च पर काबू रखें।"
+    ]
    }
   ],
   "variants": [],
@@ -1954,7 +2266,7 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "उसने लंबा सफ़र तय करना था।"
+     "उसे लंबा सफ़र तय करना था।"
     ],
     "counterexamples": [
      "ब्याज दर पहले से तय है।"
