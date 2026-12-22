@@ -4,10 +4,10 @@
    "id": "kaikki-hindi",
    "url": "https://kaikki.org/dictionary/Hindi/kaikki.org-dictionary-Hindi.jsonl",
    "license": "CC BY-SA and GFDL (Wiktionary)",
-   "note": "URL not verified",
    "checked": "2026-12-22",
-   "status": "blocked",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "bytes": 168373020,
+   "sha256": "f4a417e93e7d494712a974e0ce167d071d01a75898917e194f4ca58ec7817e6c",
+   "status": "reachable"
   },
   {
    "id": "padkosh-seed",
@@ -34,21 +34,21 @@
    "url": "https://cstt.education.gov.in/",
    "checked": "2026-12-22",
    "status": "blocked",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
   },
   {
    "id": "rajbhasha-portal",
    "url": "https://rajbhasha.gov.in/",
    "checked": "2026-12-22",
    "status": "blocked",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1035)>"
   },
   {
    "id": "wiktionary",
    "url": "https://en.wiktionary.org/",
    "checked": "2026-12-22",
    "status": "blocked",
-   "error": "URLError: <urlopen error Tunnel connection failed: 403 Forbidden (agent proxy: no rule or network setting allows this host)>"
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   }
  ]
 }

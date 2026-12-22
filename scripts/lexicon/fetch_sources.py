@@ -9,7 +9,7 @@ from common import CACHE, STAGING, write_json
 
 SOURCES = [
     {"id": "kaikki-hindi", "url": "https://kaikki.org/dictionary/Hindi/kaikki.org-dictionary-Hindi.jsonl",
-     "file": "kaikki-hi.jsonl", "license": "CC BY-SA and GFDL (Wiktionary)", "note": "URL not verified"},
+     "file": "kaikki-hi.jsonl", "license": "CC BY-SA and GFDL (Wiktionary)"},
     {"id": "padkosh-seed", "url": "https://raw.githubusercontent.com/is-it-ayush/padkosh/main/data/seed.sql",
      "file": "padkosh_seed.sql", "license": "terms (c) CSTT, MoE GoI; MIT covers the code only",
      "note": "OCR-derived: verify spelling; used as a match flag only"},

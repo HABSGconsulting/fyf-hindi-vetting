@@ -4,7 +4,7 @@ from common import STAGING, folded, loan_hit, origin_indexes, policy_groups, rea
 
 FLAGGED = "खराब कमी खाली रोज़ बंद ऐनक आदत तरह हद शर्ट".split()
 ALSO_CHECK = "घटिया कारोबारियाँ मौसमियों".split()
-UNSURE = "Unsure (needs an etymology check)"
+UNSURE = "Origin unsure: check a dictionary first"
 AMBIGUOUS = "कम आम सामान तेज़ी दराज ख़राब नाज़ुक ग़लत घटिया बाज़ी ज़िम्मेदारी ख़रीदार क़लम रुख़ फौरन माल दुकान रोज़ आदमी".split()
 PREFIXES = ["गैर-", "बे-", "ना-", "कम-", "बद-", "ला-"]
 
@@ -60,7 +60,7 @@ def main():
 
     for item in loanword_suggestions:
         add("a", item["source"], "register suggestion contains " + ", ".join(item["loanwords"]))
-    for group in ("Urdu / Persian / Arabic / Turkic", "Mixed (loanword + Hindi, or acronym + Hindi)", UNSURE,
+    for group in ("Urdu / Persian / Arabic / Turkic", "Mixed (Indic word joined to a loanword)", UNSURE,
                   "English (Latin or Devanagari)"):
         for word in groups.get(group, []):
             add("b", word, "keep_as_is: " + group)

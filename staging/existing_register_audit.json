@@ -1,24 +1,24 @@
 {
  "note": "Without Kaikki data, verdicts rest on etymology_cache.json and unverified editorial word lists.",
- "kaikki_used": false,
+ "kaikki_used": true,
  "checked_words": [
   {
    "word": "खराब",
    "verdict": "loan",
-   "origin": "ar",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "कमी",
    "verdict": "loan",
-   "origin": "ar",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "खाली",
    "verdict": "loan",
-   "origin": "ar",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "रोज़",
@@ -35,26 +35,26 @@
   {
    "word": "ऐनक",
    "verdict": "loan",
-   "origin": "ar",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "आदत",
    "verdict": "loan",
-   "origin": "ar",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "तरह",
    "verdict": "loan",
-   "origin": "ar",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "हद",
    "verdict": "loan",
-   "origin": "ar",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "शर्ट",
@@ -71,14 +71,66 @@
   {
    "word": "कारोबारियाँ",
    "verdict": "loan",
-   "origin": "fa",
-   "evidence": "editorial-unverified"
+   "origin": "fa-cls",
+   "evidence": "kaikki"
   },
   {
    "word": "मौसमियों",
    "verdict": "loan",
-   "origin": "ar",
+   "origin": "fa-cls",
+   "evidence": "kaikki"
+  },
+  {
+   "word": "किराना",
+   "verdict": "indic",
+   "origin": "pra",
+   "evidence": "kaikki"
+  },
+  {
+   "word": "तिजोरी",
+   "verdict": "unknown"
+  },
+  {
+   "word": "दिवालिया",
+   "verdict": "unknown"
+  },
+  {
+   "word": "बही-खाता",
+   "verdict": "unknown"
+  },
+  {
+   "word": "बहीखाता",
+   "verdict": "indic",
+   "origin": "inc",
    "evidence": "editorial-unverified"
+  },
+  {
+   "word": "बारात",
+   "verdict": "indic",
+   "origin": "inc",
+   "evidence": "editorial-unverified"
+  },
+  {
+   "word": "मलबा",
+   "verdict": "unknown"
+  },
+  {
+   "word": "रूपी",
+   "verdict": "indic",
+   "origin": "inc",
+   "evidence": "editorial-unverified"
+  },
+  {
+   "word": "सहारा",
+   "verdict": "indic",
+   "origin": "pra",
+   "evidence": "kaikki"
+  },
+  {
+   "word": "साख",
+   "verdict": "indic",
+   "origin": "pra-sau",
+   "evidence": "kaikki"
   }
  ],
  "loanword_suggestions": [
@@ -115,7 +167,7 @@
     "तरह"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -126,7 +178,7 @@
     "ऐनक"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -138,6 +190,17 @@
    ],
    "evidence": [
     "editorial-unverified"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "तब्दील",
+   "replacement": "बदल",
+   "loanwords": [
+    "बदल"
+   ],
+   "evidence": [
+    "kaikki"
    ]
   },
   {
@@ -159,7 +222,7 @@
     "हद"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -192,7 +255,7 @@
     "खाली"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -203,7 +266,7 @@
     "खराब"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -214,7 +277,7 @@
     "कमी"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -225,7 +288,7 @@
     "बाद"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -236,7 +299,7 @@
     "आदत"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -258,7 +321,7 @@
     "आदत"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   },
   {
@@ -269,7 +332,7 @@
     "तरह"
    ],
    "evidence": [
-    "editorial-unverified"
+    "kaikki"
    ]
   }
  ]

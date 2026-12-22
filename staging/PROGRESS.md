@@ -1,14 +1,18 @@
 # v1.10 lexicon progress
 
-All entries are drafts written by Claude under EDITORIAL_POLICY.md. **Not human-reviewed.** Etymology is not
-dictionary-verified (Kaikki was blocked). The validator checks structure, cycles, examples and known loanwords;
+All entries are drafts written by Claude under EDITORIAL_POLICY.md. **Not human-reviewed.** Kaikki etymology
+data was added after batches 001-004 and the English batch were written; all were re-validated against it. It is
+automatic and incomplete, not a human check. The validator checks structure, cycles, examples and known loanwords;
 it cannot judge whether a suggestion reads well. Its loanword lists are partial and hand-made
 (`scripts/lexicon/data/`), so a pass does not prove a suggestion is pure Hindi.
 
 ## Notes
 - घटिया is treated as Indic (editorial judgement): no replacement rule.
-- Unsure keep_as_is items treated as Indic (unverified): किराना, दिवालिया, बही-खाता, बहीखाता, बारात, रूपी, सहारा, साख.
-- तिजोरी and मलबा are drafted but their origin is unresolved.
+- Unsure keep_as_is items: किराना, सहारा, साख are Indic in Kaikki; बहीखाता, बारात, रूपी are Indic by editorial
+  judgement only; तिजोरी, दिवालिया, बही-खाता, मलबा are unresolved (तिजोरी and मलबा are drafted).
+- Kaikki also marks बदल as borrowed, so the register suggestion for तब्दील needs a new word.
+- cstt.education.gov.in and rajbhasha.gov.in are allowed by the network but failed certificate checks; no GoI
+  page was read. गैर-बैंकिंग alignment is still open.
 - `needs_review: true` marks coinages or weak equivalents to check first.
 
 ## Batches
