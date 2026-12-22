@@ -252,7 +252,7 @@
  {
   "lemma": "इक्विटी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -266,6 +266,13 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "फंड",
+      "फंडों"
+     ],
+     "not_prev_any": [
+      "शेयरहोल्डर"
      ]
     },
     "pos": "noun",
@@ -290,9 +297,62 @@
     "examples": [
      "इक्विटी में जोखिम अधिक है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "इक्विटी फंड में उतार-चढ़ाव अधिक है।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "इक्विटी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इक्विटी फंड",
+      "अंश निधि (Equity Fund)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इक्विटी फंड में उतार-चढ़ाव अधिक है।"
+    ],
+    "counterexamples": [
+     "इक्विटी में जोखिम अधिक है।"
+    ]
+   },
+   {
+    "id": "इक्विटी.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शेयरहोल्डर इक्विटी",
+      "अंशधारक पूँजी (Shareholders' Equity)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शेयरहोल्डर इक्विटी तुलन-पत्र में दिखती है।"
+    ],
+    "counterexamples": [
+     "इक्विटी में जोखिम अधिक है।"
+    ]
    }
   ],
   "variants": [],
@@ -362,7 +422,7 @@
  {
   "lemma": "फंड",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -376,6 +436,15 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "मैनेजर",
+      "मैनेजरों",
+      "हाउस",
+      "हाउसों"
+     ],
+     "not_prev_any": [
+      "आपात"
      ]
     },
     "pos": "noun",
@@ -396,8 +465,87 @@
     "examples": [
      "यह फंड पुराना है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "फंड मैनेजर अंश चुनता है।"
+    ]
+   },
+   {
+    "id": "फंड.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फंड मैनेजर",
+      "निधि प्रबंधक (Fund Manager)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "फंड मैनेजर अंश चुनता है।"
+    ],
+    "counterexamples": [
+     "यह फंड पुराना है।"
+    ]
+   },
+   {
+    "id": "फंड.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फंड हाउस",
+      "निधि संस्थान (Fund House)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "फंड हाउस शुल्क लेता है।"
+    ],
+    "counterexamples": [
+     "यह फंड पुराना है।"
+    ]
+   },
+   {
+    "id": "फंड.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आपात फंड",
+      "आपातकालीन निधि (Emergency Fund)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "छह महीने का आपात फंड रखें।"
+    ],
+    "counterexamples": [
+     "यह फंड पुराना है।"
+    ]
    }
   ],
   "variants": [],
@@ -509,7 +657,7 @@
  {
   "lemma": "म्यूचुअल",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -523,6 +671,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "ट्रांसफर",
+      "ट्रांसफरों"
      ]
     },
     "pos": "adjective",
@@ -539,8 +691,35 @@
     "examples": [
      "म्यूचुअल योजना चुनें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "शिक्षकों ने म्यूचुअल ट्रांसफर माँगा।"
+    ]
+   },
+   {
+    "id": "म्यूचुअल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "म्यूचुअल ट्रांसफर",
+      "पारस्परिक स्थानांतरण"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शिक्षकों ने म्यूचुअल ट्रांसफर माँगा।"
+    ],
+    "counterexamples": [
+     "म्यूचुअल योजना चुनें।"
+    ]
    }
   ],
   "variants": [],
@@ -1134,7 +1313,7 @@
  {
   "lemma": "बॉन्ड",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1148,6 +1327,14 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "भरना",
+      "भरने",
+      "भरनों"
+     ],
+     "not_prev_any": [
+      "सरकारी"
      ]
     },
     "pos": "noun",
@@ -1168,8 +1355,61 @@
     "examples": [
      "बॉन्ड पर निश्चित ब्याज मिलता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "नौकरी से पहले बॉन्ड भरना पड़ा।"
+    ]
+   },
+   {
+    "id": "बॉन्ड.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बॉन्ड भरना",
+      "बंधपत्र भरना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "नौकरी से पहले बॉन्ड भरना पड़ा।"
+    ],
+    "counterexamples": [
+     "बॉन्ड पर निश्चित ब्याज मिलता है।"
+    ]
+   },
+   {
+    "id": "बॉन्ड.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सरकारी बॉन्ड",
+      "राजकीय ऋणपत्र (Government Bond)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सरकारी बॉन्ड अपेक्षाकृत सुरक्षित हैं।"
+    ],
+    "counterexamples": [
+     "बॉन्ड पर निश्चित ब्याज मिलता है।"
+    ]
    }
   ],
   "variants": [],
@@ -1623,7 +1863,7 @@
  {
   "lemma": "मार्जिन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1637,6 +1877,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "लाभ"
      ]
     },
     "pos": "noun",
@@ -1657,9 +1900,36 @@
     "examples": [
      "मार्जिन जमा करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "कंपनी का लाभ मार्जिन घटा।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "मार्जिन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लाभ मार्जिन",
+      "लाभ-अंतर (Profit Margin)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी का लाभ मार्जिन घटा।"
+    ],
+    "counterexamples": [
+     "मार्जिन जमा करें।"
+    ]
    }
   ],
   "variants": [],
@@ -2008,7 +2278,7 @@
  {
   "lemma": "ब्रोकर",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -2022,6 +2292,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "एस्टेट"
      ]
     },
     "pos": "noun",
@@ -2040,8 +2313,35 @@
     "examples": [
      "ब्रोकर शुल्क लेता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "रियल एस्टेट ब्रोकर ने शुल्क माँगा।"
+    ]
+   },
+   {
+    "id": "ब्रोकर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रियल एस्टेट ब्रोकर",
+      "भू-संपदा मध्यस्थ (Real Estate Broker)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "रियल एस्टेट ब्रोकर ने शुल्क माँगा।"
+    ],
+    "counterexamples": [
+     "ब्रोकर शुल्क लेता है।"
+    ]
    }
   ],
   "variants": [],
@@ -2300,7 +2600,7 @@
  {
   "lemma": "चार्ट",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -2314,6 +2614,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "डाइट"
      ]
     },
     "pos": "noun",
@@ -2334,8 +2637,35 @@
     "examples": [
      "चार्ट में गिरावट है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "रोगी का डाइट चार्ट बना।"
+    ]
+   },
+   {
+    "id": "चार्ट.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "डाइट चार्ट",
+      "आहार-तालिका"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "रोगी का डाइट चार्ट बना।"
+    ],
+    "counterexamples": [
+     "चार्ट में गिरावट है।"
+    ]
    }
   ],
   "variants": [],
@@ -4611,7 +4941,7 @@
  {
   "lemma": "कंपनी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -4625,6 +4955,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "बीमा"
      ]
     },
     "pos": "noun",
@@ -4649,9 +4982,36 @@
     "examples": [
      "कंपनी ने परिणाम घोषित किए।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "बीमा कंपनी दावा चुकाती है।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "कंपनी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बीमा कंपनी",
+      "आश्वासन संस्थान (Insurance Company)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बीमा कंपनी दावा चुकाती है।"
+    ],
+    "counterexamples": [
+     "कंपनी ने परिणाम घोषित किए।"
+    ]
    }
   ],
   "variants": [],
