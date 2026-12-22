@@ -274,5 +274,35 @@
   "lemma": "आतिशबाजी",
   "sense": "आतिशबाजी.1",
   "reason": "postposition phrase: inflect by hand"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "गर्दिश",
+  "sense": "गर्दिश.1",
+  "reason": "gender unknown: दुर्दिन"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "तौबा",
+  "sense": "तौबा.1",
+  "reason": "gender unknown: पश्चाताप"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "ताज़गी",
+  "sense": "ताज़गी.1",
+  "reason": "gender unknown: स्फूर्ति"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "वाक़िया",
+  "sense": "वाक़िया.1",
+  "reason": "gender unknown: वाक़िया"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "तक़ाज़ा",
+  "sense": "तक़ाज़ा.1",
+  "reason": "gender unknown: तगादा"
  }
 ]
