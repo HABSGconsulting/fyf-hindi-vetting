@@ -1,1 +1,26 @@
-[]
+[
+ {
+  "batch": "batch_001b_keep_as_is.json",
+  "lemma": "कुर्सी",
+  "sense": "कुर्सी.1",
+  "reason": "gender unknown: कुर्सी"
+ },
+ {
+  "batch": "batch_001b_keep_as_is.json",
+  "lemma": "लिफाफा",
+  "sense": "लिफाफा.1",
+  "reason": "gender unknown: पत्र-कोष"
+ },
+ {
+  "batch": "batch_005.json",
+  "lemma": "इम्तिहान",
+  "sense": "इम्तिहान.1",
+  "reason": "gender unknown: इम्तिहान"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "lemma": "डेटा",
+  "sense": "डेटा.1",
+  "reason": "gender unknown: आँकड़े (Data)"
+ }
+]

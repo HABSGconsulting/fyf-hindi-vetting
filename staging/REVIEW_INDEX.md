@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (52)
+## Needs review (57)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -24,6 +24,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | बीमा | आश्वासन पत्र |  |
 | batch_001b_keep_as_is | लिफाफा | पत्र-कोष |  |
 | batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला |  |
+| batch_001c_keep_as_is_and_mixed | सलाहकार | परामर्शदाता |  |
 | batch_001c_keep_as_is_and_mixed | जबकि | परंतु | वहीं; यद्यपि |
 | batch_001c_keep_as_is_and_mixed | बाजार व्यापकता | विपणि-विस्तार |  |
 | batch_001c_keep_as_is_and_mixed | लालफीताशाही | कार्यालयी विलंब | लालफीता-तंत्र |
@@ -34,6 +35,10 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_002_ambiguous_and_prefixes | ज़िम्मेदार | उत्तरदायी |  |
 | batch_002_ambiguous_and_prefixes | दराज | खिसकन-पेटिका |  |
 | batch_002_ambiguous_and_prefixes | गैर-बैंकिंग | बैंकेतर |  |
+| batch_003 | ख़र्च | व्यय | लागत |
+| batch_004 | आमदनी | आय | कमाई |
+| batch_007 | शक्ल | रूप | आकृति |
+| batch_008 | वसीयत | इच्छापत्र | रिक्थ-पत्र |
 | batch_english_02 | डिस्पोज़िशन | लाभ बेचने और हानि थामने की प्रवृत्ति (Disposition) |  |
 | batch_english_02 | मैक्रो | समष्टि (Macro) | स्थूल |
 | batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) |  |
@@ -59,7 +64,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
 
-## Context-dependent senses (147)
+## Context-dependent senses (146)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -129,7 +134,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_003 | मुश्किल में | संकट में | कठिनाई में |
 | batch_003 | हिसाब | लेखा-जोखा | गणना |
 | batch_003 | के हिसाब से | के अनुसार | के अनुपात में |
-| batch_003 | ख़र्च | व्यय | लागत |
 | batch_003 | ख़र्च करना | व्यय करना | लगाना |
 | batch_004 | जल्दी | शीघ्र | तुरंत |
 | batch_004 | जल्दबाज़ी | हड़बड़ी | उतावली |

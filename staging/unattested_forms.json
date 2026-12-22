@@ -1,0 +1,37 @@
+[
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed.json",
+  "sense": "सलाहकार.1",
+  "forms": [
+   "परामर्शदाताओं"
+  ]
+ },
+ {
+  "batch": "batch_003.json",
+  "sense": "ख़र्च.1",
+  "forms": [
+   "खर्चे"
+  ]
+ },
+ {
+  "batch": "batch_004.json",
+  "sense": "आमदनी.1",
+  "forms": [
+   "आयें"
+  ]
+ },
+ {
+  "batch": "batch_007.json",
+  "sense": "शक्ल.1",
+  "forms": [
+   "शक्लें"
+  ]
+ },
+ {
+  "batch": "batch_008.json",
+  "sense": "वसीयत.1",
+  "forms": [
+   "वसीयतें"
+  ]
+ }
+]

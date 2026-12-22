@@ -1,7 +1,6 @@
 """Paired inflections for draft senses. Gender comes from Kaikki, with a small hand list as fallback."""
-import json
-
 from common import CACHE, DATA, folded
+from kaikki_index import build
 
 POSTPOSITIONS = {"का", "के", "की", "को", "से", "में", "पर", "तक", "हेतु", "लिए"}
 INVARIANT_AA = {"क्रेता", "विक्रेता", "राजा", "पिता", "नेता", "कर्ता", "श्रोता", "अभिकर्ता", "दाता"}
@@ -17,24 +16,7 @@ VERBS = {
 
 
 def _genders():
-    cache = CACHE / "kaikki-genders.json"
-    result = {}
-    source = CACHE / "kaikki-hi.jsonl"
-    if cache.is_file():
-        result = json.loads(cache.read_text(encoding="utf-8"))
-    elif source.is_file():
-        seen = {}
-        with open(source, encoding="utf-8") as handle:
-            for line in handle:
-                entry = json.loads(line)
-                if entry.get("pos") != "noun":
-                    continue
-                for sense in entry.get("senses", []):
-                    for tag, gender in (("masculine", "m"), ("feminine", "f")):
-                        if tag in sense.get("tags", []):
-                            seen.setdefault(folded(entry["word"]), set()).add(gender)
-        result = {word: next(iter(g)) for word, g in seen.items() if len(g) == 1}
-        cache.write_text(json.dumps(result, ensure_ascii=False), encoding="utf-8")
+    result = {w: i["genders"][0] for w, i in KAIKKI.items() if len(i["genders"]) == 1}
     for line in (DATA / "gender.txt").read_text(encoding="utf-8").splitlines():
         if ":" in line:
             gender, words = line.split(":", 1)
@@ -42,6 +24,7 @@ def _genders():
     return result
 
 
+KAIKKI = build()
 GENDERS = _genders()
 
 
@@ -71,6 +54,11 @@ def decline(word, gender):
             and not word.endswith("दाता"):
         stem = word[:-1]
         return [word, stem + "े", stem + "े", stem + "ों"]
+    if word.endswith("ई"):  # सच्चाई, भरपाई: independent vowel
+        stem = word[:-1]
+        if gender == "f":
+            return [word, stem + "इयाँ", word, stem + "इयों"]
+        return [word, word, word, stem + "इयों"]
     if word.endswith(("ी", "ि")):
         stem = word[:-1]
         if gender == "f":
@@ -109,6 +97,27 @@ def verb(phrase):
     else:
         return None
     return [_join(head, form, bracket) for form in forms]
+
+
+def unattested(pos, pairs):
+    """Generated forms that Kaikki's own inflection tables for the headword do not list."""
+    source, target = pairs[0]
+    missing = []
+    for index, lemma in enumerate((source, target)):
+        head = folded(_split(lemma)[1])
+        info = KAIKKI.get(head)
+        if not info or len(info["forms"]) < 3 or (pos == "noun" and "noun" not in info["pos"]) \
+                or (pos == "verb" and "verb" not in info["pos"]) or (pos == "adjective" and "adj" not in info["pos"]):
+            continue
+        def spelling(form):
+            return form.replace("ये", "ए").replace("यी", "ई").replace("यें", "एँ").replace("एं", "एँ")
+
+        attested = {spelling(f) for f in [*info["forms"], head]}
+        for pair in pairs[1:]:
+            form = folded(_split(pair[index])[1])
+            if spelling(form) not in attested and form not in missing:
+                missing.append(form)
+    return missing
 
 
 def expand(pos, pairs):

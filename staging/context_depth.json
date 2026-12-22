@@ -1,0 +1,1501 @@
+[
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "आराम",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "5 current senses in Kaikki",
+   "light verbs: करना देना"
+  ],
+  "score": 11
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "ज़माना",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "8 current senses in Kaikki"
+  ],
+  "score": 11
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "सख्त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "10 current senses in Kaikki"
+  ],
+  "score": 10
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "गिरवी",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 9
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "ख़याल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "6 current senses in Kaikki",
+   "light verbs: रखना"
+  ],
+  "score": 9
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "गायब",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki",
+   "light verbs: करना होना"
+  ],
+  "score": 9
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed",
+  "lemma": "सरकार",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 8
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "ज़रा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "8 current senses in Kaikki"
+  ],
+  "score": 8
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "मजबूत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "8 current senses in Kaikki"
+  ],
+  "score": 8
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "कानूनी",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "नशा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "साल",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "7 current senses in Kaikki"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "इजाज़त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki",
+   "light verbs: देना"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "क़ीमत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "ख़बर",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "4 current senses in Kaikki",
+   "light verbs: लेना"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "तारीफ",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "खुशी",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "नज़र",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "4 current senses in Kaikki",
+   "light verbs: लगना"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "बगल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "7 current senses in Kaikki"
+  ],
+  "score": 7
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "ज़्यादा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "6 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "रक़म",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "मदद",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "दफ़्तर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "शुरू",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "फर्क",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "6 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "मतलब",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki",
+   "light verbs: होना"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "हिस्सा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "दौर",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "6 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "बाकी",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "6 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "मामला",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "तारीख",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 6
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "किराया",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "किस्त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "बहाना",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "5 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed",
+  "lemma": "सौदा",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed",
+  "lemma": "हिस्सेदार",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "कोशिश",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "असर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki",
+   "light verbs: पड़ना"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "मुनाफ़ा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "ख़र्च",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "हासिल",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "मालूम",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki",
+   "light verbs: होना"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "राय",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "5 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "महसूस",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "कारोबारी",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "दिल",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "5 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "जायज़",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "इलाज",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki",
+   "light verbs: करना"
+  ],
+  "score": 5
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "आदत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: पड़ना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "ख़ाली",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "रोज़",
+  "senses": 3,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "बाज़ी",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "क़लम",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "रुख़",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "नासमझ",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "फ़ायदा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "इंतज़ार",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "ज़मीन",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "जवाब",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "light verbs: देना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "हमेशा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "वादा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "शादी",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "मेहनत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "सिर्फ़",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "ख़त्म",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "इस्तेमाल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "तरीक़ा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "बर्दाश्त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "इशारा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "ताज़ा",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "सादा",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "अजीब",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "ज़रूर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "कमाल",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "बहस",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "light verbs: करना"
+  ],
+  "score": 4
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "आवाज़",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "ख़रीद",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "ज़ब्त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "बनाम",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "लिफाफा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed",
+  "lemma": "जबकि",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "नाज़ुक",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "बेकार",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "नाजायज़",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "नुकसान",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "ज़रूरी",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "वक़्त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "अमीर",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "फैसला",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "मजबूर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "जल्दी",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "क़िस्मत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "मगर",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "साबित",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "असली",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "खिलाफ",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "ज़हर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "तमाशा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "लायक",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "मामूली",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_001a_existing_fixes_and_unsure",
+  "lemma": "चश्मा",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001a_existing_fixes_and_unsure",
+  "lemma": "रोज़मर्रा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "किश्त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "ख़रीदना",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "नीयत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "पेशेवर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "बीमा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001b_keep_as_is",
+  "lemma": "शतरंज",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed",
+  "lemma": "शामिल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed",
+  "lemma": "शिकंजा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "आदमी",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "दराज",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "बेरोज़गार",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "बेईमान",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "नाकाम",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes",
+  "lemma": "लाजवाब",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "उम्मीद",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "ख़तरा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "तजुर्बा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_003",
+  "lemma": "इलाका",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "अगर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_004",
+  "lemma": "इज़्ज़त",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "ईमानदार",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "ख्याल",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "ताकतवर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "शातिर",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "ख़ुद",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_005",
+  "lemma": "तकलीफ़",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "बल्कि",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "दुनिया",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "हफ़्ता",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "बेचैन",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "मौजूद",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_006",
+  "lemma": "अव्वल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "बुनियादी",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "पुख्ता",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "शक्ल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "नौसिखिया",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "तूफ़ान",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_007",
+  "lemma": "खारिज",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "कंगाल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "कारोबार",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "करिश्मा",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "सदमा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "सलीका",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "हैसियत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "वाजिब",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_008",
+  "lemma": "ज़िंदा",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ }
+]

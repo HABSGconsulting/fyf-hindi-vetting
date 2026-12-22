@@ -9,7 +9,7 @@ phrase. Leave it empty when there is none: the sense is then marked counterexamp
 Source spelling variants are separated with `~` in the lemma field.
 """
 from common import BATCHES, DATA, GAP_TOKENS, STAGING, folded, origin_indexes, write_json
-from inflect import expand
+from inflect import expand, unattested
 
 KEYS = {"next": "next_any", "prev": "prev_any", "!next": "not_next_any", "!prev": "not_prev_any"}
 TODAY = "2026-12-22"
@@ -50,6 +50,10 @@ def compile_file(path):
             sense["counterexample_needed"] = True
         if reason:
             sense["inflection_gap"] = reason
+        missing = unattested(pos, pairs) if "N" not in flags else []
+        if missing:
+            sense["unattested_forms"] = missing
+            sense["needs_review"] = True
         if "R" in flags:
             sense["needs_review"] = True
         entry["senses"].append(sense)

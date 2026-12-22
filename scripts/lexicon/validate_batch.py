@@ -86,7 +86,7 @@ def find_cycles(edges):
 
 def validate(batches, loan, indic):
     """batches: {name: [entries]}. Returns a list of error strings."""
-    errors, lemmas, ids, edges = [], {}, {}, {}
+    errors, lemmas, ids, edges, sources = [], {}, {}, {}, {}
     for name, entries in batches.items():
         for entry in entries:
             where = f"{name}: {entry.get('lemma', '?')}"
@@ -114,6 +114,9 @@ def validate(batches, loan, indic):
                 if "borrowed_exception" in sense and not sense["borrowed_exception"].get("reason"):
                     errors.append(f"{here}: borrowed_exception needs a reason")
                 for source, target in sense.get("replace", []):
+                    owner = sources.setdefault(folded(source).replace("-", " "), key)
+                    if owner != key:
+                        errors.append(f"{here}: source {source} already belongs to another entry")
                     if folded(source) == folded(target):
                         errors.append(f"{here}: source equals target: {source}")
                     edges.setdefault(folded(source), set()).add(folded(target))
@@ -152,6 +155,10 @@ def main():
     gaps = [{"batch": n, "lemma": e["lemma"], "sense": s["id"], "reason": s["inflection_gap"]}
             for n, v in batches.items() for e in v for s in e["senses"] if s.get("inflection_gap")]
     write_json(STAGING / "inflection_report.json", gaps)
+    odd = [{"batch": n, "sense": s["id"], "forms": s["unattested_forms"]}
+           for n, v in batches.items() for e in v for s in e["senses"] if s.get("unattested_forms")]
+    write_json(STAGING / "unattested_forms.json", odd)
+    print(f"forms not in Kaikki tables: {len(odd)} sense(s), marked needs_review")
     print(f"inflection warnings: {len(gaps)} sense(s), see staging/inflection_report.json")
     print(f"{len(batches)} batch file(s), {entries} entries, {len(errors)} failure(s)")
     raise SystemExit(1 if errors else 0)
