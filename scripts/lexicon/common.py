@@ -14,7 +14,7 @@ sys.path.insert(0, str(ROOT))
 from hindi_vetting.schema import folded  # noqa: E402
 
 # Danda and hyphen separate tokens; digits are kept so "followed by a number" can be tested.
-TOKEN = re.compile(r"[\u0900-\u0963\u0966-\u097f\u200c\u200d]+|[0-9]+")
+TOKEN = re.compile(r"[\u0900-\u0963\u0966-\u097f\u200c\u200d]+|[A-Za-z]+|[0-9]+")
 DEVANAGARI = re.compile(r"[\u0900-\u097f]")
 GAP_TOKENS = ["ही", "भी", "नहीं"]
 SUFFIXES = ["ियाँ", "ियों", "ओं", "एँ", "ों", "ें", "े", "ी", "ा"]

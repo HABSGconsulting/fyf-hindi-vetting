@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (48)
+## Needs review (52)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -34,6 +34,10 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_002_ambiguous_and_prefixes | ज़िम्मेदार | उत्तरदायी |  |
 | batch_002_ambiguous_and_prefixes | दराज | खिसकन-पेटिका |  |
 | batch_002_ambiguous_and_prefixes | गैर-बैंकिंग | बैंकेतर |  |
+| batch_english_02 | डिस्पोज़िशन | लाभ बेचने और हानि थामने की प्रवृत्ति (Disposition) |  |
+| batch_english_02 | मैक्रो | समष्टि (Macro) | स्थूल |
+| batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) |  |
+| batch_english_03 | कैपिटुलेशन | घबराकर बिकवाली (Capitulation) | आत्मसमर्पण |
 | batch_english_bracketed | बैंक | अधिकोष (Bank) |  |
 | batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | साम्या |
 | batch_english_bracketed | म्यूचुअल फंड | साझा निधि (Mutual Fund) | पारस्परिक निधि; साझा कोष |
@@ -55,7 +59,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
 
-## Context-dependent senses (120)
+## Context-dependent senses (139)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -158,6 +162,25 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_007 | असली | वास्तविक | सच्चा |
 | batch_007 | के करीब | के पास | के निकट |
 | batch_007 | करीब | लगभग | प्रायः |
+| batch_english_02 | इन्स्ट्रूमेंट | निवेश-साधन (Instrument) | लिखत |
+| batch_english_02 | ऑपरेटिंग | परिचालन (Operating) | प्रचालन |
+| batch_english_02 | गेंस | लाभ (Gains) |  |
+| batch_english_02 | गेन | लाभ (Gain) | प्राप्ति |
+| batch_english_02 | टर्म | अवधि (Term) | काल |
+| batch_english_02 | ट्रांसफर | अंतरण (Transfer) | स्थानांतरण |
+| batch_english_02 | फिक्स्ड | स्थिर (Fixed) | निश्चित |
+| batch_english_02 | बास्केट | समूह (Basket) | गुच्छ |
+| batch_english_02 | मर्चेंट | व्यापारी (Merchant) | वणिक् |
+| batch_english_03 | लार्ज | बृहत् (Large) | बड़ा |
+| batch_english_03 | स्मॉल | लघु (Small) | छोटा |
+| batch_english_03 | स्ट्राइक | निर्धारित प्रयोग-मूल्य (Strike) |  |
+| batch_english_03 | होल्ड करें | थामे रखें (Hold) | धारण करना |
+| batch_english_03 | अपडेट | अद्यतन जानकारी (Update) | नवीनीकरण |
+| batch_english_03 | आर्डर | आदेश (Order) | क्रयादेश |
+| batch_english_03 | स्टेटस | स्थिति (Status) | दशा |
+| batch_english_03 | फीडबैक | प्रतिपुष्टि (Feedback) | राय |
+| batch_english_03 | लॉक करें | रोक दें (Lock) | अवरुद्ध करना |
+| batch_english_03 | मैनुअल | हाथ से किया जाने वाला (Manual) | हस्तचालित |
 | batch_english_bracketed | रिटर्न | प्रतिफल (Return) | लाभ |
 | batch_english_bracketed | आयकर रिटर्न | आयकर विवरणी (Income Tax Return) |  |
 | batch_english_bracketed | इंटरेस्ट | ब्याज (Interest) |  |

@@ -4,7 +4,7 @@
   "english": "out of the money",
   "level": "none",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -89,7 +89,7 @@
    "संपूरणन",
    "अद्यतन"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -155,7 +155,7 @@
    "आदेश क्रम",
    "क्रम"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -277,8 +277,10 @@
    "प्रोत्साहन",
    "प्रेरणा"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "प्रोत्साहन"
+  ]
  },
  {
   "lemma": "इकोनॉमिक्स",
@@ -288,8 +290,10 @@
    "अर्थशास्त्र अर्थतंत्न",
    "अर्थशास्त्र"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "अर्थशास्त्र"
+  ]
  },
  {
   "lemma": "इक्विटी",
@@ -335,8 +339,10 @@
    "साधित्र",
    "औजार"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "लिखत"
+  ]
  },
  {
   "lemma": "इमोजी",
@@ -351,7 +357,7 @@
   "english": "implied",
   "level": "substring",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -442,7 +448,7 @@
    "निष्पादन करना कार्यान्वयन करना फांसी देना",
    "निष्पादन"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -482,8 +488,10 @@
    "बंटवारा",
    "संबंध विभक्ति"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "नियतन"
+  ]
  },
  {
   "lemma": "एसआईपी",
@@ -505,7 +513,7 @@
    "आकलित",
    "आकल"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -609,8 +617,10 @@
   "cstt_ocr": [
    "प्रचालन"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "प्रचालन"
+  ]
  },
  {
   "lemma": "ऑप्शन",
@@ -668,7 +678,7 @@
   "cstt_ocr": [
    "समिति"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -680,8 +690,10 @@
    "मिलान",
    "लघुतावादी तुलना"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "तुलना"
+  ]
  },
  {
   "lemma": "करेक्शन",
@@ -807,7 +819,7 @@
   "cstt_ocr": [
    "आत्मसमपंण"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -992,8 +1004,10 @@
    "लाभ",
    "लब्धि"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "लाभ"
+  ]
  },
  {
   "lemma": "गेट्स",
@@ -1018,8 +1032,10 @@
    "लाभ",
    "लब्धि"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "लाभ"
+  ]
  },
  {
   "lemma": "गेम",
@@ -1044,8 +1060,10 @@
    "रिक्ति",
    "अंतराल रिक्ति"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "अंतराल"
+  ]
  },
  {
   "lemma": "गोल्ड",
@@ -1091,7 +1109,7 @@
    "अंश-चिह्न",
    "स्नातकता स्नातकोत्सव"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1160,8 +1178,10 @@
    "चार्ट",
    "संचित्र"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "संचित्र"
+  ]
  },
  {
   "lemma": "चेकलिस्ट",
@@ -1219,7 +1239,7 @@
    "पशु रूप",
    "जीवाकृति जीवारोपित शब्द"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1344,7 +1364,7 @@
   "english": "tax harvesting",
   "level": "none",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1366,8 +1386,11 @@
    "बदली",
    "विपरिणाम"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "अंतरण",
+   "स्थानांतरण"
+  ]
  },
  {
   "lemma": "ट्रिगर",
@@ -1377,7 +1400,7 @@
    "टिगर",
    "विमोचक"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1412,8 +1435,10 @@
   "cstt_ocr": [
    "व्यापारी"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "व्यापारी"
+  ]
  },
  {
   "lemma": "ट्रैफिक",
@@ -1502,7 +1527,7 @@
   "english": "disposition",
   "level": "substring",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1510,7 +1535,7 @@
   "english": "decoupling",
   "level": "substring",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1604,7 +1629,7 @@
    "विकरणयुक्‍त",
    "युक्त"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1719,7 +1744,7 @@
   "cstt_ocr": [
    "मूल्य आय अनुपात"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1953,7 +1978,7 @@
    "निश्‍चित",
    "नियत अवाष्पशील बदध"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -1974,7 +1999,7 @@
   "english": "feedback",
   "level": "substring",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2052,8 +2077,10 @@
    "प्रवाह",
    "प्रवाहिका"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "प्रवाह"
+  ]
  },
  {
   "lemma": "बजट",
@@ -2094,7 +2121,7 @@
    "उभयप्रतिरोधी",
    "ला. उभय प्रतिरोधी"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2156,7 +2183,7 @@
    "कंड",
    "करंड"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2184,8 +2211,10 @@
    "अंग प्रातिपदिक आधार रुप",
    "आधार बेस क्षारक मूल"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "आधार"
+  ]
  },
  {
   "lemma": "बैंक",
@@ -2209,8 +2238,10 @@
    "अवरोध",
    "नाका बैरिस्टर"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "रोध"
+  ]
  },
  {
   "lemma": "बैलेंस शीट",
@@ -2230,7 +2261,7 @@
   "english": "bottleneck",
   "level": "none",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2323,8 +2354,10 @@
    "व्यापारी",
    "सोदाग"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "व्यापारी"
+  ]
  },
  {
   "lemma": "मर्चेंडाइज",
@@ -2373,7 +2406,7 @@
   "english": "myopic",
   "level": "none",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2461,8 +2494,10 @@
    "स्थूल अनुदेश",
    "बृहत्‌"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "स्थूल"
+  ]
  },
  {
   "lemma": "मैनुअल",
@@ -2471,7 +2506,7 @@
   "cstt_ocr": [
    "शारीरिक"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2611,8 +2646,10 @@
    "ऐंकांश इकाई",
    "माक यूतिट"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "एकक"
+  ]
  },
  {
   "lemma": "रडार",
@@ -2687,7 +2724,7 @@
   "cstt_ocr": [
    "वियर्षण"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2763,8 +2800,10 @@
   "cstt_ocr": [
    "अनुपात"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "अनुपात"
+  ]
  },
  {
   "lemma": "रेसिपी",
@@ -2806,7 +2845,7 @@
    "बुद्धिवादी",
    "परिमेय"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2862,7 +2901,7 @@
   "cstt_ocr": [
    "दीघंतम स्वर"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -2927,8 +2966,10 @@
    "लिस्ट",
    "सूची"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "सूची"
+  ]
  },
  {
   "lemma": "लिस्टिंग",
@@ -2991,7 +3032,7 @@
    "ताला",
    "पाशन"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3062,8 +3103,10 @@
   "cstt_ocr": [
    "प्रसरण"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "प्रसरण"
+  ]
  },
  {
   "lemma": "वॉटरटाइट",
@@ -3213,7 +3256,7 @@
   "english": "shortfall",
   "level": "none",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3242,7 +3285,7 @@
   "cstt_ocr": [
    "प्रस्तुत करना"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3313,7 +3356,7 @@
    "सञज्जीकरण",
    "आमापन"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3339,8 +3382,10 @@
    "क्रमबद्ध",
    "वर्गीकरणी"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "क्रमबद्ध"
+  ]
  },
  {
   "lemma": "सील",
@@ -3479,8 +3524,10 @@
    "स्थिति प्रतिष्ठा",
    "प्रतिष्ठा"
   ],
-  "drafted": false,
-  "draft_matched": []
+  "drafted": true,
+  "draft_matched": [
+   "स्थिति"
+  ]
  },
  {
   "lemma": "स्टेशन",
@@ -3520,7 +3567,7 @@
    "अनुद्दैर्ध्य दिशा",
    "नतिलंब"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3554,7 +3601,7 @@
   "english": "small",
   "level": "substring",
   "cstt_ocr": [],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3632,7 +3679,7 @@
   "cstt_ocr": [
    "ताळा"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3679,7 +3726,7 @@
   "cstt_ocr": [
    "धारण"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  },
  {
@@ -3691,7 +3738,7 @@
    "जोत",
    "जोत-क्षेत्र"
   ],
-  "drafted": false,
+  "drafted": true,
   "draft_matched": []
  }
 ]
