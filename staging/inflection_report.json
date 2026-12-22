@@ -400,5 +400,17 @@
   "lemma": "ज़मीर",
   "sense": "ज़मीर.1",
   "reason": "gender unknown: अंतरात्मा"
+ },
+ {
+  "batch": "batch_wave2_022.json",
+  "lemma": "आलिम",
+  "sense": "आलिम.1",
+  "reason": "gender unknown: आलिम"
+ },
+ {
+  "batch": "batch_wave2_022.json",
+  "lemma": "तालिब",
+  "sense": "तालिब.1",
+  "reason": "gender unknown: जिज्ञासु"
  }
 ]
