@@ -112,7 +112,6 @@
       "तो"
      ],
      "not_next_any": [
-      "बॉक्स",
       "पैनल"
      ]
     },
@@ -136,7 +135,10 @@
     ],
     "counterexamples": [
      "इन्स्ट्रूमेंट पैनल टूट गया।"
-    ]
+    ],
+    "block_notes": {
+     "पैनल": "other meaning, see counterexample: इन्स्ट्रूमेंट पैनल टूट गया।"
+    }
    }
   ],
   "variants": [],
@@ -328,7 +330,10 @@
     ],
     "counterexamples": [
      "फ़ोन का ऑपरेटिंग सिस्टम बदलें।"
-    ]
+    ],
+    "block_notes": {
+     "सिस्टम": "other meaning, see counterexample: फ़ोन का ऑपरेटिंग सिस्टम बदलें।"
+    }
    }
   ],
   "variants": [],
@@ -374,7 +379,7 @@
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "दोनों निधियों का कम्पेरिजन करें।"
     ],
@@ -430,7 +435,10 @@
     ],
     "counterexamples": [
      "कैपिटल गेंस पर कर लगता है।"
-    ]
+    ],
+    "block_notes": {
+     "कैपिटल": "other meaning, see counterexample: कैपिटल गेंस पर कर लगता है।"
+    }
    }
   ],
   "variants": [],
@@ -483,7 +491,10 @@
     ],
     "counterexamples": [
      "कैपिटल गेन पर कर लगता है।"
-    ]
+    ],
+    "block_notes": {
+     "कैपिटल": "other meaning, see counterexample: कैपिटल गेन पर कर लगता है।"
+    }
    }
   ],
   "variants": [],
@@ -512,8 +523,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "अप"
+     "not_within": [
+      "गैप अप"
      ]
     },
     "pos": "noun",
@@ -556,7 +567,7 @@
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "विपणि गैप अप खुली।"
     ],
@@ -593,11 +604,11 @@
       "तो"
      ],
      "not_next_any": [
-      "प्लान",
       "इंश्योरेंसों",
-      "लोन",
-      "लोनों",
       "इंश्योरेंस"
+     ],
+     "not_within": [
+      "टर्म लोन"
      ]
     },
     "pos": "noun",
@@ -684,7 +695,7 @@
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "वर्ष के अंत में टैक्स-हार्वेस्टिंग करें।"
     ],
@@ -743,7 +754,10 @@
     ],
     "counterexamples": [
      "उनका ट्रांसफर ऑर्डर आया।"
-    ]
+    ],
+    "block_notes": {
+     "ऑर्डर": "other meaning, see counterexample: उनका ट्रांसफर ऑर्डर आया।"
+    }
    }
   ],
   "variants": [],
@@ -1128,7 +1142,10 @@
     ],
     "counterexamples": [
      "बास्केट बॉल खेलें।"
-    ]
+    ],
+    "block_notes": {
+     "बॉल": "other meaning, see counterexample: बास्केट बॉल खेलें।"
+    }
    }
   ],
   "variants": [],
@@ -1157,9 +1174,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "रेट",
-      "रेटों"
+     "not_within": [
+      "बेस रेट"
      ]
     },
     "pos": "noun",
@@ -1200,7 +1216,7 @@
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "बेस रेट से ऋण महँगा हुआ।"
     ],
@@ -1357,7 +1373,10 @@
     ],
     "counterexamples": [
      "वह मर्चेंट नेवी में है।"
-    ]
+    ],
+    "block_notes": {
+     "नेवी": "other meaning, see counterexample: वह मर्चेंट नेवी में है।"
+    }
    }
   ],
   "variants": [],

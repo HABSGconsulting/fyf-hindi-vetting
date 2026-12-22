@@ -37,7 +37,10 @@
     ],
     "counterexamples": [
      "लार्ज कैप निधि चुनें।"
-    ]
+    ],
+    "block_notes": {
+     "कैप": "other meaning, see counterexample: लार्ज कैप निधि चुनें।"
+    }
    }
   ],
   "variants": [],
@@ -277,7 +280,10 @@
     ],
     "counterexamples": [
      "स्मॉल कैप निधि चुनें।"
-    ]
+    ],
+    "block_notes": {
+     "कैप": "other meaning, see counterexample: स्मॉल कैप निधि चुनें।"
+    }
    }
   ],
   "variants": [],
@@ -307,8 +313,7 @@
       "तो"
      ],
      "not_next_any": [
-      "प्राइस",
-      "रेट"
+      "प्राइस"
      ]
     },
     "pos": "noun",
@@ -406,12 +411,6 @@
       "भी",
       "नहीं",
       "तो"
-     ],
-     "not_next_any": [
-      "करें",
-      "करना",
-      "किया",
-      "पर"
      ]
     },
     "pos": "verb",
@@ -636,8 +635,7 @@
       "तो"
      ],
      "not_next_any": [
-      "करें",
-      "करना"
+      "करें"
      ]
     },
     "pos": "noun",
@@ -660,7 +658,10 @@
     ],
     "counterexamples": [
      "अपना केवाईसी अपडेट करें।"
-    ]
+    ],
+    "block_notes": {
+     "करें": "other meaning, see counterexample: अपना केवाईसी अपडेट करें।"
+    }
    }
   ],
   "variants": [],
@@ -713,7 +714,10 @@
     ],
     "counterexamples": [
      "लॉ एंड आर्डर बिगड़ गया।"
-    ]
+    ],
+    "block_notes": {
+     "एंड": "other meaning, see counterexample: लॉ एंड आर्डर बिगड़ गया।"
+    }
    }
   ],
   "variants": [],
@@ -854,7 +858,10 @@
     ],
     "counterexamples": [
      "महँगी गाड़ी स्टेटस सिंबल है।"
-    ]
+    ],
+    "block_notes": {
+     "सिंबल": "other meaning, see counterexample: महँगी गाड़ी स्टेटस सिंबल है।"
+    }
    }
   ],
   "variants": [],
@@ -1003,7 +1010,10 @@
     ],
     "counterexamples": [
      "फीडबैक लूप भय बढ़ाता है।"
-    ]
+    ],
+    "block_notes": {
+     "लूप": "other meaning, see counterexample: फीडबैक लूप भय बढ़ाता है।"
+    }
    }
   ],
   "variants": [],
@@ -1082,9 +1092,6 @@
       "भी",
       "नहीं",
       "तो"
-     ],
-     "not_next_any": [
-      "इन"
      ]
     },
     "pos": "verb",
@@ -1133,7 +1140,6 @@
       "तो"
      ],
      "not_next_any": [
-      "देखें",
       "पढ़ें"
      ]
     },
@@ -1147,13 +1153,16 @@
     "alternatives": [
      "हस्तचालित"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "मैनुअल भुगतान भूल सकते हैं।"
     ],
     "counterexamples": [
      "मशीन का मैनुअल पढ़ें।"
-    ]
+    ],
+    "block_notes": {
+     "पढ़ें": "other meaning, see counterexample: मशीन का मैनुअल पढ़ें।"
+    }
    }
   ],
   "variants": [],

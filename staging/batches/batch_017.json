@@ -72,8 +72,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "मंडी"
+     "not_within": [
+      "सब्जी मंडी"
      ]
     },
     "pos": "noun",
@@ -472,22 +472,19 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "लेना",
-      "लेता",
-      "लेती",
-      "लेते",
-      "लिया",
-      "ली",
-      "लिए",
-      "लें",
-      "लो",
-      "बूझकर",
-      "माल",
-      "मालों",
-      "पहचान",
-      "पहचानें",
-      "पहचानों"
+     "next_any": [
+      "का",
+      "को",
+      "बचाना",
+      "बचाने",
+      "बचाई",
+      "गई",
+      "जोखिम",
+      "गँवाई"
+     ],
+     "not_within": [
+      "जान माल",
+      "जान लेना"
      ]
     },
     "pos": "noun",
@@ -500,70 +497,19 @@
     "alternatives": [
      "जीवन"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "जान का जोखिम है।"
     ],
     "counterexamples": [
      "निवेश से पहले नियम जान लेना ज़रूरी है।"
-    ]
+    ],
+    "block_notes": {
+     "जान लेना": "Indic \"come to know\"; the Persian \"kill\" sense needs a possessor before it"
+    }
    },
    {
     "id": "जान.2",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "verb",
-    "replace": [
-     [
-      "जान लेना",
-      "समझ लेना"
-     ]
-    ],
-    "alternatives": [],
-    "agreement_check": false,
-    "examples": [
-     "निवेश से पहले नियम जान लेना ज़रूरी है।"
-    ],
-    "counterexamples": [
-     "जान का जोखिम है।"
-    ],
-    "needs_review": true
-   },
-   {
-    "id": "जान.3",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "जान बूझकर",
-      "सोच-समझकर"
-     ]
-    ],
-    "alternatives": [],
-    "agreement_check": false,
-    "examples": [
-     "उसने जान बूझकर जानकारी छिपाई।"
-    ],
-    "counterexamples": [
-     "जान का जोखिम है।"
-    ],
-    "needs_review": true
-   },
-   {
-    "id": "जान.4",
     "when": {
      "allow_gap_tokens": [
       "ही",
@@ -580,7 +526,7 @@
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "बाढ़ में जान माल की हानि हुई।"
     ],
@@ -590,31 +536,38 @@
     "needs_review": true
    },
    {
-    "id": "जान.5",
+    "id": "जान.3",
     "when": {
      "allow_gap_tokens": [
       "ही",
       "भी",
       "नहीं",
       "तो"
+     ],
+     "prev_any": [
+      "की",
+      "उसकी",
+      "उनकी",
+      "मेरी",
+      "आपकी",
+      "किसीकी"
      ]
     },
-    "pos": "noun",
+    "pos": "verb",
     "replace": [
      [
-      "जान पहचान",
-      "परिचय"
+      "जान लेना",
+      "प्राण लेना"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
-     "जान पहचान में उधार दिया।"
+     "लालच में किसी की जान लेना घोर अपराध है।"
     ],
     "counterexamples": [
-     "जान का जोखिम है।"
-    ],
-    "needs_review": true
+     "निवेश से पहले नियम जान लेना ज़रूरी है।"
+    ]
    }
   ],
   "variants": [],
@@ -644,21 +597,11 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "धूप",
-      "दिमाग",
-      "करना",
-      "करता",
-      "करती",
-      "करते",
-      "किया",
-      "की",
-      "किए",
-      "करें",
-      "करो",
-      "रफ्तार",
-      "रफ्तारें",
-      "रफ्तारों"
+     "not_within": [
+      "तेज धूप",
+      "तेज दिमाग",
+      "तेज करना",
+      "तेज रफ़्तार"
      ]
     },
     "pos": "adjective",
@@ -857,16 +800,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "करना",
-      "करता",
-      "करती",
-      "करते",
-      "किया",
-      "की",
-      "किए",
-      "करें",
-      "करो"
+     "not_within": [
+      "रद्द करना"
      ]
     },
     "pos": "adjective",
@@ -941,16 +876,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "करना",
-      "करता",
-      "करती",
-      "करते",
-      "किया",
-      "की",
-      "किए",
-      "करें",
-      "करो"
+     "not_within": [
+      "खात्मा करना"
      ]
     },
     "pos": "noun",
@@ -1230,7 +1157,7 @@
     "alternatives": [
      "उमंगी"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "जोशीला निवेशक जल्दी करता है।"
     ],
@@ -1374,7 +1301,7 @@
     "alternatives": [
      "चल पड़ा"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "दल रवाना हुआ।"
     ],
@@ -1640,8 +1567,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "से"
+     "not_within": [
+      "ज़हन से उतरना"
      ]
     },
     "pos": "noun",

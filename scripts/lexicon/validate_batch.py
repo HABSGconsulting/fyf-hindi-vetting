@@ -10,16 +10,35 @@ SENSE_KEYS = ("id", "when", "pos", "replace", "alternatives", "agreement_check",
 
 
 def _side_ok(words, position, step, wanted, gaps):
-    """Look for one of `wanted` next to `position`, skipping gap words."""
-    index = position + step
-    while 0 <= index < len(words):
-        word = words[index]
-        if word in wanted or ("#NUM" in wanted and word.isdigit()):
+    """Look for one of `wanted` (a word or a phrase) next to `position`, skipping gap words."""
+    for item in wanted:
+        parts = item.split()[::step]
+        index, matched = position + step, 0
+        while 0 <= index < len(words) and matched < len(parts):
+            word = words[index]
+            if word == parts[matched] or (parts[matched] == "#NUM" and word.isdigit()):
+                matched += 1
+            elif word not in gaps:
+                break
+            index += step
+        if parts and matched == len(parts):
             return True
-        if word not in gaps:
-            return False
-        index += step
     return False
+
+
+def spans(words, phrase, gaps):
+    """(start, end) of every occurrence of `phrase`, allowing gap words inside it."""
+    parts = tokens(phrase)
+    for start in range(len(words)):
+        index, matched = start, 0
+        while index < len(words) and matched < len(parts):
+            if words[index] == parts[matched]:
+                matched += 1
+            elif not (matched and words[index] in gaps):
+                break
+            index += 1
+        if parts and matched == len(parts):
+            yield start, index - 1
 
 
 def sense_matches(sense, text):
@@ -28,19 +47,12 @@ def sense_matches(sense, text):
     gaps = {folded(g) for g in when.get("allow_gap_tokens", [])}
     cond = {k: {folded(w) if w != "#NUM" else w for w in when.get(k, [])}
             for k in ("prev_any", "next_any", "not_prev_any", "not_next_any")}
+    # Longest match: a sense does not fire inside a sibling's longer phrase.
+    inside = [span for phrase in when.get("not_within", []) for span in spans(words, phrase, gaps)]
     for source, _ in sense.get("replace", []):
-        parts = tokens(source)
-        for start in range(len(words)):
-            index, matched = start, 0
-            while index < len(words) and matched < len(parts):
-                if words[index] == parts[matched]:
-                    matched += 1
-                elif not (matched and words[index] in gaps):
-                    break
-                index += 1
-            if matched != len(parts) or not parts:
+        for start, end in spans(words, source, gaps):
+            if any(a <= start and end <= b for a, b in inside):
                 continue
-            end = index - 1
             if cond["prev_any"] and not _side_ok(words, start, -1, cond["prev_any"], gaps):
                 continue
             if cond["next_any"] and not _side_ok(words, end, 1, cond["next_any"], gaps):
@@ -63,6 +75,68 @@ def trivial_counterexample(sense, text):
                 if swapped and len(words & swapped) / len(words | swapped) >= 0.6:
                     return True
     return False
+
+
+def overlaps(entry):
+    """Pairs of sense ids where one sense also fires on a sibling's example or source phrase."""
+    found = []
+    for a in entry.get("senses", []):
+        for b in entry.get("senses", []):
+            if a is b:
+                continue
+            texts = list(b.get("examples", []))
+            needs = b.get("when", {}).get("prev_any") or b.get("when", {}).get("next_any")
+            phrases = [] if needs else [s for s, _ in b.get("replace", []) if len(tokens(s)) > 1]
+            # A bare phrase has no context, so only senses without required context are tested against it.
+            if not (a.get("when", {}).get("prev_any") or a.get("when", {}).get("next_any")):
+                texts += phrases
+            hit = next((t for t in texts if sense_matches(a, t)), None)
+            if hit:
+                found.append((a["id"], b["id"], hit))
+    return found
+
+
+POSTPOSITION_BLOCKS = {folded(w) for w in "का के की को से में पर तक".split()}
+
+
+def covered(sense, senses, word, after):
+    """True when another sense flags the blocked phrase, including the blocked sense's own word."""
+    for source, _ in sense.get("replace", []):
+        own = set(tokens(source))
+        phrase = f"{source} {word}" if after else f"{word} {source}"
+        for other in senses:
+            if other is not sense and any(own & set(tokens(s)) for s, _ in other.get("replace", [])) \
+                    and sense_matches(other, phrase):
+                return True
+    return False
+
+
+def blind_spots(batches):
+    """Blocked neighbours that no sense covers, so the phrase is never flagged at all."""
+    senses = [s for entries in batches.values() for e in entries for s in e["senses"]]
+    found = []
+    for name, entries in batches.items():
+        for entry in entries:
+            for sense in entry["senses"]:
+                for key, after in (("not_next_any", True), ("not_prev_any", False)):
+                    missing = []
+                    for word in sense.get("when", {}).get(key, []):
+                        if not covered(sense, senses, word, after):
+                            missing.append(word)
+                    # Inflections of one blocked word count once.
+                    groups = {}
+                    for word in missing:
+                        groups.setdefault(folded(word)[:3], []).append(word)
+                    for words in groups.values():
+                        found.append({"batch": name, "sense": sense["id"], "side": "before" if after else "after",
+                                      "words": words,
+                                      "postposition": folded(words[0]) in POSTPOSITION_BLOCKS,
+                                      "note": sense.get("block_notes", {}).get(words[0])})
+                for phrase in sense.get("when", {}).get("not_within", []):
+                    if not any(sense_matches(o, phrase) for o in senses if o is not sense):
+                        found.append({"batch": name, "sense": sense["id"], "side": "within", "words": [phrase],
+                                      "postposition": False, "note": sense.get("block_notes", {}).get(phrase)})
+    return found
 
 
 def find_cycles(edges):
@@ -101,6 +175,7 @@ def validate(batches, loan, indic):
             lemmas[key] = name
             if not entry.get("senses"):
                 errors.append(f"{where}: no senses")
+            errors += [f"{where}: overlap: {a} also fires on {b}: {t}" for a, b, t in overlaps(entry)]
             for sense in entry.get("senses", []):
                 sid = sense.get("id", "?")
                 here = f"{where} [{sid}]"
@@ -159,6 +234,11 @@ def main():
            for n, v in batches.items() for e in v for s in e["senses"] if s.get("unattested_forms")]
     write_json(STAGING / "unattested_forms.json", odd)
     print(f"forms not in Kaikki tables: {len(odd)} sense(s), marked needs_review")
+    blind = blind_spots(batches)
+    write_json(STAGING / "blind_spots.json", blind)
+    open_spots = [b for b in blind if not b["note"]]
+    print(f"blocked phrases no sense covers: {len(open_spots)} without a note "
+          f"({sum(b['postposition'] for b in open_spots)} bare postpositions), see staging/blind_spots.json")
     print(f"inflection warnings: {len(gaps)} sense(s), see staging/inflection_report.json")
     print(f"{len(batches)} batch file(s), {entries} entries, {len(errors)} failure(s)")
     raise SystemExit(1 if errors else 0)

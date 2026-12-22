@@ -20,6 +20,9 @@
      ],
      "not_next_any": [
       "से"
+     ],
+     "not_within": [
+      "दिल का दौरा"
      ]
     },
     "pos": "noun",
@@ -42,7 +45,10 @@
     ],
     "counterexamples": [
      "दिल से धन्यवाद।"
-    ]
+    ],
+    "block_notes": {
+     "से": "other meaning, see counterexample: दिल से धन्यवाद।"
+    }
    },
    {
     "id": "दिल.2",
@@ -268,7 +274,10 @@
     ],
     "counterexamples": [
      "इस रोग का इलाज महँगा है।"
-    ]
+    ],
+    "block_notes": {
+     "का": "other meaning, see counterexample: इस रोग का इलाज महँगा है।"
+    }
    }
   ],
   "variants": [],
@@ -544,8 +553,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "में"
+     "not_within": [
+      "के मामले में"
      ]
     },
     "pos": "noun",
@@ -684,16 +693,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "लिखना",
-      "लिखता",
-      "लिखती",
-      "लिखते",
-      "लिखा",
-      "लिखी",
-      "लिखे",
-      "लिखें",
-      "लिखो"
+     "not_within": [
+      "वसीयत लिखना"
      ]
     },
     "pos": "noun",
@@ -744,7 +745,7 @@
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "समय रहते वसीयत लिखना अच्छा है।"
     ],
@@ -830,10 +831,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "लगाएँ",
-      "लगाना",
-      "लगाया"
+     "not_within": [
+      "अंदाज़ लगाएँ"
      ]
     },
     "pos": "noun",
@@ -961,7 +960,10 @@
     ],
     "counterexamples": [
      "कमाल अमरोही निर्देशक थे।"
-    ]
+    ],
+    "block_notes": {
+     "अमरोही": "other meaning, see counterexample: कमाल अमरोही निर्देशक थे।"
+    }
    }
   ],
   "variants": [],
@@ -1019,7 +1021,10 @@
     ],
     "counterexamples": [
      "करिश्मा कपूर अभिनेत्री हैं।"
-    ]
+    ],
+    "block_notes": {
+     "कपूर": "other meaning, see counterexample: करिश्मा कपूर अभिनेत्री हैं।"
+    }
    }
   ],
   "variants": [],
@@ -1311,9 +1316,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "रहें",
-      "रहो"
+     "not_within": [
+      "होशियार रहें"
      ]
     },
     "pos": "adjective",
@@ -1598,7 +1602,7 @@
     "alternatives": [
      "उपेक्षित"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "महँगाई को नज़रअंदाज़ न करें।"
     ],
@@ -1677,17 +1681,16 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "करना",
-      "करता",
-      "करती",
-      "करते",
-      "किया",
-      "की",
-      "किए",
-      "करें",
-      "करो",
-      "कर"
+     "not_within": [
+      "बहस करना",
+      "बहस करता",
+      "बहस करती",
+      "बहस करते",
+      "बहस किया",
+      "बहस की",
+      "बहस किए",
+      "बहस करें",
+      "बहस करो"
      ]
     },
     "pos": "noun",
@@ -1970,7 +1973,7 @@
     "alternatives": [
      "सजीव"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "पुरानी आदत अभी ज़िंदा है।"
     ],
@@ -2016,7 +2019,7 @@
     "alternatives": [
      "के समीप"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "बैंक की बगल में दफ़्तर है।"
     ],

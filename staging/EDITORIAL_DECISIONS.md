@@ -71,3 +71,39 @@ Status: Open. Words to remove from suggestions: `मद`, `वसूली`, `�
 | `नगद` | Trap to Watch | Not in the pipeline's loanword lists, so the validator would pass it as a suggestion. | Add it. |
 | Draft sense `आम का पेड़ → आम्र वृक्ष` | Open | It replaces the Indic fruit word, against the rule to protect the fruit sense. | Remove the sense. |
 | Draft sense `मद में चूर → अहंकार में डूबा` | Open | This `मद` is Sanskrit "pride", not the Arabic accounting word, so nothing needs replacing. | Remove the sense. |
+
+## Etymology and loanword rulings (maintainer, 2026-12-22)
+
+These override the pipeline's Kaikki tags where they differ.
+
+| Word | Ruling | Status | Where Kaikki differs |
+|---|---|---|---|
+| `भाड़ा` | Indic. `भाड़े का घर` preferred over `भाटक का घर`. | Decided | agrees |
+| `दूरी` | From Indic `दूर` (cognate with Persian *dūrī*): not a loanword. | Decided | tags it Persian |
+| `हल्का`/`हलका` (< Sanskrit *laghu*) and `हलक़ा` (Arabic, circle) | Keep strictly apart. | Trap to Watch | — |
+| `रंग` | Generally Indic (Sanskrit *raṅga*): exclude. | Decided | tags it both |
+| `ताला` | Indic. `बंद` is Persian, so `तालाबंदी` is out: use `कार्य-ठहराव`/`कार्य-स्थगन` for lockout and shutdown. | Decided | — |
+| `औसत`, `बिल्कुल`, `रास्ता`, `सिवा` | Borrowed: never inside a replacement. | Decided | no tag for `सिवा` |
+| `बाल्टी` | Usually traced to Portuguese *balde*, not Persian. | Decided | — |
+| `बदलना` | Arabic *badal* + `-ना`. `awaiting_user_ruling` before any core verb is flagged. | Open | agrees |
+| `बीमा` | Commonly Persian *bīma* (a `भीम` theory also exists). `pending_manual_rbi_tax_legal` (IRDAI) instead of `आश्वासन पत्र`. | Open | agrees (Persian) |
+| `अल्फ़ा` | Greek/English *Alpha*: English-in-brackets track. | Decided | tags it Arabic |
+| `बंदरगाह` gender | Common usage is masculine. | Decided | tags `बंदरगाह` feminine |
+| `बंदी` (captive) | Sanskrit: not caught by the `बंद` rule. | Trap to Watch | — |
+
+## Awaiting your ruling (`awaiting_user_ruling`)
+
+`बदलना`, `चाय`, `टी`, `कॉफ़ी`, `सेब`, `अचार`, `गिलास`, `प्याज़`, `जनवरी`, `शर्ट`, `अलमारी`, `कैंची`, `कैंडल`, `तौलिया`,
+`बाल्टी`, `लिफ़्ट`, `स्टेशन`, `रडार`, `माउस`, `हज़ार`. `दिवालिया` stays `needs_review` (check IBC wording:
+`दिवाला` / `शोधन-अक्षम`).
+
+## Corpus counts
+
+Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file names, no history rewrite).
+
+## Matching rules
+
+| Topic | Status | Notes |
+|---|---|---|
+| Longest match | Decided | A sense does not fire inside a sibling sense's longer phrase (`when.not_within`). The register engine cannot express this yet. |
+| Blocks | Decided | A blocked neighbour stays only if a sibling flags that phrase, a counterexample shows another meaning, or `scripts/lexicon/data/block_notes.tsv` gives a reason. |

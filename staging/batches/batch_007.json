@@ -19,10 +19,7 @@
       "तो"
      ],
      "not_next_any": [
-      "भोजन",
-      "खाना",
-      "काग़ज़",
-      "कागज़"
+      "भोजन"
      ]
     },
     "pos": "adjective",
@@ -43,13 +40,16 @@
     "alternatives": [
      "साधारण"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "सादा नियम अपनाएँ।"
     ],
     "counterexamples": [
      "सादा भोजन करें।"
-    ]
+    ],
+    "block_notes": {
+     "भोजन": "other meaning, see counterexample: सादा भोजन करें।"
+    }
    }
   ],
   "variants": [],
@@ -125,20 +125,17 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "लेना",
-      "लेता",
-      "लेती",
-      "लेते",
-      "लिया",
-      "ली",
-      "लिए",
-      "लें",
-      "लो",
-      "ले",
-      "पूँजी",
-      "पूँजियाँ",
-      "पूँजियों"
+     "not_within": [
+      "हिस्सा लेना",
+      "हिस्सा लेता",
+      "हिस्सा लेती",
+      "हिस्सा लेते",
+      "हिस्सा लिया",
+      "हिस्सा ली",
+      "हिस्सा लिए",
+      "हिस्सा लें",
+      "हिस्सा लो",
+      "हिस्सा पूँजी"
      ]
     },
     "pos": "noun",
@@ -392,7 +389,7 @@
     "alternatives": [
      "चुने हुए"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "चुनिंदा अंश ही चढ़े।"
     ],
@@ -592,7 +589,7 @@
     "alternatives": [
      "पक्का"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "पुख्ता प्रमाण रखें।"
     ],
@@ -675,9 +672,7 @@
      ],
      "not_next_any": [
       "दिन",
-      "दिनों",
-      "साल",
-      "वर्ष"
+      "दिनों"
      ]
     },
     "pos": "noun",
@@ -831,9 +826,7 @@
       "तो"
      ],
      "not_prev_any": [
-      "अगले",
-      "पहले",
-      "दूसरे"
+      "अगले"
      ]
     },
     "pos": "noun",
@@ -856,7 +849,10 @@
     ],
     "counterexamples": [
      "बातचीत का अगले दौर में निर्णय होगा।"
-    ]
+    ],
+    "block_notes": {
+     "अगले": "other meaning, see counterexample: बातचीत का अगले दौर में निर्णय होगा।"
+    }
    }
   ],
   "variants": [],
@@ -1206,7 +1202,10 @@
     ],
     "counterexamples": [
      "यह असली घी है।"
-    ]
+    ],
+    "block_notes": {
+     "घी": "other meaning, see counterexample: यह असली घी है।"
+    }
    }
   ],
   "variants": [],
@@ -1443,7 +1442,7 @@
     "alternatives": [
      "विद्यमान"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "मौजूदा दर देखें।"
     ],
@@ -1505,8 +1504,8 @@
       "नहीं",
       "तो"
      ],
-     "not_prev_any": [
-      "के"
+     "not_within": [
+      "के करीब"
      ]
     },
     "pos": "adverb",

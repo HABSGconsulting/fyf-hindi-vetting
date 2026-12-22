@@ -53,10 +53,10 @@
 ग्राफ़िक्स	रेखाचित्र	close
 पॉज़	विराम; ठहराव	easy
 व्यू	दृश्य; मत	depends on sense
-शॉर्टकट	छोटा रास्ता	रास्ता is itself borrowed
+शॉर्टकट	छोटा मार्ग	easy
 अनफ़िल्टर्ड	बिना छँटा	बिना is flagged as borrowed; अछँटा
-शटडाउन	बंदी; तालाबंदी	both borrowed; कार्य-ठहराव
-लॉकआउट	तालाबंदी	ताला is Indic
+शटडाउन	कार्य-ठहराव; कार्य-स्थगन	formal
+लॉकआउट	कार्य-ठहराव; कार्य-स्थगन	formal
 पाइपलाइन	प्रक्रिया में	idiom only
 लीग	संघ	easy
 रीडिंग	पठन; माप	depends on sense
@@ -71,8 +71,8 @@
 प्याज़	पलांडु	very stiff
 गिलास	गिलास (keep)	no plainer Hindi word
 अचार	अचार (keep)	no plainer Hindi word
-औसतन	औसत रूप से	easy
+औसतन	माध्य रूप से; सामान्यतः	easy
 नतीजतन	फलस्वरूप; परिणामतः	easy
 सनसनीख़ेज़	रोमांचकारी; चौंकाने वाला	second is easiest
 हूबहू	ज्यों का त्यों	easy
-क़तई	बिल्कुल; कदापि	बिल्कुल is easiest
+क़तई	कदापि; सर्वथा नहीं	कदापि is formal

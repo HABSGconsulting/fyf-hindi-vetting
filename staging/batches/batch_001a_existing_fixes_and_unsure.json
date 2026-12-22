@@ -236,7 +236,10 @@
     ],
     "counterexamples": [
      "मुझे बिल्कुल नहीं पता।"
-    ]
+    ],
+    "block_notes": {
+     "नहीं": "other meaning, see counterexample: मुझे बिल्कुल नहीं पता।"
+    }
    }
   ],
   "variants": [],
@@ -292,7 +295,10 @@
     "counterexamples": [
      "पहाड़ से चश्मा बहता है।"
     ],
-    "needs_review": true
+    "needs_review": true,
+    "block_notes": {
+     "बहता": "other meaning, see counterexample: पहाड़ से चश्मा बहता है।"
+    }
    }
   ],
   "variants": [],
@@ -340,7 +346,7 @@
     "alternatives": [
      "प्रतिदिन का"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "रोज़मर्रा के खर्च लिख लें।"
     ],
@@ -455,10 +461,8 @@
       "नहीं",
       "तो"
      ],
-     "not_prev_any": [
-      "इस",
-      "किस",
-      "उस"
+     "not_within": [
+      "इस कदर"
      ]
     },
     "pos": "noun",
@@ -607,9 +611,7 @@
       "तो"
      ],
      "not_prev_any": [
-      "की",
-      "साल",
-      "वर्ष"
+      "की"
      ]
     },
     "pos": "adjective",
@@ -962,7 +964,7 @@
     "alternatives": [
      "ढलान"
     ],
-    "agreement_check": true,
+    "agreement_check": false,
     "examples": [
      "भीड़ के पीछे चलने की प्रवृत्ति होती है।"
     ],
@@ -1114,7 +1116,7 @@
     "alternatives": [
      "टूट-फूट का ढेर"
     ],
-    "agreement_check": true,
+    "agreement_check": false,
     "examples": [
      "सड़क पर मलबा पड़ा है।"
     ],
