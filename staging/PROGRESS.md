@@ -206,3 +206,10 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 - Open: wording of the most frequent suggestions (`बाज़ार`, `वापसी`, `वापस`), gender breaks such as masculine `फंड` to feminine `निधि`, and missing phrases (`ऑर्डर बुक`, `फ़ोन करना`, `टी-बिल`).
 - Open: rulings on the `awaiting_user_ruling` words, then promotion versus more Wave 2.
 - Run `bash scripts/lexicon/run_checks.sh` unpiped before every commit.
+
+## Engine and schema fixes needed before promotion
+- Agreement: the advisory fires on about a third of findings. Store gender and number per target and warn only when they differ from the source.
+- Proper names (official registry or index names) need a preserve list in staged mode.
+- Fallback "choose by meaning" findings are frequent; limit them to entries whose senses have been reviewed.
+- The approved register cannot express `not_within` or the fallback, so promotion needs an engine change in `core.py`, not only a data copy.
+- `replace` pairs list each inflected form by hand; missing forms stay silent or get the bare word's suggestion.
