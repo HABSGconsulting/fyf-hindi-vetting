@@ -408,7 +408,9 @@
      ],
      "not_next_any": [
       "भाव",
-      "भावों"
+      "भावों",
+      "प्रसारण",
+      "प्रसारणों"
      ]
     },
     "pos": "adjective",
@@ -449,6 +451,32 @@
     "agreement_check": false,
     "examples": [
      "लाइव भाव देखकर आदेश दें।"
+    ],
+    "counterexamples": [
+     "भाव लाइव देखें।"
+    ]
+   },
+   {
+    "id": "लाइव.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लाइव प्रसारण",
+      "सीधा प्रसारण (Live)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "संसद का लाइव प्रसारण देखा।"
     ],
     "counterexamples": [
      "भाव लाइव देखें।"
