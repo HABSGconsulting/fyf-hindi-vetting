@@ -56,7 +56,7 @@
  {
   "lemma": "सब्जी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -71,6 +71,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "मंडी"
      ]
     },
     "pos": "noun",
@@ -95,8 +98,35 @@
     "examples": [
      "सब्जी महँगी हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "सब्जी मंडी में भाव गिरे।"
+    ]
+   },
+   {
+    "id": "सब्जी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सब्जी मंडी",
+      "शाक मंडी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सब्जी मंडी में भाव गिरे।"
+    ],
+    "counterexamples": [
+     "सब्जी महँगी हुई।"
+    ]
    }
   ],
   "variants": [],
@@ -452,7 +482,9 @@
       "लिए",
       "लें",
       "लो",
-      "बूझकर"
+      "बूझकर",
+      "माल",
+      "मालों"
      ]
     },
     "pos": "noun",
@@ -526,6 +558,33 @@
      "जान का जोखिम है।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "जान.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जान माल",
+      "प्राण और संपत्ति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बाढ़ में जान माल की हानि हुई।"
+    ],
+    "counterexamples": [
+     "जान का जोखिम है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -539,7 +598,7 @@
  {
   "lemma": "तेज",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -554,6 +613,19 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "धूप",
+      "दिमाग",
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "adjective",
@@ -570,8 +642,87 @@
     "examples": [
      "गिरावट तेज रही।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "तेज धूप में न निकलें।"
+    ]
+   },
+   {
+    "id": "तेज.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "तेज धूप",
+      "प्रखर धूप"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तेज धूप में न निकलें।"
+    ],
+    "counterexamples": [
+     "गिरावट तेज रही।"
+    ]
+   },
+   {
+    "id": "तेज.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "तेज दिमाग",
+      "कुशाग्र बुद्धि"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसका तेज दिमाग काम आया।"
+    ],
+    "counterexamples": [
+     "गिरावट तेज रही।"
+    ]
+   },
+   {
+    "id": "तेज.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तेज करना",
+      "बढ़ाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी ने काम तेज करना चाहा।"
+    ],
+    "counterexamples": [
+     "गिरावट तेज रही।"
+    ]
    }
   ],
   "variants": [],
