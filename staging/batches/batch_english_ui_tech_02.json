@@ -97,7 +97,7 @@
  {
   "lemma": "स्क्रीन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "ui_tech"
   ],
@@ -111,6 +111,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना"
      ]
     },
     "pos": "noun",
@@ -133,8 +136,36 @@
     "examples": [
      "स्क्रीन साझा न करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "निवेशक अंश स्क्रीन करना सीखें।"
+    ]
+   },
+   {
+    "id": "स्क्रीन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्क्रीन करना",
+      "छाँटना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेशक अंश स्क्रीन करना सीखें।"
+    ],
+    "counterexamples": [
+     "स्क्रीन साझा न करें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
