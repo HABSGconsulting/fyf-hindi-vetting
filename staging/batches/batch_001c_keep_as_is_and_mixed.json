@@ -298,7 +298,7 @@
  {
   "lemma": "शोर",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -312,6 +312,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "मचाना",
+      "मचाता",
+      "मचाती",
+      "मचाते",
+      "मचाया",
+      "मचाई",
+      "मचाए",
+      "मचाएँ",
+      "मचाओ"
      ]
     },
     "pos": "noun",
@@ -332,8 +343,35 @@
     "examples": [
      "बाज़ार के शोर पर ध्यान न दें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ठग शोर मचाना जानते हैं।"
+    ]
+   },
+   {
+    "id": "शोर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "शोर मचाना",
+      "हल्ला करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ठग शोर मचाना जानते हैं।"
+    ],
+    "counterexamples": [
+     "बाज़ार के शोर पर ध्यान न दें।"
+    ]
    }
   ],
   "variants": [],
@@ -509,7 +547,7 @@
  {
   "lemma": "सरकार",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "policy",
    "economy"
@@ -527,6 +565,10 @@
      ],
      "not_prev_any": [
       "जी"
+     ],
+     "not_next_any": [
+      "बहादुर",
+      "बहादुरों"
      ]
     },
     "pos": "noun",
@@ -552,6 +594,33 @@
     "counterexamples": [
      "जी सरकार, अभी आया।"
     ]
+   },
+   {
+    "id": "सरकार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सरकार बहादुर",
+      "महोदय शासन"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सरकार बहादुर का आदेश आया।"
+    ],
+    "counterexamples": [
+     "सरकार ने कर नियम बदले।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -616,7 +685,7 @@
  {
   "lemma": "सौदा",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -633,6 +702,9 @@
      ],
      "not_next_any": [
       "सुलफ"
+     ],
+     "not_prev_any": [
+      "का"
      ]
     },
     "pos": "noun",
@@ -660,6 +732,33 @@
     "counterexamples": [
      "दुकान से सौदा सुलफ ले आओ।"
     ]
+   },
+   {
+    "id": "सौदा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "घाटे का सौदा",
+      "हानिकारक व्यवहार"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिना समझे निवेश घाटे का सौदा है।"
+    ],
+    "counterexamples": [
+     "हर सौदा लिखकर रखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
