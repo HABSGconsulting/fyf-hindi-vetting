@@ -644,8 +644,7 @@
     ],
     "counterexamples": [
      "वह कुर्सी बचाने में लगा रहा।"
-    ],
-    "inflection_gap": "gender unknown: कुर्सी"
+    ]
    }
   ],
   "variants": [],
@@ -1725,7 +1724,6 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: पत्र-कोष",
     "needs_review": true
    }
   ],

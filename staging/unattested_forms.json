@@ -33,5 +33,12 @@
   "forms": [
    "वसीयतें"
   ]
+ },
+ {
+  "batch": "batch_compounds_and_legal_admin.json",
+  "sense": "वकील.1",
+  "forms": [
+   "अधिवक्तों"
+  ]
  }
 ]

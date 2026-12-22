@@ -4984,6 +4984,14 @@
      [
       "डेटा",
       "आँकड़े (Data)"
+     ],
+     [
+      "डेटे",
+      "आँकड़े (Data)"
+     ],
+     [
+      "डेटों",
+      "आँकड़ेों (Data)"
      ]
     ],
     "alternatives": [],
@@ -4993,8 +5001,7 @@
     ],
     "counterexamples": [
      "मोबाइल डेटा बंद करें।"
-    ],
-    "inflection_gap": "gender unknown: आँकड़े (Data)"
+    ]
    }
   ],
   "variants": [],

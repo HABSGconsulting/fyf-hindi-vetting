@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (60)
+## Needs review (64)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -42,6 +42,10 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_004 | ख़बर ली | सुध ली | डाँटना |
 | batch_007 | शक्ल | रूप | आकृति |
 | batch_008 | वसीयत | इच्छापत्र | रिक्थ-पत्र |
+| batch_011 | सही करना | हस्ताक्षर करना |  |
+| batch_011 | कर्ज़ माफ़ी | ऋण-मोचन |  |
+| batch_compounds_and_legal_admin | वकील | अधिवक्ता | विधिवक्ता |
+| batch_compounds_and_legal_admin | कुर्की | संपत्ति-अधिग्रहण | आसंजन |
 | batch_english_02 | डिस्पोज़िशन | लाभ बेचने और हानि थामने की प्रवृत्ति (Disposition) |  |
 | batch_english_02 | मैक्रो | समष्टि (Macro) | स्थूल |
 | batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) |  |
@@ -67,7 +71,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
 
-## Context-dependent senses (214)
+## Context-dependent senses (235)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -245,6 +249,27 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_008 | होशियार रहें | सावधान रहें | सचेत रहें |
 | batch_008 | बहस | चर्चा | वाद-विवाद |
 | batch_008 | बहस करना | वाद-विवाद करना | वाद-विवाद करना; विवाद करना |
+| batch_009 | ज़ोर | बल | आग्रह |
+| batch_009 | ज़ोर लगाना | पूरा बल लगाना | भरपूर प्रयास करना |
+| batch_010 | बयान | वक्तव्य | कथन |
+| batch_010 | बयान करना | वर्णन करना | कहना |
+| batch_010 | अमल | पालन | क्रियान्वयन |
+| batch_010 | अमल में लाना | लागू करना |  |
+| batch_010 | नकल | प्रतिलिपि | अनुकरण |
+| batch_010 | नकल करना | अनुकरण करना | देखादेखी करना |
+| batch_011 | सही | उचित | शुद्ध; ठीक |
+| batch_011 | माफ़ी | क्षमा | छूट |
+| batch_011 | माफ़ करना | क्षमा करना |  |
+| batch_011 | जगह | स्थान | ठौर |
+| batch_011 | की जगह | के स्थान पर |  |
+| batch_011 | क़ाबिल | योग्य | समर्थ |
+| batch_011 | क़ाबिलियत | योग्यता | सामर्थ्य |
+| batch_compounds_and_legal_admin | इनकार | अस्वीकार | अस्वीकृति |
+| batch_compounds_and_legal_admin | इनकार करना | अस्वीकार करना |  |
+| batch_compounds_and_legal_admin | मंज़ूर | स्वीकृत | अनुमोदित |
+| batch_compounds_and_legal_admin | मंज़ूर करना | स्वीकार करना | अनुमोदन करना |
+| batch_compounds_and_legal_admin | बकाया | शेष देय | अवशेष |
+| batch_compounds_and_legal_admin | बकाया राशि | देय शेष |  |
 | batch_english_02 | इन्स्ट्रूमेंट | निवेश-साधन (Instrument) | लिखत |
 | batch_english_02 | ऑपरेटिंग | परिचालन (Operating) | प्रचालन |
 | batch_english_02 | गेंस | लाभ (Gains) |  |

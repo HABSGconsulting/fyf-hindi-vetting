@@ -24,18 +24,21 @@
      [
       "इम्तिहान",
       "परीक्षा"
+     ],
+     [
+      "इम्तिहानों",
+      "परीक्षाओं"
      ]
     ],
     "alternatives": [
      "परख"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "धैर्य का इम्तिहान गिरावट में होता है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: इम्तिहान"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
