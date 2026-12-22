@@ -2324,6 +2324,34 @@
      "सोने की क़ीमत बढ़ी।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "क़ीमत.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "क़ीमत चुकाना",
+      "भुगतान करना"
+     ]
+    ],
+    "alternatives": [
+     "परिणाम भुगतना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "लापरवाही की क़ीमत चुकाना पड़ता है।"
+    ],
+    "counterexamples": [
+     "सोने की क़ीमत बढ़ी।"
+    ]
    }
   ],
   "variants": [],
