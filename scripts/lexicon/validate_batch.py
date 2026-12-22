@@ -4,68 +4,14 @@ import json
 import sys
 
 from common import BATCHES, GAP_TOKENS, STAGING, folded, loan_hit, origin_indexes, tokens, write_json
+from hindi_vetting.staging import matched_spans, vet_text, Rules
 
 ENTRY_KEYS = ("lemma", "origin", "homograph", "domain", "status", "senses", "provenance")
 SENSE_KEYS = ("id", "when", "pos", "replace", "alternatives", "agreement_check", "examples", "counterexamples")
 
 
-def _side_ok(words, position, step, wanted, gaps):
-    """Look for one of `wanted` (a word or a phrase) next to `position`, skipping gap words."""
-    for item in wanted:
-        parts = item.split()[::step]
-        index, matched = position + step, 0
-        while 0 <= index < len(words) and matched < len(parts):
-            word = words[index]
-            if word == parts[matched] or (parts[matched] == "#NUM" and word.isdigit()):
-                matched += 1
-            elif word not in gaps:
-                break
-            index += step
-        if parts and matched == len(parts):
-            return True
-    return False
-
-
-def spans(words, phrase, gaps):
-    """(start, end) of every occurrence of `phrase`, allowing gap words inside it."""
-    parts = tokens(phrase)
-    for start in range(len(words)):
-        index, matched = start, 0
-        while index < len(words) and matched < len(parts):
-            if words[index] == parts[matched]:
-                matched += 1
-            elif not (matched and words[index] in gaps):
-                break
-            index += 1
-        if parts and matched == len(parts):
-            yield start, index - 1
-
-
 def sense_matches(sense, text):
     return any(True for _ in matched_spans(sense, tokens(text)))
-
-
-def matched_spans(sense, words):
-    """(start, end) of every place in `words` where the sense fires."""
-    when = sense.get("when", {})
-    gaps = {folded(g) for g in when.get("allow_gap_tokens", [])}
-    cond = {k: {folded(w) if w != "#NUM" else w for w in when.get(k, [])}
-            for k in ("prev_any", "next_any", "not_prev_any", "not_next_any")}
-    # Longest match: a sense does not fire inside a sibling's longer phrase.
-    inside = [span for phrase in when.get("not_within", []) for span in spans(words, phrase, gaps)]
-    for source, _ in sense.get("replace", []):
-        for start, end in spans(words, source, gaps):
-            if any(a <= start and end <= b for a, b in inside):
-                continue
-            if cond["prev_any"] and not _side_ok(words, start, -1, cond["prev_any"], gaps):
-                continue
-            if cond["next_any"] and not _side_ok(words, end, 1, cond["next_any"], gaps):
-                continue
-            if _side_ok(words, start, -1, cond["not_prev_any"], gaps):
-                continue
-            if _side_ok(words, end, 1, cond["not_next_any"], gaps):
-                continue
-            yield start, end
 
 
 def trivial_counterexample(sense, text):
@@ -245,6 +191,13 @@ def validate(batches, loan, indic):
                         if not expected and trivial_counterexample(sense, text):
                             errors.append(f"{here}: trivial counterexample: {text}")
     errors += [f"cross-entry overlap: {a} and {b}: {t}" for a, b, t in cross_overlaps(batches)]
+    rules = Rules([e for entries in batches.values() for e in entries])
+    for entries in batches.values():
+        for entry in entries:
+            for sense in entry.get("senses", []):
+                for text in sense.get("examples", []):
+                    if not any(sense["id"] in f["rule_id"].split(",") for f in vet_text(text, rules)):
+                        errors.append(f"{sense['id']}: engine does not report it on: {text}")
     errors += ["cycle: " + " -> ".join(c) for c in find_cycles(edges)]
     return errors
 

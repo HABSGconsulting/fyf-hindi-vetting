@@ -8,7 +8,7 @@ Conditions: next=a,b prev= !next= !prev=. The counterexample must be a different
 phrase. Leave it empty when there is none: the sense is then marked counterexample_needed.
 Source spelling variants are separated with `~` in the lemma field.
 """
-from common import BATCHES, DATA, GAP_TOKENS, STAGING, folded, origin_indexes, tokens, write_json
+from common import BATCHES, DATA, GAP_TOKENS, STAGING, folded, origin_indexes, tokens, write_json, word_list
 from inflect import adjective, expand, gender_of, unattested
 from validate_batch import covered, sense_matches
 
@@ -81,6 +81,8 @@ def compile_file(path):
     loan, indic = origin_indexes()
     for key, entry in entries.items():
         confirmed = (indic.get(key) or loan.get(key) or (None, ""))[1] == "kaikki"
+        if (key in indic and key in loan) or key in word_list("homographs.txt"):
+            entry["indic_homograph"] = True
         entry["provenance"]["etymology_verified"] = confirmed and key not in UNCONFIRMED
         if key in UNCONFIRMED and not confirmed:
             for sense in entry["senses"]:

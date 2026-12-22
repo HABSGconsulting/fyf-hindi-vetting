@@ -50,7 +50,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "indic_homograph": true
  },
  {
   "lemma": "बल्कि",
@@ -362,7 +363,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "indic_homograph": true
  },
  {
   "lemma": "ज़माना",
@@ -1377,7 +1379,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "indic_homograph": true
  },
  {
   "lemma": "माहिर",

@@ -493,6 +493,7 @@
    "etymology_verified": true,
    "date": "2026-12-22"
   },
+  "indic_homograph": true,
   "gov_glossary_check": "pending_manual_rbi_tax_legal"
  },
  {
@@ -1446,7 +1447,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "indic_homograph": true
  },
  {
   "lemma": "दवा",
@@ -2249,7 +2251,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "indic_homograph": true
  },
  {
   "lemma": "गर्मी",

@@ -386,6 +386,33 @@ def lookup_context_rule(term_en, register=None):
     return rules.get(term_en) or next((v for k, v in rules.items() if k.lower() == term_en.lower()), None)
 
 
+def _main_staged(args):
+    """Draft rules only, never failing the build. The approved register is not consulted."""
+    from . import staging
+    try:
+        rules = staging.load_rules(args.staging_rules)
+    except (OSError, ValueError) as error:
+        print(f"ERROR: cannot load staged rules: {error}", file=sys.stderr)
+        sys.exit(2)
+    found = {}
+    for target in map(Path, args.targets):
+        paths = [target] if target.is_file() else sorted(target.rglob(f"*{args.suffix}"))
+        for path in paths:
+            issues = staging.vet_text(path.read_text(encoding="utf-8"), rules)
+            if issues:
+                found[str(path)] = issues
+    total = sum(len(items) for items in found.values())
+    if args.json:
+        print(json.dumps({"version": __version__, "staged": True, "total": total, "errors": 0, "files": found},
+                         ensure_ascii=False, indent=1))
+        return
+    for filepath, issues in found.items():
+        for issue in issues:
+            notes = f" [{'; '.join(issue['advisories'])}]" if issue["advisories"] else ""
+            print(f"{filepath}:{issue['line']} [staged draft] '{issue['found']}' -> '{issue['suggestion']}'{notes}")
+    print(f"STAGED RULES (advisory): {total} finding(s) from {rules.entries} entries")
+
+
 def main():
     parser = argparse.ArgumentParser(description="Pure Hindi Vetting CLI")
     parser.add_argument("targets", nargs="*", default=["."], help="files and/or directories (default: current directory)")
@@ -397,6 +424,7 @@ def main():
     parser.add_argument("--pending-register", help="draft rule register (default: hindi_register.pending.json beside --register)")
     parser.add_argument("--report-only", action="store_true", help="report error-severity findings without failing the command")
     parser.add_argument("--validate-register", action="store_true", help="validate rule integrity and examples")
+    parser.add_argument("--staging-rules", metavar="PATH", help="opt in: report advisory findings from draft multi-sense batches only")
     parser.add_argument(
         "--local-register",
         default=None,
@@ -409,6 +437,9 @@ def main():
         for name in missing:
             print(f"ERROR: path not found: {name}", file=sys.stderr)
         sys.exit(2)
+    if args.staging_rules:
+        _main_staged(args)
+        return
     reg = load_register(args.register)
     local_path = Path(args.local_register) if args.local_register else Path(LOCAL_REGISTER_NAME)
     if local_path.is_file():
