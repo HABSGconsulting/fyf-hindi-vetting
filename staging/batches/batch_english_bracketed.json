@@ -1923,7 +1923,9 @@
       "दूसरा"
      ],
      "not_within": [
-      "कॉल ऑप्शन ख़रीदना"
+      "कॉल ऑप्शन ख़रीदना",
+      "ऑप्शन अनुबंध",
+      "ऑप्शन अनुबंधों"
      ]
     },
     "pos": "noun",
@@ -1974,6 +1976,36 @@
     "counterexamples": [
      "ऑप्शन में हानि तेज़ होती है।"
     ]
+   },
+   {
+    "id": "ऑप्शन.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ऑप्शन अनुबंध",
+      "विकल्प अनुबंध (Option)"
+     ],
+     [
+      "ऑप्शन अनुबंधों",
+      "विकल्प अनुबंधों (Option)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ऑप्शन अनुबंध में पहले शुल्क देना पड़ता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -2100,7 +2132,9 @@
       "तो"
      ],
      "not_within": [
-      "इंडेक्स फ्यूचर्स"
+      "इंडेक्स फ्यूचर्स",
+      "फ्यूचर्स अनुबंध",
+      "फ्यूचर्स अनुबंधों"
      ]
     },
     "pos": "noun",
@@ -2151,6 +2185,36 @@
     "counterexamples": [
      "फ्यूचर्स में मार्जिन लगता है।"
     ]
+   },
+   {
+    "id": "फ्यूचर्स.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फ्यूचर्स अनुबंध",
+      "अग्रिम अनुबंध (Futures)"
+     ],
+     [
+      "फ्यूचर्स अनुबंधों",
+      "अग्रिम अनुबंधों (Futures)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर फ्यूचर्स अनुबंध की एक अंतिम तिथि होती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

@@ -779,7 +779,8 @@
       "तो"
      ],
      "not_within": [
-      "इस दौरान"
+      "इस दौरान",
+      "के दौरान"
      ]
     },
     "pos": "postposition",
@@ -794,7 +795,7 @@
     ],
     "agreement_check": false,
     "examples": [
-     "मंदी के दौरान धैर्य रखें।"
+     "उस दौरान भाव गिरे।"
     ],
     "counterexamples": [
      "इस दौरान भाव गिरे।"
@@ -823,8 +824,34 @@
      "इस दौरान भाव गिरे।"
     ],
     "counterexamples": [
-     "मंदी के दौरान धैर्य रखें।"
+     "उस दौरान भाव गिरे।"
     ]
+   },
+   {
+    "id": "दौरान.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "के दौरान",
+      "के समय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यात्रा के दौरान सावधानी रखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

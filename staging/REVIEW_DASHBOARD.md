@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1053, senses: 1572 (1.49 per entry)
-- Senses with a different-sense counterexample: 813
-- Senses marked `counterexample_needed`: 759
+- Entries: 1053, senses: 1576 (1.50 per entry)
+- Senses with a different-sense counterexample: 814
+- Senses marked `counterexample_needed`: 762
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ glossaries. A missing CSTT match here is not a failed check.
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (292 senses)
+## 1. Needs review (295 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) | marked |
@@ -131,7 +131,9 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | marked |
 | batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) | marked |
 | batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Policy) | marked |
+| batch_english_bracketed | ऑप्शन अनुबंध | विकल्प अनुबंध (Option) | marked |
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | marked |
+| batch_english_bracketed | फ्यूचर्स अनुबंध | अग्रिम अनुबंध (Futures) | marked |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | marked |
 | batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) | marked |
 | batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | marked |
@@ -221,6 +223,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_wave2_003 | बदला हुआ | परिवर्तित | marked |
 | batch_wave2_003 | चुनाव पर्चा | नामांकन-पत्र | marked |
 | batch_wave2_003 | सिक्का जमाना | प्रभुत्व स्थापित करना | marked |
+| batch_wave2_003 | के दौरान | के समय | marked |
 | batch_wave2_003 | दाख़िल ख़ारिज | नामांतरण (Mutation) | marked |
 | batch_wave2_003 | हाथ तंग | धन का अभाव | marked |
 | batch_wave2_003 | किनारा करना | विमुख होना | marked |
