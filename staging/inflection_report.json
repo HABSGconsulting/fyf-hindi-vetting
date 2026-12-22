@@ -346,5 +346,29 @@
   "lemma": "क़ब्ज़",
   "sense": "क़ब्ज़.1",
   "reason": "gender unknown: मलावरोध"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "इख़लास",
+  "sense": "इख़लास.1",
+  "reason": "gender unknown: निष्कपटता"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "ख़ुराफ़ात",
+  "sense": "ख़ुराफ़ात.1",
+  "reason": "gender unknown: उपद्रव"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "नख़रा",
+  "sense": "नख़रा.1",
+  "reason": "gender unknown: चोंचला"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "मसख़रा",
+  "sense": "मसख़रा.1",
+  "reason": "gender unknown: विदूषक"
  }
 ]
