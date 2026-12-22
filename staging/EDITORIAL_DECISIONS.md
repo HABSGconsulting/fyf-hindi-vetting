@@ -156,3 +156,5 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - Bare `वापस → पुनः` (13 guide lines): no repeated verb pattern that a phrase would improve; `पुनः` is kept.
 - **Promotion:** the live register's `कमीज़ → शर्ट` (Persian to bare English) must be removed or replaced then. `कमीज़` has no draft.
 - Audit 11-20: `पैमाना` means a chart or measuring scale in this text, so `मापक्रम` (`मापनी`) replaces `मापदंड`, which means a criterion. `इसके बाद` and its kin were not flagged at all; now `इसके पश्चात`.
+- Parked for your ruling: `बंदूक़` (no everyday pure-Hindi word; `तुपक` is Turkish) and `मुहावरा` (the school grammar term itself). `कमीज़` stays parked.
+- Wave 2 batches 008-013 are drafted from queue words that the guides do not use; wording there is unreviewed.

@@ -244,5 +244,35 @@
   "lemma": "अलविदा",
   "sense": "अलविदा.1",
   "reason": "gender unknown: विदाई"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "दहलीज़",
+  "sense": "दहलीज़.1",
+  "reason": "gender unknown: देहरी"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "पहरा",
+  "sense": "पहरा.1",
+  "reason": "gender unknown: चौकसी"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "मुंशी",
+  "sense": "मुंशी.1",
+  "reason": "gender unknown: लिपिक"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "रंज",
+  "sense": "रंज.1",
+  "reason": "gender unknown: दुख"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "आतिशबाजी",
+  "sense": "आतिशबाजी.1",
+  "reason": "postposition phrase: inflect by hand"
  }
 ]
