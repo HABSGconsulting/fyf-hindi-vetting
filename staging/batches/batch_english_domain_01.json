@@ -1,0 +1,1280 @@
+[
+ {
+  "lemma": "एंसिलरी",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "एंसिलरी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "एंसिलरी",
+      "सहायक (Ancillary)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "एंसिलरी इकाइयों को ऋण मिला।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ऑपरेटर",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ऑपरेटर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ऑपरेटर",
+      "परिचालक (Operator)"
+     ],
+     [
+      "ऑपरेटरों",
+      "परिचालकों (Operator)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ऑपरेटर से पुष्टि करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "काउंटर",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "काउंटर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "काउंटर",
+      "पटल (Counter)"
+     ],
+     [
+      "काउंटरों",
+      "पटलों (Counter)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक के काउंटर पर पूछें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "केस",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "केस.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "केस",
+      "प्रकरण (Case)"
+     ],
+     [
+      "केसों",
+      "प्रकरणों (Case)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह केस अदालत में है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "केस स्टडी",
+  "origin": "unverified",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "केस स्टडी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "केस स्टडी",
+      "प्रकरण-अध्ययन (Case Study)"
+     ],
+     [
+      "केस स्टडियाँ",
+      "प्रकरण-अध्ययन (Case Study)"
+     ],
+     [
+      "केस स्टडियों",
+      "प्रकरण-अध्ययनों (Case Study)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "एक केस स्टडी पढ़ें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कॉलम",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कॉलम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कॉलम",
+      "स्तंभ (Column)"
+     ],
+     [
+      "कॉलमों",
+      "स्तंभों (Column)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "राशि वाले कॉलम को जोड़ें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "गुड्स",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "गुड्स.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "गुड्स",
+      "वस्तुएँ (Goods)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "गुड्स पर कर लगता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "चेकलिस्ट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "चेकलिस्ट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "चेकलिस्ट",
+      "जाँच-सूची (Checklist)"
+     ],
+     [
+      "चेकलिस्टें",
+      "जाँच-सूचियाँ (Checklist)"
+     ],
+     [
+      "चेकलिस्टों",
+      "जाँच-सूचियों (Checklist)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेश से पहले चेकलिस्ट भरें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "टाइमिंग",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "टाइमिंग.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टाइमिंग",
+      "समय-चयन (Timing)"
+     ],
+     [
+      "टाइमिंगें",
+      "समय-चयन (Timing)"
+     ],
+     [
+      "टाइमिंगों",
+      "समय-चयनों (Timing)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "विपणि की टाइमिंग कठिन है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "टिकर",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "टिकर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टिकर",
+      "अंश-संकेत (Ticker)"
+     ],
+     [
+      "टिकरों",
+      "अंश-संकेतों (Ticker)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "टिकर से कंपनी पहचानें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "डिलीवरी",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "डिलीवरी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "डिलीवरी",
+      "सुपुर्दगी (Delivery)"
+     ],
+     [
+      "डिलीवरियाँ",
+      "सुपुर्दगियाँ (Delivery)"
+     ],
+     [
+      "डिलीवरियों",
+      "सुपुर्दगियों (Delivery)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अंशों की डिलीवरी ली।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पोजीशन",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पोजीशन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पोजीशन",
+      "खुली स्थिति (Position)"
+     ],
+     [
+      "पोजीशनों",
+      "खुली स्थितियों (Position)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "अपनी पोजीशन घटाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फेडरल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फेडरल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "फेडरल",
+      "संघीय (Federal)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "फेडरल बैंक ने दर बढ़ाई।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फ़्रीक्वेंसी",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फ़्रीक्वेंसी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फ़्रीक्वेंसी",
+      "आवृत्ति (Frequency)"
+     ],
+     [
+      "फ़्रीक्वेंसियाँ",
+      "आवृत्तियाँ (Frequency)"
+     ],
+     [
+      "फ़्रीक्वेंसियों",
+      "आवृत्तियों (Frequency)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "लेन-देन की फ़्रीक्वेंसी घटाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फॉर्मूला",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फॉर्मूला.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फॉर्मूला",
+      "सूत्र (Formula)"
+     ],
+     [
+      "फॉर्मूले",
+      "सूत्र (Formula)"
+     ],
+     [
+      "फॉर्मूलों",
+      "सूत्रों (Formula)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ब्याज का फॉर्मूला समझें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बाउंड्री",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बाउंड्री.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बाउंड्री",
+      "सीमा (Boundary)"
+     ],
+     [
+      "बाउंड्रियाँ",
+      "सीमाएँ (Boundary)"
+     ],
+     [
+      "बाउंड्रियों",
+      "सीमाओं (Boundary)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "खर्च की बाउंड्री तय करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ब्रेक",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ब्रेक.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ब्रेक",
+      "विराम (Break)"
+     ],
+     [
+      "ब्रेकों",
+      "विरामों (Break)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेश में ब्रेक न लें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मर्चेंडाइज",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मर्चेंडाइज.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मर्चेंडाइज",
+      "विक्रय-वस्तु (Merchandise)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मर्चेंडाइज की बिक्री बढ़ी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रिजल्टिंग",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रिजल्टिंग.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "रिजल्टिंग",
+      "परिणामी (Resulting)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "रिजल्टिंग राशि जोड़ें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रियल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रियल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "रियल",
+      "वास्तविक (Real)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "रियल प्रतिफल देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रैंडम",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रैंडम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "रैंडम",
+      "यादृच्छिक (Random)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "भाव रैंडम चाल चलते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "शेड्यूल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "शेड्यूल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शेड्यूल",
+      "अनुसूची (Schedule)"
+     ],
+     [
+      "शेड्यूलों",
+      "अनुसूचियों (Schedule)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "भुगतान का शेड्यूल देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "स्केल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "स्केल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्केल",
+      "स्तर (Scale)"
+     ],
+     [
+      "स्केलों",
+      "स्तरों (Scale)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बड़े स्केल पर लागत घटती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "स्प्रेडशीट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "स्प्रेडशीट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्प्रेडशीट",
+      "गणना-पत्रक (Spreadsheet)"
+     ],
+     [
+      "स्प्रेडशीटें",
+      "गणना-पत्रक (Spreadsheet)"
+     ],
+     [
+      "स्प्रेडशीटों",
+      "गणना-पत्रकों (Spreadsheet)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "स्प्रेडशीट में खर्च लिखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सील",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सील.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सील",
+      "मुद्रा-चिह्न (Seal)"
+     ],
+     [
+      "सीलों",
+      "मुद्रा-चिह्नों (Seal)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दस्तावेज़ पर सील लगी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सेंटर",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सेंटर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सेंटर",
+      "केंद्र (Centre)"
+     ],
+     [
+      "सेंटरों",
+      "केंद्रों (Centre)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सेवा सेंटर पर जाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ड्राफ्ट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ड्राफ्ट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ड्राफ्ट",
+      "प्रारूप (Draft)"
+     ],
+     [
+      "ड्राफ्टों",
+      "प्रारूपों (Draft)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अनुबंध का ड्राफ्ट पढ़ें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ }
+]
