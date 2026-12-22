@@ -196,5 +196,23 @@
   "lemma": "आइना",
   "sense": "आइना.1",
   "reason": "gender unknown: आइना"
+ },
+ {
+  "batch": "batch_wave2_008.json",
+  "lemma": "दंगा",
+  "sense": "दंगा.1",
+  "reason": "gender unknown: उपद्रव"
+ },
+ {
+  "batch": "batch_wave2_008.json",
+  "lemma": "गिरफ़्तारी",
+  "sense": "गिरफ़्तारी.1",
+  "reason": "gender unknown: बंदीकरण"
+ },
+ {
+  "batch": "batch_wave2_008.json",
+  "lemma": "जासूस",
+  "sense": "जासूस.1",
+  "reason": "gender unknown: गुप्तचर"
  }
 ]
