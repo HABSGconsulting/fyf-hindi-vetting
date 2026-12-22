@@ -761,7 +761,7 @@
  {
   "lemma": "सफ़र",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -776,6 +776,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "बीमा",
+      "बीमे",
+      "बीमों"
      ]
     },
     "pos": "noun",
@@ -796,8 +801,35 @@
     "examples": [
      "सफ़र का बीमा लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "विदेश जाते समय सफ़र बीमा लें।"
+    ]
+   },
+   {
+    "id": "सफ़र.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सफ़र बीमा",
+      "यात्रा आश्वासन (Travel Insurance)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विदेश जाते समय सफ़र बीमा लें।"
+    ],
+    "counterexamples": [
+     "सफ़र का बीमा लें।"
+    ]
    }
   ],
   "variants": [],
@@ -1091,7 +1123,7 @@
  {
   "lemma": "इंतज़ाम",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1106,6 +1138,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1124,10 +1167,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "आपात राशि का इंतज़ाम करें।"
+     "आपात राशि का इंतज़ाम पहले से हो।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आपात धन का इंतज़ाम करना पहले आता है।"
+    ]
+   },
+   {
+    "id": "इंतज़ाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इंतज़ाम करना",
+      "प्रबंध करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आपात धन का इंतज़ाम करना पहले आता है।"
+    ],
+    "counterexamples": [
+     "आपात राशि का इंतज़ाम पहले से हो।"
+    ]
    }
   ],
   "variants": [],
@@ -1141,7 +1211,7 @@
  {
   "lemma": "इनाम",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1156,6 +1226,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "का"
      ]
     },
     "pos": "noun",
@@ -1176,8 +1249,35 @@
     "examples": [
      "इनाम के लालच में लिंक न खोलें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "इनाम का झाँसा देकर ठगते हैं।"
+    ]
+   },
+   {
+    "id": "इनाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इनाम का झाँसा",
+      "पुरस्कार का प्रलोभन"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इनाम का झाँसा देकर ठगते हैं।"
+    ],
+    "counterexamples": [
+     "इनाम के लालच में लिंक न खोलें।"
+    ]
    }
   ],
   "variants": [],
