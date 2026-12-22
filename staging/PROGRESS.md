@@ -105,6 +105,12 @@ it cannot judge whether a suggestion reads well. Its loanword lists are partial 
 | batch_wave2_005 | 17 | pass |
 | batch_wave2_006 | 29 | pass |
 | batch_wave2_007 | 8 | pass |
+| batch_wave2_008 | 30 | pass |
+| batch_wave2_009 | 30 | pass |
+| batch_wave2_010 | 4 | pass |
+| batch_wave2_011 | 28 | pass |
+| batch_wave2_012 | 29 | pass |
+| batch_wave2_013 | 26 | pass |
 
 ### batch_001 words
 Fixed Deposit, Recurring Deposit, बिल्कुल, चश्मा, रोज़मर्रा, अक़लमंदी, कदर, कमीज़, कैद, फुर्सत, बदतर, ख़ामी, बावजूद, संज्ञानात्मक, विवेकपूर्ण, प्रवृत्ति, पूर्णतः, तिजोरी, मलबा, अफ़वाह, आदत, आराम, आवाज़, औसत, कानूनी, किराया, किश्त, किस्त, कुर्सी, ख़रीद, ख़रीदना, ख़ाली, गिरवी, जमा, ज़ब्त, दस्तावेज़, नक़द, नशा, नीयत, नौकरी, पेशेवर, बजाय, बनाम, बहाना, बाज़ार, बीमा, लिफाफा, शतरंज, शर्त, शहर, शामिल, शिकंजा, शिकार, शोर, संगमरमर, सफ़ाई, सरकार, सलाहकार, सौदा, सौदेबाज़ी, कारोबारी दिन, जबकि, नकदी-प्रवाह, बाजार व्यापकता, मुनाफ़ावसूली, लालफीताशाही, सट्टेबाज़, सट्टेबाज़ी, सरल चलता औसत, हिस्सेदार, हिस्सेदारी, शेयरधारक
@@ -204,6 +210,7 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 ## Where to resume
 - Done: cross-entry overlap gate; opt-in engine (`hindi-vet --staging-rules staging/batches`); first corpus dry run (details only in `.cache/v110_dryrun.json`).
 - Done: maintainer wording rulings, the 20 parked words, official-name protection, first-mention English terms.
+- Autonomous run after `de73858`: see `AUTONOMOUS_STATE.md` for the state and resume line.
 - Done: `पर वापसी` headings, all uses of `वापस`, `बदलाव`, clause cues for `बदलना`, agreement based on preceding modifiers and following verbs.
 - Open: some `बदलना` and `वापसी` lines still offer two or more choices; `पर वापसी की` mid-sentence reads wrongly; `कमीज़` awaits a ruling.
 - Open: `समवाय`, `पारस्परिक निधि`, `स्थानक`, `राजकोष विपत्र`, `आदेश बही` await a manual government glossary check.
@@ -215,3 +222,21 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 - Fallback "choose by meaning" findings are frequent; limit them to entries whose senses have been reviewed.
 - The approved register cannot express `not_within` or the fallback, so promotion needs an engine change in `core.py`, not only a data copy.
 - `replace` pairs list each inflected form by hand; missing forms stay silent or get the bare word's suggestion.
+
+### batch_wave2_008: 30 entries, 32 senses, 1 need review
+हमला, बग़ावत, तलाक़, दंगा, हलफ़, तैनात, गिरफ़्तारी, क़त्ल, रिहाई, जासूस, सरहद, पैदावार, पैदाइश, अग़वा, फ़रार, बालिग़, मुलाक़ात, मुक़ाबला, मुहिम, मिसाल, जायज़ा, ज़ख़ीरा, दाख़िला, शिनाख़्त, शिकस्त, औज़ार, इंतक़ाल, रियासत, मुद्दा, दिक्कत
+
+### batch_wave2_009: 30 entries, 31 senses, 1 need review
+आफ़त, आइंदा, इत्मीनान, इसरार, एहसान, ऐब, कसरत, ख़्वाब, गंदा, ग़लतफ़हमी, ग़ुरूर, तकरार, तबीयत, तमीज़, तरकीब, तसव्वुर, बुज़ुर्ग, बुलंद, मददगार, मासूम, मज़हबी, मनहूस, महफ़िल, मज़ा, रंजिश, लाश, शख़्स, सतह, सलूक, परवरिश
+
+### batch_wave2_010: 4 entries, 4 senses, 0 need review
+फ़ासला, दख़ल, ग़ुरबत, इमदाद
+
+### batch_wave2_011: 28 entries, 29 senses, 5 need review
+नज़दीक, निगाह, परदा, चालाक, रोशनी, नस्ल, नक्शा, जश्न, वरना, हरकत, क़बीला, शरारत, शराफ़त, शरीफ़, जुदाई, बुज़दिल, सर्द, बादशाह, सिपाही, अफ़साना, ज़ालिम, सितम, चुस्ती, वाक़िफ़, महज़, यकायक, यक़ीनन, मुख़्तसर
+
+### batch_wave2_012: 29 entries, 30 senses, 8 need review
+अवाम, अलविदा, अलहदा, आगाह, आज़माइश, इंसानी, इब्तिदाई, इंतहा, औक़ात, कश्ती, कसर, ख़ाका, ख़ानदानी, ख़स्ता, ख़ुदकुशी, जलसा, ज़्यादती, ज़िल्लत, दुश्मनी, देहात, नुमाइश, तवक़्क़ो, तनहा, पाबंद, बरामद, मंसूब, मक़बूल, मुहैया, मुनासिब
+
+### batch_wave2_013: 26 entries, 27 senses, 8 need review
+फ़ितरत, गफलत, गवारा, गुस्ताख़, जमाल, दहलीज़, निहायत, पहरा, मुबारक, मीज़ान, मुंशी, यादगार, रंज, रुख़सत, लुत्फ़, वहम, शामत, हलाकत, आतिशबाजी, आरामगाह, आसमानी, ख़ैमा, ग़र्क़, तनाज़ा, जलावतन, ग़ाफ़िल
