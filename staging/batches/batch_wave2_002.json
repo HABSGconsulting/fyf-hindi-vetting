@@ -691,7 +691,7 @@
  {
   "lemma": "गिरफ़्तार",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -706,6 +706,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "adjective",
@@ -720,9 +731,36 @@
     "examples": [
      "ठग गिरफ़्तार हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "पुलिस ने ठग को गिरफ़्तार करना चाहा।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "गिरफ़्तार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "गिरफ़्तार करना",
+      "बंदी बनाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुलिस ने ठग को गिरफ़्तार करना चाहा।"
+    ],
+    "counterexamples": [
+     "ठग गिरफ़्तार हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -736,7 +774,7 @@
  {
   "lemma": "ज़िद",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -751,6 +789,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -767,8 +816,35 @@
     "examples": [
      "ज़िद में अंश न थामें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बच्चा खिलौने की ज़िद करना नहीं छोड़ता।"
+    ]
+   },
+   {
+    "id": "ज़िद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ज़िद करना",
+      "हठ करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बच्चा खिलौने की ज़िद करना नहीं छोड़ता।"
+    ],
+    "counterexamples": [
+     "ज़िद में अंश न थामें।"
+    ]
    }
   ],
   "variants": [],
@@ -800,7 +876,8 @@
      ],
      "not_next_any": [
       "करना",
-      "करें"
+      "करें",
+      "माल"
      ]
     },
     "pos": "adjective",
@@ -849,6 +926,32 @@
      "वह जोखिम को तैयार है।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "तैयार.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "तैयार माल",
+      "निर्मित वस्तु"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तैयार माल गोदाम में है।"
+    ],
+    "counterexamples": [
+     "वह जोखिम को तैयार है।"
+    ]
    }
   ],
   "variants": [],
@@ -1009,6 +1112,32 @@
      "दोनों दरें बराबर हैं।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "बराबर.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बराबरी का",
+      "समानता का"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सबको बराबरी का अवसर मिले।"
+    ],
+    "counterexamples": [
+     "दोनों दरें बराबर हैं।"
+    ]
    }
   ],
   "variants": [],
@@ -1068,7 +1197,7 @@
  {
   "lemma": "साया",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1083,6 +1212,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "में"
      ]
     },
     "pos": "noun",
@@ -1107,8 +1239,35 @@
     "examples": [
      "कर्ज़ का साया रहा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "परिवार कर्ज़ के साये में रहा।"
+    ]
+   },
+   {
+    "id": "साया.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "साये में",
+      "छाया में"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "परिवार कर्ज़ के साये में रहा।"
+    ],
+    "counterexamples": [
+     "कर्ज़ का साया रहा।"
+    ]
    }
   ],
   "variants": [],
@@ -1122,7 +1281,7 @@
  {
   "lemma": "निशान",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1137,6 +1296,20 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "चुनाव"
+     ],
+     "not_next_any": [
+      "लगाना",
+      "लगाता",
+      "लगाती",
+      "लगाते",
+      "लगाया",
+      "लगाई",
+      "लगाए",
+      "लगाएँ",
+      "लगाओ"
      ]
     },
     "pos": "noun",
@@ -1157,8 +1330,61 @@
     "examples": [
      "शिखर का निशान पार हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "हर दल का चुनाव निशान होता है।"
+    ]
+   },
+   {
+    "id": "निशान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "चुनाव निशान",
+      "चुनाव चिह्न"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर दल का चुनाव निशान होता है।"
+    ],
+    "counterexamples": [
+     "शिखर का निशान पार हुआ।"
+    ]
+   },
+   {
+    "id": "निशान.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "निशान लगाना",
+      "चिह्न लगाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "गलत पंक्ति पर निशान लगाना उपयोगी है।"
+    ],
+    "counterexamples": [
+     "शिखर का निशान पार हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -1172,7 +1398,7 @@
  {
   "lemma": "सिलसिला",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1187,6 +1413,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "में"
      ]
     },
     "pos": "noun",
@@ -1211,8 +1440,36 @@
     "examples": [
      "गिरावट का सिलसिला जारी है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह काम के सिलसिले में बाहर गया।"
+    ]
+   },
+   {
+    "id": "सिलसिला.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "सिलसिले में",
+      "के संबंध में"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह काम के सिलसिले में बाहर गया।"
+    ],
+    "counterexamples": [
+     "गिरावट का सिलसिला जारी है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1226,7 +1483,7 @@
  {
   "lemma": "क़ायम",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1241,6 +1498,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "रखना",
+      "रखता",
+      "रखती",
+      "रखते",
+      "रखा",
+      "रखी",
+      "रखे",
+      "रखें",
+      "रखो"
      ]
     },
     "pos": "adjective",
@@ -1255,10 +1523,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "भरोसा क़ायम रखें।"
+     "नियम आज भी क़ायम है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अनुशासन क़ायम रखना होगा।"
+    ]
+   },
+   {
+    "id": "क़ायम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "क़ायम रखना",
+      "बनाए रखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अनुशासन क़ायम रखना होगा।"
+    ],
+    "counterexamples": [
+     "नियम आज भी क़ायम है।"
+    ]
    }
   ],
   "variants": [],
@@ -1340,7 +1635,8 @@
      ],
      "not_next_any": [
       "उठाना",
-      "उठाएँ"
+      "उठाएँ",
+      "कदम"
      ]
     },
     "pos": "noun",
@@ -1385,6 +1681,32 @@
     ],
     "counterexamples": [
      "सही क़दम क्या है?"
+    ]
+   },
+   {
+    "id": "क़दम.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़दम क़दम पर",
+      "हर पग पर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "क़दम क़दम पर शुल्क देना पड़ा।"
+    ],
+    "counterexamples": [
+     "हर क़दम सोचकर रखें।"
     ]
    }
   ],
