@@ -113,7 +113,9 @@
       "तो"
      ],
      "not_next_any": [
-      "करना"
+      "करना",
+      "टाइम",
+      "टाइमों"
      ]
     },
     "pos": "noun",
@@ -166,6 +168,32 @@
      "स्क्रीन साझा न करें।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "स्क्रीन.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्क्रीन टाइम",
+      "पटल-समय (Screen Time)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बच्चों का स्क्रीन टाइम घटाएँ।"
+    ],
+    "counterexamples": [
+     "स्क्रीन साझा न करें।"
+    ]
    }
   ],
   "variants": [],
