@@ -2,7 +2,7 @@
  {
   "lemma": "दावा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -17,6 +17,27 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो",
+      "निपटान",
+      "ठोकना",
+      "ठोकता",
+      "ठोकती",
+      "ठोकते",
+      "ठोका",
+      "ठोकी",
+      "ठोके",
+      "ठोकें",
+      "ठोको"
      ]
     },
     "pos": "noun",
@@ -41,8 +62,90 @@
     "examples": [
      "बीमा दावा समय पर करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "विज्ञापन पक्के लाभ का दावा करना चाहता है।"
+    ]
+   },
+   {
+    "id": "दावा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "दावा करना",
+      "कहना"
+     ]
+    ],
+    "alternatives": [
+     "बताना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "विज्ञापन पक्के लाभ का दावा करना चाहता है।"
+    ],
+    "counterexamples": [
+     "बीमा दावा समय पर करें।"
+    ]
+   },
+   {
+    "id": "दावा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दावा निपटान",
+      "अध्यर्थन निपटान (Claim Settlement)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दावा निपटान में समय लगा।"
+    ],
+    "counterexamples": [
+     "बीमा दावा समय पर करें।"
+    ]
+   },
+   {
+    "id": "दावा.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "दावा ठोकना",
+      "अधिकार जताना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "भाई ने भूमि पर दावा ठोकना चाहा।"
+    ],
+    "counterexamples": [
+     "बीमा दावा समय पर करें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -865,7 +968,8 @@
       "की",
       "किए",
       "करें",
-      "करो"
+      "करो",
+      "पूरी"
      ]
     },
     "pos": "noun",
@@ -915,6 +1019,32 @@
     "agreement_check": true,
     "examples": [
      "खर्च में कमी करना कठिन है।"
+    ],
+    "counterexamples": [
+     "धन की कमी हुई।"
+    ]
+   },
+   {
+    "id": "कमी.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कमी पूरी करना",
+      "घाटा भरना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बचत से कमी पूरी करना आसान हुआ।"
     ],
     "counterexamples": [
      "धन की कमी हुई।"
@@ -1596,7 +1726,7 @@
  {
   "lemma": "शाम",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1611,6 +1741,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "ढलना"
      ]
     },
     "pos": "noun",
@@ -1627,9 +1760,37 @@
     "examples": [
      "शाम को हिसाब लिखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "शाम ढलना शुरू हुआ।"
+    ],
     "inflection_gap": "gender unknown: शाम"
+   },
+   {
+    "id": "शाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शाम ढलना",
+      "साँझ होना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शाम ढलना शुरू हुआ।"
+    ],
+    "counterexamples": [
+     "शाम को हिसाब लिखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
