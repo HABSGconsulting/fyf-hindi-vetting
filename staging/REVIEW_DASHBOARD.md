@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1053, senses: 1581 (1.50 per entry)
-- Senses with a different-sense counterexample: 816
-- Senses marked `counterexample_needed`: 765
+- Entries: 1053, senses: 1608 (1.53 per entry)
+- Senses with a different-sense counterexample: 831
+- Senses marked `counterexample_needed`: 777
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,12 +19,13 @@ glossaries. A missing CSTT match here is not a failed check.
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (300 senses)
+## 1. Needs review (325 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) | marked |
 | batch_001a_existing_fixes_and_unsure | रेकरिंग डिपॉजिट | आवर्ती निक्षेप (Recurring Deposit) | marked |
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
+| batch_001a_existing_fixes_and_unsure | बिल्कुल नहीं | कदापि नहीं | marked |
 | batch_001a_existing_fixes_and_unsure | चश्मा | उपनेत्र | marked |
 | batch_001a_existing_fixes_and_unsure | तिजोरी | कोष-पेटी | marked |
 | batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | marked |
@@ -40,6 +41,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_001b_keep_as_is | ख़रीद पाए | क्रय कर पाए | marked |
 | batch_001b_keep_as_is | ख़ाली हाथ | रीते हाथ | marked |
 | batch_001b_keep_as_is | प्याला ख़ाली करना | प्याला रिक्त करना | marked |
+| batch_001b_keep_as_is | गिरवी रखना | बंधक रखना | marked |
 | batch_001b_keep_as_is | जमा | निक्षेप | marked |
 | batch_001b_keep_as_is | जमा की गई | डाली गई | marked |
 | batch_001b_keep_as_is | ज़ब्त | अधिहृत | marked |
@@ -76,7 +78,12 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_004 | आमदनी | आय | unattested forms |
 | batch_004 | ख़बर ली | सुध ली | marked |
 | batch_004 | सफ़र तय करना | यात्रा पूरी करना | marked |
+| batch_005 | के दायरे में | की परिधि में | marked |
 | batch_005 | ज़िंदगी भर | आजीवन | marked |
+| batch_005 | ख़ुद-ब-ख़ुद | अपने आप | marked |
+| batch_006 | रुझान | रुचि | marked |
+| batch_007 | कारोबारी माहौल | व्यावसायिक वातावरण (Business Environment) | marked |
+| batch_007 | वार्ता का दौर | वार्ता का चरण | marked |
 | batch_007 | शक्ल | रूप | unattested forms |
 | batch_008 | वसीयत | इच्छापत्र | unattested forms |
 | batch_009 | बर्बादी | विनाश | unattested forms |
@@ -107,6 +114,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_016 | हवा निकलना | दम निकलना | marked |
 | batch_016 | सुबह सवेरे | भोर में | marked |
 | batch_016 | शाम ढलना | साँझ होना | marked |
+| batch_016 | गर्मी लग | ताप लग | marked |
 | batch_017 | जान माल | प्राण और संपत्ति | marked |
 | batch_017 | ज़हन से उतरना | भूल जाना | marked |
 | batch_compounds_and_legal_admin | ज़मानत ज़ब्त होना | प्रतिभूति-राशि अधिहृत होना | marked |
@@ -115,9 +123,13 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_compounds_and_legal_admin | लिखित इक़रार | लिखित समझौता | marked |
 | batch_compounds_and_legal_admin | कुर्की | संपत्ति-अधिग्रहण | marked |
 | batch_english_02 | गैप अप | ऊपर अंतराल से खुलना (Gap Up) | marked |
+| batch_english_02 | तबादला ट्रांसफर | स्थानांतरण | marked |
 | batch_english_02 | डिस्पोज़िशन | लाभ बेचने और हानि थामने की प्रवृत्ति (Disposition) | marked |
 | batch_english_02 | मैक्रो | समष्टि (Macro) | marked |
+| batch_english_03 | लार्ज कैप | बृहत् पूँजीकरण (Large-cap) | marked |
 | batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) | marked |
+| batch_english_03 | स्मॉल कैप | लघु पूँजीकरण (Small-cap) | marked |
+| batch_english_03 | हेडलाइन मुद्रास्फीति | समग्र मुद्रास्फीति (Headline Inflation) | marked |
 | batch_english_03 | कैपिटुलेशन | घबराकर बिकवाली (Capitulation) | marked |
 | batch_english_bracketed | बैंक | अधिकोष (Bank) | marked |
 | batch_english_bracketed | पावर बैंक | सुवाह्य विद्युत-भंडार (Power Bank) | marked |
@@ -132,6 +144,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | marked |
 | batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) | marked |
 | batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Policy) | marked |
+| batch_english_bracketed | मौद्रिक पॉलिसी | मौद्रिक नीति (Monetary Policy) | marked |
 | batch_english_bracketed | ऑप्शन अनुबंध | विकल्प अनुबंध (Option) | marked |
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | marked |
 | batch_english_bracketed | फ्यूचर्स अनुबंध | अग्रिम अनुबंध (Futures) | marked |
@@ -139,15 +152,21 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) | marked |
 | batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | marked |
 | batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) | marked |
+| batch_english_bracketed | सेक्टर फंड | क्षेत्रीय निधि (Sector Fund) | marked |
 | batch_english_bracketed | बोनस | अधिलाभ (Bonus) | marked |
 | batch_english_bracketed | बोनस शेयर | अधिलाभ अंश (Bonus Shares) | marked |
 | batch_english_bracketed | कमीशन | आढ़त (Commission) | marked |
+| batch_english_bracketed | वेतन कमीशन | वेतन आयोग | marked |
 | batch_english_bracketed | कस्टम | सीमा-शुल्क (Custom) | marked |
 | batch_english_bracketed | ड्यूटी | शुल्क (Duty) | marked |
+| batch_english_bracketed | बजट बनाना | व्यय-योजना बनाना | marked |
+| batch_english_bracketed | कम बजट | सीमित व्यय | marked |
 | batch_english_bracketed | जर्नल | पंजी (Journal) | marked |
 | batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | marked |
+| batch_english_bracketed | कोई गारंटी नहीं | कोई निश्चितता नहीं | marked |
 | batch_english_bracketed | कंपनी | समवाय (Company) | marked |
 | batch_english_bracketed | बीमा कंपनी | सुरक्षा-अनुबंध संस्थान (Insurance Company) | marked |
+| batch_english_bracketed | मोबाइल डेटा | अंतर्जाल आँकड़े (Mobile Data) | marked |
 | batch_english_bracketed | रिकॉर्ड तोड़ना | कीर्तिमान तोड़ना | marked |
 | batch_english_bracketed | रिकॉर्ड करना | ध्वनि अथवा चित्र अंकित करना | marked |
 | batch_english_bracketed | रिकॉर्ड की गई | अंकित की गई | marked |
@@ -163,7 +182,9 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_domain_01 | ओवर द काउंटर | सीधे लेन-देन का (Over the Counter) | marked |
 | batch_english_domain_01 | टिकर | अंश-संकेत (Ticker) | marked |
 | batch_english_domain_01 | डिलीवरी | सुपुर्दगी (Delivery) | marked |
+| batch_english_domain_01 | डिलीवरी के बाद माँ | प्रसव के पश्चात माँ | marked |
 | batch_english_domain_01 | पोजीशन | खुली स्थिति (Position) | marked |
+| batch_english_domain_01 | फेडरल रिज़र्व | संघीय आरक्षित अधिकोष (Federal Reserve) | marked |
 | batch_english_domain_01 | स्केल | स्तर (Scale) | marked |
 | batch_english_domain_01 | सील | मुद्रा-चिह्न (Seal) | marked |
 | batch_english_general_01 | कसीनो | द्यूत-गृह (Casino) | marked |
@@ -173,6 +194,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_general_01 | डायरी | दैनंदिनी (Diary) | marked |
 | batch_english_general_01 | डेस्क | सहायता-पटल (Desk) | marked |
 | batch_english_general_01 | पार्टी | पक्ष (Party) | marked |
+| batch_english_general_01 | पार्टी देना | भोज देना | marked |
 | batch_english_general_01 | बुक करना | पहले से आरक्षित करना | marked |
 | batch_english_general_01 | ऑर्डर बुक | आदेश बही (Order Book) | marked |
 | batch_english_general_01 | बुक की गई | आरक्षित की गई | marked |
@@ -190,6 +212,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_ui_tech_01 | क्लिक करें | दबाएँ (Click) | marked |
 | batch_english_ui_tech_01 | टाइमर | समय-गणक (Timer) | marked |
 | batch_english_ui_tech_01 | फ़िल्टर | छननी (Filter) | marked |
+| batch_english_ui_tech_01 | फ़िल्टर करना | छाँटना | marked |
 | batch_english_ui_tech_01 | फ़ोन | दूरभाष (Phone) | marked |
 | batch_english_ui_tech_01 | बटन | घुंडी (Button) | marked |
 | batch_english_ui_tech_01 | बायोमेट्रिक | जैवमितीय (Biometric) | marked |
@@ -205,6 +228,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_rulings_01 | टी बिल | राजकोष विपत्र (T-Bill) | marked |
 | batch_rulings_01 | टी ब्रेक | चाय विराम | marked |
 | batch_rulings_01 | लिफ़्ट | उत्थापक (Lift) | marked |
+| batch_rulings_01 | लिफ़्ट देना | अपने वाहन में बैठाना | marked |
 | batch_rulings_01 | कैंडल | सिक्थदीप (Candle) | marked |
 | batch_rulings_01 | तौलिया | अंगोछा | marked |
 | batch_rulings_01 | बाल्टी | डोल | marked |
@@ -311,6 +335,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_wave2_006 | औसतन | सामान्यतः | marked |
 | batch_wave2_006 | नरम रुख | उदार दृष्टिकोण | marked |
 | batch_wave2_006 | मेज़ | पटल | marked |
+| batch_wave2_006 | मेज़ पर पैसा छोड़ | लाभ का अवसर छोड़ | marked |
 | batch_wave2_006 | हूबहू | ज्यों का त्यों | marked |
 | batch_wave2_006 | काम तमाम करना | अंत कर देना | marked |
 | batch_wave2_006 | लीग | संघ | marked |
@@ -326,7 +351,7 @@ glossaries. A missing CSTT match here is not a failed check.
 ## 2. Etymology not confirmed by Kaikki (437 entries)
 Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, अक़लमंदी, कदर, कैद, फुर्सत, संज्ञानात्मक, विवेकपूर्ण, पूर्णतः, तिजोरी, मलबा, किस्त, कुर्सी, ख़रीदना, ज़ब्त, नीयत, शर्त, बाज़ार, सफ़ाई, सौदेबाज़ी, कारोबारी दिन, नकदी-प्रवाह, बाजार व्यापकता, मुनाफ़ावसूली, लालफीताशाही, सट्टेबाज़, सट्टेबाज़ी, सरल चलता औसत, हिस्सेदार, हिस्सेदारी, शेयरधारक, आदमी, रोज़, तेज़ी, गैर-सरकारी, गैर-कानूनी, गैर-निष्पादित, गैर-बैंकिंग, गैर-ज़रूरी, बेरोज़गार, बेकार, नासमझ, नाकाम, कम-आय, बदहाल, लापरवाह, लाजवाब, साल, गरीब, सवाल, इलाका, हिसाब, जल्दी, इरादा, वजह, क़िस्मत, किताब, इंसान, काबू, इम्तिहान, ईमानदारी, ऐतबार, कमज़ोरी, ख्याल, दायरा, मर्ज़, वफ़ादारी, दोस्त, आख़िरकार, तकलीफ़, यानी, सहूलियत, हावी, असल, जबरन, बेचैन, बेहद, कारोबारी, असली, पहलु, नफ़ा, होशियारी, दरसअल, बर्बाद, मकान, बर्बादी, अंदरूनी, तयशुदा, ज़हरीला, तस्वीर, इस्तीफ़ा, गोदाम, जवाबदेह, ज़्यादातर, ब्योरा, मजबूरी, अंबार, इनाम, खलल, खौफनाक, फिजूल, बेअसर, बेइज़्ज़ती, बेकाबू, बेवजह, बेशकीमती, लत, लाचारी, हैरत, सही, माफ़ी, परेशानी, मज़बूती, बेतरतीब, लम्हा, आख़िरी, क़यास, अफ़रा-तफ़री, दुश्मन, बीमारी, ख़ुराक, तालीम, रिश्तेदार, दावत, मोहलत, हिसाब-किताब, नामुमकिन, ज़रूरतमंद, बहरहाल, ख़ासकर, फ़ायदेमंद, मुक़ाबले, बारीकी, शुरुआती, बदकिस्मती, बेतुका, सफ़ाया, फ़ौज, बदबू, बदहज़मी, रईस, मसौदा, खत, कार्रवाई, दिमाग, गर्मी, खात्मा, फिराक, सरोकार, जोशीला, बेपरवाह, क़सूरवार, अलामत, ज़हन, इल्ज़ाम, इंसाफ़, हलफ़नामा, कुर्की, तसदीक़, मंज़ूरी, बरख़ास्त, रेहन, बयाना, हर्जाना, OTM, इंसेंटिव, इन्स्ट्रूमेंट, इम्प्लाइड, एलोकेशन, एस्टीमेट, ऑपरेटिंग, कम्पेरिजन, गेंस, गेन, गैप, टर्म, टैक्स-हार्वेस्टिंग, ट्रांसफर, डिस्पोज़िशन, डीकपलिंग, थीमैटिक, पी/ई रेश्यो, फिक्स्ड, फ्लो, बफ़र, बास्केट, बेस, बैरियर, बॉटलनेक, मैक्रो, रेश्यो, लार्ज, वैरिएंस, शॉर्टफॉल, साइज़िंग, सिस्टमैटिक, स्मॉल, स्ट्राइक, होल्डिंग, होल्ड, ट्रेडर्स, यूनिट्स, कमेटियाँ, चार्ट्स, अपडेट, आर्डर, एक्जीक्यूट, सबमिट, इकोनॉमिक्स, ग्रेजुएशन, फीडबैक, लॉक, मैनुअल, हेडलाइन, ट्रिगर, कैपिटुलेशन, रीटेस्ट, रैशनल, मायोपिक, बैंक, रिटर्न, इंटरेस्ट, इक्विटी, शेयर, फंड, म्यूचुअल फंड, म्यूच्यूअल, म्यूचुअल, एसआईपी, ईएमआई, एनएवी, आईपीओ, ज़ीएमपी, इश्यू, लिस्टिंग, प्रीमियम, टर्म इंश्योरेंस, पॉलिसी, पोर्टफोलियो, बॉन्ड, डेरिवेटिव, ऑप्शन, कॉल ऑप्शन, पुट ऑप्शन, फ्यूचर्स, हेज, हेजिंग, आर्बिट्रेज, लीवरेज, मार्जिन, मार्जिन कॉल, स्टॉप-लॉस, स्ट्राइक प्राइस, एक्सपायरी, ओपन इंटरेस्ट, इंट्राडे, ट्रेडर, ब्रोकर, ब्रोकिंग, डीमैट, इंडेक्स, इंडिकेटर, कैंडलस्टिक, चार्ट, सपोर्ट, रेजिस्टेंस, ब्रेकआउट, करेक्शन, क्रैश, रैली, रिकवरी, वॉल्यूम, स्मॉलकैप, लार्जकैप, ब्लू-चिप, पेनी स्टॉक, मल्टीबैगर्स, प्रमोटर, शेयरहोल्डिंग, सेक्टर, ग्रोथ, बोनस, चार्ज, कस्टम, ड्यूटी, ऑडिट, अकाउंटेंट, जर्नल, लेजर, एंट्री, बैलेंस शीट, इलिक्विडिटी, क्रेडिट स्कोर, अनसिक्योर्ड, अनक्लेम्ड, लॉक-इन, गारंटी, गारंटीड, रेगुलेशन, सर्कुलर, फाइलिंग, सर्किट ब्रेकर, शॉर्ट सेलिंग, स्लिपेज, अंडरलाइंग, एक्सचेंज, मैनेजमेंट, मार्केटिंग, मैन्युफैक्चरिंग, टेक्सटाइल, फार्मा, गोल्ड, अलर्ट, पासवर्ड, पासबुक, ऑनलाइन, ऐप, स्क्रीनशॉट, लिंक, पॉज़, रीडिंग, सर्किट, ऑक्सीजन, ग्राफ़िक्स, सर्जरी, एंसिलरी, ऑपरेटर, काउंटर, केस, केस स्टडी, कॉलम, गुड्स, चेकलिस्ट, टाइमिंग, टिकर, डिलीवरी, पोजीशन, फेडरल, फ़्रीक्वेंसी, बाउंड्री, ब्रेक, मर्चेंडाइज, रिजल्टिंग, रियल, रैंडम, शेड्यूल, स्केल, स्प्रेडशीट, सेंटर, ड्राफ्ट, इल्यूजन, इवेंट, कसीनो, कॉकपिट, कॉल, गार्डन, ग्रुप, टिप, टेस्ट, ट्रिप, ट्रैफिक, डायनामिक, डेली, डेस्क, परफेक्ट, पावर, पेपर, प्रेजेंटेशन, फीलिंग, फ्री, मैकेनिक, मैप, मैरिज, मॉडल्स, रेसिपी, लग्ज़री, लाइव, लिवर, शोरूम, हॉल, हैंडल, अनइंस्टॉल, अनसब्सक्राइब, अल्गोरिदम, ऐल्गोरिदम, आर्काइव, इनपुट, इन्स्टॉल, ऑफ़लाइन, कॉन्टैक्ट, क्लिक, टाइमर, टेक्स्ट, टेम्प्लेट, नोटिफिकेशन, प्लेटफॉर्म, फ़िल्टर, बायोमेट्रिक, मैसेज, रीसेट, लैपटॉप, विंडो, सेटअप, स्क्रॉल, स्वाइप, हाइड, सोशल मीडिया, व्हाइटबोर्ड, टी-बिल, टी, कैंडल, तौलिया, बाल्टी, बदलाव, बकायेदार, मुल्ज़िम, पैरवी, महसूल, हक़दार, देनदार, लेनदार, हलक़ा, बंद, खूबसूरती, आइना, चाबी, बेशक, मर्जी, मोहर, सिवा, गर्म, शॉर्टकट, अनफ़िल्टर्ड, शटडाउन, लॉकआउट
 
-## 3. Senses that need an agreement check (346 senses)
+## 3. Senses that need an agreement check (351 senses)
 | Batch | Lemma | Sense | Change |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | बही-खाता.1 | बही-खाता → लेखा-पुस्तिका |
@@ -350,6 +375,7 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_001b_keep_as_is | ख़रीदना | ख़रीदना.2 | ख़रीद लेना → क्रय कर लेना |
 | batch_001b_keep_as_is | ख़रीदना | ख़रीदना.4 | ख़रीद पाए → क्रय कर पाए |
 | batch_001b_keep_as_is | गिरवी | गिरवी.1 | गिरवी → बंधक |
+| batch_001b_keep_as_is | गिरवी | गिरवी.2 | गिरवी रखना → बंधक रखना |
 | batch_001b_keep_as_is | नीयत | नीयत.1 | नीयत → मनोभाव |
 | batch_001b_keep_as_is | बनाम | बनाम.1 | बनाम → की तुलना में |
 | batch_001b_keep_as_is | बहाना | बहाना.1 | बहाना → टालमटोल |
@@ -424,6 +450,7 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_006 | दुनिया | दुनिया.1 | दुनिया → संसार |
 | batch_006 | बर्दाश्त | बर्दाश्त.1 | बर्दाश्त → सहन |
 | batch_006 | बेहतर | बेहतर.1 | बेहतर → अधिक अच्छा |
+| batch_006 | रुझान | रुझान.2 | रुझान → रुचि |
 | batch_006 | राय | राय.1 | राय → मत |
 | batch_006 | दौलत | दौलत.1 | दौलत → धन |
 | batch_006 | दलील | दलील.1 | दलील → तर्क |
@@ -571,8 +598,10 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_english_bracketed | रैली | रैली.1 | रैली → तीव्र चढ़ाव (Rally) |
 | batch_english_bracketed | रिकवरी | रिकवरी.1 | रिकवरी → पुनरुत्थान (Recovery) |
 | batch_english_bracketed | वॉल्यूम | वॉल्यूम.1 | वॉल्यूम → व्यापार-मात्रा (Volume) |
+| batch_english_bracketed | सेक्टर | सेक्टर.2 | सेक्टर फंड → क्षेत्रीय निधि (Sector Fund) |
 | batch_english_bracketed | कमीशन | कमीशन.1 | कमीशन → आढ़त (Commission) |
 | batch_english_bracketed | ड्यूटी | ड्यूटी.1 | ड्यूटी → शुल्क (Duty) |
+| batch_english_bracketed | बजट | बजट.2 | बजट बनाना → व्यय-योजना बनाना |
 | batch_english_bracketed | ऑडिट | ऑडिट.1 | ऑडिट → लेखा-परीक्षा (Audit) |
 | batch_english_bracketed | लेजर | लेजर.1 | लेजर → खाता-बही (Ledger) |
 | batch_english_bracketed | बैलेंस शीट | बैलेंस शीट.1 | बैलेंस शीट → तुलन-पत्र (Balance Sheet) |
@@ -603,6 +632,7 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_english_general_01 | टिप | टिप.1 | टिप → सुझाव (Tip) |
 | batch_english_general_01 | टेस्ट | टेस्ट.1 | टेस्ट → परीक्षा (Test) |
 | batch_english_general_01 | पार्टी | पार्टी.1 | पार्टी → पक्ष (Party) |
+| batch_english_general_01 | पार्टी | पार्टी.2 | पार्टी देना → भोज देना |
 | batch_english_general_01 | फीलिंग | फीलिंग.1 | फीलिंग → भावना (Feeling) |
 | batch_english_general_01 | मशीन | मशीन.1 | मशीन → यंत्र (Machine) |
 | batch_english_general_02 | मैरिज | मैरिज.1 | मैरिज → विवाह (Marriage) |

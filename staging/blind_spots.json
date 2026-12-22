@@ -1,16 +1,6 @@
 [
  {
   "batch": "batch_001a_existing_fixes_and_unsure.json",
-  "sense": "बिल्कुल.1",
-  "side": "before",
-  "words": [
-   "नहीं"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: मुझे बिल्कुल नहीं पता।"
- },
- {
-  "batch": "batch_001a_existing_fixes_and_unsure.json",
   "sense": "चश्मा.1",
   "side": "before",
   "words": [
@@ -434,16 +424,6 @@
  },
  {
   "batch": "batch_english_03.json",
-  "sense": "लार्ज.1",
-  "side": "before",
-  "words": [
-   "कैप"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: लार्ज कैप निधि चुनें।"
- },
- {
-  "batch": "batch_english_03.json",
   "sense": "सिस्टमैटिक.1",
   "side": "before",
   "words": [
@@ -451,16 +431,6 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: सिस्टमैटिक इन्वेस्टमेंट प्लान एक योजना का नाम है।"
- },
- {
-  "batch": "batch_english_03.json",
-  "sense": "स्मॉल.1",
-  "side": "before",
-  "words": [
-   "कैप"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: स्मॉल कैप निधि चुनें।"
  },
  {
   "batch": "batch_english_03.json",
@@ -634,16 +604,6 @@
  },
  {
   "batch": "batch_english_bracketed.json",
-  "sense": "कमीशन.1",
-  "side": "after",
-  "words": [
-   "वेतन"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: वेतन कमीशन की रिपोर्ट आई।"
- },
- {
-  "batch": "batch_english_bracketed.json",
   "sense": "चार्ज.1",
   "side": "before",
   "words": [
@@ -701,16 +661,6 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: उसने गोल्ड मेडल जीता।"
- },
- {
-  "batch": "batch_english_bracketed.json",
-  "sense": "डेटा.1",
-  "side": "after",
-  "words": [
-   "मोबाइल"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: मोबाइल डेटा बंद करें।"
  },
  {
   "batch": "batch_english_bracketed.json",

@@ -201,7 +201,7 @@
  {
   "lemma": "बिल्कुल",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -216,8 +216,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "नहीं"
+     "not_within": [
+      "बिल्कुल नहीं"
      ]
     },
     "pos": "adverb",
@@ -236,10 +236,33 @@
     ],
     "counterexamples": [
      "मुझे बिल्कुल नहीं पता।"
+    ]
+   },
+   {
+    "id": "बिल्कुल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "बिल्कुल नहीं",
+      "कदापि नहीं"
+     ]
     ],
-    "block_notes": {
-     "नहीं": "other meaning, see counterexample: मुझे बिल्कुल नहीं पता।"
-    }
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मुझे यह शर्त बिल्कुल नहीं भाती।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

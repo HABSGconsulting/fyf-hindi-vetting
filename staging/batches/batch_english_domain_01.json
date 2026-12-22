@@ -509,7 +509,7 @@
  {
   "lemma": "डिलीवरी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -523,6 +523,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "डिलीवरी के बाद माँ",
+      "सामान्य डिलीवरी"
      ]
     },
     "pos": "noun",
@@ -544,6 +548,37 @@
     "agreement_check": false,
     "examples": [
      "अंशों की डिलीवरी ली।"
+    ],
+    "counterexamples": [
+     "अस्पताल में सामान्य डिलीवरी हुई।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "डिलीवरी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "डिलीवरी के बाद माँ",
+      "प्रसव के पश्चात माँ"
+     ],
+     [
+      "सामान्य डिलीवरी",
+      "सामान्य प्रसव"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अस्पताल में सामान्य डिलीवरी हुई।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,
@@ -609,7 +644,7 @@
  {
   "lemma": "फेडरल",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -623,6 +658,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "फेडरल रिज़र्व"
      ]
     },
     "pos": "adjective",
@@ -637,8 +675,35 @@
     "examples": [
      "फेडरल बैंक ने दर बढ़ाई।"
     ],
+    "counterexamples": [
+     "फेडरल रिज़र्व ब्याज दर तय करता है।"
+    ]
+   },
+   {
+    "id": "फेडरल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फेडरल रिज़र्व",
+      "संघीय आरक्षित अधिकोष (Federal Reserve)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "फेडरल रिज़र्व ब्याज दर तय करता है।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

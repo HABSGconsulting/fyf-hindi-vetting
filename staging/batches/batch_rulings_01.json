@@ -97,7 +97,7 @@
  {
   "lemma": "लिफ़्ट",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -112,6 +112,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "लिफ़्ट देना",
+      "लिफ़्ट दी"
      ]
     },
     "pos": "noun",
@@ -125,6 +129,37 @@
     "agreement_check": true,
     "examples": [
      "लिफ़्ट बंद है।"
+    ],
+    "counterexamples": [
+     "पड़ोसी ने मुझे लिफ़्ट दी।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "लिफ़्ट.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "लिफ़्ट देना",
+      "अपने वाहन में बैठाना"
+     ],
+     [
+      "लिफ़्ट दी",
+      "अपने वाहन में बैठाया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पड़ोसी ने मुझे लिफ़्ट दी।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,

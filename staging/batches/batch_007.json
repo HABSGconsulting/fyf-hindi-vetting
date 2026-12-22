@@ -654,7 +654,7 @@
  {
   "lemma": "कारोबारी",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -673,6 +673,10 @@
      "not_next_any": [
       "दिन",
       "दिनों"
+     ],
+     "not_within": [
+      "कारोबारी माहौल",
+      "कारोबारी साल"
      ]
     },
     "pos": "noun",
@@ -696,6 +700,36 @@
     "counterexamples": [
      "दो कारोबारी दिन लगेंगे।"
     ]
+   },
+   {
+    "id": "कारोबारी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "कारोबारी माहौल",
+      "व्यावसायिक वातावरण (Business Environment)"
+     ],
+     [
+      "कारोबारी साल",
+      "व्यावसायिक वर्ष"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शहर का कारोबारी माहौल सुधरा है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -809,7 +843,7 @@
  {
   "lemma": "दौर",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -827,6 +861,10 @@
      ],
      "not_prev_any": [
       "अगले"
+     ],
+     "not_within": [
+      "वार्ता का दौर",
+      "बातचीत का दौर"
      ]
     },
     "pos": "noun",
@@ -853,6 +891,36 @@
     "block_notes": {
      "अगले": "other meaning, see counterexample: बातचीत का अगले दौर में निर्णय होगा।"
     }
+   },
+   {
+    "id": "दौर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वार्ता का दौर",
+      "वार्ता का चरण"
+     ],
+     [
+      "बातचीत का दौर",
+      "बातचीत का चरण"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वार्ता का दौर कल फिर होगा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

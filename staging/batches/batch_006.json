@@ -919,7 +919,7 @@
  {
   "lemma": "रुझान",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -934,6 +934,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "ओर",
+      "तरफ़"
      ]
     },
     "pos": "noun",
@@ -954,8 +958,40 @@
     "examples": [
      "विपणि का रुझान ऊपर है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बच्चे का संगीत की ओर रुझान है।"
+    ]
+   },
+   {
+    "id": "रुझान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "ओर",
+      "तरफ़"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रुझान",
+      "रुचि"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बच्चे का संगीत की ओर रुझान है।"
+    ],
+    "counterexamples": [
+     "विपणि का रुझान ऊपर है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],

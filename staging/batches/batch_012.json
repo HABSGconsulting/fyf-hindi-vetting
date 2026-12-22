@@ -1774,7 +1774,7 @@
  {
   "lemma": "काफ़ी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1789,6 +1789,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "काफ़ी हद तक",
+      "काफ़ी अधिक",
+      "काफ़ी ज़्यादा",
+      "काफ़ी कम"
      ]
     },
     "pos": "adjective",
@@ -1804,6 +1810,65 @@
     "agreement_check": false,
     "examples": [
      "इतनी बचत काफ़ी है।"
+    ],
+    "counterexamples": [
+     "यह अनुमान काफ़ी हद तक ठीक निकला।"
+    ]
+   },
+   {
+    "id": "काफ़ी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "काफ़ी हद तक",
+      "बहुत सीमा तक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह अनुमान काफ़ी हद तक ठीक निकला।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "काफ़ी.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "काफ़ी अधिक",
+      "बहुत अधिक"
+     ],
+     [
+      "काफ़ी ज़्यादा",
+      "बहुत अधिक"
+     ],
+     [
+      "काफ़ी कम",
+      "बहुत थोड़ा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस वर्ष का व्यय काफ़ी अधिक रहा।"
     ],
     "counterexamples": [],
     "counterexample_needed": true

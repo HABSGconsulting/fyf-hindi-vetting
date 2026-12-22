@@ -565,7 +565,7 @@
  {
   "lemma": "दायरा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -580,6 +580,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "के दायरे में",
+      "के दायरे से"
      ]
     },
     "pos": "noun",
@@ -604,8 +608,39 @@
     "examples": [
      "कर का दायरा बढ़ा।"
     ],
+    "counterexamples": [
+     "यह आय कर के दायरे में आती है।"
+    ]
+   },
+   {
+    "id": "दायरा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "के दायरे में",
+      "की परिधि में"
+     ],
+     [
+      "के दायरे से",
+      "की परिधि से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह आय कर के दायरे में आती है।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1936,7 +1971,7 @@
  {
   "lemma": "ख़ुद",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -1951,6 +1986,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "ख़ुद-ब-ख़ुद",
+      "ख़ुद ब ख़ुद"
      ]
     },
     "pos": "adverb",
@@ -1967,8 +2006,39 @@
     "examples": [
      "अपना हिसाब ख़ुद रखें।"
     ],
+    "counterexamples": [
+     "किस्त ख़ुद-ब-ख़ुद कट जाती है।"
+    ]
+   },
+   {
+    "id": "ख़ुद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "ख़ुद-ब-ख़ुद",
+      "अपने आप"
+     ],
+     [
+      "ख़ुद ब ख़ुद",
+      "अपने आप"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किस्त ख़ुद-ब-ख़ुद कट जाती है।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

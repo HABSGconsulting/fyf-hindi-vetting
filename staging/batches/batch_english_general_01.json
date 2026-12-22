@@ -1052,7 +1052,7 @@
  {
   "lemma": "पार्टी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -1066,6 +1066,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "पार्टी देना",
+      "पार्टी दी"
      ]
     },
     "pos": "noun",
@@ -1087,6 +1091,37 @@
     "agreement_check": true,
     "examples": [
      "अनुबंध की दूसरी पार्टी कौन है?"
+    ],
+    "counterexamples": [
+     "नौकरी लगने पर उसने पार्टी दी।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "पार्टी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "पार्टी देना",
+      "भोज देना"
+     ],
+     [
+      "पार्टी दी",
+      "भोज दिया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "नौकरी लगने पर उसने पार्टी दी।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,

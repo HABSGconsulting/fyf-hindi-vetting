@@ -2,7 +2,7 @@
  {
   "lemma": "लार्ज",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -17,8 +17,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "कैप"
+     "not_within": [
+      "लार्ज कैप"
      ]
     },
     "pos": "adjective",
@@ -37,10 +37,33 @@
     ],
     "counterexamples": [
      "लार्ज कैप निधि चुनें।"
+    ]
+   },
+   {
+    "id": "लार्ज.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लार्ज कैप",
+      "बृहत् पूँजीकरण (Large-cap)"
+     ]
     ],
-    "block_notes": {
-     "कैप": "other meaning, see counterexample: लार्ज कैप निधि चुनें।"
-    }
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "लार्ज कैप समवाय आकार में बड़ी होती हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -252,7 +275,7 @@
  {
   "lemma": "स्मॉल",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -267,8 +290,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "कैप"
+     "not_within": [
+      "स्मॉल कैप"
      ]
     },
     "pos": "adjective",
@@ -287,10 +310,33 @@
     ],
     "counterexamples": [
      "स्मॉल कैप निधि चुनें।"
+    ]
+   },
+   {
+    "id": "स्मॉल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्मॉल कैप",
+      "लघु पूँजीकरण (Small-cap)"
+     ]
     ],
-    "block_notes": {
-     "कैप": "other meaning, see counterexample: स्मॉल कैप निधि चुनें।"
-    }
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "स्मॉल कैप में उतार-चढ़ाव तीखा होता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1253,7 +1299,7 @@
  {
   "lemma": "हेडलाइन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1267,6 +1313,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "हेडलाइन मुद्रास्फीति"
      ]
     },
     "pos": "noun",
@@ -1289,8 +1338,35 @@
     "examples": [
      "हेडलाइन देखकर न बेचें।"
     ],
+    "counterexamples": [
+     "हेडलाइन मुद्रास्फीति में भोजन और ईंधन भी गिने जाते हैं।"
+    ]
+   },
+   {
+    "id": "हेडलाइन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हेडलाइन मुद्रास्फीति",
+      "समग्र मुद्रास्फीति (Headline Inflation)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हेडलाइन मुद्रास्फीति में भोजन और ईंधन भी गिने जाते हैं।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

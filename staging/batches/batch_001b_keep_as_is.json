@@ -1749,7 +1749,7 @@
  {
   "lemma": "गिरवी",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1764,6 +1764,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "गिरवी रखना",
+      "गिरवी रखा",
+      "गिरवी रखे",
+      "गिरवी रखी"
      ]
     },
     "pos": "noun",
@@ -1786,8 +1792,47 @@
     "examples": [
      "घर गिरवी रखकर ऋण लिया।"
     ],
+    "counterexamples": [
+     "किसान को खेत गिरवी रखना पड़ा।"
+    ]
+   },
+   {
+    "id": "गिरवी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "गिरवी रखना",
+      "बंधक रखना"
+     ],
+     [
+      "गिरवी रखा",
+      "बंधक रखा"
+     ],
+     [
+      "गिरवी रखे",
+      "बंधक रखे"
+     ],
+     [
+      "गिरवी रखी",
+      "बंधक रखी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "किसान को खेत गिरवी रखना पड़ा।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

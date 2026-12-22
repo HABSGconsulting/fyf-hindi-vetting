@@ -1645,7 +1645,7 @@
  {
   "lemma": "पॉलिसी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1662,6 +1662,10 @@
      ],
      "not_prev_any": [
       "निजता"
+     ],
+     "not_within": [
+      "मौद्रिक पॉलिसी",
+      "राजकोषीय पॉलिसी"
      ]
     },
     "pos": "noun",
@@ -1693,6 +1697,36 @@
     "block_notes": {
      "निजता": "other meaning, see counterexample: निजता पॉलिसी पढ़ें।"
     }
+   },
+   {
+    "id": "पॉलिसी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मौद्रिक पॉलिसी",
+      "मौद्रिक नीति (Monetary Policy)"
+     ],
+     [
+      "राजकोषीय पॉलिसी",
+      "राजकोषीय नीति (Fiscal Policy)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मौद्रिक पॉलिसी ब्याज दर पर असर डालती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -4201,7 +4235,7 @@
  {
   "lemma": "सेक्टर",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -4218,6 +4252,10 @@
      ],
      "not_next_any": [
       "#NUM"
+     ],
+     "not_within": [
+      "सेक्टर फंड",
+      "सेक्टर फंडों"
      ]
     },
     "pos": "noun",
@@ -4242,6 +4280,36 @@
     "block_notes": {
      "#NUM": "other meaning, see counterexample: वह सेक्टर 15 में रहता है।"
     }
+   },
+   {
+    "id": "सेक्टर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सेक्टर फंड",
+      "क्षेत्रीय निधि (Sector Fund)"
+     ],
+     [
+      "सेक्टर फंडों",
+      "क्षेत्रीय निधियों (Sector Fund)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "सेक्टर फंड एक ही उद्योग पर टिका होता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -4386,7 +4454,7 @@
  {
   "lemma": "कमीशन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -4401,8 +4469,9 @@
       "नहीं",
       "तो"
      ],
-     "not_prev_any": [
-      "वेतन"
+     "not_within": [
+      "वेतन कमीशन",
+      "चुनाव कमीशन"
      ]
     },
     "pos": "noun",
@@ -4426,10 +4495,37 @@
     "counterexamples": [
      "वेतन कमीशन की रिपोर्ट आई।"
     ],
-    "needs_review": true,
-    "block_notes": {
-     "वेतन": "other meaning, see counterexample: वेतन कमीशन की रिपोर्ट आई।"
-    }
+    "needs_review": true
+   },
+   {
+    "id": "कमीशन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वेतन कमीशन",
+      "वेतन आयोग"
+     ],
+     [
+      "चुनाव कमीशन",
+      "निर्वाचन आयोग"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "नया वेतन कमीशन अपनी रिपोर्ट देगा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -4619,7 +4715,7 @@
  {
   "lemma": "बजट",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -4636,6 +4732,13 @@
      ],
      "not_next_any": [
       "फ़ोन"
+     ],
+     "not_within": [
+      "बजट बनाना",
+      "बजट बनाने",
+      "बजट बनाएँ",
+      "कम बजट",
+      "बजट के भीतर"
      ]
     },
     "pos": "noun",
@@ -4654,7 +4757,7 @@
     ],
     "agreement_check": false,
     "examples": [
-     "महीने का बजट बनाएँ।"
+     "सरकार का बजट आज आएगा।"
     ],
     "counterexamples": [
      "यह एक बजट फ़ोन है।"
@@ -4662,6 +4765,70 @@
     "block_notes": {
      "फ़ोन": "other meaning, see counterexample: यह एक बजट फ़ोन है।"
     }
+   },
+   {
+    "id": "बजट.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बजट बनाना",
+      "व्यय-योजना बनाना"
+     ],
+     [
+      "बजट बनाने",
+      "व्यय-योजना बनाने"
+     ],
+     [
+      "बजट बनाएँ",
+      "व्यय-योजना बनाएँ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "हर महीने घर का बजट बनाना अच्छी आदत है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "बजट.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कम बजट",
+      "सीमित व्यय"
+     ],
+     [
+      "बजट के भीतर",
+      "निश्चित व्यय के भीतर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कम बजट में भी यात्रा हो सकती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -5254,7 +5421,7 @@
  {
   "lemma": "गारंटी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -5268,6 +5435,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "कोई गारंटी नहीं",
+      "इसकी गारंटी नहीं"
      ]
     },
     "pos": "noun",
@@ -5290,10 +5461,41 @@
     ],
     "agreement_check": false,
     "examples": [
-     "लाभ की कोई गारंटी नहीं है।"
+     "इस घड़ी पर एक वर्ष की गारंटी है।"
+    ],
+    "counterexamples": [
+     "कल वर्षा होगी, इसकी गारंटी नहीं।"
+    ]
+   },
+   {
+    "id": "गारंटी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कोई गारंटी नहीं",
+      "कोई निश्चितता नहीं"
+     ],
+     [
+      "इसकी गारंटी नहीं",
+      "यह निश्चित नहीं"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कल वर्षा होगी, इसकी गारंटी नहीं।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -6257,7 +6459,7 @@
  {
   "lemma": "डेटा",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -6272,8 +6474,8 @@
       "नहीं",
       "तो"
      ],
-     "not_prev_any": [
-      "मोबाइल"
+     "not_within": [
+      "मोबाइल डेटा"
      ]
     },
     "pos": "noun",
@@ -6298,10 +6500,33 @@
     ],
     "counterexamples": [
      "मोबाइल डेटा बंद करें।"
+    ]
+   },
+   {
+    "id": "डेटा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मोबाइल डेटा",
+      "अंतर्जाल आँकड़े (Mobile Data)"
+     ]
     ],
-    "block_notes": {
-     "मोबाइल": "other meaning, see counterexample: मोबाइल डेटा बंद करें।"
-    }
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आज मेरा मोबाइल डेटा समाप्त हो गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

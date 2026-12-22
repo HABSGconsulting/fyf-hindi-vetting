@@ -715,7 +715,7 @@
  {
   "lemma": "ट्रांसफर",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -732,6 +732,10 @@
      ],
      "not_next_any": [
       "ऑर्डर"
+     ],
+     "not_within": [
+      "तबादला ट्रांसफर",
+      "ट्रांसफर पर"
      ]
     },
     "pos": "noun",
@@ -758,6 +762,36 @@
     "block_notes": {
      "ऑर्डर": "other meaning, see counterexample: उनका ट्रांसफर ऑर्डर आया।"
     }
+   },
+   {
+    "id": "ट्रांसफर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तबादला ट्रांसफर",
+      "स्थानांतरण"
+     ],
+     [
+      "ट्रांसफर पर",
+      "स्थानांतरण पर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पिताजी का ट्रांसफर पर जाना तय है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
