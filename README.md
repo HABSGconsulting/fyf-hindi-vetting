@@ -31,7 +31,7 @@ hindi-vet content/guides/my-guide.hi.md        # files or folders
 hindi-vet content --json                       # machine-readable
 ```
 
-Exit code is 1 for error-severity findings. Use `--report-only` to gather findings without failing;
+Exit code is 1 for error-severity findings and 2 for a missing path. Use `--report-only` to gather findings without failing;
 structured draft rules are excluded unless `--include-drafts` is supplied.
 
 ## Repo-specific exceptions
@@ -58,7 +58,9 @@ Supported keys: `keep_as_is`, `exact_only` (lists) and `urdu_to_hindi`, `stiff_a
 
 - Folds only क़/ख़/ग़/ज़/फ़ nukta variants; keeps ड़ and ढ़ distinct.
 - Preserves legacy register matching while structured rules move to explicit forms.
-- Skips front matter, link targets and approved multi-word phrases.
+- Skips front matter, link targets and approved words and phrases (whole matches only).
+- Checks each part of a hyphenated compound.
+- The language rules are in [`EDITORIAL_POLICY.md`](EDITORIAL_POLICY.md).
 - Structured rules run in this order: tier 0 preserve, tier 2 phrase, tier 1 exact/inflected, then tier 3 advisory.
 - Longer phrase/preserve matches lock their spans so shorter rules cannot fire inside them.
 

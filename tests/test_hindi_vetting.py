@@ -70,10 +70,9 @@ class VetTests(unittest.TestCase):
         self.assertNotEqual(norm("ड़"), norm("ड"))
         self.assertNotEqual(norm("ढ़"), norm("ढ"))
 
-    def test_hyphenated_prefix_does_not_match_bare_legacy_prefix(self):
-        register = {"urdu_to_hindi": {"गैर": "पराए"}, "stiff_academic": {}}
-        self.assertEqual(h.vet_text("गैर-सरकारी संस्था", register), [])
-        self.assertEqual(len(h.vet_text("गैर संस्था", register)), 1)
+    def test_hyphenated_parts_are_each_checked(self):
+        for text in ("साल-दर-साल", "साल-भर", "कर्ज़-मुक्त", "ज़्यादा-से-ज़्यादा", "गैर-बैंकिंग"):
+            self.assertTrue(terms(text), text)
 
     def test_explicit_prefix_rules_match_only_listed_compounds(self):
         prefix = rule(
@@ -262,6 +261,71 @@ class VetTests(unittest.TestCase):
         report = json.loads(output.getvalue())
         self.assertEqual(report["errors"], 0)
         self.assertTrue(report["pending_warnings"][str(target)])
+
+def found(text, **kwargs):
+    return [(f["found"], f["suggestion"]) for f in h.vet_text(text, REG, **kwargs)]
+
+
+class RegressionTests(unittest.TestCase):
+    def test_keep_words_mask_whole_words_only(self):
+        for text in ("गोदाम", "बीमार", "बीमारी", "ज़मानत", "ज़माना", "सौदागर", "बेसब्र", "स्टोकेस्टिक"):
+            self.assertTrue(terms(text), text)
+        self.assertEqual(terms("दाम और बीमा"), [])
+
+    def test_derived_forms_get_their_own_suggestion(self):
+        expected = {
+            "कानूनों": "विधियों", "कारोबारों": "व्यापारों", "कारोबारियों": "व्यवसायियों",
+            "किताबें": "पुस्तकें", "किताबी": "पुस्तकीय", "मौसमी": "ऋतुगत",
+            "ख़रीदारों": "क्रेताओं", "ख़रीदारी": "क्रय",
+            "ज़िम्मेदारी": "उत्तरदायित्व", "ज़िम्मेदारियों": "उत्तरदायित्वों",
+        }
+        for word, suggestion in expected.items():
+            self.assertEqual([s for _, s in found(word)], [suggestion], word)
+
+    def test_inflection_never_resolves_to_an_exact_only_word(self):
+        self.assertEqual([s for _, s in found("पेशे")], ["व्यवसाय"])
+
+    def test_tezi_se_phrase_is_separate_from_market_tezi(self):
+        self.assertEqual([s for _, s in found("तेज़ी से")], ["तीव्रता से"])
+        self.assertEqual([s for _, s in found("तेज़ी")], ["उछाल / तीव्र वृद्धि"])
+
+    def test_drafts_only_add_findings(self):
+        text = "तेज़ी से कम ज़िम्मेदारी वाले ख़रीदारों की गैर-बैंकिंग संस्था"
+        default = found(text)
+        with_drafts = found(text, include_drafts=True)
+        for finding in default:
+            self.assertIn(finding, with_drafts)
+        draft = rule("draft-keep", 0, "preserve", "साल", status="draft")
+        register = {"urdu_to_hindi": {"साल": "वर्ष"}, "rules": [draft]}
+        self.assertEqual(len(h.vet_text("हर साल", register, include_drafts=True)), 1)
+
+    def test_local_draft_cannot_replace_approved_rule(self):
+        shared = rule("same-id", 2, "replace", "कम से कम")
+        local = rule("same-id", 2, "replace", "कम से कम", status="draft")
+        merged = h.merge_local({"rules": [shared]}, {"rules": [local]})
+        self.assertIn(shared, merged["rules"])
+
+    def test_register_edits_are_seen_without_restart(self):
+        register = {"urdu_to_hindi": {"साल": "वर्ष"}}
+        self.assertEqual(len(h.vet_text("साल", register)), 1)
+        register["keep_as_is"] = ["साल"]
+        self.assertEqual(h.vet_text("साल", register), [])
+
+    def test_every_draft_rule_can_be_approved(self):
+        register = json.loads(json.dumps(h.load_register()))
+        for item in register["rules"]:
+            item["status"] = "approved"
+            if item["action"] == "replace":
+                item["severity"] = "warn" if item["tier"] == 3 else "error"
+        self.assertEqual(validate_register_data(register)[0], [])
+
+    def test_missing_path_fails(self):
+        for name in ("no-such-file.hi.md", '"\\340\\244\\250.hi.md"'):
+            with mock.patch("sys.argv", ["hindi-vet", name]), contextlib.redirect_stderr(io.StringIO()):
+                with self.assertRaises(SystemExit) as exit_info:
+                    h.main()
+            self.assertEqual(exit_info.exception.code, 2)
+
 
 class LocalRegisterTests(unittest.TestCase):
     def test_local_keep_as_is_allows_word(self):

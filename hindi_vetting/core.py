@@ -3,6 +3,7 @@ import argparse
 import json
 import re
 import sys
+from functools import lru_cache
 from pathlib import Path
 
 from .schema import folded, rule_forms, validate_register
@@ -14,7 +15,8 @@ DEFAULT_REGISTER_PATH = MODULE_DIR / "hindi_register.json"
 LOCAL_REGISTER_NAME = "hindi_register.local.json"
 PENDING_REGISTER_NAME = "hindi_register.pending.json"
 SUFFIXES = ["ियाँ", "ियों", "िया", "ओं", "एँ", "ों", "ें", "ीं", "ो", "े", "ी", "ा", "ए"]
-DEV_TOKEN = r"\u0900-\u0963\u0966-\u097f\u200c\u200d-"
+# The hyphen is deliberately not a token character: each part of a compound is checked.
+DEV_TOKEN = r"\u0900-\u0963\u0966-\u097f\u200c\u200d"
 BOUNDARY_LEFT = rf"(?<![{DEV_TOKEN}])"
 BOUNDARY_RIGHT = rf"(?![{DEV_TOKEN}])"
 
@@ -30,7 +32,10 @@ def _merge_rules(base_rules, extra_rules):
     positions = {rule.get("id"): index for index, rule in enumerate(merged) if rule.get("id")}
     for rule in extra_rules:
         rule_id = rule.get("id")
-        if rule_id and rule_id in positions:
+        # A draft must never replace an approved rule that happens to share its id.
+        if rule_id and rule_id in positions and not (
+            merged[positions[rule_id]].get("status") == "approved" and rule.get("status") != "approved"
+        ):
             merged[positions[rule_id]] = rule
         else:
             merged.append(rule)
@@ -116,18 +121,17 @@ def _structured_matches(line, rules, tier, locked):
     return accepted
 
 
-def _legacy_rules(register):
-    keep_set = set(register.get("keep_as_is", []))
-    exact = {norm(word) for word in register.get("exact_only", [])}
+@lru_cache(maxsize=32)
+def _compile_legacy(sections, keep, exact_only):
+    """Compile the flat register once. Arguments are tuples so the register contents are the cache key."""
+    keep_set = set(keep)
+    exact = {norm(word) for word in exact_only}
     by_term = {}
     patterns = []
-    for section in ("urdu_to_hindi", "stiff_academic"):
-        mapping = register.get(section, {})
-        if not isinstance(mapping, dict):
-            continue
-        for bad_word, good_word in mapping.items():
-            clean_bad = str(bad_word).strip("* ").strip()
-            suggestion = str(good_word).strip()
+    for section, items in sections:
+        for bad_word, good_word in items:
+            clean_bad = bad_word.strip("* ").strip()
+            suggestion = good_word.strip()
             if not clean_bad or norm(clean_bad) == norm(suggestion):
                 continue
             if not re.search(r"[\u0900-\u097f]", clean_bad) or clean_bad in keep_set:
@@ -135,65 +139,75 @@ def _legacy_rules(register):
             term = norm(clean_bad)
             if term in by_term:
                 continue
-            rule = {
-                "term": clean_bad,
-                "suggestion": suggestion,
-                "category": section,
-                "tier": 1,
-                "severity": "error",
-            }
-            by_term[term] = rule
+            by_term[term] = (clean_bad, suggestion, section)
             if term in exact:
                 patterns.append(re.escape(term))
             else:
                 stem = term[:-1] if term.endswith("\u093e") and len(term) > 2 else term
-                suffixes = ["ियाँ", "ियों", "िया", "ओं", "एँ", "ों", "ें", "ीं", "ो", "े", "ी", "ा", "ए"]
-                patterns.append(re.escape(stem) + "(?:" + "|".join(map(re.escape, suffixes)) + ")?")
+                patterns.append(re.escape(stem) + "(?:" + "|".join(map(re.escape, SUFFIXES)) + ")?")
     patterns.sort(key=len, reverse=True)
     regex = re.compile(BOUNDARY_LEFT + "(?:" + "|".join(patterns) + ")" + BOUNDARY_RIGHT) if patterns else None
-    return regex, by_term
+    phrases = sorted({norm(phrase) for phrase in keep_set if phrase}, key=len, reverse=True)
+    mask = (
+        re.compile(BOUNDARY_LEFT + "(?:" + "|".join(map(re.escape, phrases)) + ")" + BOUNDARY_RIGHT)
+        if phrases else None
+    )
+    return regex, by_term, frozenset(exact), mask
 
 
-def _legacy_lookup(word, by_term):
+def _compiled(register):
+    sections = []
+    for section in ("urdu_to_hindi", "stiff_academic"):
+        mapping = register.get(section, {})
+        if isinstance(mapping, dict):
+            sections.append((section, tuple((str(k), str(v)) for k, v in mapping.items())))
+    return _compile_legacy(
+        tuple(sections),
+        tuple(register.get("keep_as_is", [])),
+        tuple(register.get("exact_only", [])),
+    )
+
+
+def _legacy_lookup(word, by_term, exact):
     if word in by_term:
         return by_term[word]
-    suffixes = ["ियाँ", "ियों", "िया", "ओं", "एँ", "ों", "ें", "ीं", "ो", "े", "ी", "ा", "ए"]
-    for suffix in sorted(suffixes, key=len, reverse=True):
+    for suffix in sorted(SUFFIXES, key=len, reverse=True):
         if word.endswith(suffix):
             stem = word[:-len(suffix)]
             for candidate in (stem, stem + "\u093e"):
-                if candidate in by_term:
+                # An exact_only entry never claims an inflected form.
+                if candidate in by_term and candidate not in exact:
                     return by_term[candidate]
     return None
 
 
-def _mask_line(line, keep_phrases):
+def _mask_line(line, mask):
+    """Drop link targets and blank out approved words and phrases, matching them whole only."""
     clean = re.sub(r"\(https?://[^)]+\)", "", line)
     clean = re.sub(r"\(/[^)]+\)", "", clean)
     clean = norm(clean)
-    for phrase in sorted(keep_phrases, key=len, reverse=True):
-        clean = clean.replace(norm(phrase), " ")
-    return clean
+    return mask.sub(" ", clean) if mask else clean
 
 
-def _legacy_matches(line, line_no, locked, register):
+def _legacy_matches(line, line_no, locked, compiled):
     results = []
-    legacy_rx, legacy_by_term = _legacy_rules(register)
-    if not legacy_rx:
+    regex, by_term, exact, _mask = compiled
+    if not regex:
         return results
-    for match in legacy_rx.finditer(line):
+    for match in regex.finditer(line):
         if _overlaps(match.span(), locked):
             continue
-        legacy = _legacy_lookup(match.group(0), legacy_by_term)
+        legacy = _legacy_lookup(match.group(0), by_term, exact)
         if not legacy:
             continue
+        term, suggestion, category = legacy
         locked.append(match.span())
         results.append({
             "line": line_no,
-            "term": legacy["term"],
+            "term": term,
             "found": match.group(0),
-            "suggestion": legacy["suggestion"],
-            "category": legacy["category"],
+            "suggestion": suggestion,
+            "category": category,
             "tier": 1,
             "severity": "error",
             "status": "approved",
@@ -202,16 +216,12 @@ def _legacy_matches(line, line_no, locked, register):
     return results
 
 
-def _line_findings(line, line_no, register, include_drafts=False, domain=None):
+def _rule_findings(line, line_no, rules, tier, locked):
     findings = []
-    locked = []
-    rules = _active_rules(register, include_drafts=include_drafts, domain=domain)
-    preserve = [r for r in rules if r.get("action") == "preserve"]
-    _structured_matches(line, preserve, 0, locked)
-
-    structured = [r for r in rules if r.get("action") == "replace"]
-    for _start, _end, rule, found, target in _structured_matches(line, structured, 2, locked):
+    for start, _end, rule, found, target in _structured_matches(line, rules, tier, locked):
         suggestion = target or rule.get("preferred", "")
+        if tier == 3:
+            suggestion = rule.get("guidance") or suggestion or "संदर्भ के अनुसार वाक्यांश जाँचें"
         findings.append({
             "line": line_no,
             "term": rule.get("source", found),
@@ -219,44 +229,32 @@ def _line_findings(line, line_no, register, include_drafts=False, domain=None):
             "suggestion": suggestion,
             "category": rule.get("category", "contextual"),
             "rule_id": rule.get("id"),
-            "tier": 2,
-            "severity": rule.get("severity", "info") if rule.get("status") == "approved" else "info",
-            "status": rule.get("status"),
-            "_start": _start,
-        })
-
-    for start, _end, rule, found, target in _structured_matches(line, structured, 1, locked):
-        findings.append({
-            "line": line_no,
-            "term": rule.get("source", found),
-            "found": found,
-            "suggestion": target or rule.get("preferred", ""),
-            "category": rule.get("category", "contextual"),
-            "rule_id": rule.get("id"),
-            "tier": 1,
+            "tier": tier,
             "severity": rule.get("severity", "info") if rule.get("status") == "approved" else "info",
             "status": rule.get("status"),
             "_start": start,
         })
+    return findings
 
-    findings.extend(_legacy_matches(line, line_no, locked, register))
-    for tier in (3,):
-        for start, _end, rule, found, target in _structured_matches(line, structured, tier, locked):
-            suggestion = target or rule.get("preferred", "")
-            if tier == 3:
-                suggestion = rule.get("guidance") or suggestion or "संदर्भ के अनुसार वाक्यांश जाँचें"
-            findings.append({
-                "line": line_no,
-                "term": rule.get("source", found),
-                "found": found,
-                "suggestion": suggestion,
-                "category": rule.get("category", "contextual"),
-                "rule_id": rule.get("id"),
-                "tier": tier,
-                "severity": rule.get("severity", "info") if rule.get("status") == "approved" else "info",
-                "status": rule.get("status"),
-                "_start": start,
-            })
+
+def _line_findings(line, line_no, register, compiled, include_drafts=False, domain=None):
+    rules = _active_rules(register, include_drafts=include_drafts, domain=domain)
+    approved = [r for r in rules if r.get("status") == "approved"]
+    drafts = [r for r in rules if r.get("status") != "approved" and r.get("action") == "replace"]
+
+    locked = []
+    _structured_matches(line, [r for r in approved if r.get("action") == "preserve"], 0, locked)
+    preserved = list(locked)
+    replace = [r for r in approved if r.get("action") == "replace"]
+    findings = _rule_findings(line, line_no, replace, 2, locked)
+    findings += _rule_findings(line, line_no, replace, 1, locked)
+    findings += _legacy_matches(line, line_no, locked, compiled)
+    findings += _rule_findings(line, line_no, replace, 3, locked)
+
+    # Drafts are a separate pass: they add information and can never hide an approved finding.
+    draft_locked = list(preserved)
+    for tier in (2, 1, 3):
+        findings += _rule_findings(line, line_no, drafts, tier, draft_locked)
 
     findings.sort(key=lambda finding: (finding["line"], finding.get("_start", 0)))
     for finding in findings:
@@ -267,6 +265,7 @@ def _line_findings(line, line_no, register, include_drafts=False, domain=None):
 def vet_text(text, register=None, include_drafts=False, domain=None):
     reg = register if register is not None else load_register()
     findings = []
+    compiled = _compiled(reg)
     in_front_matter = False
     for line_no, line in enumerate(text.splitlines(), 1):
         stripped = line.strip()
@@ -277,10 +276,10 @@ def vet_text(text, register=None, include_drafts=False, domain=None):
             if stripped == "---":
                 in_front_matter = False
             continue
-        masked = _mask_line(line, reg.get("keep_as_is", []))
+        masked = _mask_line(line, compiled[3])
         if not masked.strip():
             continue
-        findings.extend(_line_findings(masked, line_no, reg, include_drafts, domain))
+        findings.extend(_line_findings(masked, line_no, reg, compiled, include_drafts, domain))
     return findings
 
 
@@ -369,6 +368,12 @@ def main():
         help=f"repo-specific exceptions (default: ./{LOCAL_REGISTER_NAME} if it exists)",
     )
     args = parser.parse_args()
+    named = [*args.targets, args.local_register, args.pending_register]
+    missing = [name for name in named if name is not None and not Path(name).exists()]
+    if missing:
+        for name in missing:
+            print(f"ERROR: path not found: {name}", file=sys.stderr)
+        sys.exit(2)
     reg = load_register(args.register)
     local_path = Path(args.local_register) if args.local_register else Path(LOCAL_REGISTER_NAME)
     if local_path.is_file():

@@ -4,7 +4,7 @@ name: Vet Hindi (reusable)
 #
 #   jobs:
 #     hindi:
-#       uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.9.0
+#       uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1
 #       with:
 #         paths: 'content/**/*.hi.md'
 #
@@ -20,7 +20,7 @@ on:
       version:
         description: 'Tag of fyf-hindi-vetting to install (match the tag in the uses: line)'
         type: string
-        default: 'v1.9.0'
+        default: 'v1'
       all_files:
         description: 'Vet every matching file instead of only changed ones'
         type: boolean
@@ -44,10 +44,13 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: |
           read -ra PATHSPECS <<< "$PATHS"
+          # -z keeps Hindi and spaced filenames intact; plain output quotes them as \340\244... escapes.
+          LIST="$(mktemp)"
           if [ "$ALL_FILES" = "true" ] || [ "$EVENT" != "pull_request" ]; then
-            FILES=$(git ls-files -- "${PATHSPECS[@]}")
+            git ls-files -z -- "${PATHSPECS[@]}" > "$LIST"
           else
-            FILES=$(git diff --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- "${PATHSPECS[@]}")
+            git diff -z --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- "${PATHSPECS[@]}" > "$LIST"
           fi
-          if [ -z "$FILES" ]; then echo "No Hindi files to vet."; exit 0; fi
-          hindi-vet $FILES
+          mapfile -d '' -t FILES < "$LIST"
+          if [ "${#FILES[@]}" -eq 0 ]; then echo "No Hindi files to vet."; exit 0; fi
+          hindi-vet -- "${FILES[@]}"

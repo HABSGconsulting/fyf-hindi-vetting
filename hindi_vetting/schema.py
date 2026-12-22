@@ -265,11 +265,11 @@ def validate_register(register):
         for target in targets:
             target_folded = folded(str(target))
             for source in tier1_error_sources:
-                pattern = r"(?<![\u0900-\u097f\u200c\u200d-])" + re.escape(source) + r"(?![\u0900-\u097f\u200c\u200d-])"
+                pattern = r"(?<![\u0900-\u0963\u0966-\u097f\u200c\u200d])" + re.escape(source) + r"(?![\u0900-\u0963\u0966-\u097f\u200c\u200d])"
                 if re.search(pattern, target_folded):
                     errors.append(f"{rule['id']}: replacement emits active tier 1 error source {source!r}")
             for source in tier3_warn_sources:
-                pattern = r"(?<![\u0900-\u097f\u200c\u200d-])" + re.escape(source) + r"(?![\u0900-\u097f\u200c\u200d-])"
+                pattern = r"(?<![\u0900-\u0963\u0966-\u097f\u200c\u200d])" + re.escape(source) + r"(?![\u0900-\u0963\u0966-\u097f\u200c\u200d])"
                 if re.search(pattern, target_folded):
                     warnings.append(f"{rule['id']}: replacement contains tier 3 review word {source!r}")
 

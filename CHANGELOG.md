@@ -3,6 +3,19 @@
 ## 1.9.0
 - Add context-aware tiered replacement and preserve rules, selective nukta matching, and register integrity validation.
 - Keep learner-generated pending words in their existing warning-only format while supporting structured draft rules.
+- Add `EDITORIAL_POLICY.md` (strict pure Hindi, English in brackets, audit of `keep_as_is`).
+- Each part of a hyphenated compound is checked, including गैर- compounds. Words before a danda are matched.
+- `keep_as_is` matches whole words and phrases only.
+- Explicit pure-Hindi forms for plurals and derived words of कानून, कारोबार, किताब, मौसम, ख़रीदार, ज़िम्मेदारी.
+  An inflected form no longer resolves to an `exact_only` word (पेशे now suggests व्यवसाय).
+- तेज़ी से → तीव्रता से is an approved phrase rule; तेज़ी → उछाल / तीव्र वृद्धि.
+- New suggestions: ख़राब → बुरा, नाज़ुक → संवेदनशील, क़लम → लेखनी, फौरन → तुरंत, ग़लत → अनुचित / अशुद्ध,
+  ग़लती → भूल / त्रुटि, बाज़ी → दाँव, घटिया → निकृष्ट, कर्ज़ → ऋण, यकीन → विश्वास.
+- No longer flagged: तुरंत and तात्कालिक (Indic words), दराज (awaiting a pure-Hindi equivalent), and नौकरी and कानूनी
+  (approved in `keep_as_is`, queued for v1.10).
+- Draft rules only add findings; they never hide or downgrade an approved one.
+- The CLI exits with code 2 on a missing path; the reusable workflow handles Hindi and spaced filenames and
+  defaults to the `v1` tag.
 
 ## 1.8.0
 - Flags common Urdu/Persian words the register missed: फ़ायदेमंद, हालांकि (anusvara spelling), माहौल, तलाश, बावजूद, चूंकि, हालात, मामले, ख़बरें, आमतौर, मुक़ाबले, हद, पेश, जल्द, बारीकी, ताकि, शुरुआत, शुरुआती, पैदा, चीज़, तरफ़, साफ़.
