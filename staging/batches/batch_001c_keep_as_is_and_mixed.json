@@ -547,7 +547,7 @@
  {
   "lemma": "सरकार",
   "origin": "fa",
-  "homograph": true,
+  "homograph": false,
   "domain": [
    "policy",
    "economy"
@@ -567,7 +567,6 @@
       "जी"
      ],
      "not_next_any": [
-      "बहादुर",
       "बहादुरों"
      ]
     },
@@ -594,33 +593,6 @@
     "counterexamples": [
      "जी सरकार, अभी आया।"
     ]
-   },
-   {
-    "id": "सरकार.2",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "सरकार बहादुर",
-      "महोदय शासन"
-     ]
-    ],
-    "alternatives": [],
-    "agreement_check": false,
-    "examples": [
-     "सरकार बहादुर का आदेश आया।"
-    ],
-    "counterexamples": [
-     "सरकार ने कर नियम बदले।"
-    ],
-    "needs_review": true
    }
   ],
   "variants": [],
