@@ -124,3 +124,17 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - `बिना` ("without") is Indic; only `इस/उस/किस बिना पर` is flagged.
 - `जबकि` is excluded, under the same ruling as `कि`.
 - `जाता/जाती/जाते` are verb forms, not `ज़ात`.
+
+## Wording rulings (maintainer, 2026-12-22)
+- `बाज़ार` → `विपणि`; `हाट` only in local-market phrases. `सब्ज़ी` is Persian, so the phrase becomes `शाक का हाट`. `काला बाज़ार` → `अवैध विपणि`.
+- `फंड` → `निधि`; `कंपनी` → `समवाय` (`प्रमंडल`); `बैंक` → `अधिकोष`; `एसआईपी` → `व्यवस्थित निवेश योजना`.
+- `म्यूचुअल फंड` → `पारस्परिक निधि`, simpler `साझा निधि`. To flip: swap preferred and alternative on that one row.
+- `ख़रीदना` → `क्रय करना`, everyday `मोल लेना`.
+- `वापसी` is chosen by context; `निवेश पर वापसी` → `निवेश पर प्रतिफल`; `पर वापसी` → `पुनरागमन`.
+- `वापस` is flagged only with a paired verb. `वापस लेना` → `लौटा लेना` (heavier: `प्रत्याहरित करना`).
+- `बदल/बदलना` → `परिवर्तित करना` or `होना`; both are offered when the neighbours do not decide.
+- `कमीज़` → `शर्ट` (exception word), replacing `अंगरखा`.
+- Known exception: `कैंडल` → `मोमदीप`, although `मोम` is of Persian origin. Loan-free alternative: `सिक्थदीप`.
+- Not verified against a government glossary: `समवाय`, `पारस्परिक निधि`, `स्थानक`, `राजकोष विपत्र`, `आदेश बही`.
+- English terms in brackets are shown at first mention in each file only.
+- Official names are listed in `staging/statutory_names.txt`; one-off names use `<!-- hindi-ok: ... -->`.

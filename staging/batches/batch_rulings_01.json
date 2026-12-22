@@ -1,0 +1,448 @@
+[
+ {
+  "lemma": "टी-बिल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "टी-बिल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टी बिल",
+      "राजकोष विपत्र (T-Bill)"
+     ],
+     [
+      "टी बिलों",
+      "राजकोष विपत्रों (T-Bill)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "सरकार टी-बिल जारी करती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "टी",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "टी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टी ब्रेक",
+      "चाय विराम"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "टी ब्रेक में मिलें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "लिफ़्ट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "लिफ़्ट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लिफ़्ट",
+      "उत्थापक (Lift)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "लिफ़्ट बंद है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [
+   "लिफ्ट"
+  ],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कैंची",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कैंची.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कैंची",
+      "कतरनी"
+     ],
+     [
+      "कैंचियाँ",
+      "कतरनियाँ"
+     ],
+     [
+      "कैंचियों",
+      "कतरनियों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कैंची से काग़ज़ काटें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कैंडल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कैंडल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कैंडल",
+      "मोमदीप (Candle)"
+     ]
+    ],
+    "alternatives": [
+     "सिक्थदीप"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "चार्ट की हर कैंडल एक दिन दिखाती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तौलिया",
+  "origin": "pt",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तौलिया.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तौलिया",
+      "अंगोछा"
+     ],
+     [
+      "तौलिए",
+      "अंगोछे"
+     ],
+     [
+      "तौलियों",
+      "अंगोछों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तौलिया सूखा रखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बाल्टी",
+  "origin": "pt",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बाल्टी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बाल्टी",
+      "डोल"
+     ],
+     [
+      "बाल्टियाँ",
+      "डोल"
+     ],
+     [
+      "बाल्टियों",
+      "डोलों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "एक बाल्टी पानी लाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "स्टेशन",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "स्टेशन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्टेशन",
+      "स्थानक (Station)"
+     ],
+     [
+      "स्टेशनों",
+      "स्थानकों (Station)"
+     ]
+    ],
+    "alternatives": [
+     "विराम-स्थल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "स्टेशन पास है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "गिलास",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "गिलास.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "गिलास",
+      "पात्र (Glass)"
+     ],
+     [
+      "गिलासों",
+      "पात्रों (Glass)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "एक गिलास पानी दें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ }
+]

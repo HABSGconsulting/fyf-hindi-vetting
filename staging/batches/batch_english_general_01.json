@@ -1416,7 +1416,8 @@
       "तो"
      ],
      "not_within": [
-      "बुक करना"
+      "बुक करना",
+      "ऑर्डर बुक"
      ]
     },
     "pos": "noun",
@@ -1468,6 +1469,34 @@
     "counterexamples": [
      "यह बुक पढ़ें।"
     ],
+    "needs_review": true
+   },
+   {
+    "id": "बुक.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ऑर्डर बुक",
+      "आदेश बही (Order Book)"
+     ]
+    ],
+    "alternatives": [
+     "क्रय-विक्रय बही"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "ऑर्डर बुक देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],

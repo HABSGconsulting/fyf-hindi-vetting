@@ -106,6 +106,8 @@ def origin_indexes():
         parts = tokens(key.strip("* "))
         if len(parts) == 1 and parts[0] not in indic:
             add(loan, {parts[0]: "unspecified"}, "register-source")
+    for word in word_list("exceptions.txt"):
+        loan.pop(word, None)
     for word in list(loan):
         if word in indic and loan[word][1] in ("register-source", "keep-audit"):
             del loan[word]

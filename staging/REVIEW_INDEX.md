@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (224)
+## Needs review (255)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -10,7 +10,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001a_existing_fixes_and_unsure | रेकरिंग डिपॉजिट | आवर्ती निक्षेप (Recurring Deposit) |  |
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | खाता-बही |
 | batch_001a_existing_fixes_and_unsure | चश्मा | उपनेत्र |  |
-| batch_001a_existing_fixes_and_unsure | कमीज़ | अंगरखा |  |
+| batch_001a_existing_fixes_and_unsure | कमीज़ | शर्ट |  |
 | batch_001a_existing_fixes_and_unsure | तिजोरी | कोष-पेटी | धन-पेटी |
 | batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | टूट-फूट का ढेर |
 | batch_001b_keep_as_is | आदत | बान | स्वभाव; अभ्यास |
@@ -20,19 +20,23 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | किश्त | भाग-भुगतान | अंशिका |
 | batch_001b_keep_as_is | किस्त | भाग-भुगतान | अंशिका |
 | batch_001b_keep_as_is | किस्तों पर | भागों में भुगतान पर |  |
+| batch_001b_keep_as_is | ख़रीदना | क्रय करना | मोल लेना |
 | batch_001b_keep_as_is | ख़ाली हाथ | रीते हाथ |  |
+| batch_001b_keep_as_is | प्याला ख़ाली करना | प्याला रिक्त करना | पी लेना |
 | batch_001b_keep_as_is | जमा | निक्षेप |  |
 | batch_001b_keep_as_is | ज़ब्त | अधिहृत | राज्यसात |
 | batch_001b_keep_as_is | नक़द | रोकड़ |  |
 | batch_001b_keep_as_is | राज्य बनाम | राज्य विरुद्ध |  |
 | batch_001b_keep_as_is | बहाना | टालमटोल | मिस |
-| batch_001b_keep_as_is | शेयर बाज़ार | अंश विपणि | प्रतिभूति विपणि |
-| batch_001b_keep_as_is | बाज़ार | विपणि (Market) |  |
 | batch_001b_keep_as_is | बीमा | सुरक्षा-अनुबंध |  |
 | batch_001b_keep_as_is | बीमा कराना | सुरक्षा-अनुबंध कराना |  |
 | batch_001b_keep_as_is | जीवन बीमा | जीवन सुरक्षा-अनुबंध (Life Insurance) |  |
 | batch_001b_keep_as_is | स्वास्थ्य बीमा | स्वास्थ्य सुरक्षा-अनुबंध (Health Insurance) |  |
 | batch_001b_keep_as_is | लिफाफा | पत्र-कोष |  |
+| batch_001b_keep_as_is | बाज़ार | विपणि | पण्य-क्षेत्र |
+| batch_001b_keep_as_is | सब्ज़ी का बाज़ार | शाक का हाट |  |
+| batch_001b_keep_as_is | शेयर बाज़ार | अंश विपणि | प्रतिभूति विपणि |
+| batch_001b_keep_as_is | काला बाज़ार | अवैध विपणि | काला विपणि |
 | batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला |  |
 | batch_001c_keep_as_is_and_mixed | सलाहकार | परामर्शदाता |  |
 | batch_001c_keep_as_is_and_mixed | घाटे का सौदा | हानिकारक व्यवहार |  |
@@ -100,7 +104,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | बैंक | अधिकोष (Bank) |  |
 | batch_english_bracketed | पावर बैंक | सुवाह्य विद्युत-भंडार (Power Bank) |  |
 | batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | साम्या |
-| batch_english_bracketed | म्यूचुअल फंड | साझा निधि (Mutual Fund) | पारस्परिक निधि; साझा कोष |
+| batch_english_bracketed | म्यूचुअल फंड | पारस्परिक निधि (Mutual Fund) | साझा निधि |
 | batch_english_bracketed | ईएमआई | मासिक भाग-भुगतान (EMI) | समान मासिक अंशिका |
 | batch_english_bracketed | ज़ीएमपी | अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) |  |
 | batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | सुरक्षा-अंशिका |
@@ -109,7 +113,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | अंतर |
 | batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) |  |
-| batch_english_bracketed | कैंडलस्टिक | दीपवर्तिका-आरेख (Candlestick) |  |
+| batch_english_bracketed | कैंडलस्टिक | मोमदीप आरेख (Candlestick) | दीपवर्तिका-आरेख |
 | batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) |  |
 | batch_english_bracketed | बोनस | अधिलाभ (Bonus) |  |
 | batch_english_bracketed | बोनस शेयर | अधिलाभ अंश (Bonus Shares) |  |
@@ -145,6 +149,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_general_01 | डेस्क | सहायता-पटल (Desk) |  |
 | batch_english_general_01 | पार्टी | पक्ष (Party) |  |
 | batch_english_general_01 | बुक करना | पहले से आरक्षित करना |  |
+| batch_english_general_01 | ऑर्डर बुक | आदेश बही (Order Book) | क्रय-विक्रय बही |
 | batch_english_general_01 | मास्क | मुखावरण (Mask) |  |
 | batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) |  |
 | batch_english_general_02 | लाइव | सीधा प्रसारण (Live) |  |
@@ -170,6 +175,14 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_ui_tech_02 | स्क्रॉल करें | सरकाएँ (Scroll) |  |
 | batch_english_ui_tech_02 | स्मार्टफोन | चतुर दूरभाष (Smartphone) |  |
 | batch_english_ui_tech_02 | स्वाइप करें | सरकाएँ (Swipe) |  |
+| batch_rulings_01 | टी बिल | राजकोष विपत्र (T-Bill) |  |
+| batch_rulings_01 | टी ब्रेक | चाय विराम |  |
+| batch_rulings_01 | लिफ़्ट | उत्थापक (Lift) |  |
+| batch_rulings_01 | कैंडल | मोमदीप (Candle) | सिक्थदीप |
+| batch_rulings_01 | तौलिया | अंगोछा |  |
+| batch_rulings_01 | बाल्टी | डोल |  |
+| batch_rulings_01 | स्टेशन | स्थानक (Station) | विराम-स्थल |
+| batch_rulings_01 | गिलास | पात्र (Glass) |  |
 | batch_wave2_001 | वकालत | अधिवक्ता-कर्म | पक्षधरता |
 | batch_wave2_001 | निशानदार | चिह्नित |  |
 | batch_wave2_001 | बकायेदार | चूककर्ता | अदाता |
@@ -178,9 +191,9 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_002 | बराबर आता रहा | निरंतर आता रहा |  |
 | batch_wave2_002 | सिलसिले में | के संबंध में |  |
 | batch_wave2_002 | दस्तक | खटखटाहट | आहट |
-| batch_wave2_003 | वापसी | पुनरागमन | प्रत्यावर्तन; लौटना |
-| batch_wave2_003 | वापस | लौटाकर |  |
-| batch_wave2_003 | वापस आता | लौट आता |  |
+| batch_wave2_003 | बदला | परिवर्तित हुआ |  |
+| batch_wave2_003 | बदला जाता | परिवर्तित किया जाता |  |
+| batch_wave2_003 | बदला | परिवर्तित किया |  |
 | batch_wave2_003 | बदला हुआ | परिवर्तित |  |
 | batch_wave2_003 | चुनाव पर्चा | नामांकन-पत्र |  |
 | batch_wave2_003 | सिक्का जमाना | प्रभुत्व स्थापित करना |  |
@@ -193,6 +206,18 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_003 | मुहर लगाना | स्वीकृति देना |  |
 | batch_wave2_003 | बात में वज़न | बात में दम |  |
 | batch_wave2_003 | मिज़ाज पुर्सी | हालचाल पूछना |  |
+| batch_wave2_003 | वापसी | प्रतिदान |  |
+| batch_wave2_003 | वापसी | निकासी | आहरण |
+| batch_wave2_003 | वापसी | पुनर्प्राप्ति | सुधार |
+| batch_wave2_003 | वापसी | पुनरागमन | प्रत्यावर्तन |
+| batch_wave2_003 | निवेश पर वापसी | निवेश पर प्रतिफल (Return) |  |
+| batch_wave2_003 | वापस आना | लौटना |  |
+| batch_wave2_003 | वापस जाना | लौट जाना |  |
+| batch_wave2_003 | वापस देना | लौटाना |  |
+| batch_wave2_003 | वापस करना | लौटाना |  |
+| batch_wave2_003 | वापस लेना | लौटा लेना | प्रत्याहरित करना |
+| batch_wave2_003 | वापस मिलना | पुनः मिलना | प्रतिदान मिलना |
+| batch_wave2_003 | वापस ख़रीदना | पुनः क्रय करना |  |
 | batch_wave2_004 | फ़सल बीमा कराना | उपज सुरक्षा-अनुबंध कराना |  |
 | batch_wave2_004 | जिंस विपणि | पण्य-वस्तु विपणि (Commodity Market) |  |
 | batch_wave2_004 | बंदरगाह | पत्तन | जलपत्तन |
@@ -201,7 +226,13 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_004 | महसूल चौकी | शुल्क-नाका |  |
 | batch_wave2_005 | में बदल | में परिवर्तन | परिवर्तन |
 | batch_wave2_005 | का बदल | का विकल्प | प्रतिस्थापन |
+| batch_wave2_005 | बदलना | परिवर्तित करना |  |
+| batch_wave2_005 | बदलना | परिवर्तित होना |  |
+| batch_wave2_005 | बदल देना | परिवर्तित कर देना |  |
 | batch_wave2_005 | बदल जाना | परिवर्तित हो जाना |  |
+| batch_wave2_005 | बदल सकता | परिवर्तित कर सकता |  |
+| batch_wave2_005 | बदल सकता | परिवर्तित हो सकता |  |
+| batch_wave2_005 | के बदले में | के स्थान पर |  |
 | batch_wave2_005 | जानी दुश्मन | प्राणघातक शत्रु |  |
 | batch_wave2_005 | मसाला | व्यंजन-द्रव्य |  |
 | batch_wave2_005 | मसाला फिल्म | लोकरंजक चलचित्र |  |
@@ -231,7 +262,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_007 | शटडाउन | कार्य-ठहराव | कार्य-स्थगन |
 | batch_wave2_007 | लॉकआउट | कार्य-स्थगन | कार्य-ठहराव |
 
-## Context-dependent senses (733)
+## Context-dependent senses (726)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -256,11 +287,9 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | कुर्सी | आसन | पीठिका |
 | batch_001b_keep_as_is | ख़रीद | क्रय | मोल लेना |
 | batch_001b_keep_as_is | ख़रीद फ़रोख़्त | क्रय-विक्रय |  |
-| batch_001b_keep_as_is | ख़रीदना | मोल लेना | क्रय करना |
-| batch_001b_keep_as_is | ख़रीद लेना | मोल ले लेना |  |
+| batch_001b_keep_as_is | ख़रीद लेना | क्रय कर लेना | मोल ले लेना |
 | batch_001b_keep_as_is | ख़रीदने की ताक़त | क्रय-शक्ति |  |
 | batch_001b_keep_as_is | ख़ाली | रिक्त | रीता |
-| batch_001b_keep_as_is | ख़ाली कर | रिक्त कर | रीता करना |
 | batch_001b_keep_as_is | ख़ाली करना | रिक्त करना |  |
 | batch_001b_keep_as_is | जमा करना | डालना | भरना; निक्षेप करना |
 | batch_001b_keep_as_is | सावधि जमा | सावधि निक्षेप (Fixed Deposit) |  |
@@ -270,11 +299,9 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | नक़द भुगतान | रोकड़ भुगतान | तुरंत भुगतान |
 | batch_001b_keep_as_is | नक़द कराना | भुनाना |  |
 | batch_001b_keep_as_is | बनाम | की तुलना में | के विरुद्ध |
-| batch_001b_keep_as_is | बाज़ार | हाट | पण्य-क्षेत्र |
-| batch_001b_keep_as_is | बाज़ार भाव | प्रचलित भाव |  |
-| batch_001b_keep_as_is | काला बाज़ार | अवैध व्यापार |  |
 | batch_001b_keep_as_is | शर्त | प्रतिबंध | अनुबंध-नियम |
 | batch_001b_keep_as_is | शर्त लगाना | दाँव लगाना | होड़ करना |
+| batch_001b_keep_as_is | बाज़ार भाव | विपणि मूल्य | प्रचलित भाव |
 | batch_001c_keep_as_is_and_mixed | शामिल | सम्मिलित |  |
 | batch_001c_keep_as_is_and_mixed | शामिल करना | सम्मिलित करना |  |
 | batch_001c_keep_as_is_and_mixed | शामिल होना | भाग लेना |  |
@@ -740,15 +767,15 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | शेयरहोल्डर इक्विटी | अंशधारक पूँजी (Shareholders' Equity) |  |
 | batch_english_bracketed | शेयर | अंश (Share) |  |
 | batch_english_bracketed | शेयर करना | साझा करना |  |
-| batch_english_bracketed | फंड | निधि (Fund) | कोष |
+| batch_english_bracketed | फंड | निधि (Fund) | निधि; कोष |
 | batch_english_bracketed | फंड मैनेजर | निधि प्रबंधक (Fund Manager) |  |
 | batch_english_bracketed | फंड हाउस | निधि संस्थान (Fund House) |  |
 | batch_english_bracketed | आपात फंड | आपातकालीन निधि (Emergency Fund) |  |
 | batch_english_bracketed | फंड करना | धन देना | वित्तपोषण करना |
 | batch_english_bracketed | म्यूचुअल | पारस्परिक (Mutual) | साझा |
 | batch_english_bracketed | म्यूचुअल ट्रांसफर | पारस्परिक स्थानांतरण |  |
-| batch_english_bracketed | एसआईपी | नियमित निवेश योजना (SIP) | क्रमबद्ध निवेश योजना |
-| batch_english_bracketed | एसआईपी रोकना | नियमित निवेश रोकना |  |
+| batch_english_bracketed | एसआईपी | व्यवस्थित निवेश योजना (SIP) | क्रमबद्ध निवेश योजना |
+| batch_english_bracketed | एसआईपी रोकना | व्यवस्थित निवेश रोकना |  |
 | batch_english_bracketed | इश्यू | निर्गम (Issue) |  |
 | batch_english_bracketed | प्रीमियम पर | अंकित मूल्य से ऊपर (Premium) |  |
 | batch_english_bracketed | प्रीमियम सेवा | उत्तम सेवा (Premium) |  |
@@ -803,7 +830,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_general_01 | बुक | पुस्तक (Book) |  |
 | batch_english_general_02 | लाइव भाव | तात्कालिक भाव (Live) |  |
 | batch_english_general_02 | लाइव प्रसारण | सीधा प्रसारण (Live) |  |
-| batch_english_ui_tech_01 | फ़ोन करना | दूरभाष करना |  |
+| batch_english_ui_tech_01 | फ़ोन करना | दूरभाष पर बात करना | संपर्क करना |
 | batch_english_ui_tech_02 | स्क्रीन | पटल (Screen) |  |
 | batch_english_ui_tech_02 | स्क्रीन टाइम | पटल-समय (Screen Time) |  |
 | batch_wave2_001 | नक़दी | रोकड़ | तरल धन |
@@ -851,10 +878,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_003 | मोर्चा खोलना | अभियान छेड़ना |  |
 | batch_wave2_003 | शिकायत | परिवाद | आपत्ति |
 | batch_wave2_003 | शिकायत पेटी | परिवाद-पेटिका |  |
-| batch_wave2_003 | धन वापसी | प्रतिदान | प्रतिदाय (Refund) |
-| batch_wave2_003 | निवेश की वापसी | निवेश की निकासी | पूँजी-निकासी |
-| batch_wave2_003 | ऋण की वापसी | ऋण का पुनर्भुगतान | ऋण-चुकौती |
-| batch_wave2_003 | वापस लेना | लौटा लेना | निरस्त करना |
 | batch_wave2_003 | बदला | प्रतिशोध | प्रतिकार |
 | batch_wave2_003 | जेब | थैली | गोलक |
 | batch_wave2_003 | जेब खर्च | निजी व्यय (Pocket Money) |  |
@@ -891,6 +914,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_003 | नज़रिया रखना | दृष्टिकोण रखना |  |
 | batch_wave2_003 | सुराग़ | संकेत | सूत्र |
 | batch_wave2_003 | सुराग़ लगाना | पता लगाना |  |
+| batch_wave2_003 | धन वापसी | प्रतिदान | प्रतिदाय (Refund) |
 | batch_wave2_004 | याद | स्मरण | स्मृति |
 | batch_wave2_004 | याद रखना | स्मरण रखना |  |
 | batch_wave2_004 | याद दिलाना | स्मरण कराना |  |

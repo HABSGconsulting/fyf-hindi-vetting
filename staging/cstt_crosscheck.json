@@ -2747,9 +2747,11 @@
   "wrong_subject_risk": false,
   "drafted": true,
   "draft_matched": [
+   "निधि",
    "निधि"
   ],
   "draft_matched_in_subject": [
+   "निधि",
    "निधि"
   ]
  },
@@ -3785,9 +3787,7 @@
   "general_only": false,
   "wrong_subject_risk": true,
   "drafted": true,
-  "draft_matched": [
-   "साझा कोष"
-  ],
+  "draft_matched": [],
   "draft_matched_in_subject": []
  },
  {

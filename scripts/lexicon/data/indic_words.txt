@@ -7,3 +7,5 @@ inc: मिला मिली मिले मिलें मिलना
 inc: दूरी हल्का हलका रंग ताला भाड़ा बंदी
 # verb forms of जाना; folding the nukta would otherwise read them as ज़ात
 inc: जाता जाती जाते
+# the verb मिलना; "मिल" as a factory is a separate, unflagged use
+inc: मिल मिला मिली मिले

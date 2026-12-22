@@ -31,19 +31,14 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | हूबहू | 2 | ज्यों का त्यों | easy |
 | पाइपलाइन | 1 | प्रक्रिया में | idiom only |
 | अचार | 1 | अचार (keep) | no plainer Hindi word |
-| गिलास | 1 | गिलास (keep) | no plainer Hindi word |
 | प्याज़ | 1 | पलांडु | very stiff |
 | पापा | 1 | पिताजी | easy |
+| गिलास | 1 | गिलास (keep) | no plainer Hindi word |
 | नतीजतन | 1 | फलस्वरूप; परिणामतः | easy |
 | क़तई | 1 | कदापि; सर्वथा नहीं | कदापि is formal |
 | ऑटो | 0 | स्वचालित | for "automatic" only |
 | व्यू | 0 | दृश्य; मत | depends on sense |
 | गर्दन | 0 | ग्रीवा | very stiff |
-| कैंची | 0 | कतरनी | regional |
-| कैंडल | 0 | दीपिका; मोमबत्ती (मोम is borrowed) | chart sense: दीप |
-| तौलिया | 0 | अंगोछा | अंगोछा is a different cloth |
-| बाल्टी | 0 | डोल | regional |
-| स्टेशन | 0 | ठहराव | loses the meaning |
 | रडार | 0 | no plain word | technical |
 | माउस | 0 | मूषक | sounds odd to readers |
 | खूबसूरती | 0 | सुंदरता | easy |
@@ -57,6 +52,9 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | सिवा | 0 | को छोड़कर; के अतिरिक्त | easy |
 | तमाम | 0 | सब; समस्त | सब is easiest |
 | चाबी | 0 | कुंजी | easy |
+| तौलिया | 0 | अंगोछा | अंगोछा is a different cloth |
+| बाल्टी | 0 | डोल | regional |
+| कैंची | 0 | कतरनी | regional |
 | चाकू | 0 | छुरी | easy |
 | मेज | 0 | पटल | stiff |
 | अलावा | 0 | के अतिरिक्त | drafted in batch_016 |
@@ -73,6 +71,7 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | मोहर | 0 | मुद्रा-चिह्न; छाप | छाप is easy |
 | टेलीविज़न | 0 | दूरदर्शन | also a channel name |
 | सर्किट | 0 | परिपथ | textbook word |
+| स्टेशन | 0 | ठहराव | loses the meaning |
 | सर्जरी | 0 | शल्य-चिकित्सा | textbook word |
 | ऑक्सीजन | 0 | प्राणवायु | understood |
 | ग्राफ़िक्स | 0 | रेखाचित्र | close |
@@ -83,6 +82,7 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | लॉकआउट | 0 | कार्य-ठहराव; कार्य-स्थगन | formal |
 | लीग | 0 | संघ | easy |
 | रीडिंग | 0 | पठन; माप | depends on sense |
+| कैंडल | 0 | दीपिका; मोमबत्ती (मोम is borrowed) | chart sense: दीप |
 
 ## No proposal yet, mostly app or English words (75)
 

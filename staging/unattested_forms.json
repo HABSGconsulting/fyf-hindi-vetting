@@ -1,5 +1,21 @@
 [
  {
+  "batch": "batch_001b_keep_as_is.json",
+  "sense": "ख़रीदना.1",
+  "forms": [
+   "कर",
+   "सकता",
+   "सकती",
+   "सकते",
+   "रहा",
+   "रही",
+   "रहे",
+   "चुका",
+   "चुकी",
+   "चुके"
+  ]
+ },
+ {
   "batch": "batch_001c_keep_as_is_and_mixed.json",
   "sense": "सलाहकार.1",
   "forms": [

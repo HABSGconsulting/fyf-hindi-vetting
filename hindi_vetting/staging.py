@@ -21,6 +21,16 @@ COMMENT = re.compile(r"<!--.*?-->")
 WAIVER = re.compile(r"<!--\s*hindi-ok:\s*(.*?)\s*-->")
 LINK_TARGET = re.compile(r"\((?:https?://|/)[^)]*\)")
 
+# Words whose form depends on the gender or number of a neighbour. An agreement warning is only
+# useful when one of them is near the replaced word.
+AGREEING = frozenset(folded(w) for w in """का की के मेरा मेरी मेरे तेरा तेरी तेरे हमारा हमारी हमारे तुम्हारा तुम्हारी तुम्हारे
+आपका आपकी आपके उसका उसकी उसके इसका इसकी इसके उनका उनकी उनके इनका इनकी इनके जिसका जिसकी जिसके अपना अपनी अपने
+अच्छा अच्छी अच्छे बड़ा बड़ी बड़े छोटा छोटी छोटे नया नयी नई नये नए पुराना पुरानी पुराने पूरा पूरी पूरे सारा सारी सारे
+ऐसा ऐसी ऐसे वैसा वैसी वैसे कैसा कैसी कैसे जैसा जैसी जैसे वाला वाली वाले हुआ हुई हुए होता होती होते करता करती करते
+पड़ता पड़ती पड़ते रहता रहती रहते रहा रही रहे गया गई गए था थी थे सकता सकती सकते""".split())
+AGREEMENT = "check gender/number agreement around the replacement"
+BRACKET = re.compile(r" \([A-Za-z][^()]*\)")
+
 Rule = namedtuple("Rule", "id lemma homograph sense forms prev next not_prev not_next within gaps")
 
 
@@ -104,7 +114,9 @@ def matched_spans(sense, words):
 class Rules:
     """Every staged sense, indexed once by the first token of each source form."""
 
-    def __init__(self, entries):
+    def __init__(self, entries, names=()):
+        # Official names are quoted as they are: their tokens are locked before any rule runs.
+        self.names = tuple(_parts(name) for name in names)
         self.index = {}
         self.entries = len(entries)
         self.senses = 0
@@ -133,6 +145,10 @@ class Rules:
                     bucket = fired if state == "fires" else idle
                     bucket.setdefault((len(parts), start, end), []).append((rule, target))
         locked, found = set(), []
+        for parts in self.names:
+            for start in range(len(words) - len(parts) + 1):
+                if tuple(words[start:start + len(parts)]) == parts:
+                    locked.update(range(start, start + len(parts)))
         for bucket, chosen in ((fired, True), (idle, False)):
             for key in sorted(bucket, key=lambda k: (-k[0], k[1])):
                 _size, start, end = key
@@ -147,23 +163,28 @@ class Rules:
 
 @lru_cache(maxsize=4)
 def load_rules(path):
-    """Compile a batch file, or every *.json batch in a directory. Cached per path."""
+    """Compile a batch file, or every *.json batch in a directory. Cached per path.
+
+    `statutory_names.txt` beside the batch directory lists official names that are never flagged.
+    """
     path = Path(path)
     files = sorted(path.glob("*.json")) if path.is_dir() else [path]
     entries = [e for f in files for e in json.loads(f.read_text(encoding="utf-8"))]
     if not entries:
         raise ValueError(f"no staged entries in {path}")
-    return Rules(entries)
+    names = (path if path.is_dir() else path.parent).parent / "statutory_names.txt"
+    lines = names.read_text(encoding="utf-8").splitlines() if names.is_file() else []
+    return Rules(entries, [line.strip() for line in lines if line.strip() and not line.startswith("#")])
 
 
-def _finding(line_no, found, hits, chosen, homograph_note=True):
+def _finding(line_no, found, hits, chosen, agrees):
     rule = hits[0][0]
     advisories = []
     if not chosen:
         advisories.append("no sense trigger matched; choose by meaning")
-    if any(r.sense.get("agreement_check") for r, _ in hits):
-        advisories.append("check gender/number agreement around the replacement")
-    if rule.homograph and homograph_note:
+    if agrees and any(r.sense.get("agreement_check") for r, _ in hits):
+        advisories.append(AGREEMENT)
+    if rule.homograph:
         advisories.append(f"homograph of an Indic word; if that is meant add <!-- hindi-ok: {found} -->")
     if any(r.sense.get("needs_review") for r, _ in hits):
         advisories.append("suggestion not yet reviewed")
@@ -186,6 +207,8 @@ def vet_text(text, rules):
     """Advisory findings. `<!-- hindi-ok: word, word -->` waives words on its line, or on the next
     line when the comment stands alone."""
     findings, pending, front, comment = [], set(), False, False
+    introduced = set()  # English terms already shown in brackets once in this text
+    warned = set()  # one agreement warning per word per text
     for line_no, line in enumerate(unicodedata.normalize("NFC", text).splitlines(), 1):
         if line_no == 1 and line.strip() == "---":
             front = True
@@ -212,5 +235,15 @@ def vet_text(text, rules):
                 found = segment[matches[start].start():matches[end].end()]
                 if folded(found) in waived or folded(hits[0][0].lemma) in waived:
                     continue
-                findings.append(_finding(line_no, found, hits, chosen))
+                nearby = words[max(0, start - 3):start] + words[end + 1:end + 4]
+                finding = _finding(line_no, found, hits, chosen, any(w in AGREEING for w in nearby))
+                for term in BRACKET.findall(finding["suggestion"]):
+                    if term in introduced:
+                        finding["suggestion"] = finding["suggestion"].replace(term, "")
+                    introduced.add(term)
+                if AGREEMENT in finding["advisories"]:
+                    if finding["term"] in warned:
+                        finding["advisories"].remove(AGREEMENT)
+                    warned.add(finding["term"])
+                findings.append(finding)
     return findings

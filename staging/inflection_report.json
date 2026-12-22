@@ -158,8 +158,8 @@
  {
   "batch": "batch_wave2_003.json",
   "lemma": "वापसी",
-  "sense": "वापसी.1",
-  "reason": "gender unknown: पुनरागमन"
+  "sense": "वापसी.2",
+  "reason": "gender unknown: प्रतिदान"
  },
  {
   "batch": "batch_wave2_004.json",

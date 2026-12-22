@@ -59,7 +59,7 @@ def test_inline_waivers():
 
 def test_agreement_advisory():
     r = rules(("a", [sense("a.1", ("मकान", "घर"), agreement_check=True)], {}))
-    assert any("agreement" in a for a in staging.vet_text("मकान", r)[0]["advisories"])
+    assert any("agreement" in a for a in staging.vet_text("मेरा मकान", r)[0]["advisories"])
 
 
 def test_indic_homographs_stay_silent():
@@ -89,3 +89,40 @@ def test_default_behaviour_is_untouched(tmp_path):
     staged = run("--staging-rules", str(BATCHES))
     assert staged.returncode == 0 and "STAGED RULES" in staged.stdout
     assert run("--staging-rules", str(tmp_path / "missing")).returncode == 2
+
+
+def test_agreement_warning_needs_an_agreeing_neighbour():
+    r = rules(("a", [sense("a.1", ("फंड", "निधि"), agreement_check=True)], {}))
+    warned = lambda text: any(staging.AGREEMENT in f["advisories"] for f in staging.vet_text(text, r))
+    assert warned("मेरा फंड गिरा")
+    assert warned("फंड बहुत अच्छा है")
+    assert not warned("फंड खरीदें")
+    assert not warned("मेरा नाम और पता तथा फंड")  # more than three tokens away
+    assert not warned("यह उसका। फंड")  # across punctuation
+    twice = staging.vet_text("मेरा फंड गिरा\nमेरा फंड गिरा", r)
+    assert [staging.AGREEMENT in f["advisories"] for f in twice] == [True, False]
+
+
+def test_english_term_is_bracketed_only_at_first_mention():
+    r = rules(("a", [sense("a.1", ("फंड", "निधि (Fund)"))], {}))
+    assert [s for _, s in found("फंड लें\nफंड रखें", r)] == ["निधि (Fund)", "निधि"]
+
+
+def test_statutory_names_are_not_translated():
+    for text in ("भारतीय रिज़र्व बैंक ने कहा", "सेंट्रल केवाईसी रिकॉर्ड्स रजिस्ट्री देखें"):
+        assert staging.vet_text(text, real()) == []
+
+
+def test_ruled_wording():
+    def first(text):
+        return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
+    assert first("बाज़ार में")["बाज़ार"] == "विपणि"
+    assert "शाक का हाट" in first("सब्ज़ी का बाज़ार").values()
+    assert first("निवेश पर वापसी")["निवेश पर वापसी"] == "निवेश पर प्रतिफल (Return)"
+    assert first("धन वापस नहीं मिलेगा")["वापस नहीं मिलेगा"] == "पुनः मिलेगा"
+    assert first("टी-बिल लें")["टी-बिल"] == "राजकोष विपत्र (T-Bill)"
+    assert first("वह दूरभाष नहीं, फ़ोन करता है")["फ़ोन करता"] == "दूरभाष पर बात करता"
+    assert not first("चाय और हज़ार रुपये").get("चाय")
+    assert first("केवल मापदंड बदला")["बदला"] == "परिवर्तित हुआ"
+    assert first("उसने बदला लेने की ठानी")["बदला"] == "प्रतिशोध"
+    assert "में परिवर्तन" not in first("दायरे में बदल देती है").values()

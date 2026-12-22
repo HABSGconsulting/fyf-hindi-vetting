@@ -2,7 +2,7 @@
  "hindi_files": 160,
  "drafted": {
   "फंड": {
-   "hits": 1043,
+   "hits": 1054,
    "files": 72,
    "batch": "batch_english_bracketed"
   },
@@ -11,9 +11,24 @@
    "files": 120,
    "batch": "batch_001b_keep_as_is"
   },
+  "बदल": {
+   "hits": 459,
+   "files": 56,
+   "batch": "batch_wave2_005"
+  },
+  "तरह": {
+   "hits": 379,
+   "files": 83,
+   "batch": "batch_wave2_006"
+  },
   "कंपनी": {
    "hits": 343,
    "files": 53,
+   "batch": "batch_english_bracketed"
+  },
+  "बैंक": {
+   "hits": 335,
+   "files": 59,
    "batch": "batch_english_bracketed"
   },
   "औसत": {
@@ -21,33 +36,28 @@
    "files": 62,
    "batch": "batch_001b_keep_as_is"
   },
-  "बैंक": {
-   "hits": 327,
-   "files": 59,
-   "batch": "batch_english_bracketed"
-  },
   "शेयर": {
    "hits": 283,
    "files": 52,
    "batch": "batch_english_bracketed"
   },
-  "तरह": {
-   "hits": 230,
-   "files": 83,
+  "बंद": {
+   "hits": 256,
+   "files": 49,
    "batch": "batch_wave2_006"
+  },
+  "ख़रीदना": {
+   "hits": 230,
+   "files": 32,
+   "batch": "batch_001b_keep_as_is"
   },
   "इक्विटी": {
    "hits": 222,
    "files": 47,
    "batch": "batch_english_bracketed"
   },
-  "बिना": {
-   "hits": 191,
-   "files": 87,
-   "batch": "batch_016"
-  },
   "जमा": {
-   "hits": 186,
+   "hits": 200,
    "files": 40,
    "batch": "batch_001b_keep_as_is"
   },
@@ -61,20 +71,10 @@
    "files": 90,
    "batch": "batch_001b_keep_as_is"
   },
-  "बंद": {
-   "hits": 166,
-   "files": 49,
-   "batch": "batch_wave2_006"
-  },
   "बॉन्ड": {
    "hits": 166,
    "files": 27,
    "batch": "batch_english_bracketed"
-  },
-  "जबकि": {
-   "hits": 161,
-   "files": 94,
-   "batch": "batch_001c_keep_as_is_and_mixed"
   },
   "नक़दी": {
    "hits": 150,
@@ -86,13 +86,8 @@
    "files": 41,
    "batch": "batch_english_bracketed"
   },
-  "ख़रीदना": {
-   "hits": 147,
-   "files": 28,
-   "batch": "batch_001b_keep_as_is"
-  },
   "जारी": {
-   "hits": 146,
+   "hits": 147,
    "files": 42,
    "batch": "batch_wave2_001"
   },
@@ -110,6 +105,11 @@
    "hits": 116,
    "files": 81,
    "batch": "batch_wave2_003"
+  },
+  "डीमैट": {
+   "hits": 112,
+   "files": 7,
+   "batch": "batch_english_bracketed"
   },
   "नक़द": {
    "hits": 111,
@@ -141,6 +141,11 @@
    "files": 23,
    "batch": "batch_wave2_003"
   },
+  "फ़ोन": {
+   "hits": 86,
+   "files": 53,
+   "batch": "batch_english_ui_tech_01"
+  },
   "चार्ट": {
    "hits": 81,
    "files": 19,
@@ -150,11 +155,6 @@
    "hits": 80,
    "files": 22,
    "batch": "batch_001c_keep_as_is_and_mixed"
-  },
-  "डीमैट": {
-   "hits": 79,
-   "files": 7,
-   "batch": "batch_english_bracketed"
   },
   "ख़रीदार": {
    "hits": 78,
@@ -171,11 +171,6 @@
    "files": 68,
    "batch": "batch_wave2_004"
   },
-  "फ़ोन": {
-   "hits": 69,
-   "files": 53,
-   "batch": "batch_english_ui_tech_01"
-  },
   "ख़र्च": {
    "hits": 64,
    "files": 21,
@@ -185,11 +180,6 @@
    "hits": 64,
    "files": 42,
    "batch": "batch_english_ui_tech_02"
-  },
-  "वापस": {
-   "hits": 63,
-   "files": 33,
-   "batch": "batch_wave2_003"
   },
   "कमी": {
    "hits": 59,
@@ -266,6 +256,11 @@
    "files": 26,
    "batch": "batch_001c_keep_as_is_and_mixed"
   },
+  "बदला": {
+   "hits": 41,
+   "files": 21,
+   "batch": "batch_wave2_003"
+  },
   "बजाय": {
    "hits": 39,
    "files": 29,
@@ -291,10 +286,10 @@
    "files": 15,
    "batch": "batch_002_ambiguous_and_prefixes"
   },
-  "बदला": {
+  "दावा": {
    "hits": 36,
-   "files": 21,
-   "batch": "batch_wave2_003"
+   "files": 13,
+   "batch": "batch_016"
   },
   "ऑप्शन": {
    "hits": 33,
@@ -331,11 +326,6 @@
    "files": 8,
    "batch": "batch_english_02"
   },
-  "बदल": {
-   "hits": 30,
-   "files": 20,
-   "batch": "batch_wave2_005"
-  },
   "कागज": {
    "hits": 29,
    "files": 14,
@@ -366,6 +356,11 @@
    "files": 10,
    "batch": "batch_002_ambiguous_and_prefixes"
   },
+  "वापस": {
+   "hits": 27,
+   "files": 3,
+   "batch": "batch_wave2_003"
+  },
   "ईएमआई": {
    "hits": 26,
    "files": 3,
@@ -380,11 +375,6 @@
    "hits": 26,
    "files": 22,
    "batch": "batch_017"
-  },
-  "दावा": {
-   "hits": 26,
-   "files": 13,
-   "batch": "batch_016"
   },
   "शोर": {
    "hits": 26,
@@ -521,6 +511,11 @@
    "files": 2,
    "batch": "batch_english_bracketed"
   },
+  "ख़ाली": {
+   "hits": 14,
+   "files": 9,
+   "batch": "batch_001b_keep_as_is"
+  },
   "जेब": {
    "hits": 14,
    "files": 11,
@@ -575,11 +570,6 @@
    "hits": 11,
    "files": 6,
    "batch": "batch_wave2_006"
-  },
-  "ख़ाली": {
-   "hits": 11,
-   "files": 9,
-   "batch": "batch_001b_keep_as_is"
   },
   "तय": {
    "hits": 11,
@@ -655,6 +645,11 @@
    "hits": 8,
    "files": 3,
    "batch": "batch_wave2_003"
+  },
+  "टी-बिल": {
+   "hits": 8,
+   "files": 1,
+   "batch": "batch_rulings_01"
   },
   "तौर": {
    "hits": 8,
@@ -745,6 +740,11 @@
    "hits": 6,
    "files": 6,
    "batch": "batch_english_ui_tech_01"
+  },
+  "बुक": {
+   "hits": 6,
+   "files": 1,
+   "batch": "batch_english_general_01"
   },
   "बेस": {
    "hits": 6,
@@ -976,11 +976,6 @@
    "files": 2,
    "batch": "batch_006"
   },
-  "बुक": {
-   "hits": 3,
-   "files": 1,
-   "batch": "batch_english_general_01"
-  },
   "बोनस": {
    "hits": 3,
    "files": 3,
@@ -1201,6 +1196,11 @@
    "files": 1,
    "batch": "batch_wave2_004"
   },
+  "लिफ़्ट": {
+   "hits": 2,
+   "files": 2,
+   "batch": "batch_rulings_01"
+  },
   "वादा": {
    "hits": 2,
    "files": 1,
@@ -1315,6 +1315,11 @@
    "hits": 1,
    "files": 1,
    "batch": "batch_001b_keep_as_is"
+  },
+  "गिलास": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_rulings_01"
   },
   "गुज़र": {
    "hits": 1,
@@ -2077,6 +2082,10 @@
    "hits": 393,
    "files": 123
   },
+  "जबकि": {
+   "hits": 161,
+   "files": 94
+  },
   "चाय": {
    "hits": 102,
    "files": 68
@@ -2088,10 +2097,6 @@
   "महीन": {
    "hits": 79,
    "files": 45
-  },
-  "बदलना": {
-   "hits": 60,
-   "files": 31
   },
   "जहान": {
    "hits": 56,
@@ -2156,10 +2161,6 @@
   "किताबी": {
    "hits": 9,
    "files": 2
-  },
-  "टी": {
-   "hits": 8,
-   "files": 1
   },
   "वायदा": {
    "hits": 8,
@@ -2229,10 +2230,6 @@
    "hits": 2,
    "files": 2
   },
-  "लिफ्ट": {
-   "hits": 2,
-   "files": 2
-  },
   "शामियाना": {
    "hits": 2,
    "files": 1
@@ -2258,10 +2255,6 @@
    "files": 1
   },
   "गियर": {
-   "hits": 1,
-   "files": 1
-  },
-  "गिलास": {
    "hits": 1,
    "files": 1
   },

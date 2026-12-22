@@ -203,12 +203,12 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 
 ## Where to resume
 - Done: cross-entry overlap gate; opt-in engine (`hindi-vet --staging-rules staging/batches`); first corpus dry run (details only in `.cache/v110_dryrun.json`).
-- Open: wording of the most frequent suggestions (`बाज़ार`, `वापसी`, `वापस`), gender breaks such as masculine `फंड` to feminine `निधि`, and missing phrases (`ऑर्डर बुक`, `फ़ोन करना`, `टी-बिल`).
-- Open: rulings on the `awaiting_user_ruling` words, then promotion versus more Wave 2.
+- Done: maintainer wording rulings, the 20 parked words, official-name protection, first-mention English terms.
+- Open: `बदलना` and bare `वापसी` often offer two or more choices; bare `वापस` before other verbs and `बदलाव` are not flagged.
 - Run `bash scripts/lexicon/run_checks.sh` unpiped before every commit.
 
 ## Engine and schema fixes needed before promotion
-- Agreement: the advisory fires on about a third of findings. Store gender and number per target and warn only when they differ from the source.
+- Agreement: now gated on a nearby agreeing word and shown once per word per file. Storing gender and number per target would still be better.
 - Proper names (official registry or index names) need a preserve list in staged mode.
 - Fallback "choose by meaning" findings are frequent; limit them to entries whose senses have been reviewed.
 - The approved register cannot express `not_within` or the fallback, so promotion needs an engine change in `core.py`, not only a data copy.

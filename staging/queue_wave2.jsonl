@@ -121,7 +121,7 @@
 {"rank": 121, "word": "निशानदार", "origin": "fa-cls", "pos": ["noun", "adj"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["दार"], "score": 4, "status": "draft"}
 {"rank": 122, "word": "बदतमीज़", "origin": "fa-cls", "pos": ["adj"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["बद"], "score": 4, "status": "draft"}
 {"rank": 123, "word": "बदतमीज़ी", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["बद"], "score": 4, "status": "draft"}
-{"rank": 124, "word": "बदलना", "origin": "ar", "pos": ["verb"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["बद"], "score": 4, "status": "awaiting_user_ruling"}
+{"rank": 124, "word": "बदलना", "origin": "ar", "pos": ["verb"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["बद"], "score": 4, "status": "drafted"}
 {"rank": 125, "word": "बे-क़ुसूर", "origin": "fa-cls", "pos": ["adj"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["बे"], "score": 4, "status": "draft"}
 {"rank": 126, "word": "बेइंतहा", "origin": "fa-cls", "pos": ["adj"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["बे"], "score": 4, "status": "draft"}
 {"rank": 127, "word": "बेक़सूर", "origin": "fa-cls", "pos": ["adj"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": ["बे"], "score": 4, "status": "draft"}
@@ -328,7 +328,7 @@
 {"rank": 328, "word": "ग़ाज़ी", "origin": "fa-cls", "pos": ["noun", "name"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 329, "word": "ग़ाफ़िल", "origin": "fa-cls", "pos": ["noun"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 330, "word": "ग़ुरबत", "origin": "fa-cls", "pos": ["noun"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
-{"rank": 331, "word": "गिलास", "origin": "fa-cls", "pos": ["noun"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "awaiting_user_ruling"}
+{"rank": 331, "word": "गिलास", "origin": "fa-cls", "pos": ["noun"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "drafted"}
 {"rank": 332, "word": "गुलाम", "origin": "fa-cls", "pos": ["noun"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 333, "word": "गुहर", "origin": "fa-cls", "pos": ["noun"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 334, "word": "गोया", "origin": "fa-cls", "pos": ["adv", "noun", "adj"], "senses": 3, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
@@ -594,7 +594,7 @@
 {"rank": 594, "word": "चरख़ा", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 595, "word": "चरागाह", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 596, "word": "चश्म", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "excluded", "reason": "poetic"}
-{"rank": 597, "word": "चाय", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "awaiting_user_ruling"}
+{"rank": 597, "word": "चाय", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "documented_exception"}
 {"rank": 598, "word": "चीख़ना", "origin": "fa-cls", "pos": ["verb"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 599, "word": "चुस्ती", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 600, "word": "चूपान", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
@@ -695,7 +695,7 @@
 {"rank": 695, "word": "पैदावार", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 696, "word": "पैमाना", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 697, "word": "पोस्त", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
-{"rank": 698, "word": "प्याज़", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "awaiting_user_ruling"}
+{"rank": 698, "word": "प्याज़", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "documented_exception"}
 {"rank": 699, "word": "प्यादा", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 700, "word": "फ़क़त", "origin": "fa-cls", "pos": ["adv", "noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 701, "word": "फ़ख़्र", "origin": "ar", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
@@ -880,7 +880,7 @@
 {"rank": 880, "word": "सुल्तान", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 881, "word": "सुल्ताना", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 882, "word": "सूम", "origin": "ar", "pos": ["adj", "noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
-{"rank": 883, "word": "हज़ार", "origin": "fa-cls", "pos": ["num", "noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "awaiting_user_ruling"}
+{"rank": 883, "word": "हज़ार", "origin": "fa-cls", "pos": ["num", "noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "documented_exception"}
 {"rank": 884, "word": "हज़्म", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 885, "word": "हबीब", "origin": "ar", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
 {"rank": 886, "word": "हब्शी", "origin": "fa-cls", "pos": ["noun"], "senses": 2, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 3, "status": "draft"}
@@ -999,7 +999,7 @@
 {"rank": 999, "word": "अंगूर", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1000, "word": "अंदरुनी", "origin": "fa-cls", "pos": ["adj"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1001, "word": "अक्कास", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
-{"rank": 1002, "word": "अचार", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "awaiting_user_ruling"}
+{"rank": 1002, "word": "अचार", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "documented_exception"}
 {"rank": 1003, "word": "अज़ीम", "origin": "fa-cls", "pos": ["adj"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1004, "word": "अजीब-ओ-ग़रीब", "origin": "fa-cls", "pos": ["adj"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1005, "word": "अजूबा", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
@@ -1233,7 +1233,7 @@
 {"rank": 1233, "word": "चेचक", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1234, "word": "चोग़ा", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1235, "word": "जदीद", "origin": "fa-cls", "pos": ["adj"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
-{"rank": 1236, "word": "जनवरी", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "awaiting_user_ruling"}
+{"rank": 1236, "word": "जनवरी", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "documented_exception"}
 {"rank": 1237, "word": "जनाब", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1238, "word": "जनूब", "origin": "ar", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1239, "word": "जनूबी", "origin": "fa-cls", "pos": ["adj"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
@@ -1771,7 +1771,7 @@
 {"rank": 1771, "word": "सुस्ती", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1772, "word": "सूफ़ी", "origin": "ar", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1773, "word": "सूरा", "origin": "ar", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
-{"rank": 1774, "word": "सेब", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "awaiting_user_ruling"}
+{"rank": 1774, "word": "सेब", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "documented_exception"}
 {"rank": 1775, "word": "सैयारा", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1776, "word": "सौगंद", "origin": "fa-cls", "pos": ["noun"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}
 {"rank": 1777, "word": "स्याह", "origin": "fa-cls", "pos": ["adj"], "senses": 1, "topic_senses": 0, "light_verbs": [], "affix": [], "score": 1, "status": "draft"}

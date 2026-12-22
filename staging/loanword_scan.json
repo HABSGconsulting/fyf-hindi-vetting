@@ -81,14 +81,6 @@
  },
  {
   "where": "urdu_to_hindi",
-  "source": "कमीज़",
-  "suggestion": "शर्ट",
-  "token": "शर्ट",
-  "matches": "शर्ट",
-  "how": "as written"
- },
- {
-  "where": "urdu_to_hindi",
   "source": "कैद",
   "suggestion": "बंद",
   "token": "बंद",
