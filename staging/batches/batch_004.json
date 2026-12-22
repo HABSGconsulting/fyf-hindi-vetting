@@ -1933,6 +1933,33 @@
     "counterexamples": [
      "पहले अपना लक्ष्य तय करें।"
     ]
+   },
+   {
+    "id": "तय.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सफ़र तय करना",
+      "यात्रा पूरी करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने लंबा सफ़र तय करना था।"
+    ],
+    "counterexamples": [
+     "ब्याज दर पहले से तय है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
