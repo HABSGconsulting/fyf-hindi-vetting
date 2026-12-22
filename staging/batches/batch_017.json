@@ -484,7 +484,10 @@
       "लो",
       "बूझकर",
       "माल",
-      "मालों"
+      "मालों",
+      "पहचान",
+      "पहचानें",
+      "पहचानों"
      ]
     },
     "pos": "noun",
@@ -585,6 +588,33 @@
      "जान का जोखिम है।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "जान.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जान पहचान",
+      "परिचय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "जान पहचान में उधार दिया।"
+    ],
+    "counterexamples": [
+     "जान का जोखिम है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -625,7 +655,10 @@
       "की",
       "किए",
       "करें",
-      "करो"
+      "करो",
+      "रफ्तार",
+      "रफ्तारें",
+      "रफ्तारों"
      ]
     },
     "pos": "adjective",
@@ -723,6 +756,32 @@
     "counterexamples": [
      "गिरावट तेज रही।"
     ]
+   },
+   {
+    "id": "तेज.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तेज रफ़्तार",
+      "तीव्र गति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तेज रफ़्तार से दुर्घटना होती है।"
+    ],
+    "counterexamples": [
+     "गिरावट तेज रही।"
+    ]
    }
   ],
   "variants": [],
@@ -782,7 +841,7 @@
  {
   "lemma": "रद्द",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -797,6 +856,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "adjective",
@@ -813,8 +883,35 @@
     "examples": [
      "पॉलिसी रद्द हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने पॉलिसी रद्द करना चाहा।"
+    ]
+   },
+   {
+    "id": "रद्द.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रद्द करना",
+      "निरस्त करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने पॉलिसी रद्द करना चाहा।"
+    ],
+    "counterexamples": [
+     "पॉलिसी रद्द हुई।"
+    ]
    }
   ],
   "variants": [],
@@ -828,7 +925,7 @@
  {
   "lemma": "खात्मा",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -843,6 +940,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -859,9 +967,36 @@
     "examples": [
      "पुरानी योजना का खात्मा हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "ऋण का खात्मा करना लक्ष्य है।"
+    ],
     "inflection_gap": "gender unknown: खात्मा"
+   },
+   {
+    "id": "खात्मा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "खात्मा करना",
+      "अंत करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ऋण का खात्मा करना लक्ष्य है।"
+    ],
+    "counterexamples": [
+     "पुरानी योजना का खात्मा हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -1489,7 +1624,7 @@
  {
   "lemma": "ज़हन",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1504,6 +1639,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "से"
      ]
     },
     "pos": "noun",
@@ -1520,8 +1658,36 @@
     "examples": [
      "यह बात ज़हन में रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यह बात ज़हन से उतरना नहीं चाहिए।"
+    ]
+   },
+   {
+    "id": "ज़हन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़हन से उतरना",
+      "भूल जाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह बात ज़हन से उतरना नहीं चाहिए।"
+    ],
+    "counterexamples": [
+     "यह बात ज़हन में रखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
