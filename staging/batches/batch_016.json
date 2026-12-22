@@ -214,7 +214,7 @@
  {
   "lemma": "दलाल",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -229,6 +229,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "स्ट्रीट"
      ]
     },
     "pos": "noun",
@@ -249,8 +252,36 @@
     "examples": [
      "दलाल शुल्क लेता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "दलाल स्ट्रीट में हलचल रही।"
+    ]
+   },
+   {
+    "id": "दलाल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दलाल स्ट्रीट",
+      "दलाल पथ (Dalal Street)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दलाल स्ट्रीट में हलचल रही।"
+    ],
+    "counterexamples": [
+     "दलाल शुल्क लेता है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -572,7 +603,7 @@
  {
   "lemma": "कागज",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -587,6 +618,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "पर"
      ]
     },
     "pos": "noun",
@@ -607,8 +641,37 @@
     "examples": [
      "कागज सँभालकर रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कागज पर लाभ था, हाथ में धन नहीं।"
+    ]
+   },
+   {
+    "id": "कागज.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कागज पर",
+      "लेखे में"
+     ]
+    ],
+    "alternatives": [
+     "कहने भर को"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "कागज पर लाभ था, हाथ में धन नहीं।"
+    ],
+    "counterexamples": [
+     "कागज सँभालकर रखें।"
+    ]
    }
   ],
   "variants": [],
@@ -777,7 +840,7 @@
  {
   "lemma": "कमी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -792,6 +855,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -816,8 +890,35 @@
     "examples": [
      "धन की कमी हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "खर्च में कमी करना कठिन है।"
+    ]
+   },
+   {
+    "id": "कमी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "कमी करना",
+      "घटाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "खर्च में कमी करना कठिन है।"
+    ],
+    "counterexamples": [
+     "धन की कमी हुई।"
+    ]
    }
   ],
   "variants": [],
@@ -877,7 +978,7 @@
  {
   "lemma": "बिना",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -892,6 +993,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "किसी"
      ]
     },
     "pos": "postposition",
@@ -908,8 +1012,36 @@
     "examples": [
      "बिना रसीद भुगतान न करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बिना किसी शुल्क के खाता खुलेगा।"
+    ]
+   },
+   {
+    "id": "बिना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "बिना किसी",
+      "किसी भी के बिना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिना किसी शुल्क के खाता खुलेगा।"
+    ],
+    "counterexamples": [
+     "बिना रसीद भुगतान न करें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1387,7 +1519,7 @@
  {
   "lemma": "सुबह",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1402,6 +1534,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "सवेरे"
      ]
     },
     "pos": "noun",
@@ -1418,8 +1553,36 @@
     "examples": [
      "सुबह भाव देखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह सुबह सवेरे निकल गया।"
+    ]
+   },
+   {
+    "id": "सुबह.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सुबह सवेरे",
+      "भोर में"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह सुबह सवेरे निकल गया।"
+    ],
+    "counterexamples": [
+     "सुबह भाव देखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
