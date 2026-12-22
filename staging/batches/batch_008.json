@@ -668,7 +668,7 @@
  {
   "lemma": "वसीयत",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -683,6 +683,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "लिखना",
+      "लिखता",
+      "लिखती",
+      "लिखते",
+      "लिखा",
+      "लिखी",
+      "लिखे",
+      "लिखें",
+      "लिखो"
      ]
     },
     "pos": "noun",
@@ -707,12 +718,39 @@
     "examples": [
      "वसीयत समय पर लिखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "समय रहते वसीयत लिखना अच्छा है।"
+    ],
     "unattested_forms": [
      "वसीयतें"
     ],
     "needs_review": true
+   },
+   {
+    "id": "वसीयत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वसीयत लिखना",
+      "इच्छापत्र लिखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "समय रहते वसीयत लिखना अच्छा है।"
+    ],
+    "counterexamples": [
+     "वसीयत समय पर लिखें।"
+    ]
    }
   ],
   "variants": [],
