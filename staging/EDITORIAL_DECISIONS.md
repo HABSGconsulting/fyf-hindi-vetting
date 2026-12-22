@@ -1,0 +1,73 @@
+# Editorial decisions and open traps
+
+Running record of editorial observations. `Decided` means a rule to follow, `Open` needs a ruling, `Trap to Watch`
+is a way the pipeline can go wrong. Nothing here changes the register or any batch by itself.
+Hit counts come from a corpus scan on 2026-12-22 and count words only.
+
+## Word rulings
+
+| Topic | Status | Notes | Action needed |
+|---|---|---|---|
+| `नक़दी`, `नकद`, `नगद` (149 hits for `नक़दी`) | Decided | `नकद` and `नगद` share the Arabic root *naqd* with `नक़दी`, so they are never pure-Hindi suggestions. Split by context: `रोकड़` / `रोकड़ राशि`, `रोकड़ प्रवाह`, `तुरंत भुगतान`. | Add the `तुरंत भुगतान` context; add `नगद` to the loanword list. |
+| `बदल`, `बदलना` (112 hits for `बदल`) | Open | Kaikki marks both as Arabic. Verify the link for `बदलना` itself. Separate noun and verb senses: `परिवर्तन`, `प्रतिस्थापन`, `अदला-बदली`, `परिवर्तित होना/करना`. `अदला-बदली` is built on `बदल`, so it needs the same check. | Rule before any ordinary verb is flagged. |
+| `वापसी` (112 hits), `वापस` | Open | Split by context, not 1:1: `धनवापसी`/`प्रतिदान` (refund, redemption; `धनवापसी` contains `वापसी`, so it cannot be a suggestion), `पुनर्प्राप्ति` (recovery), `पुनरागमन`/`लौटना` (return), `निकासी` (withdrawal). | Rule, then redraft both entries. |
+| `कि`, `या`, `सकता` | Trap to Watch | Kaikki homograph or origin tags collide with core Hindi conjunctions and auxiliaries. | Never draft them as replacements. |
+| `कम` | Trap to Watch | Very common and grammatical; needs the gap tokens `ही`, `भी`, `नहीं`, `तो`. | Review every context before promotion. |
+| `आम` | Trap to Watch | The fruit sense must be protected. | See "Found while checking". |
+| `सामान` | Trap to Watch | Do not suggest Arabic `माल`. Feminine plural suggestions need an agreement check. | Keep agreement check on. |
+| `किराया` | Open | `आवास-शुल्क` for rent, `भाड़ा` for hire or fare. | Rule on the split. |
+| `तेज़ी`, `तेज़ी से`, `ख़राब`, `नाज़ुक`, `ग़लत`, `बाज़ी` | Trap to Watch | Meaning depends on context. | No flat 1:1 rule. |
+| `दराज` | Decided | No `दराज़` or `घर्रा` in suggestions. | None. |
+| `क़लम` | Decided | `लेखनी`. | None. |
+| `गैर-`, `बे-`, `ना-`, `कम-`, `बद-`, `ला-` compounds | Decided | Draft whole compounds. Never a standalone `गैर → पराए` (the live register still has that entry). `गैर-बैंकिंग` waits for a GoI/RBI terminology check. | Check RBI usage; decide on the register entry. |
+
+## Institutional terms
+
+| Topic | Status | Notes | Action needed |
+|---|---|---|---|
+| Official noun plus `(English)`, e.g. `अधिकोष (Bank)` | Decided | Valid when no simpler native Hindi word exists. | Bare or transliterated English gets flagged once bracket-aware matching exists. |
+
+## Part of speech, gender, variants and Indic words
+
+| Topic | Status | Notes | Action needed |
+|---|---|---|---|
+| `खरीदारी` and `खरीदार` | Decided | `क्रय` for the act, `क्रेता` for the person. | Keep separate entries. |
+| `ज़िम्मेदारी` (f.) → `उत्तरदायित्व` (m.) | Decided | Gender changes. | Agreement check. |
+| `पेशे` and `पेशी` | Trap to Watch | Profession against court appearance. | Keep forms apart. |
+| `कानून`, `कारोबार`, `किताब`, `मौसम` | Trap to Watch | Plurals and adjectives must survive. | Check forms when promoting. |
+| `बहीखाता`/`बही-खाता`, `स्टॉप-लॉस`/`स्टॉपलॉस` | Decided | Spelling variants are one entry. | None. |
+| `तात्कालिक`, `तुरंत` | Decided | Indic: keep out of `urdu_to_hindi` as sources. `फौरन → तुरंत` is correct. | None. |
+
+## Loanwords inside register suggestions (cleanup list)
+
+Status: Open. Words to remove from suggestions: `मद`, `वसूली`, `बदल` (for `तब्दील`), `खराब`, `कमी`, `खाली`,
+`रोज़`, `बंद`, `ऐनक`, `आदत`, `तरह`, `हद`, `शर्ट`. The live register has suggestions containing `बदल`, `ऐनक`,
+`शर्ट`, `बंद`, `खाली`, `खराब`, `कमी`, `पूरी तरह`, `रोज़`, `हद` and `आदत`. No draft suggestion contains a listed word.
+`मद` here means the Arabic accounting word, not Sanskrit `मद` (pride).
+
+## Unverified etymologies (Open, `needs_review`)
+
+`तिजोरी`, `दिवालिया`, `मलबा`, `घटिया`, `बहीखाता`, `बारात`, `रूपी`, and the forms `कारोबारियाँ`, `मौसमियों`.
+
+## Technical, pipeline and licensing guardrails
+
+| Topic | Status | Notes |
+|---|---|---|
+| Matching | Decided | Whole-word `keep_as_is` masking, hyphen splitting, drafts never override errors, cached regex. |
+| Files | Decided | Use `git ls-files` for Hindi file names; a missing path exits non-zero. |
+| Validation | Decided | Run the validator unpiped or under `set -euo pipefail` (`scripts/lexicon/run_checks.sh`). |
+| Counterexamples | Decided | Never a copy with the replacement swapped in. |
+| Inflections | Decided | Cross-check against Kaikki's attested `forms`; keep the `ई`-ending plural fix. |
+| `padkosh` | Trap to Watch | OCR text, so check spelling. No law, banking or tax subjects: mark `pending_manual_rbi_tax_legal`. |
+| Licences | Decided | Keep our MIT text apart from CC-BY-SA material and © CSTT terms. Never copy glosses. |
+| Hindi WordNet | Open | Parked until its licence is confirmed. |
+| `staging/corpus_priority.json` | Open | Counts only, no guide text or file names. It comes from a private repository and this one is public. |
+| `release.yml` | Trap to Watch | A push to `main` touching `hindi_vetting/**` or `pyproject.toml` releases automatically. |
+
+## Found while checking these notes
+
+| Topic | Status | Notes | Action needed |
+|---|---|---|---|
+| `नगद` | Trap to Watch | Not in the pipeline's loanword lists, so the validator would pass it as a suggestion. | Add it. |
+| Draft sense `आम का पेड़ → आम्र वृक्ष` | Open | It replaces the Indic fruit word, against the rule to protect the fruit sense. | Remove the sense. |
+| Draft sense `मद में चूर → अहंकार में डूबा` | Open | This `मद` is Sanskrit "pride", not the Arabic accounting word, so nothing needs replacing. | Remove the sense. |
