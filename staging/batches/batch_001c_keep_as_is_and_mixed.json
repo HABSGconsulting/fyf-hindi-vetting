@@ -49,7 +49,7 @@
  {
   "lemma": "शामिल",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -63,6 +63,26 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो",
+      "होना",
+      "होता",
+      "होती",
+      "होते",
+      "हुआ",
+      "हुई",
+      "हुए",
+      "हों",
+      "हो"
      ]
     },
     "pos": "adjective",
@@ -77,8 +97,61 @@
     "examples": [
      "कुल व्यय में कर शामिल है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "इसे अपने बजट में शामिल करना चाहिए।"
+    ]
+   },
+   {
+    "id": "शामिल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "शामिल करना",
+      "सम्मिलित करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इसे अपने बजट में शामिल करना चाहिए।"
+    ],
+    "counterexamples": [
+     "कुल व्यय में कर शामिल है।"
+    ]
+   },
+   {
+    "id": "शामिल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "शामिल होना",
+      "भाग लेना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैठक में शामिल होना अनिवार्य है।"
+    ],
+    "counterexamples": [
+     "कुल व्यय में कर शामिल है।"
+    ]
    }
   ],
   "variants": [],
