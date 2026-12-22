@@ -16,6 +16,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "वृक्ष"
      ]
     },
     "pos": "noun",
@@ -36,8 +39,9 @@
     "examples": [
      "पाँच साल बाद राशि मिलेगी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "साल वृक्ष की लकड़ी मज़बूत होती है।"
+    ]
    }
   ],
   "variants": [],
@@ -552,6 +556,10 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "खुसरो",
+      "ख़ुसरो"
      ]
     },
     "pos": "adjective",
@@ -572,8 +580,9 @@
     "examples": [
      "अमीर बनने का सीधा रास्ता नहीं है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अमीर खुसरो कवि थे।"
+    ]
    }
   ],
   "variants": [],
@@ -601,6 +610,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "रथ"
      ]
     },
     "pos": "adjective",
@@ -621,8 +633,9 @@
     "examples": [
      "गरीब परिवारों के लिए योजना है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "गरीब रथ रेलगाड़ी समय पर आई।"
+    ]
    },
    {
     "id": "गरीब.2",
@@ -837,6 +850,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "आसमान"
      ]
     },
     "pos": "noun",
@@ -861,8 +877,9 @@
     "examples": [
      "गाँव में ज़मीन के भाव बढ़े।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "दोनों में ज़मीन आसमान का अंतर है।"
+    ]
    }
   ],
   "variants": [],
@@ -890,6 +907,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "दे"
      ]
     },
     "pos": "noun",
@@ -910,8 +930,9 @@
     "examples": [
      "बैंक से लिखित जवाब लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसके धैर्य ने जवाब दे दिया।"
+    ]
    }
   ],
   "variants": [],
@@ -1097,8 +1118,7 @@
      "वह कर्ज़ लेकर मुश्किल में पड़ गया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1232,6 +1252,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "से"
      ]
     },
     "pos": "noun",
@@ -1252,8 +1275,9 @@
     "examples": [
      "महीने का हिसाब लिखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आय के हिसाब से बचत करें।"
+    ]
    },
    {
     "id": "हिसाब.2",
@@ -1279,8 +1303,7 @@
      "आय के हिसाब से बचत करें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
