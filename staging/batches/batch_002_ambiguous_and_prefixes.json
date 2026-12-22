@@ -70,6 +70,30 @@
      [
       "कम कर",
       "घटा"
+     ],
+     [
+      "कम करता",
+      "घटाता"
+     ],
+     [
+      "कम करती",
+      "घटाती"
+     ],
+     [
+      "कम करते",
+      "घटाते"
+     ],
+     [
+      "कम की",
+      "घटाई"
+     ],
+     [
+      "कम किए",
+      "घटाए"
+     ],
+     [
+      "कम करो",
+      "घटाओ"
      ]
     ],
     "alternatives": [
@@ -80,8 +104,7 @@
      "अनावश्यक खर्च कम करें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "verb not regular"
+    "counterexample_needed": true
    },
    {
     "id": "कम.3",
@@ -165,8 +188,7 @@
      "कम से कम ₹500 बचाएँ।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -245,8 +267,7 @@
      "आम तौर पर भाव धीरे बढ़ते हैं।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -380,6 +401,10 @@
      [
       "माल",
       "वस्तु-भंडार"
+     ],
+     [
+      "मालों",
+      "वस्तु-भंडारों"
      ]
     ],
     "alternatives": [
@@ -391,8 +416,7 @@
     ],
     "counterexamples": [
      "वह माल घूमने गया।"
-    ],
-    "inflection_gap": "gender unknown: माल"
+    ]
    },
    {
     "id": "माल.2",
@@ -790,8 +814,7 @@
      "खर्च तेज़ी से बढ़ा।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -872,6 +895,46 @@
      [
       "ख़राब कर",
       "बिगाड़"
+     ],
+     [
+      "ख़राब होता",
+      "बिगड़ता"
+     ],
+     [
+      "ख़राब होती",
+      "बिगड़ती"
+     ],
+     [
+      "ख़राब होते",
+      "बिगड़ते"
+     ],
+     [
+      "ख़राब हुई",
+      "बिगड़ गई"
+     ],
+     [
+      "ख़राब हुए",
+      "बिगड़ गए"
+     ],
+     [
+      "ख़राब करता",
+      "बिगाड़ता"
+     ],
+     [
+      "ख़राब करती",
+      "बिगाड़ती"
+     ],
+     [
+      "ख़राब करते",
+      "बिगाड़ते"
+     ],
+     [
+      "ख़राब किया",
+      "बिगाड़ा"
+     ],
+     [
+      "ख़राब करें",
+      "बिगाड़ें"
      ]
     ],
     "alternatives": [
@@ -882,8 +945,7 @@
      "एक भूल से लेखा ख़राब हो सकता है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "verb not regular"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1140,7 +1202,7 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "verb",
     "replace": [
      [
       "बाज़ी मार",
@@ -1148,7 +1210,23 @@
      ],
      [
       "बाज़ी मारी",
-      "आगे निकला"
+      "आगे निकलीं"
+     ],
+     [
+      "बाज़ी मारता",
+      "आगे निकलता"
+     ],
+     [
+      "बाज़ी मारती",
+      "आगे निकलती"
+     ],
+     [
+      "बाज़ी मारते",
+      "आगे निकलते"
+     ],
+     [
+      "बाज़ी मारेगा",
+      "आगे निकलेगा"
      ]
     ],
     "alternatives": [
@@ -1159,8 +1237,7 @@
      "छोटी कंपनियों ने बाज़ी मारी।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: आगे निकल"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1353,6 +1430,11 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "लगाएँ",
+      "लगाना",
+      "लगाई"
      ]
     },
     "pos": "noun",
@@ -1375,8 +1457,9 @@
     "examples": [
      "क़लम से हिसाब लिखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "गुलाब की क़लम लगाएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -1499,6 +1582,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "उम्र"
      ]
     },
     "pos": "noun",
@@ -1525,8 +1611,9 @@
     "examples": [
      "पासबुक दराज में रखी है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "ईश्वर उसकी उम्र दराज़ करे।"
+    ],
     "needs_review": true
    }
   ],
