@@ -1155,7 +1155,7 @@
  {
   "lemma": "पेपर",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -1169,6 +1169,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "ट्रेडिंग"
+     ],
+     "not_prev_any": [
+      "प्रश्न"
      ]
     },
     "pos": "noun",
@@ -1183,8 +1189,61 @@
     "examples": [
      "पेपर सँभालकर रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पहले पेपर ट्रेडिंग करें।"
+    ]
+   },
+   {
+    "id": "पेपर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पेपर ट्रेडिंग",
+      "काल्पनिक धन से अभ्यास-व्यापार (Paper Trading)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पहले पेपर ट्रेडिंग करें।"
+    ],
+    "counterexamples": [
+     "पेपर सँभालकर रखें।"
+    ]
+   },
+   {
+    "id": "पेपर.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "प्रश्न पेपर",
+      "प्रश्न-पत्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "परीक्षा का प्रश्न पेपर कठिन था।"
+    ],
+    "counterexamples": [
+     "पेपर सँभालकर रखें।"
+    ]
    }
   ],
   "variants": [],
@@ -1343,7 +1402,7 @@
  {
   "lemma": "बुक",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -1357,6 +1416,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1379,8 +1449,36 @@
     "examples": [
      "यह बुक पढ़ें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "टिकट पहले बुक करना सस्ता है।"
+    ]
+   },
+   {
+    "id": "बुक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बुक करना",
+      "पहले से आरक्षित करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "टिकट पहले बुक करना सस्ता है।"
+    ],
+    "counterexamples": [
+     "यह बुक पढ़ें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
