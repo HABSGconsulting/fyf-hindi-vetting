@@ -210,6 +210,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "नहीं"
      ]
     },
     "pos": "adverb",
@@ -226,9 +229,9 @@
     "examples": [
      "यह बात बिल्कुल ठीक है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexamples": [
+     "मुझे बिल्कुल नहीं पता।"
+    ]
    }
   ],
   "variants": [],
@@ -255,6 +258,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "बहता"
      ]
     },
     "pos": "noun",
@@ -277,8 +283,9 @@
     "examples": [
      "मेरा चश्मा टूट गया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "पहाड़ से चश्मा बहता है।"
+    ],
     "needs_review": true
    }
   ],
@@ -365,6 +372,14 @@
      [
       "अक़लमंदी",
       "बुद्धिमानी"
+     ],
+     [
+      "अक़लमंदियाँ",
+      "बुद्धिमानियाँ"
+     ],
+     [
+      "अक़लमंदियों",
+      "बुद्धिमानियों"
      ]
     ],
     "alternatives": [
@@ -375,8 +390,7 @@
      "आपात निधि रखना अक़लमंदी है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: अक़लमंदी"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -419,9 +433,9 @@
     "examples": [
      "भाव इस कदर गिरे कि लोग घबरा गए।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: इतना"
+    "counterexamples": [
+     "उन्हें समय की कदर है।"
+    ]
    },
    {
     "id": "कदर.2",
@@ -793,8 +807,7 @@
      "महँगाई के बावजूद बचत बढ़ी।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -838,8 +851,7 @@
      "यह संज्ञानात्मक भूल है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -979,8 +991,7 @@
      "पूँजी पूर्णतः सुरक्षित नहीं है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
