@@ -138,3 +138,12 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - Not verified against a government glossary: `समवाय`, `पारस्परिक निधि`, `स्थानक`, `राजकोष विपत्र`, `आदेश बही`.
 - English terms in brackets are shown at first mention in each file only.
 - Official names are listed in `staging/statutory_names.txt`; one-off names use `<!-- hindi-ok: ... -->`.
+
+## Cleanup rulings (maintainer, 2026-12-22, after `60b0b1e`)
+- Correction: `मोमदीप` is withdrawn because `मोम` is Persian. `कैंडल` → `सिक्थदीप` (`दीपक`); candlestick chart → `दीपक आरेख (Candlestick)`.
+- Correction: `कमीज़` → `शर्ट` is withdrawn (Persian to bare English). `कमीज़` is parked; the live register still suggests `शर्ट`.
+- `पर वापसी` → `पर लौटना`. `वापसी` for data, money taken out and capital → `निकासी`.
+- `वापस` is always flagged; with no paired verb the default is `पुनः`.
+- `तरलता वापस लेना` → `तरलता निकालना` (`समेटना`, `अवशोषण`); `धन वापस ले जाना` → `धन निकाल ले जाना`.
+- `बदलाव` → `परिवर्तन`. `बदलना`: `ने`, `को`, `देना` or passive give `परिवर्तित करना`; `जाना` or a bare question gives `होना`; both only when nothing decides.
+- For your manual check: the Hindi text of the Companies Act appears to use `कंपनी`, not `समवाय`. Not verified here.

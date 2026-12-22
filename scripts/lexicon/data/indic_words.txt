@@ -9,3 +9,5 @@ inc: दूरी हल्का हलका रंग ताला भाड�
 inc: जाता जाती जाते
 # the verb मिलना; "मिल" as a factory is a separate, unflagged use
 inc: मिल मिला मिली मिले
+# forms of the verb लाना; "ला" is also an Arabic prefix, which is not what this is
+inc: ला लाए लाएँ लाया लाई लाईं

@@ -12,7 +12,8 @@ from common import BATCHES, DATA, GAP_TOKENS, STAGING, folded, origin_indexes, t
 from inflect import adjective, expand, gender_of, unattested
 from validate_batch import covered, sense_matches
 
-KEYS = {"next": "next_any", "prev": "prev_any", "!next": "not_next_any", "!prev": "not_prev_any"}
+KEYS = {"next": "next_any", "prev": "prev_any", "!next": "not_next_any", "!prev": "not_prev_any",
+        "earlier": "earlier_any", "!earlier": "not_earlier_any"}
 TODAY = "2026-12-22"
 # English banking, tax and law terms that the CSTT dump cannot check.
 MANUAL_CHECK = set((DATA / "rbi_tax_legal_terms.txt").read_text(encoding="utf-8").split(";"))
@@ -90,7 +91,7 @@ def compile_file(path):
     for entry in entries.values():
             # Every suggestion built on the बीमा placeholder waits for the same IRDAI check.
             insurance = any("सुरक्षा-अ" in target for sense in entry["senses"] for _, target in sense["replace"])
-            if insurance or entry["lemma"] in ("बीमा", "अल्फ़ा") or ("english" in path.stem and entry["lemma"] in MANUAL_CHECK):
+            if insurance or entry["lemma"] in ("बीमा", "अल्फ़ा", "कंपनी", "म्यूचुअल फंड", "स्टेशन", "टी-बिल", "बुक") or ("english" in path.stem and entry["lemma"] in MANUAL_CHECK):
                 entry["gov_glossary_check"] = "pending_manual_rbi_tax_legal"
     return list(entries.values())
 

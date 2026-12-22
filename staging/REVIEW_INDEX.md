@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (255)
+## Needs review (274)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -10,7 +10,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001a_existing_fixes_and_unsure | रेकरिंग डिपॉजिट | आवर्ती निक्षेप (Recurring Deposit) |  |
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | खाता-बही |
 | batch_001a_existing_fixes_and_unsure | चश्मा | उपनेत्र |  |
-| batch_001a_existing_fixes_and_unsure | कमीज़ | शर्ट |  |
 | batch_001a_existing_fixes_and_unsure | तिजोरी | कोष-पेटी | धन-पेटी |
 | batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | टूट-फूट का ढेर |
 | batch_001b_keep_as_is | आदत | बान | स्वभाव; अभ्यास |
@@ -113,7 +112,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | अंतर |
 | batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) |  |
-| batch_english_bracketed | कैंडलस्टिक | मोमदीप आरेख (Candlestick) | दीपवर्तिका-आरेख |
+| batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | दीपवर्तिका-आरेख |
 | batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) |  |
 | batch_english_bracketed | बोनस | अधिलाभ (Bonus) |  |
 | batch_english_bracketed | बोनस शेयर | अधिलाभ अंश (Bonus Shares) |  |
@@ -178,7 +177,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_rulings_01 | टी बिल | राजकोष विपत्र (T-Bill) |  |
 | batch_rulings_01 | टी ब्रेक | चाय विराम |  |
 | batch_rulings_01 | लिफ़्ट | उत्थापक (Lift) |  |
-| batch_rulings_01 | कैंडल | मोमदीप (Candle) | सिक्थदीप |
+| batch_rulings_01 | कैंडल | सिक्थदीप (Candle) | दीपक |
 | batch_rulings_01 | तौलिया | अंगोछा |  |
 | batch_rulings_01 | बाल्टी | डोल |  |
 | batch_rulings_01 | स्टेशन | स्थानक (Station) | विराम-स्थल |
@@ -194,6 +193,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_003 | बदला | परिवर्तित हुआ |  |
 | batch_wave2_003 | बदला जाता | परिवर्तित किया जाता |  |
 | batch_wave2_003 | बदला | परिवर्तित किया |  |
+| batch_wave2_003 | बदला | परिवर्तित किया | रूपांतरित किया |
 | batch_wave2_003 | बदला हुआ | परिवर्तित |  |
 | batch_wave2_003 | चुनाव पर्चा | नामांकन-पत्र |  |
 | batch_wave2_003 | सिक्का जमाना | प्रभुत्व स्थापित करना |  |
@@ -211,7 +211,24 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_003 | वापसी | पुनर्प्राप्ति | सुधार |
 | batch_wave2_003 | वापसी | पुनरागमन | प्रत्यावर्तन |
 | batch_wave2_003 | निवेश पर वापसी | निवेश पर प्रतिफल (Return) |  |
+| batch_wave2_003 | वापसी | निकासी |  |
+| batch_wave2_003 | पर वापसी | पर लौटना | पर लौटें |
+| batch_wave2_003 | सामान्य स्तर पर वापसी | सामान्य स्तर पर लौटना | पुनर्प्राप्ति |
 | batch_wave2_003 | वापस आना | लौटना |  |
+| batch_wave2_003 | वापस लौटना | लौटना |  |
+| batch_wave2_003 | वापस लौटाना | लौटाना |  |
+| batch_wave2_003 | वापस माँगना | पुनः माँगना |  |
+| batch_wave2_003 | वापस भेजना | पुनः भेजना |  |
+| batch_wave2_003 | वापस रखना | पुनः रखना |  |
+| batch_wave2_003 | वापस जोड़ना | पुनः जोड़ना |  |
+| batch_wave2_003 | वापस पहुँचना | पुनः पहुँचना |  |
+| batch_wave2_003 | वापस बुलाना | पुनः बुलाना |  |
+| batch_wave2_003 | वापस पाना | पुनः पाना |  |
+| batch_wave2_003 | वापस लाना | पुनः लाना |  |
+| batch_wave2_003 | वापस ख़रीद ली | पुनः क्रय कर ली |  |
+| batch_wave2_003 | तरलता वापस लेना | तरलता निकालना | तरलता समेटना; तरलता अवशोषण |
+| batch_wave2_003 | धन वापस ले जाना | धन निकाल ले जाना | धन पुनः ले जाना |
+| batch_wave2_003 | वापस | पुनः | फिर से |
 | batch_wave2_003 | वापस जाना | लौट जाना |  |
 | batch_wave2_003 | वापस देना | लौटाना |  |
 | batch_wave2_003 | वापस करना | लौटाना |  |
@@ -227,7 +244,9 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_005 | में बदल | में परिवर्तन | परिवर्तन |
 | batch_wave2_005 | का बदल | का विकल्प | प्रतिस्थापन |
 | batch_wave2_005 | बदलना | परिवर्तित करना |  |
+| batch_wave2_005 | बदलना | परिवर्तित करना | रूपांतरित करना |
 | batch_wave2_005 | बदलना | परिवर्तित होना |  |
+| batch_wave2_005 | बदली | परिवर्तित हुई |  |
 | batch_wave2_005 | बदल देना | परिवर्तित कर देना |  |
 | batch_wave2_005 | बदल जाना | परिवर्तित हो जाना |  |
 | batch_wave2_005 | बदल सकता | परिवर्तित कर सकता |  |

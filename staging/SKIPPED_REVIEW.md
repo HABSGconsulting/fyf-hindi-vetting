@@ -18,7 +18,6 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | मना | 22 | रोक; निषेध | निषेध is formal |
 | कॉफ़ी | 21 | कॉफ़ी (Coffee) | no Hindi word in use |
 | औसतन | 11 | माध्य रूप से; सामान्यतः | easy |
-| टी | 8 | चाय is also borrowed | no plain word |
 | अलमारी | 5 | कपाट | कपाट reads as "door" to many |
 | शर्ट | 4 | कमीज़ is also borrowed | no plain word; अंगरखा is old-fashioned |
 | दिवालिया | 4 | ऋणशोध-अक्षम | very stiff; origin unconfirmed |
@@ -27,7 +26,6 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | रंग | 3 | no change: check origin | likely Indic |
 | सेब | 3 | सेब (keep) | no plainer Hindi word |
 | पुल | 3 | सेतु | understood, slightly formal |
-| लिफ्ट | 2 | उत्थापक | very stiff |
 | हूबहू | 2 | ज्यों का त्यों | easy |
 | पाइपलाइन | 1 | प्रक्रिया में | idiom only |
 | अचार | 1 | अचार (keep) | no plainer Hindi word |
@@ -70,6 +68,8 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | फकीर | 0 | भिक्षु; साधु | meaning differs slightly |
 | मोहर | 0 | मुद्रा-चिह्न; छाप | छाप is easy |
 | टेलीविज़न | 0 | दूरदर्शन | also a channel name |
+| लिफ्ट | 0 | उत्थापक | very stiff |
+| टी | 0 | चाय is also borrowed | no plain word |
 | सर्किट | 0 | परिपथ | textbook word |
 | स्टेशन | 0 | ठहराव | loses the meaning |
 | सर्जरी | 0 | शल्य-चिकित्सा | textbook word |
@@ -84,11 +84,12 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | रीडिंग | 0 | पठन; माप | depends on sense |
 | कैंडल | 0 | दीपिका; मोमबत्ती (मोम is borrowed) | chart sense: दीप |
 
-## No proposal yet, mostly app or English words (75)
+## No proposal yet, mostly app or English words (76)
 
 | Word | Hits |
 |---|---:|
 | सकता | 967 |
+| जबकि | 161 |
 | महीन | 79 |
 | जहान | 56 |
 | मानी | 50 |
@@ -162,7 +163,7 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | गोश्त | 0 |
 | बदन | 0 |
 | गुम | 0 |
-| जबकि | 0 |
+| कमीज़ | 0 |
 
 ## Rare, poetic or archaic: safely skipped (29)
 

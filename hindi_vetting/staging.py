@@ -16,22 +16,51 @@ from pathlib import Path
 from .schema import folded
 
 TOKEN = re.compile(r"[\u0900-\u0963\u0966-\u097f\u200c\u200d]+|[A-Za-z]+|[0-9]+")
-BREAK = re.compile(r"[।॥!?;:,|()\[\]{}\"“”‘’—–]|\.(?![0-9])")
+BREAK = re.compile(r"[।॥!?;:,|\[\]{}\"“”‘’—–]|\.(?![0-9])")
+WORD_OR_BRACKET = re.compile(TOKEN.pattern + r"|[()]")
+BRACKETS = frozenset("()")
 COMMENT = re.compile(r"<!--.*?-->")
 WAIVER = re.compile(r"<!--\s*hindi-ok:\s*(.*?)\s*-->")
 LINK_TARGET = re.compile(r"\((?:https?://|/)[^)]*\)")
 
-# Words whose form depends on the gender or number of a neighbour. An agreement warning is only
-# useful when one of them is near the replaced word.
-AGREEING = frozenset(folded(w) for w in """का की के मेरा मेरी मेरे तेरा तेरी तेरे हमारा हमारी हमारे तुम्हारा तुम्हारी तुम्हारे
-आपका आपकी आपके उसका उसकी उसके इसका इसकी इसके उनका उनकी उनके इनका इनकी इनके जिसका जिसकी जिसके अपना अपनी अपने
-अच्छा अच्छी अच्छे बड़ा बड़ी बड़े छोटा छोटी छोटे नया नयी नई नये नए पुराना पुरानी पुराने पूरा पूरी पूरे सारा सारी सारे
-ऐसा ऐसी ऐसे वैसा वैसी वैसे कैसा कैसी कैसे जैसा जैसी जैसे वाला वाली वाले हुआ हुई हुए होता होती होते करता करती करते
-पड़ता पड़ती पड़ते रहता रहती रहते रहा रही रहे गया गई गए था थी थे सकता सकती सकते""".split())
+# Words that change with the gender or number of the noun they belong to.
+def _words(text):
+    return frozenset(folded(w) for w in text.split())
+
+
+GENITIVE = _words("का की के")
+# Before the noun: possessives and inflecting adjectives. A genitive counts only here; after the noun
+# it agrees with what follows it (विपणि के उतार-चढ़ाव), so replacing the noun cannot break it.
+MODIFIERS = _words("""मेरा मेरी मेरे तेरा तेरी तेरे हमारा हमारी हमारे तुम्हारा तुम्हारी तुम्हारे आपका आपकी आपके
+उसका उसकी उसके इसका इसकी इसके उनका उनकी उनके इनका इनकी इनके जिसका जिसकी जिसके अपना अपनी अपने
+अच्छा अच्छी अच्छे बड़ा बड़ी बड़े छोटा छोटी छोटे लंबा लंबी लंबे ऊँचा ऊँची ऊँचे नया नयी नई नये नए पुराना पुरानी पुराने
+पूरा पूरी पूरे सारा सारी सारे गहरा गहरी गहरे खुला खुली खुले कैसा कैसी कैसे ऐसा ऐसी ऐसे वैसा वैसी वैसे जैसा जैसी जैसे""")
+# After the noun: only verbs and predicates can agree with it, and not once a postposition intervenes.
+PREDICATES = MODIFIERS | _words("""हुआ हुई हुए होता होती होते रहता रहती रहते रहा रही रहे गया गई गए था थी थे सकता सकती सकते
+गिरा गिरी गिरे चढ़ा चढ़ी चढ़े टूटा टूटी टूटे बढ़ा बढ़ी बढ़े घटा घटी घटे वाला वाली वाले करता करती करते पड़ता पड़ती पड़ते""")
+POSTPOSITIONS = _words("का की के को से में पर तक ने")
+# "के बाद विपणि": this के belongs to बाद, not to the noun that follows.
+COMPOUND_TAILS = _words("बाद लिए साथ अनुसार पहले दौरान बीच पास ऊपर नीचे कारण बिना अलावा समय")
+HABITUAL = re.compile(r"(ता|ती|ते)$")
+COPULA = _words("है हैं था थी थे")
+
+
+def _agreement_at_risk(words, start, end):
+    before = words[max(0, start - 3):start]
+    for i, word in enumerate(before):
+        if (word in MODIFIERS or word in GENITIVE) and not (i + 1 < len(before) and before[i + 1] in COMPOUND_TAILS):
+            return True
+    after = words[end + 1:end + 4]
+    if not after or after[0] in POSTPOSITIONS:
+        return False
+    return any(w in PREDICATES or (HABITUAL.search(w) and i + 1 < len(after) and after[i + 1] in COPULA)
+               for i, w in enumerate(after))
+
+
 AGREEMENT = "check gender/number agreement around the replacement"
 BRACKET = re.compile(r" \([A-Za-z][^()]*\)")
 
-Rule = namedtuple("Rule", "id lemma homograph sense forms prev next not_prev not_next within gaps")
+Rule = namedtuple("Rule", "id lemma homograph sense forms prev next not_prev not_next earlier not_earlier within gaps")
 
 
 def _parts(text):
@@ -49,6 +78,7 @@ def compile_sense(sense, lemma="", homograph=False):
         forms=tuple((_parts(source), source, target) for source, target in sense.get("replace", [])),
         prev=conditions("prev_any"), next=conditions("next_any"),
         not_prev=conditions("not_prev_any"), not_next=conditions("not_next_any"),
+        earlier=conditions("earlier_any"), not_earlier=conditions("not_earlier_any"),
         within=tuple(_parts(phrase) for phrase in when.get("not_within", [])),
         gaps=frozenset(folded(g) for g in when.get("allow_gap_tokens", [])),
     )
@@ -75,12 +105,17 @@ def _beside(words, position, step, wanted, gaps):
             word = words[index]
             if word == parts[matched] or (parts[matched] == "#NUM" and word.isdigit()):
                 matched += 1
-            elif word not in gaps:
+            elif word not in gaps and word not in BRACKETS:
                 break
             index += step
         if parts and matched == len(parts):
             return True
     return False
+
+
+def _before(words, start, wanted):
+    """True when one of `wanted` occurs anywhere earlier in the same punctuation-free run."""
+    return any(tuple(words[i:i + len(parts)]) == parts for parts in wanted for i in range(start - len(parts) + 1))
 
 
 def _state(rule, words, start, end):
@@ -92,6 +127,10 @@ def _state(rule, words, start, end):
                 return "blocked"
     if _beside(words, start, -1, rule.not_prev, rule.gaps) or _beside(words, end, 1, rule.not_next, rule.gaps):
         return "blocked"
+    if _before(words, start, rule.not_earlier):
+        return "blocked"
+    if rule.earlier and not _before(words, start, rule.earlier):
+        return "untriggered"
     if rule.prev and not _beside(words, start, -1, rule.prev, rule.gaps):
         return "untriggered"
     if rule.next and not _beside(words, end, 1, rule.next, rule.gaps):
@@ -229,14 +268,13 @@ def vet_text(text, rules):
             continue
         waived, pending = waived | pending, set()
         for segment in BREAK.split(LINK_TARGET.sub(" ", line)):
-            matches = list(TOKEN.finditer(segment))
+            matches = list(WORD_OR_BRACKET.finditer(segment))
             words = [folded(m.group(0)) for m in matches]
             for start, end, hits, chosen in rules.segment(words):
                 found = segment[matches[start].start():matches[end].end()]
                 if folded(found) in waived or folded(hits[0][0].lemma) in waived:
                     continue
-                nearby = words[max(0, start - 3):start] + words[end + 1:end + 4]
-                finding = _finding(line_no, found, hits, chosen, any(w in AGREEING for w in nearby))
+                finding = _finding(line_no, found, hits, chosen, _agreement_at_risk(words, start, end))
                 for term in BRACKET.findall(finding["suggestion"]):
                     if term in introduced:
                         finding["suggestion"] = finding["suggestion"].replace(term, "")

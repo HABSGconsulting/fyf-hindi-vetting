@@ -33,6 +33,8 @@ These override rule 3. They are not flagged and may appear in a suggestion. The 
 | अलमारी, शर्ट | everyday household words; अंगरखा is not a shirt | none set |
 | रडार, माउस | technical names, written रडार (Radar), माउस (Mouse) where the English term is meant | none set |
 
+Parked, not exceptions: कमीज़ (Persian) is awaiting a ruling. The drafts neither flag it nor suggest it.
+
 ## Open items for v1.10
 
 - **गैर- compounds.** No preserve rule exists. Settled compounds have their own rules; गैर-बैंकिंग is a warning;

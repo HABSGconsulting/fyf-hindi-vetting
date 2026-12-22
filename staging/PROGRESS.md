@@ -204,7 +204,9 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 ## Where to resume
 - Done: cross-entry overlap gate; opt-in engine (`hindi-vet --staging-rules staging/batches`); first corpus dry run (details only in `.cache/v110_dryrun.json`).
 - Done: maintainer wording rulings, the 20 parked words, official-name protection, first-mention English terms.
-- Open: `बदलना` and bare `वापसी` often offer two or more choices; bare `वापस` before other verbs and `बदलाव` are not flagged.
+- Done: `पर वापसी` headings, all uses of `वापस`, `बदलाव`, clause cues for `बदलना`, agreement based on preceding modifiers and following verbs.
+- Open: some `बदलना` and `वापसी` lines still offer two or more choices; `पर वापसी की` mid-sentence reads wrongly; `कमीज़` awaits a ruling.
+- Open: `समवाय`, `पारस्परिक निधि`, `स्थानक`, `राजकोष विपत्र`, `आदेश बही` await a manual government glossary check.
 - Run `bash scripts/lexicon/run_checks.sh` unpiped before every commit.
 
 ## Engine and schema fixes needed before promotion

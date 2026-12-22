@@ -46,6 +46,11 @@
    "files": 49,
    "batch": "batch_wave2_006"
   },
+  "बदलाव": {
+   "hits": 242,
+   "files": 66,
+   "batch": "batch_rulings_01"
+  },
   "ख़रीदना": {
    "hits": 230,
    "files": 32,
@@ -70,6 +75,11 @@
    "hits": 184,
    "files": 90,
    "batch": "batch_001b_keep_as_is"
+  },
+  "वापसी": {
+   "hits": 184,
+   "files": 81,
+   "batch": "batch_wave2_003"
   },
   "बॉन्ड": {
    "hits": 166,
@@ -101,11 +111,6 @@
    "files": 39,
    "batch": "batch_english_bracketed"
   },
-  "वापसी": {
-   "hits": 116,
-   "files": 81,
-   "batch": "batch_wave2_003"
-  },
   "डीमैट": {
    "hits": 112,
    "files": 7,
@@ -120,6 +125,11 @@
    "hits": 109,
    "files": 103,
    "batch": "batch_017"
+  },
+  "वापस": {
+   "hits": 105,
+   "files": 33,
+   "batch": "batch_wave2_003"
   },
   "ख़रीद": {
    "hits": 104,
@@ -251,15 +261,15 @@
    "files": 39,
    "batch": "batch_016"
   },
+  "बदला": {
+   "hits": 44,
+   "files": 21,
+   "batch": "batch_wave2_003"
+  },
   "शामिल": {
    "hits": 44,
    "files": 26,
    "batch": "batch_001c_keep_as_is_and_mixed"
-  },
-  "बदला": {
-   "hits": 41,
-   "files": 21,
-   "batch": "batch_wave2_003"
   },
   "बजाय": {
    "hits": 39,
@@ -355,11 +365,6 @@
    "hits": 27,
    "files": 10,
    "batch": "batch_002_ambiguous_and_prefixes"
-  },
-  "वापस": {
-   "hits": 27,
-   "files": 3,
-   "batch": "batch_wave2_003"
   },
   "ईएमआई": {
    "hits": 26,
@@ -815,11 +820,6 @@
    "hits": 4,
    "files": 2,
    "batch": "batch_005"
-  },
-  "कमीज़": {
-   "hits": 4,
-   "files": 1,
-   "batch": "batch_001a_existing_fixes_and_unsure"
   },
   "कमीशन": {
    "hits": 4,
@@ -2193,6 +2193,10 @@
   "गैर-": {
    "hits": 5,
    "files": 3
+  },
+  "कमीज़": {
+   "hits": 4,
+   "files": 1
   },
   "दिवालिया": {
    "hits": 4,

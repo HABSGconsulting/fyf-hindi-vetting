@@ -165,3 +165,4 @@
 {"lemma": "हज़ार", "reason": "documented_exception"}
 {"lemma": "दिवालिया", "reason": "needs_review: check IBC wording (दिवाला / शोधन-अक्षम)"}
 {"lemma": "जबकि", "reason": "core Hindi conjunction (jab + ki), same ruling as कि"}
+{"lemma": "कमीज़", "reason": "awaiting_user_ruling"}

@@ -126,3 +126,32 @@ def test_ruled_wording():
     assert first("केवल मापदंड बदला")["बदला"] == "परिवर्तित हुआ"
     assert first("उसने बदला लेने की ठानी")["बदला"] == "प्रतिशोध"
     assert "में परिवर्तन" not in first("दायरे में बदल देती है").values()
+
+
+def test_agreement_follows_hindi_grammar():
+    warned = lambda text, word: any(staging.AGREEMENT in f["advisories"] for f in staging.vet_text(text, real())
+                                    if f["term"] == word)
+    assert not warned("विपणि", "बाज़ार")
+    assert not warned("बाज़ार के उतार-चढ़ाव", "बाज़ार")
+    assert not warned("कि बाज़ार के अनुरूप", "बाज़ार")
+    assert not warned("इसके बाद बाज़ार में", "बाज़ार")
+    for text in ("लंबी अवधि के ऋण बाज़ार", "बड़ा बाज़ार", "देश का बाज़ार", "बाज़ार गिरा"):
+        assert warned(text, "बाज़ार"), text
+    assert warned("मूलधन की वापसी", "वापसी")
+
+
+def test_cleanup_rulings():
+    def first(text):
+        return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
+    assert first("विवरण पर वापसी")["पर वापसी"] == "पर लौटना"
+    assert first("निकाले गए धन (वापसी) को")["वापसी"] == "निकासी"
+    assert first("आँकड़ा कैसे बदला")["बदला"] == "परिवर्तित हुआ"
+    assert first("बैंक ने दर को बदला")["बदला"] == "परिवर्तित किया"
+    assert first("रूप में बदलना")["बदलना"] == "परिवर्तित करना"
+    assert first("बैंक ने नियम नहीं बदलते")["बदलते"] == "परिवर्तित करते"
+    assert " / " in first("उत्पादन नहीं बदलता")["बदलता"]
+    assert first("धन वापस लौटता है")["वापस लौटता"] == "लौटता"
+    assert first("तरलता वापस लेना है")["तरलता वापस लेना"] == "तरलता निकालना"
+    assert first("वापस कहीं")["वापस"] == "पुनः"
+    assert first("कई बदलावों पर")["बदलावों"] == "परिवर्तनों"
+    assert "कमीज़" not in first("नई कमीज़ लें")

@@ -156,12 +156,6 @@
   "reason": "gender unknown: अग्रभाग"
  },
  {
-  "batch": "batch_wave2_003.json",
-  "lemma": "वापसी",
-  "sense": "वापसी.2",
-  "reason": "gender unknown: प्रतिदान"
- },
- {
   "batch": "batch_wave2_004.json",
   "lemma": "किरायेदार",
   "sense": "किरायेदार.1",
