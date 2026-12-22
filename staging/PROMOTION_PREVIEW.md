@@ -4,8 +4,8 @@
 
 | wave | what | entries | guide hits |
 |---|---|---:|---:|
-| A | Safe pure-Hindi rules, with the live-register loanword fixes | 727 | 1168 |
-| B | Warning first: gender or form changes, or 100+ guide hits | 375 | 7636 |
+| A | Safe pure-Hindi rules, with the live-register loanword fixes | 814 | 1168 |
+| B | Warning first: gender or form changes, or 100+ guide hits | 407 | 7636 |
 | C | Bracketed-English finance and technical terms | 233 | 857 |
 
 Most-hit entries in wave B: बदल, फंड, बाज़ार, कंपनी, औसत, बैंक, वापसी, शेयर, बाद, बदलाव, ख़रीदना, तरह, इक्विटी, बनाम, बंद.

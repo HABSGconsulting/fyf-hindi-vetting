@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (443)
+## Needs review (469)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -449,6 +449,32 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_018 | मसख़रा | विदूषक | भाँड |
 | batch_wave2_018 | मसलहत | औचित्य | हित-विचार |
 | batch_wave2_018 | लब | होंठ | अधर |
+| batch_wave2_019 | हवालात | बंदीगृह |  |
+| batch_wave2_019 | राज़ीनामा | सहमति-पत्र | समझौता-पत्र |
+| batch_wave2_019 | मुक़र्रर | निर्धारित | नियत |
+| batch_wave2_019 | बंदोबस्त | व्यवस्था | प्रबंध |
+| batch_wave2_019 | भूमि बंदोबस्त | भूमि व्यवस्थापन |  |
+| batch_wave2_019 | दायर | प्रस्तुत |  |
+| batch_wave2_019 | तामील | पालन | क्रियान्वयन |
+| batch_wave2_019 | समन की तामील | आह्वान-पत्र की प्राप्ति करवाना |  |
+| batch_wave2_019 | बरक़रार | यथावत | स्थिर |
+| batch_wave2_019 | वारदात | घटना | अपराध |
+| batch_wave2_019 | बतौर | के रूप में |  |
+| batch_wave2_019 | ख़ालिस | शुद्ध | निखालिस |
+| batch_wave2_020 | इत्तिफ़ाक़ | संयोग |  |
+| batch_wave2_020 | ख़ैरात | भिक्षा |  |
+| batch_wave2_020 | गुफ़्तगू | वार्तालाप | बातचीत |
+| batch_wave2_020 | गुमशुदा | लापता | खोया हुआ |
+| batch_wave2_021 | तकल्लुफ़ | औपचारिकता | संकोच |
+| batch_wave2_021 | ज़बानी | मौखिक | कंठस्थ |
+| batch_wave2_021 | जुर्रत | साहस | धृष्टता |
+| batch_wave2_021 | गुनहगार | अपराधी | दोषी |
+| batch_wave2_021 | के रूबरू | के सम्मुख |  |
+| batch_wave2_022 | आरज़ू | अभिलाषा | कामना |
+| batch_wave2_022 | कारिंदा | कर्मचारी | सेवक |
+| batch_wave2_022 | जुस्तजू | खोज |  |
+| batch_wave2_022 | तासीर | गुण | प्रभाव |
+| batch_wave2_022 | तालिब | जिज्ञासु | विद्यार्थी |
 
 ## Context-dependent senses (746)
 
