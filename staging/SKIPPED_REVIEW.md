@@ -1,6 +1,6 @@
 # Skipped words
 
-## Everyday words that need your decision (62)
+## Everyday words that need your decision (77)
 
 Proposals are unreviewed. Hits are counts in the Hindi guides.
 
@@ -12,26 +12,41 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | तरह | 186 | प्रकार; भाँति | प्रकार is easy |
 | बंद | 154 | रुका; ठप | depends on sense |
 | वापसी | 112 | लौटना; प्रत्यावर्तन | लौटना is easy |
+| चाय | 102 | चाय (keep) | no plainer Hindi word |
 | वापस | 61 | लौटाकर | depends on the verb |
 | बदलना | 60 | no replacement proposed | core verb; Kaikki marks it borrowed |
 | दर्ज | 50 | अंकित; लिखा | लिखा is easiest |
+| जनवरी | 25 | जनवरी (keep) | calendar name |
+| हज़ार | 23 | सहस्र | formal; readers use हज़ार |
 | मना | 22 | रोक; निषेध | निषेध is formal |
 | कॉफ़ी | 21 | कॉफ़ी (Coffee) | no Hindi word in use |
 | मेज | 18 | पटल | stiff |
+| औसतन | 11 | औसत रूप से | easy |
 | टी | 8 | चाय is also borrowed | no plain word |
 | अलमारी | 5 | कपाट | कपाट reads as "door" to many |
 | शर्ट | 4 | कमीज़ is also borrowed | no plain word; अंगरखा is old-fashioned |
 | दिवालिया | 4 | ऋणशोध-अक्षम | very stiff; origin unconfirmed |
 | नरम | 4 | कोमल | कोमल is easy |
+| तालाब | 4 | सरोवर; जलाशय | both formal |
+| सनसनीख़ेज़ | 4 | रोमांचकारी; चौंकाने वाला | second is easiest |
 | गर्म | 3 | ऊष्ण; तप्त | both stiff |
 | रंग | 3 | no change: check origin | likely Indic |
+| पुल | 3 | सेतु | understood, slightly formal |
+| सेब | 3 | सेब (keep) | no plainer Hindi word |
 | लिफ्ट | 2 | उत्थापक | very stiff |
+| हूबहू | 2 | ज्यों का त्यों | easy |
 | टेलीविज़न | 1 | दूरदर्शन | also a channel name |
 | पाइपलाइन | 1 | प्रक्रिया में | idiom only |
 | पॉज़ | 1 | विराम; ठहराव | easy |
 | रीडिंग | 1 | पठन; माप | depends on sense |
 | सर्किट | 1 | परिपथ | textbook word |
 | खूब | 1 | बहुत | easy |
+| पापा | 1 | पिताजी | easy |
+| प्याज़ | 1 | पलांडु | very stiff |
+| गिलास | 1 | गिलास (keep) | no plainer Hindi word |
+| अचार | 1 | अचार (keep) | no plainer Hindi word |
+| नतीजतन | 1 | फलस्वरूप; परिणामतः | easy |
+| क़तई | 1 | बिल्कुल; कदापि | बिल्कुल is easiest |
 | रौशनी | 0 | प्रकाश; उजाला | उजाला is easiest |
 | खूबसूरती | 0 | सुंदरता | easy |
 | अनफ़िल्टर्ड | 0 | बिना छँटा | बिना is flagged as borrowed; अछँटा |
@@ -69,10 +84,18 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | कैंची | 0 | कतरनी | regional |
 | अलावा | 0 | के अतिरिक्त | drafted in batch_016 |
 
-## No proposal yet, mostly app or English words (57)
+## No proposal yet, mostly app or English words (66)
 
 | Word | Hits |
 |---|---:|
+| सकता | 967 |
+| महीन | 79 |
+| जहान | 56 |
+| मानी | 50 |
+| बारा | 49 |
+| माने | 19 |
+| ख़ाला | 11 |
+| जिन्न | 10 |
 | वायदा | 8 |
 | टैब | 2 |
 | कैफ़े | 1 |
@@ -80,6 +103,7 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | स्टीयरिंग | 1 |
 | कारोबारियों | 1 |
 | कागजात | 1 |
+| दौरा | 1 |
 | अनबॉक्सिंग | 0 |
 | आर्किटेक्चर | 0 |
 | इंसुला | 0 |

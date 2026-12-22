@@ -2,12 +2,12 @@
  "hindi_files": 160,
  "drafted": {
   "फंड": {
-   "hits": 1013,
+   "hits": 1043,
    "files": 72,
    "batch": "batch_english_bracketed"
   },
   "बाज़ार": {
-   "hits": 769,
+   "hits": 791,
    "files": 120,
    "batch": "batch_001b_keep_as_is"
   },
@@ -17,7 +17,7 @@
    "batch": "batch_002_ambiguous_and_prefixes"
   },
   "कंपनी": {
-   "hits": 341,
+   "hits": 343,
    "files": 53,
    "batch": "batch_english_bracketed"
   },
@@ -37,37 +37,37 @@
    "batch": "batch_english_bracketed"
   },
   "इक्विटी": {
-   "hits": 201,
+   "hits": 222,
    "files": 47,
    "batch": "batch_english_bracketed"
+  },
+  "बिना": {
+   "hits": 191,
+   "files": 87,
+   "batch": "batch_016"
+  },
+  "जमा": {
+   "hits": 186,
+   "files": 40,
+   "batch": "batch_001b_keep_as_is"
   },
   "बनाम": {
    "hits": 184,
    "files": 90,
    "batch": "batch_001b_keep_as_is"
   },
-  "बिना": {
-   "hits": 165,
-   "files": 87,
-   "batch": "batch_016"
+  "बॉन्ड": {
+   "hits": 166,
+   "files": 27,
+   "batch": "batch_english_bracketed"
   },
   "जबकि": {
    "hits": 161,
    "files": 94,
    "batch": "batch_001c_keep_as_is_and_mixed"
   },
-  "जमा": {
-   "hits": 161,
-   "files": 40,
-   "batch": "batch_001b_keep_as_is"
-  },
-  "बॉन्ड": {
-   "hits": 152,
-   "files": 27,
-   "batch": "batch_english_bracketed"
-  },
   "नक़दी": {
-   "hits": 149,
+   "hits": 150,
    "files": 58,
    "batch": "batch_wave2_001"
   },
@@ -96,20 +96,35 @@
    "files": 39,
    "batch": "batch_english_bracketed"
   },
+  "वापसी": {
+   "hits": 116,
+   "files": 81,
+   "batch": "batch_wave2_003"
+  },
+  "नक़द": {
+   "hits": 111,
+   "files": 36,
+   "batch": "batch_001b_keep_as_is"
+  },
   "जान": {
    "hits": 109,
    "files": 103,
    "batch": "batch_017"
   },
-  "नक़द": {
-   "hits": 109,
-   "files": 36,
-   "batch": "batch_001b_keep_as_is"
-  },
   "ख़रीद": {
    "hits": 104,
    "files": 40,
    "batch": "batch_001b_keep_as_is"
+  },
+  "इंडेक्स": {
+   "hits": 101,
+   "files": 23,
+   "batch": "batch_english_bracketed"
+  },
+  "पैमाना": {
+   "hits": 97,
+   "files": 23,
+   "batch": "batch_wave2_003"
   },
   "चार्ट": {
    "hits": 81,
@@ -121,6 +136,11 @@
    "files": 22,
    "batch": "batch_001c_keep_as_is_and_mixed"
   },
+  "डीमैट": {
+   "hits": 79,
+   "files": 7,
+   "batch": "batch_english_bracketed"
+  },
   "ख़रीदार": {
    "hits": 78,
    "files": 15,
@@ -131,15 +151,15 @@
    "files": 23,
    "batch": "batch_001c_keep_as_is_and_mixed"
   },
+  "याद": {
+   "hits": 76,
+   "files": 68,
+   "batch": "batch_wave2_004"
+  },
   "फ़ोन": {
    "hits": 69,
    "files": 53,
    "batch": "batch_english_ui_tech_01"
-  },
-  "डीमैट": {
-   "hits": 66,
-   "files": 7,
-   "batch": "batch_english_bracketed"
   },
   "ख़र्च": {
    "hits": 64,
@@ -151,10 +171,15 @@
    "files": 42,
    "batch": "batch_english_ui_tech_02"
   },
-  "इंडेक्स": {
+  "वापस": {
    "hits": 63,
-   "files": 23,
-   "batch": "batch_english_bracketed"
+   "files": 33,
+   "batch": "batch_wave2_003"
+  },
+  "कमी": {
+   "hits": 59,
+   "files": 21,
+   "batch": "batch_016"
   },
   "फ्यूचर्स": {
    "hits": 58,
@@ -167,9 +192,14 @@
    "batch": "batch_english_bracketed"
   },
   "किस्त": {
-   "hits": 54,
+   "hits": 56,
    "files": 10,
    "batch": "batch_001b_keep_as_is"
+  },
+  "नमूना": {
+   "hits": 55,
+   "files": 11,
+   "batch": "batch_wave2_003"
   },
   "मार्जिन": {
    "hits": 52,
@@ -186,10 +216,20 @@
    "files": 10,
    "batch": "batch_english_03"
   },
+  "दर्ज": {
+   "hits": 50,
+   "files": 32,
+   "batch": "batch_wave2_004"
+  },
   "क़दम": {
    "hits": 49,
    "files": 22,
    "batch": "batch_wave2_002"
+  },
+  "दौरान": {
+   "hits": 49,
+   "files": 33,
+   "batch": "batch_wave2_003"
   },
   "लाइव": {
    "hits": 48,
@@ -205,11 +245,6 @@
    "hits": 44,
    "files": 26,
    "batch": "batch_001c_keep_as_is_and_mixed"
-  },
-  "कमी": {
-   "hits": 43,
-   "files": 21,
-   "batch": "batch_016"
   },
   "बजाय": {
    "hits": 39,
@@ -236,6 +271,11 @@
    "files": 15,
    "batch": "batch_002_ambiguous_and_prefixes"
   },
+  "बदला": {
+   "hits": 36,
+   "files": 21,
+   "batch": "batch_wave2_003"
+  },
   "ऑप्शन": {
    "hits": 33,
    "files": 4,
@@ -251,6 +291,16 @@
    "files": 28,
    "batch": "batch_wave2_002"
   },
+  "प्रीमियम": {
+   "hits": 33,
+   "files": 6,
+   "batch": "batch_english_bracketed"
+  },
+  "बीमा": {
+   "hits": 32,
+   "files": 12,
+   "batch": "batch_001b_keep_as_is"
+  },
   "नकदी-प्रवाह": {
    "hits": 31,
    "files": 14,
@@ -261,10 +311,10 @@
    "files": 8,
    "batch": "batch_english_02"
   },
-  "प्रीमियम": {
-   "hits": 30,
-   "files": 6,
-   "batch": "batch_english_bracketed"
+  "कागज": {
+   "hits": 29,
+   "files": 14,
+   "batch": "batch_016"
   },
   "सामान": {
    "hits": 29,
@@ -275,11 +325,6 @@
    "hits": 28,
    "files": 9,
    "batch": "batch_016"
-  },
-  "बीमा": {
-   "hits": 28,
-   "files": 12,
-   "batch": "batch_001b_keep_as_is"
   },
   "क़ीमत": {
    "hits": 27,
@@ -311,6 +356,11 @@
    "files": 22,
    "batch": "batch_017"
   },
+  "दावा": {
+   "hits": 26,
+   "files": 13,
+   "batch": "batch_016"
+  },
   "शोर": {
    "hits": 26,
    "files": 15,
@@ -330,11 +380,6 @@
    "hits": 25,
    "files": 13,
    "batch": "batch_001b_keep_as_is"
-  },
-  "दावा": {
-   "hits": 24,
-   "files": 13,
-   "batch": "batch_016"
   },
   "दुकान": {
    "hits": 24,
@@ -370,6 +415,11 @@
    "hits": 22,
    "files": 13,
    "batch": "batch_007"
+  },
+  "फ़सल": {
+   "hits": 22,
+   "files": 7,
+   "batch": "batch_wave2_004"
   },
   "रिकॉर्ड": {
    "hits": 22,
@@ -416,11 +466,6 @@
    "files": 9,
    "batch": "batch_002_ambiguous_and_prefixes"
   },
-  "कागज": {
-   "hits": 17,
-   "files": 14,
-   "batch": "batch_016"
-  },
   "बही-खाता": {
    "hits": 17,
    "files": 5,
@@ -430,6 +475,16 @@
    "hits": 14,
    "files": 2,
    "batch": "batch_english_bracketed"
+  },
+  "जेब": {
+   "hits": 14,
+   "files": 11,
+   "batch": "batch_wave2_003"
+  },
+  "रास्ता": {
+   "hits": 14,
+   "files": 6,
+   "batch": "batch_wave2_003"
   },
   "लैपटॉप": {
    "hits": 14,
@@ -480,6 +535,11 @@
    "hits": 11,
    "files": 6,
    "batch": "batch_english_domain_01"
+  },
+  "किनारा": {
+   "hits": 10,
+   "files": 5,
+   "batch": "batch_wave2_003"
   },
   "डेरिवेटिव": {
    "hits": 10,
@@ -536,10 +596,30 @@
    "files": 2,
    "batch": "batch_english_bracketed"
   },
+  "अंदर": {
+   "hits": 8,
+   "files": 3,
+   "batch": "batch_wave2_003"
+  },
+  "तौर": {
+   "hits": 8,
+   "files": 8,
+   "batch": "batch_wave2_003"
+  },
+  "फ़ीस": {
+   "hits": 8,
+   "files": 1,
+   "batch": "batch_011"
+  },
   "सट्टेबाज़": {
    "hits": 8,
    "files": 5,
    "batch": "batch_001c_keep_as_is_and_mixed"
+  },
+  "सिक्का": {
+   "hits": 8,
+   "files": 3,
+   "batch": "batch_wave2_003"
   },
   "हफ़्ता": {
    "hits": 8,
@@ -586,15 +666,30 @@
    "files": 2,
    "batch": "batch_english_02"
   },
+  "क़तार": {
+   "hits": 6,
+   "files": 3,
+   "batch": "batch_wave2_004"
+  },
   "थीमैटिक": {
    "hits": 6,
    "files": 3,
    "batch": "batch_english_02"
   },
+  "निगरानी": {
+   "hits": 6,
+   "files": 5,
+   "batch": "batch_wave2_003"
+  },
   "फ़िल्टर": {
    "hits": 6,
    "files": 6,
    "batch": "batch_english_ui_tech_01"
+  },
+  "बेस": {
+   "hits": 6,
+   "files": 5,
+   "batch": "batch_english_02"
   },
   "रोज़": {
    "hits": 6,
@@ -611,11 +706,6 @@
    "files": 2,
    "batch": "batch_english_03"
   },
-  "फ़ीस": {
-   "hits": 5,
-   "files": 1,
-   "batch": "batch_011"
-  },
   "बास्केट": {
    "hits": 5,
    "files": 2,
@@ -625,11 +715,6 @@
    "hits": 5,
    "files": 5,
    "batch": "batch_001a_existing_fixes_and_unsure"
-  },
-  "बेस": {
-   "hits": 5,
-   "files": 5,
-   "batch": "batch_english_02"
   },
   "रसीद": {
    "hits": 5,
@@ -650,6 +735,11 @@
    "hits": 5,
    "files": 4,
    "batch": "batch_011"
+  },
+  "सुस्ती": {
+   "hits": 5,
+   "files": 4,
+   "batch": "batch_wave2_003"
   },
   "इनपुट": {
    "hits": 4,
@@ -711,10 +801,20 @@
    "files": 4,
    "batch": "batch_english_bracketed"
   },
+  "मरम्मत": {
+   "hits": 4,
+   "files": 3,
+   "batch": "batch_wave2_004"
+  },
   "मुनाफ़ा": {
    "hits": 4,
    "files": 2,
    "batch": "batch_003"
+  },
+  "सुस्त": {
+   "hits": 4,
+   "files": 4,
+   "batch": "batch_wave2_003"
   },
   "एस्टीमेट": {
    "hits": 3,
@@ -731,6 +831,11 @@
    "files": 2,
    "batch": "batch_011"
   },
+  "जिंस": {
+   "hits": 3,
+   "files": 3,
+   "batch": "batch_wave2_004"
+  },
   "ट्रांसफर": {
    "hits": 3,
    "files": 3,
@@ -741,15 +846,40 @@
    "files": 3,
    "batch": "batch_english_general_01"
   },
+  "तंग": {
+   "hits": 3,
+   "files": 2,
+   "batch": "batch_wave2_003"
+  },
+  "दाख़िल": {
+   "hits": 3,
+   "files": 1,
+   "batch": "batch_wave2_003"
+  },
+  "पहलू": {
+   "hits": 3,
+   "files": 3,
+   "batch": "batch_wave2_003"
+  },
   "पूर्णतः": {
    "hits": 3,
    "files": 2,
    "batch": "batch_001a_existing_fixes_and_unsure"
   },
+  "पेशकश": {
+   "hits": 3,
+   "files": 3,
+   "batch": "batch_wave2_003"
+  },
   "फ्लो": {
    "hits": 3,
    "files": 2,
    "batch": "batch_english_02"
+  },
+  "बंदरगाह": {
+   "hits": 3,
+   "files": 2,
+   "batch": "batch_wave2_004"
   },
   "बफ़र": {
    "hits": 3,
@@ -781,10 +911,20 @@
    "files": 2,
    "batch": "batch_english_general_01"
   },
+  "मुआवज़ा": {
+   "hits": 3,
+   "files": 1,
+   "batch": "batch_compounds_and_legal_admin"
+  },
   "मैनेजमेंट": {
    "hits": 3,
    "files": 3,
    "batch": "batch_english_bracketed"
+  },
+  "रसद": {
+   "hits": 3,
+   "files": 2,
+   "batch": "batch_wave2_003"
   },
   "वेबसाइट": {
    "hits": 3,
@@ -891,6 +1031,11 @@
    "files": 1,
    "batch": "batch_017"
   },
+  "देनदार": {
+   "hits": 2,
+   "files": 2,
+   "batch": "batch_wave2_004"
+  },
   "दौर": {
    "hits": 2,
    "files": 1,
@@ -931,6 +1076,11 @@
    "files": 2,
    "batch": "batch_010"
   },
+  "बारीक": {
+   "hits": 2,
+   "files": 1,
+   "batch": "batch_wave2_004"
+  },
   "बेहतर": {
    "hits": 2,
    "files": 1,
@@ -946,10 +1096,20 @@
    "files": 1,
    "batch": "batch_009"
   },
-  "मुआवज़ा": {
+  "मद": {
+   "hits": 2,
+   "files": 2,
+   "batch": "batch_wave2_003"
+  },
+  "मुहर": {
    "hits": 2,
    "files": 1,
-   "batch": "batch_compounds_and_legal_admin"
+   "batch": "batch_wave2_003"
+  },
+  "राह": {
+   "hits": 2,
+   "files": 1,
+   "batch": "batch_wave2_004"
   },
   "वादा": {
    "hits": 2,
@@ -1006,6 +1166,11 @@
    "files": 1,
    "batch": "batch_003"
   },
+  "आबादी": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_wave2_004"
+  },
   "इंटरनेट": {
    "hits": 1,
    "files": 1,
@@ -1035,6 +1200,11 @@
    "hits": 1,
    "files": 1,
    "batch": "batch_001b_keep_as_is"
+  },
+  "गुज़र": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_wave2_004"
   },
   "गेम": {
    "hits": 1,
@@ -1095,6 +1265,11 @@
    "hits": 1,
    "files": 1,
    "batch": "batch_004"
+  },
+  "दबदबा": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_wave2_004"
   },
   "दीवार": {
    "hits": 1,
@@ -1181,6 +1356,11 @@
    "files": 1,
    "batch": "batch_008"
   },
+  "मिज़ाज": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_wave2_003"
+  },
   "मैनेजर": {
    "hits": 1,
    "files": 1,
@@ -1206,10 +1386,20 @@
    "files": 1,
    "batch": "batch_001b_keep_as_is"
   },
+  "वज़न": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_wave2_003"
+  },
   "वैरिएंस": {
    "hits": 1,
    "files": 1,
    "batch": "batch_english_03"
+  },
+  "शिकायत": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_wave2_003"
   },
   "शुरू": {
    "hits": 1,
@@ -1240,6 +1430,11 @@
    "hits": 1,
    "files": 1,
    "batch": "batch_004"
+  },
+  "सुराग़": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_wave2_003"
   },
   "सेंटर": {
    "hits": 1,
@@ -1692,6 +1887,18 @@
   }
  },
  "skipped": {
+  "कि": {
+   "hits": 1267,
+   "files": 160
+  },
+  "या": {
+   "hits": 1086,
+   "files": 157
+  },
+  "सकता": {
+   "hits": 967,
+   "files": 148
+  },
   "कम-": {
    "hits": 395,
    "files": 119
@@ -1712,17 +1919,45 @@
    "hits": 154,
    "files": 49
   },
+  "चाय": {
+   "hits": 102,
+   "files": 68
+  },
   "ला": {
    "hits": 88,
    "files": 51
+  },
+  "महीन": {
+   "hits": 79,
+   "files": 45
+  },
+  "जहान": {
+   "hits": 56,
+   "files": 45
   },
   "साख": {
    "hits": 53,
    "files": 17
   },
+  "मानी": {
+   "hits": 50,
+   "files": 14
+  },
+  "बारा": {
+   "hits": 49,
+   "files": 30
+  },
   "मौसमी": {
    "hits": 31,
    "files": 11
+  },
+  "जनवरी": {
+   "hits": 25,
+   "files": 13
+  },
+  "हज़ार": {
+   "hits": 23,
+   "files": 9
   },
   "कॉफ़ी": {
    "hits": 21,
@@ -1732,6 +1967,10 @@
    "hits": 19,
    "files": 10
   },
+  "माने": {
+   "hits": 19,
+   "files": 5
+  },
   "मेज": {
    "hits": 18,
    "files": 15
@@ -1739,6 +1978,18 @@
   "सहारा": {
    "hits": 15,
    "files": 11
+  },
+  "औसतन": {
+   "hits": 11,
+   "files": 6
+  },
+  "ख़ाला": {
+   "hits": 11,
+   "files": 9
+  },
+  "जिन्न": {
+   "hits": 10,
+   "files": 9
   },
   "किताबी": {
    "hits": 9,
@@ -1768,6 +2019,10 @@
    "hits": 5,
    "files": 3
   },
+  "तालाब": {
+   "hits": 4,
+   "files": 3
+  },
   "दिवालिया": {
    "hits": 4,
    "files": 4
@@ -1784,9 +2039,17 @@
    "hits": 4,
    "files": 1
   },
+  "सनसनीख़ेज़": {
+   "hits": 4,
+   "files": 3
+  },
   "गर्म": {
    "hits": 3,
    "files": 2
+  },
+  "पुल": {
+   "hits": 3,
+   "files": 3
   },
   "रंग": {
    "hits": 3,
@@ -1795,6 +2058,10 @@
   "समझदार": {
    "hits": 3,
    "files": 3
+  },
+  "सेब": {
+   "hits": 3,
+   "files": 1
   },
   "टैब": {
    "hits": 2,
@@ -1811,6 +2078,18 @@
   "समझदारी": {
    "hits": 2,
    "files": 2
+  },
+  "हूबहू": {
+   "hits": 2,
+   "files": 2
+  },
+  "अचार": {
+   "hits": 1,
+   "files": 1
+  },
+  "क़तई": {
+   "hits": 1,
+   "files": 1
   },
   "कागजात": {
    "hits": 1,
@@ -1832,7 +2111,19 @@
    "hits": 1,
    "files": 1
   },
+  "गिलास": {
+   "hits": 1,
+   "files": 1
+  },
   "टेलीविज़न": {
+   "hits": 1,
+   "files": 1
+  },
+  "दौरा": {
+   "hits": 1,
+   "files": 1
+  },
+  "नतीजतन": {
    "hits": 1,
    "files": 1
   },
@@ -1840,7 +2131,15 @@
    "hits": 1,
    "files": 1
   },
+  "पापा": {
+   "hits": 1,
+   "files": 1
+  },
   "पॉज़": {
+   "hits": 1,
+   "files": 1
+  },
+  "प्याज़": {
    "hits": 1,
    "files": 1
   },

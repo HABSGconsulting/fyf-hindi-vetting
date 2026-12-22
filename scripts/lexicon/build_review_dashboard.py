@@ -20,7 +20,7 @@ def main():
             source, target = sense["replace"][0]
             if sense.get("needs_review"):
                 review.append((batch, source, target, "unattested forms" if sense.get("unattested_forms") else "marked"))
-            if entry["homograph"] and sense["agreement_check"]:
+            if sense["agreement_check"]:
                 agreement.append((batch, entry["lemma"], sense["id"], f"{source} → {target}"))
             if sense.get("unattested_forms"):
                 odd.append((batch, sense["id"], ", ".join(sense["unattested_forms"])))
@@ -56,7 +56,7 @@ glossaries. A missing CSTT match here is not a failed check.
 ## 2. Etymology not confirmed by Kaikki ({len(unverified)} entries)
 {", ".join(unverified)}
 
-## 3. Multi-sense entries with a gender change ({len(agreement)} senses)
+## 3. Senses that need an agreement check ({len(agreement)} senses)
 {table(["Batch", "Lemma", "Sense", "Change"], agreement)}
 ## 4. Generated forms missing from Kaikki's tables ({len(odd)})
 {table(["Batch", "Sense", "Forms"], odd)}

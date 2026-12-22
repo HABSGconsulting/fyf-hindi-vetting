@@ -142,5 +142,41 @@
   "lemma": "वापसी",
   "sense": "वापसी.1",
   "reason": "gender unknown: लौटना"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "किरायेदार",
+  "sense": "किरायेदार.1",
+  "reason": "gender unknown: भाटकदार"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "मुल्ज़िम",
+  "sense": "मुल्ज़िम.1",
+  "reason": "gender unknown: मुल्ज़िम"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "पैरवी",
+  "sense": "पैरवी.1",
+  "reason": "gender unknown: पैरवी"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "महसूल",
+  "sense": "महसूल.1",
+  "reason": "gender unknown: महसूल"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "देनदार",
+  "sense": "देनदार.1",
+  "reason": "gender unknown: देनदार"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "लेनदार",
+  "sense": "लेनदार.1",
+  "reason": "gender unknown: लेनदार"
  }
 ]

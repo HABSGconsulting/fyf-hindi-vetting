@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (110)
+## Needs review (180)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -15,43 +15,83 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | टूट-फूट का ढेर |
 | batch_001b_keep_as_is | आदत | बान | स्वभाव; अभ्यास |
 | batch_001b_keep_as_is | आदत डालना | बान डालना | अभ्यास करना |
+| batch_001b_keep_as_is | औसत दर्जे | साधारण स्तर |  |
+| batch_001b_keep_as_is | किराये का मकान | भाटक का घर |  |
 | batch_001b_keep_as_is | किश्त | भाग-भुगतान | अंशिका |
 | batch_001b_keep_as_is | किस्त | भाग-भुगतान | अंशिका |
+| batch_001b_keep_as_is | किस्तों पर | भागों में भुगतान पर |  |
+| batch_001b_keep_as_is | ख़ाली हाथ | रीते हाथ |  |
 | batch_001b_keep_as_is | जमा | निक्षेप |  |
 | batch_001b_keep_as_is | ज़ब्त | अधिहृत | राज्यसात |
 | batch_001b_keep_as_is | नक़द | रोकड़ |  |
+| batch_001b_keep_as_is | राज्य बनाम | राज्य विरुद्ध |  |
 | batch_001b_keep_as_is | बहाना | टालमटोल | मिस |
 | batch_001b_keep_as_is | शेयर बाज़ार | अंश विपणि | प्रतिभूति विपणि |
 | batch_001b_keep_as_is | बीमा | आश्वासन पत्र |  |
+| batch_001b_keep_as_is | बीमा कराना | आश्वासन पत्र लेना |  |
 | batch_001b_keep_as_is | लिफाफा | पत्र-कोष |  |
 | batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला |  |
 | batch_001c_keep_as_is_and_mixed | सलाहकार | परामर्शदाता |  |
+| batch_001c_keep_as_is_and_mixed | घाटे का सौदा | हानिकारक व्यवहार |  |
 | batch_001c_keep_as_is_and_mixed | जबकि | परंतु | वहीं; यद्यपि |
 | batch_001c_keep_as_is_and_mixed | बाजार व्यापकता | विपणि-विस्तार |  |
 | batch_001c_keep_as_is_and_mixed | लालफीताशाही | कार्यालयी विलंब | लालफीता-तंत्र |
 | batch_001c_keep_as_is_and_mixed | सट्टेबाज़ | परिकल्पी | दाँव लगाने वाला |
 | batch_001c_keep_as_is_and_mixed | सट्टेबाज़ी | परिकल्पना-व्यापार | दाँव लगाना |
+| batch_002_ambiguous_and_prefixes | आम का पेड़ | आम्र वृक्ष |  |
 | batch_002_ambiguous_and_prefixes | सामान | गठरी-पेटी | यात्रा-सामग्री |
+| batch_002_ambiguous_and_prefixes | माल और सेवा कर | वस्तु एवं सेवा कर (GST) |  |
 | batch_002_ambiguous_and_prefixes | दुकान | हट्टी | विक्रय-केंद्र; पण्यशाला |
+| batch_002_ambiguous_and_prefixes | ग़लत फ़हमी | भ्रम |  |
 | batch_002_ambiguous_and_prefixes | ज़िम्मेदार | उत्तरदायी |  |
+| batch_002_ambiguous_and_prefixes | पहली बार ख़रीदार | नया क्रेता |  |
+| batch_002_ambiguous_and_prefixes | रुख़ करना | ओर जाना |  |
 | batch_002_ambiguous_and_prefixes | दराज | खिसकन-पेटिका |  |
 | batch_002_ambiguous_and_prefixes | गैर-बैंकिंग | बैंकेतर |  |
 | batch_003 | क़ीमत चुकाना | परिणाम भुगतना | दंड भुगतना |
 | batch_003 | ख़र्च | व्यय | लागत |
 | batch_004 | आमदनी | आय | कमाई |
 | batch_004 | ख़बर ली | सुध ली | डाँटना |
+| batch_004 | सफ़र तय करना | यात्रा पूरी करना |  |
+| batch_005 | ज़िंदगी भर | आजीवन |  |
 | batch_007 | शक्ल | रूप | आकृति |
 | batch_008 | वसीयत | इच्छापत्र | रिक्थ-पत्र |
+| batch_009 | सबक सिखाना | दंड देना |  |
 | batch_011 | सही करना | हस्ताक्षर करना |  |
 | batch_011 | कर्ज़ माफ़ी | ऋण-मोचन |  |
+| batch_012 | रोज़ी का ज़रिया | आजीविका का साधन |  |
+| batch_012 | सब्र का बाँध | धैर्य की सीमा |  |
+| batch_012 | आसमान छूना | बहुत ऊँचा होना |  |
+| batch_013 | ग़म खाना | सह लेना |  |
 | batch_013 | मौत | मृत्यु | निधन |
 | batch_013 | दवा की ख़ुराक | औषधि की मात्रा |  |
+| batch_013 | हाज़िर भाव | तत्काल भाव (Spot Price) |  |
 | batch_013 | रिश्ता आया | विवाह-प्रस्ताव आया |  |
+| batch_014 | मुद्दत पूरी होना | अवधि पूरी होना (Maturity) |  |
 | batch_014 | अलबत्ता | हाँ, पर | किंतु |
+| batch_014 | उधार की हद | उधार सीमा (Credit Limit) |  |
+| batch_015 | साफ़ इनकार | स्पष्ट अस्वीकार |  |
+| batch_016 | दावा ठोकना | अधिकार जताना |  |
+| batch_016 | दलाल स्ट्रीट | दलाल पथ (Dalal Street) |  |
 | batch_016 | तहसील | उपखंड | राजस्व-क्षेत्र |
+| batch_016 | बिना किसी | किसी भी के बिना |  |
+| batch_016 | दवा दुकान | औषधि भंडार |  |
+| batch_016 | खून पसीने की कमाई | कठिन परिश्रम की कमाई |  |
 | batch_016 | हवा | वायु | पवन |
+| batch_016 | हवा निकलना | दम निकलना |  |
+| batch_016 | सुबह सवेरे | भोर में |  |
+| batch_016 | शाम ढलना | साँझ होना |  |
+| batch_017 | जान लेना | समझ लेना |  |
+| batch_017 | जान बूझकर | सोच-समझकर |  |
+| batch_017 | जान माल | प्राण और संपत्ति |  |
+| batch_017 | जान पहचान | परिचय |  |
+| batch_017 | ज़हन से उतरना | भूल जाना |  |
+| batch_compounds_and_legal_admin | ज़मानत ज़ब्त होना | प्रतिभूति-राशि अधिहृत होना |  |
+| batch_compounds_and_legal_admin | ज़मानत पर रिहा | प्रतिबंध-पत्र पर मुक्त |  |
 | batch_compounds_and_legal_admin | वकील | अधिवक्ता | विधिवक्ता |
+| batch_compounds_and_legal_admin | मिल्कियत का कागज | स्वामित्व-पत्र |  |
 | batch_compounds_and_legal_admin | कुर्की | संपत्ति-अधिग्रहण | आसंजन |
+| batch_english_02 | गैप अप | ऊपर अंतराल से खुलना (Gap Up) |  |
 | batch_english_02 | डिस्पोज़िशन | लाभ बेचने और हानि थामने की प्रवृत्ति (Disposition) |  |
 | batch_english_02 | मैक्रो | समष्टि (Macro) | स्थूल |
 | batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) |  |
@@ -66,16 +106,23 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | पॉलिसी | बीमापत्र (Policy) | नीति |
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | अंतर |
+| batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) |  |
 | batch_english_bracketed | कैंडलस्टिक | दीपवर्तिका-आरेख (Candlestick) |  |
+| batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) |  |
 | batch_english_bracketed | बोनस | अधिलाभ (Bonus) |  |
+| batch_english_bracketed | बोनस शेयर | अधिलाभ अंश (Bonus Shares) |  |
 | batch_english_bracketed | कमीशन | आढ़त (Commission) | आढ़त |
 | batch_english_bracketed | कस्टम | सीमा-शुल्क (Custom) |  |
 | batch_english_bracketed | ड्यूटी | शुल्क (Duty) | कर्तव्य |
 | batch_english_bracketed | जर्नल | पंजी (Journal) | दैनिकी |
 | batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | न माँगी गई राशि |
 | batch_english_bracketed | कंपनी | समवाय (Company) | प्रमंडल |
+| batch_english_bracketed | रिकॉर्ड तोड़ना | कीर्तिमान तोड़ना |  |
+| batch_english_bracketed | रिकॉर्ड करना | ध्वनि अथवा चित्र अंकित करना |  |
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
+| batch_english_bracketed | डिजिटल गिरफ़्तारी | अंकीय बंदीकरण का छल (Digital Arrest) |  |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
+| batch_english_domain_01 | ओवर द काउंटर | सीधे लेन-देन का (Over the Counter) |  |
 | batch_english_domain_01 | टिकर | अंश-संकेत (Ticker) |  |
 | batch_english_domain_01 | डिलीवरी | सुपुर्दगी (Delivery) |  |
 | batch_english_domain_01 | पोजीशन | खुली स्थिति (Position) |  |
@@ -83,9 +130,12 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_domain_01 | सील | मुद्रा-चिह्न (Seal) |  |
 | batch_english_general_01 | कसीनो | द्यूत-गृह (Casino) |  |
 | batch_english_general_01 | कॉल | पुकार (Call) |  |
+| batch_english_general_01 | कॉल करना | दूरभाष करना |  |
+| batch_english_general_01 | मार्जिन कॉल लेना | अतिरिक्त अग्रिम-धन भरना |  |
 | batch_english_general_01 | डायरी | दैनंदिनी (Diary) |  |
 | batch_english_general_01 | डेस्क | सहायता-पटल (Desk) |  |
 | batch_english_general_01 | पार्टी | पक्ष (Party) |  |
+| batch_english_general_01 | बुक करना | पहले से आरक्षित करना |  |
 | batch_english_general_01 | मास्क | मुखावरण (Mask) |  |
 | batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) |  |
 | batch_english_general_02 | लाइव | सीधा प्रसारण (Live) |  |
@@ -107,6 +157,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_ui_tech_01 | विंडो | खिड़की (Window) |  |
 | batch_english_ui_tech_01 | वीडियो | चलचित्र (Video) |  |
 | batch_english_ui_tech_02 | सर्वर | सेवक-संगणक (Server) |  |
+| batch_english_ui_tech_02 | स्क्रीन करना | छाँटना |  |
 | batch_english_ui_tech_02 | स्क्रॉल करें | सरकाएँ (Scroll) |  |
 | batch_english_ui_tech_02 | स्मार्टफोन | चतुर दूरभाष (Smartphone) |  |
 | batch_english_ui_tech_02 | स्वाइप करें | सरकाएँ (Swipe) |  |
@@ -115,9 +166,28 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_001 | बकायेदार | चूककर्ता | अदाता |
 | batch_wave2_002 | गिरफ़्तार | बंदी |  |
 | batch_wave2_002 | तैयार करना | रचना | बनाना |
+| batch_wave2_002 | बराबर आता रहा | निरंतर आता रहा |  |
+| batch_wave2_002 | सिलसिले में | के संबंध में |  |
 | batch_wave2_002 | दस्तक | खटखटाहट | आहट |
+| batch_wave2_003 | बदला हुआ | परिवर्तित |  |
+| batch_wave2_003 | चुनाव पर्चा | नामांकन-पत्र |  |
+| batch_wave2_003 | सिक्का जमाना | प्रभुत्व स्थापित करना |  |
+| batch_wave2_003 | दाख़िल ख़ारिज | नामांतरण (Mutation) |  |
+| batch_wave2_003 | हाथ तंग | धन का अभाव |  |
+| batch_wave2_003 | किनारा करना | विमुख होना |  |
+| batch_wave2_003 | अंदर करना | बंदी बनाना |  |
+| batch_wave2_003 | तौर तरीक़े | रीति-नीति |  |
+| batch_wave2_003 | बड़े पैमाने पर | व्यापक स्तर पर |  |
+| batch_wave2_003 | मद में चूर | अहंकार में डूबा |  |
+| batch_wave2_003 | मुहर लगाना | स्वीकृति देना |  |
+| batch_wave2_003 | बात में वज़न | बात में दम |  |
+| batch_wave2_003 | मिज़ाज पुर्सी | हालचाल पूछना |  |
+| batch_wave2_004 | जिंस विपणि | पण्य-वस्तु विपणि (Commodity Market) |  |
+| batch_wave2_004 | शतरंज का वज़ीर | चतुरंग का मंत्री (Queen) |  |
+| batch_wave2_004 | शमा और परवाना | दीप और पतंगा |  |
+| batch_wave2_004 | महसूल चौकी | शुल्क-नाका |  |
 
-## Context-dependent senses (266)
+## Context-dependent senses (702)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -126,19 +196,47 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001a_existing_fixes_and_unsure | कदर | सम्मान | आदर; महत्त्व |
 | batch_001a_existing_fixes_and_unsure | कैद | कारावास | बंदीगृह |
 | batch_001a_existing_fixes_and_unsure | कैद | बँधा | अवरुद्ध |
+| batch_001b_keep_as_is | आदत से मजबूर | स्वभाव से विवश |  |
 | batch_001b_keep_as_is | आराम | विश्राम | चैन; सुविधा |
 | batch_001b_keep_as_is | आवाज़ | स्वर | ध्वनि; वाणी |
 | batch_001b_keep_as_is | औसत | माध्य | मध्यमान |
 | batch_001b_keep_as_is | औसत | सामान्य | साधारण |
+| batch_001b_keep_as_is | कानूनी | विधिक | वैधानिक |
+| batch_001b_keep_as_is | कानूनी नोटिस | विधिक सूचना-पत्र |  |
+| batch_001b_keep_as_is | किराया | भाड़ा |  |
+| batch_001b_keep_as_is | किस्त चूकना | भाग-भुगतान चूकना |  |
 | batch_001b_keep_as_is | कुर्सी | आसन | पीठिका |
+| batch_001b_keep_as_is | ख़रीद | क्रय | मोल लेना |
+| batch_001b_keep_as_is | ख़रीद फ़रोख़्त | क्रय-विक्रय |  |
+| batch_001b_keep_as_is | ख़रीदना | मोल लेना | क्रय करना |
+| batch_001b_keep_as_is | ख़रीद लेना | मोल ले लेना |  |
+| batch_001b_keep_as_is | ख़रीदने की ताक़त | क्रय-शक्ति |  |
 | batch_001b_keep_as_is | ख़ाली | रिक्त | रीता |
 | batch_001b_keep_as_is | ख़ाली कर | रिक्त कर | रीता करना |
+| batch_001b_keep_as_is | ख़ाली करना | रिक्त करना |  |
 | batch_001b_keep_as_is | जमा करना | डालना | एकत्र करना |
+| batch_001b_keep_as_is | जमा करना | भरना | निक्षेप करना |
+| batch_001b_keep_as_is | सावधि जमा | सावधि निक्षेप (Fixed Deposit) |  |
+| batch_001b_keep_as_is | जमा होना | इकट्ठा होना |  |
+| batch_001b_keep_as_is | दस्तावेज़ | प्रलेख | अभिलेख |
+| batch_001b_keep_as_is | दस्तावेज़ लेखक | प्रलेख लेखक |  |
+| batch_001b_keep_as_is | नक़द भुगतान | रोकड़ भुगतान |  |
+| batch_001b_keep_as_is | नक़द कराना | भुनाना |  |
+| batch_001b_keep_as_is | बनाम | की तुलना में | के विरुद्ध |
 | batch_001b_keep_as_is | बाज़ार | हाट | पण्य-क्षेत्र |
+| batch_001b_keep_as_is | बाज़ार भाव | प्रचलित भाव |  |
+| batch_001b_keep_as_is | काला बाज़ार | अवैध व्यापार |  |
+| batch_001b_keep_as_is | जीवन बीमा | जीवन आश्वासन (Life Insurance) |  |
+| batch_001b_keep_as_is | स्वास्थ्य बीमा | स्वास्थ्य आश्वासन (Health Insurance) |  |
 | batch_001b_keep_as_is | शर्त | प्रतिबंध | अनुबंध-नियम |
 | batch_001b_keep_as_is | शर्त लगाना | दाँव लगाना | होड़ करना |
+| batch_001c_keep_as_is_and_mixed | शामिल | सम्मिलित |  |
+| batch_001c_keep_as_is_and_mixed | शामिल करना | सम्मिलित करना |  |
+| batch_001c_keep_as_is_and_mixed | शामिल होना | भाग लेना |  |
 | batch_001c_keep_as_is_and_mixed | शिकार | आखेट |  |
 | batch_001c_keep_as_is_and_mixed | का शिकार | से पीड़ित | की चपेट में |
+| batch_001c_keep_as_is_and_mixed | शोर | कोलाहल | हल्ला |
+| batch_001c_keep_as_is_and_mixed | शोर मचाना | हल्ला करना |  |
 | batch_001c_keep_as_is_and_mixed | सफ़ाई | स्वच्छता |  |
 | batch_001c_keep_as_is_and_mixed | सफ़ाई देना | स्पष्टीकरण देना |  |
 | batch_001c_keep_as_is_and_mixed | सरकार | शासन |  |
@@ -149,9 +247,11 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_002_ambiguous_and_prefixes | कम से कम | न्यूनतम | अल्पतम |
 | batch_002_ambiguous_and_prefixes | आम | साधारण | सामान्य |
 | batch_002_ambiguous_and_prefixes | आम तौर पर | प्रायः | सामान्यतः |
+| batch_002_ambiguous_and_prefixes | आम बजट | सामान्य आय-व्ययक |  |
 | batch_002_ambiguous_and_prefixes | सामान | वस्तुएँ | सामग्री |
 | batch_002_ambiguous_and_prefixes | माल | वस्तु-भंडार | सामग्री |
 | batch_002_ambiguous_and_prefixes | मालगाड़ी | भार-गाड़ी | वस्तु-परिवहन |
+| batch_002_ambiguous_and_prefixes | माल ढुलाई | वस्तु परिवहन |  |
 | batch_002_ambiguous_and_prefixes | दुकानदार | विक्रेता | व्यापारी |
 | batch_002_ambiguous_and_prefixes | आदमी | व्यक्ति | जन; मनुष्य |
 | batch_002_ambiguous_and_prefixes | आम आदमी | साधारण जन | सामान्य व्यक्ति |
@@ -173,11 +273,17 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_002_ambiguous_and_prefixes | ख़रीदार | क्रेता | ग्राहक |
 | batch_002_ambiguous_and_prefixes | ख़रीदारी | क्रय | मोल लेना |
 | batch_002_ambiguous_and_prefixes | क़लम | लेखनी |  |
+| batch_002_ambiguous_and_prefixes | रुख़ | दृष्टिकोण | झुकाव; दिशा |
 | batch_002_ambiguous_and_prefixes | बेरोज़गार | आजीविकाहीन | कामहीन |
 | batch_002_ambiguous_and_prefixes | बेरोज़गारी | आजीविकाहीनता | कामहीनता |
+| batch_002_ambiguous_and_prefixes | कमज़ोर | दुर्बल | निर्बल |
+| batch_002_ambiguous_and_prefixes | कमज़ोर पड़ना | ढीला पड़ना |  |
+| batch_002_ambiguous_and_prefixes | कमज़ोर वर्ग | निर्बल वर्ग |  |
 | batch_002_ambiguous_and_prefixes | लापरवाह | असावधान | अचेत |
 | batch_002_ambiguous_and_prefixes | लापरवाही | असावधानी | चूक |
 | batch_003 | साल | वर्ष | बरस |
+| batch_003 | उम्मीद | आशा | अपेक्षा |
+| batch_003 | उम्मीद रखना | आशा रखना |  |
 | batch_003 | नुकसान | हानि | क्षति |
 | batch_003 | नुकसान पहुँचाना | क्षति पहुँचाना | अहित करना |
 | batch_003 | नुकसान उठाना | हानि सहना | घाटा सहना |
@@ -188,10 +294,15 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_003 | ज़रूरी | आवश्यक | अनिवार्य |
 | batch_003 | ज़रूरत | आवश्यकता |  |
 | batch_003 | ज़रूरत पड़ | आवश्यकता पड़ | काम पड़ना |
+| batch_003 | वक़्त | समय | काल |
+| batch_003 | वक़्त पर | समय पर |  |
 | batch_003 | कोशिश | प्रयास | यत्न |
 | batch_003 | कोशिश करना | प्रयास करना | यत्न करना |
 | batch_003 | असर | प्रभाव | परिणाम |
 | batch_003 | असर पड़ना | प्रभाव पड़ना |  |
+| batch_003 | ख़तरा | जोखिम | संकट |
+| batch_003 | ख़तरा उठाना | जोखिम उठाना |  |
+| batch_003 | ख़तरे की घंटी | चेतावनी का संकेत |  |
 | batch_003 | अमीर | धनी | धनवान |
 | batch_003 | गरीब | निर्धन | दीन |
 | batch_003 | गरीबी | निर्धनता | दरिद्रता |
@@ -199,9 +310,14 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_003 | इजाज़त देना | अनुमति देना | स्वीकृति देना |
 | batch_003 | इंतज़ार | प्रतीक्षा | बाट |
 | batch_003 | इंतज़ार करना | प्रतीक्षा करना | बाट जोहना |
+| batch_003 | तजुर्बा | अनुभव |  |
+| batch_003 | तजुर्बेकार | अनुभवी |  |
 | batch_003 | ज़मीन | भूमि | धरती |
 | batch_003 | जवाब | उत्तर | प्रत्युत्तर |
 | batch_003 | जवाब देना | उत्तर देना |  |
+| batch_003 | सवाल | प्रश्न | जिज्ञासा |
+| batch_003 | सवाल करना | प्रश्न करना |  |
+| batch_003 | सवालिया निशान | प्रश्न-चिह्न |  |
 | batch_003 | फैसला | निर्णय | निश्चय |
 | batch_003 | फैसला करना | निश्चय करना | निर्णय लेना |
 | batch_003 | मुश्किल | कठिन | दुष्कर |
@@ -213,31 +329,55 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_003 | हिसाब रखना | लेखा रखना | विवरण रखना |
 | batch_003 | हिसाब लगाना | गणना करना | आकलन करना |
 | batch_003 | क़ीमत | मूल्य | भाव; दाम |
+| batch_003 | क़ीमत चुकाना | भुगतान करना | परिणाम भुगतना |
 | batch_003 | रक़म | राशि | धनराशि |
 | batch_003 | रक़म दोगुनी | राशि दोगुनी |  |
+| batch_003 | सलाह | परामर्श | सुझाव |
+| batch_003 | सलाह लेना | परामर्श लेना |  |
+| batch_003 | सलाह मशविरा | विचार-विमर्श |  |
 | batch_003 | ख़र्च करना | व्यय करना | लगाना |
 | batch_003 | ख़र्च उठाना | व्यय वहन करना | भार उठाना |
 | batch_003 | मदद | सहायता | सहारा |
 | batch_003 | मदद करना | सहायता करना | हाथ बँटाना |
+| batch_004 | सबूत | प्रमाण | साक्ष्य |
+| batch_004 | सबूत पेश करना | प्रमाण प्रस्तुत करना |  |
+| batch_004 | फ़िक्र | चिंता |  |
+| batch_004 | फ़िक्र करना | चिंता करना |  |
 | batch_004 | जल्दी | शीघ्र | तुरंत |
 | batch_004 | जल्दबाज़ी | हड़बड़ी | उतावली |
 | batch_004 | वादा | वचन | आश्वासन |
 | batch_004 | वादा कर | वचन दे | आश्वासन देना |
+| batch_004 | इरादा | संकल्प | विचार |
+| batch_004 | इरादा रखना | विचार रखना | संकल्प रखना |
+| batch_004 | इज़्ज़त | सम्मान | मान |
+| batch_004 | इज़्ज़त करना | आदर करना |  |
 | batch_004 | क़र्ज़ | ऋण | उधार |
 | batch_004 | क़र्ज़ लेना | ऋण लेना | उधार लेना |
 | batch_004 | क़र्ज़दार | ऋणी |  |
+| batch_004 | शादी | विवाह | ब्याह |
+| batch_004 | शादी का खर्च | विवाह का व्यय |  |
+| batch_004 | मेहनत | परिश्रम | श्रम |
+| batch_004 | मेहनत की कमाई | परिश्रम की कमाई |  |
 | batch_004 | शुरू | आरंभ | प्रारंभ |
 | batch_004 | शुरुआत | आरंभ | श्रीगणेश |
 | batch_004 | शुरू होना | आरंभ होना | चालू होना |
 | batch_004 | ख़त्म | समाप्त | पूरा |
 | batch_004 | ख़त्म होना | समाप्त होना | चुक जाना |
+| batch_004 | कामयाब | सफल |  |
+| batch_004 | कामयाब होना | सफल होना |  |
 | batch_004 | हासिल | प्राप्त | अर्जित |
 | batch_004 | वजह | कारण | हेतु |
 | batch_004 | की वजह से | के कारण | के चलते |
+| batch_004 | क़िस्मत | भाग्य | नियति |
+| batch_004 | क़िस्मत आज़माना | भाग्य परखना |  |
 | batch_004 | ख़बर | समाचार | सूचना |
+| batch_004 | काबू | नियंत्रण | वश |
+| batch_004 | काबू पाना | नियंत्रण पाना |  |
 | batch_004 | तय | निश्चित | निर्धारित |
 | batch_004 | तय करना | निश्चित करना | निर्धारित करना |
 | batch_004 | सफ़र तय करना | पथ पूरा करना | पथ पार करना |
+| batch_005 | ऐतबार | विश्वास | भरोसा |
+| batch_005 | ऐतबार करना | विश्वास करना |  |
 | batch_005 | ख्याल | विचार | ध्यान |
 | batch_005 | तारीफ | प्रशंसा | सराहना |
 | batch_005 | तारीफ करना | प्रशंसा करना | सराहना |
@@ -247,6 +387,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_005 | हाल ही में | कुछ समय पहले | अभी-अभी |
 | batch_005 | खुशी | सुख | आनंद; प्रसन्नता |
 | batch_005 | खुशी से | प्रसन्नता से | सहर्ष |
+| batch_005 | ज़िंदगी | जीवन |  |
 | batch_005 | ख़ास | विशेष | मुख्य |
 | batch_005 | ख़ास तौर पर | विशेष रूप से | मुख्यतः |
 | batch_005 | इस्तेमाल | उपयोग | प्रयोग |
@@ -261,6 +402,8 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_005 | की हालत में | होने पर | की दशा में |
 | batch_005 | आख़िर | अंततः | अंत में |
 | batch_005 | आख़िर में | अंत में |  |
+| batch_005 | तकलीफ़ | कष्ट | पीड़ा |
+| batch_005 | तकलीफ़ देना | कष्ट देना |  |
 | batch_006 | मगर | पर | किंतु |
 | batch_006 | मतलब | अर्थ | आशय |
 | batch_006 | मतलबी | स्वार्थी |  |
@@ -271,11 +414,17 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_006 | नज़र आना | दिखाई देना | दिख पड़ना |
 | batch_006 | नज़र रखना | दृष्टि रखना | ध्यान रखना |
 | batch_006 | नज़र लग | कुदृष्टि लग | दृष्टि-दोष लगना |
+| batch_006 | नज़र रखना | ध्यान रखना |  |
+| batch_006 | इशारा | संकेत | इंगित |
+| batch_006 | इशारा करना | संकेत करना |  |
 | batch_006 | राय | मत | विचार |
+| batch_006 | साबित | सिद्ध | प्रमाणित |
+| batch_006 | साबित करना | सिद्ध करना |  |
 | batch_006 | ताज़ा | नया | नवीन |
 | batch_007 | सादा | सरल | साधारण |
 | batch_007 | हिस्सा | भाग | अंश |
 | batch_007 | हिस्सा लेना | भाग लेना | सम्मिलित होना |
+| batch_007 | हिस्सा पूँजी | अंश-पूँजी |  |
 | batch_007 | कारोबारी | व्यवसायी | व्यापारी |
 | batch_007 | दौर | काल | समय |
 | batch_007 | असली | वास्तविक | सच्चा |
@@ -286,6 +435,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_008 | इलाज | उपचार | चिकित्सा |
 | batch_008 | मामला | विषय | प्रकरण |
 | batch_008 | के मामले में | के विषय में | के संबंध में |
+| batch_008 | वसीयत लिखना | इच्छापत्र लिखना |  |
 | batch_008 | अंदाज़ | ढंग | शैली |
 | batch_008 | अंदाज़ लगाएँ | अनुमान लगाएँ | आकलन करें |
 | batch_008 | अंदाज़न | अनुमानतः | लगभग |
@@ -297,50 +447,235 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_008 | बहस करना | वाद-विवाद करना | वाद-विवाद करना; विवाद करना |
 | batch_009 | ज़ोर | बल | आग्रह |
 | batch_009 | ज़ोर लगाना | पूरा बल लगाना | भरपूर प्रयास करना |
+| batch_009 | रफ़्तार | गति | वेग |
+| batch_009 | रफ़्तार पकड़ना | गति पकड़ना |  |
+| batch_009 | सबक | पाठ | सीख |
+| batch_009 | अफ़सोस | खेद | पछतावा |
+| batch_009 | अफ़सोस करना | खेद करना |  |
+| batch_009 | इस्तीफ़ा | त्यागपत्र |  |
+| batch_009 | इस्तीफ़ा देना | पद त्यागना |  |
 | batch_010 | बयान | वक्तव्य | कथन |
 | batch_010 | बयान करना | वर्णन करना | कहना |
+| batch_010 | सफ़र | यात्रा | प्रवास |
+| batch_010 | सफ़र बीमा | यात्रा आश्वासन (Travel Insurance) |  |
 | batch_010 | अमल | पालन | क्रियान्वयन |
 | batch_010 | अमल में लाना | लागू करना |  |
+| batch_010 | इंतज़ाम | प्रबंध | व्यवस्था |
+| batch_010 | इंतज़ाम करना | प्रबंध करना |  |
+| batch_010 | इनाम | पुरस्कार | पारितोषिक |
+| batch_010 | इनाम का झाँसा | पुरस्कार का प्रलोभन |  |
 | batch_010 | नकल | प्रतिलिपि | अनुकरण |
 | batch_010 | नकल करना | अनुकरण करना | देखादेखी करना |
+| batch_011 | लगाम | नियंत्रण | अंकुश |
+| batch_011 | लगाम लगाना | अंकुश लगाना |  |
+| batch_011 | हिफ़ाज़त | सुरक्षा | रक्षा |
+| batch_011 | हिफ़ाज़त करना | रक्षा करना |  |
 | batch_011 | सही | उचित | शुद्ध; ठीक |
 | batch_011 | माफ़ी | क्षमा | छूट |
 | batch_011 | माफ़ करना | क्षमा करना |  |
 | batch_011 | जगह | स्थान | ठौर |
 | batch_011 | की जगह | के स्थान पर |  |
+| batch_011 | सूद | ब्याज | कुसीद |
+| batch_011 | सूद समेत | ब्याज सहित |  |
+| batch_011 | फ़ीस | शुल्क |  |
+| batch_011 | स्कूल फ़ीस | विद्यालय शुल्क |  |
 | batch_011 | क़ाबिल | योग्य | समर्थ |
 | batch_011 | क़ाबिलियत | योग्यता | सामर्थ्य |
+| batch_012 | ख़र्चा | व्यय | लागत |
+| batch_012 | ख़र्चा उठाना | व्यय वहन करना |  |
+| batch_012 | ज़रिया | साधन | माध्यम |
+| batch_012 | परेशान | चिंतित | व्याकुल |
+| batch_012 | परेशान करना | उत्पीड़ित करना | सताना |
+| batch_012 | ख़ुश | प्रसन्न | हर्षित |
+| batch_012 | ख़ुश करना | प्रसन्न करना |  |
+| batch_012 | ताक़त | शक्ति | बल |
+| batch_012 | ख़रीद की ताक़त | क्रय-शक्ति |  |
+| batch_012 | हिम्मत | साहस |  |
+| batch_012 | हिम्मत हारना | साहस खोना |  |
+| batch_012 | हिम्मत जुटाना | साहस बटोरना |  |
+| batch_012 | हौसला | उत्साह | मनोबल |
+| batch_012 | हौसला बढ़ाना | उत्साह बढ़ाना |  |
+| batch_012 | यक़ीन | विश्वास | भरोसा |
+| batch_012 | यक़ीन करना | विश्वास करना |  |
+| batch_012 | यक़ीन दिलाना | विश्वास दिलाना |  |
 | batch_012 | शक | संदेह | संशय |
 | batch_012 | शक की गुंजाइश | संदेह की संभावना |  |
+| batch_012 | शक करना | संदेह करना |  |
+| batch_012 | सब्र | धैर्य | धीरज |
+| batch_012 | आसमान | आकाश | गगन |
+| batch_013 | मालिक | स्वामी | अधिपति |
+| batch_013 | मकान मालिक | गृहस्वामी |  |
+| batch_013 | पेशा | व्यवसाय | वृत्ति |
+| batch_013 | पेशे से | व्यवसाय से |  |
+| batch_013 | ग़म | दुख | शोक |
+| batch_013 | मुसीबत | संकट | विपत्ति |
+| batch_013 | मुसीबत में पड़ना | संकट में पड़ना |  |
+| batch_013 | आसानी | सरलता | सुगमता |
+| batch_013 | आसानी से | सरलता से |  |
 | batch_013 | ख़ुराक | आहार | मात्रा |
+| batch_013 | सेहत | स्वास्थ्य | आरोग्य |
+| batch_013 | वित्तीय सेहत | वित्तीय दशा |  |
+| batch_013 | तालीम | शिक्षा | पढ़ाई |
+| batch_013 | तालीम देना | शिक्षा देना |  |
+| batch_013 | अंजाम | परिणाम | फल |
+| batch_013 | अंजाम देना | पूरा करना |  |
+| batch_013 | हाज़िर | उपस्थित | प्रस्तुत |
+| batch_013 | हाज़िर होना | उपस्थित होना |  |
 | batch_013 | ज़िम्मा | उत्तरदायित्व | भार |
 | batch_013 | ज़िम्मा लेना | उत्तरदायित्व लेना |  |
+| batch_013 | ज़िम्मा सौंपना | कार्यभार देना |  |
 | batch_013 | रिश्ता | संबंध | नाता |
+| batch_013 | रिश्ता तोड़ना | संबंध तोड़ना |  |
+| batch_014 | मज़ाक | परिहास | ठिठोली |
+| batch_014 | मज़ाक उड़ाना | उपहास करना |  |
 | batch_014 | मोहलत | अतिरिक्त समय | अनुग्रह-अवधि |
 | batch_014 | मोहलत माँगना | अतिरिक्त समय माँगना |  |
+| batch_014 | मोहलत देना | अतिरिक्त समय देना |  |
+| batch_014 | मुद्दत | लंबी अवधि | दीर्घकाल |
+| batch_014 | ख़ुलासा | प्रकटीकरण | भेद खुलना |
+| batch_014 | ख़ुलासा करना | प्रकट करना (Disclosure) |  |
+| batch_014 | तलाश | खोज | अन्वेषण |
+| batch_014 | की तलाश में | की खोज में |  |
 | batch_014 | हद | सीमा | मर्यादा |
 | batch_014 | हद से ज़्यादा | अत्यधिक | सीमा से अधिक |
+| batch_014 | हद तक | सीमा तक |  |
 | batch_015 | पैदा | उत्पन्न | जनित |
 | batch_015 | पैदा होना | जन्म लेना | उत्पन्न होना |
+| batch_015 | पैदा करना | उत्पन्न करना |  |
+| batch_015 | चीज़ | वस्तु | पदार्थ |
+| batch_015 | खाने की चीज़ | खाद्य पदार्थ |  |
 | batch_015 | तरफ़ | ओर | दिशा |
 | batch_015 | की तरफ़ से | की ओर से |  |
 | batch_015 | साफ़ | स्पष्ट | स्वच्छ |
 | batch_015 | साफ़ सुथरा | स्वच्छ |  |
 | batch_015 | साफ़ करना | स्वच्छ करना | धोना |
+| batch_015 | ज़मीनी | धरातल की | वास्तविक |
+| batch_015 | ज़मीनी स्तर | धरातल स्तर |  |
+| batch_015 | सफ़ाया | पूरा नाश | उन्मूलन |
+| batch_015 | सफ़ाया करना | पूर्णतः हटाना |  |
+| batch_015 | ख़ामोश | शांत | मौन |
+| batch_015 | ख़ामोश रहना | चुप रहना |  |
+| batch_015 | दरकार | आवश्यकता | अपेक्षा |
+| batch_015 | की दरकार है | की आवश्यकता है |  |
+| batch_015 | नाज़ | गर्व | अभिमान |
+| batch_015 | नाज़ करना | गर्व करना |  |
+| batch_016 | दावा | माँग | अध्यर्थन |
+| batch_016 | दावा करना | कहना | बताना |
+| batch_016 | दावा निपटान | अध्यर्थन निपटान (Claim Settlement) |  |
+| batch_016 | दावा प्रपत्र | अध्यर्थन-पत्र (Claim Form) |  |
+| batch_016 | हक | अधिकार | स्वत्व |
+| batch_016 | हक में | पक्ष में |  |
+| batch_016 | अर्जी | आवेदन-पत्र | प्रार्थना-पत्र |
+| batch_016 | अर्जी देना | आवेदन करना |  |
+| batch_016 | दलाल | मध्यस्थ | अभिकर्ता |
+| batch_016 | बीमा दलाल | आश्वासन अभिकर्ता (Insurance Broker) |  |
+| batch_016 | मसला | विषय | प्रश्न |
+| batch_016 | मसला सुलझाना | विवाद निपटाना |  |
+| batch_016 | रसीद | पावती | प्राप्ति-पत्र |
+| batch_016 | रसीद काटना | पावती बनाना |  |
+| batch_016 | कागज | पत्र | पत्रक |
+| batch_016 | कागज पर | लेखे में | कहने भर को |
+| batch_016 | कागज मुद्रा | पत्र मुद्रा |  |
+| batch_016 | गवाही | साक्ष्य | साखी |
+| batch_016 | गवाही देना | साक्ष्य देना |  |
+| batch_016 | कार्रवाई | कार्यवाही | क्रिया |
+| batch_016 | कानूनी कार्रवाई | विधिक कार्यवाही |  |
+| batch_016 | कमी | न्यूनता | अभाव |
+| batch_016 | कमी करना | घटाना |  |
+| batch_016 | कमी पूरी करना | घाटा भरना |  |
+| batch_016 | की कमी | का अभाव |  |
+| batch_016 | बिना | के अभाव में | रहित |
+| batch_016 | दवा | औषधि | भेषज |
+| batch_016 | दर्द | पीड़ा | वेदना |
+| batch_016 | सिर दर्द | शिरोवेदना | सिर की पीड़ा |
+| batch_016 | खून | रक्त | लहू |
+| batch_016 | खून करना | हत्या करना |  |
+| batch_016 | दिमाग | मस्तिष्क | बुद्धि |
+| batch_016 | दिमाग लगाना | विचार करना | बुद्धि लगाना |
+| batch_016 | सुबह | प्रातः | सवेरा |
+| batch_016 | शाम | संध्या | साँझ |
+| batch_017 | सब्जी | शाक | भाजी |
+| batch_017 | सब्जी मंडी | शाक मंडी |  |
+| batch_017 | जान | प्राण | जीवन |
+| batch_017 | तेज | तीव्र | प्रखर |
+| batch_017 | तेज धूप | प्रखर धूप |  |
+| batch_017 | तेज दिमाग | कुशाग्र बुद्धि |  |
+| batch_017 | तेज करना | बढ़ाना |  |
+| batch_017 | तेज रफ़्तार | तीव्र गति |  |
+| batch_017 | रद्द | निरस्त | अमान्य |
+| batch_017 | रद्द करना | निरस्त करना |  |
+| batch_017 | खात्मा | अंत | समापन |
+| batch_017 | खात्मा करना | अंत करना |  |
+| batch_017 | ज़हन | मन | चित्त |
+| batch_compounds_and_legal_admin | अदालत | न्यायालय | अधिकरण |
+| batch_compounds_and_legal_admin | अदालत का आदेश | न्यायालय का आदेश |  |
+| batch_compounds_and_legal_admin | ज़मानत | प्रतिभूति | प्रतिभू |
+| batch_compounds_and_legal_admin | जुर्माना | अर्थदंड | शास्ति |
+| batch_compounds_and_legal_admin | जुर्माना भरना | अर्थदंड चुकाना |  |
+| batch_compounds_and_legal_admin | जुर्माना लगाना | अर्थदंड लगाना |  |
+| batch_compounds_and_legal_admin | मुक़दमा | अभियोग | वाद |
+| batch_compounds_and_legal_admin | मुक़दमा दायर करना | वाद प्रस्तुत करना |  |
+| batch_compounds_and_legal_admin | मुक़दमा लड़ना | वाद लड़ना |  |
+| batch_compounds_and_legal_admin | वकील करना | अधिवक्ता नियुक्त करना |  |
+| batch_compounds_and_legal_admin | वारिस | उत्तराधिकारी | दायाद |
+| batch_compounds_and_legal_admin | कानूनी वारिस | विधिक उत्तराधिकारी (Legal Heir) |  |
+| batch_compounds_and_legal_admin | क़ब्ज़ा | अधिकार | आधिपत्य |
+| batch_compounds_and_legal_admin | क़ब्ज़ा करना | अधिकार करना |  |
+| batch_compounds_and_legal_admin | जायदाद | संपत्ति | परिसंपत्ति |
+| batch_compounds_and_legal_admin | पुश्तैनी जायदाद | पैतृक संपत्ति |  |
+| batch_compounds_and_legal_admin | जायदाद कर | संपत्ति कर (Property Tax) |  |
+| batch_compounds_and_legal_admin | मिल्कियत | स्वामित्व |  |
+| batch_compounds_and_legal_admin | इल्ज़ाम | आरोप | अभियोग |
+| batch_compounds_and_legal_admin | इल्ज़ाम लगाना | आरोप लगाना |  |
+| batch_compounds_and_legal_admin | क़सूर | दोष | अपराध |
+| batch_compounds_and_legal_admin | बे क़सूर | निर्दोष |  |
+| batch_compounds_and_legal_admin | गुनाह | अपराध | पातक |
+| batch_compounds_and_legal_admin | गुनाह करना | अपराध करना |  |
+| batch_compounds_and_legal_admin | इंसाफ़ | न्याय |  |
+| batch_compounds_and_legal_admin | इंसाफ़ करना | न्याय करना |  |
+| batch_compounds_and_legal_admin | क़ायदा | नियम | विधान |
+| batch_compounds_and_legal_admin | क़ायदे से | नियमानुसार | विधिवत |
 | batch_compounds_and_legal_admin | इनकार | अस्वीकार | अस्वीकृति |
 | batch_compounds_and_legal_admin | इनकार करना | अस्वीकार करना |  |
 | batch_compounds_and_legal_admin | मंज़ूर | स्वीकृत | अनुमोदित |
 | batch_compounds_and_legal_admin | मंज़ूर करना | स्वीकार करना | अनुमोदन करना |
+| batch_compounds_and_legal_admin | हुक्म | आदेश | आज्ञा |
+| batch_compounds_and_legal_admin | हुक्म देना | आदेश देना |  |
+| batch_compounds_and_legal_admin | इक़रार | स्वीकृति | अंगीकार |
+| batch_compounds_and_legal_admin | इक़रारनामा | अनुबंध-पत्र | सहमति-पत्र |
+| batch_compounds_and_legal_admin | हलफ़नामा | शपथ-पत्र |  |
+| batch_compounds_and_legal_admin | हलफ़नामा देना | शपथ-पत्र देना |  |
+| batch_compounds_and_legal_admin | कुर्की आदेश | अधिग्रहण आदेश |  |
 | batch_compounds_and_legal_admin | बकाया | शेष देय | अवशेष |
 | batch_compounds_and_legal_admin | बकाया राशि | देय शेष |  |
+| batch_compounds_and_legal_admin | तसदीक़ | पुष्टि | सत्यापन |
+| batch_compounds_and_legal_admin | तसदीक़ करना | पुष्टि करना |  |
+| batch_compounds_and_legal_admin | मंज़ूरी | स्वीकृति | अनुमोदन |
+| batch_compounds_and_legal_admin | मंज़ूरी देना | स्वीकृति देना |  |
+| batch_compounds_and_legal_admin | नाबालिग | अवयस्क | अप्राप्तवय |
+| batch_compounds_and_legal_admin | नाबालिग खाता | अवयस्क खाता (Minor Account) |  |
+| batch_compounds_and_legal_admin | रेहन | बंधक |  |
+| batch_compounds_and_legal_admin | रेहन रखना | बंधक रखना |  |
+| batch_compounds_and_legal_admin | बयाना | अग्रिम राशि | अग्रधन |
+| batch_compounds_and_legal_admin | बयाना राशि | अग्रिम निक्षेप |  |
+| batch_compounds_and_legal_admin | मुआवज़ा | क्षतिपूर्ति | प्रतिकर |
+| batch_compounds_and_legal_admin | मुआवज़ा देना | क्षतिपूर्ति देना |  |
+| batch_compounds_and_legal_admin | हर्जाना | क्षतिपूर्ति | प्रतिकर |
+| batch_compounds_and_legal_admin | हर्जाना भरना | क्षतिपूर्ति चुकाना |  |
+| batch_compounds_and_legal_admin | रियायत | छूट | अनुग्रह |
+| batch_compounds_and_legal_admin | रियायत देना | छूट देना |  |
 | batch_english_02 | इन्स्ट्रूमेंट | निवेश-साधन (Instrument) | लिखत |
 | batch_english_02 | ऑपरेटिंग | परिचालन (Operating) | प्रचालन |
 | batch_english_02 | गेंस | लाभ (Gains) |  |
 | batch_english_02 | गेन | लाभ (Gain) | प्राप्ति |
+| batch_english_02 | गैप | अंतराल (Gap) | अंतर |
 | batch_english_02 | टर्म | अवधि (Term) | काल |
+| batch_english_02 | टर्म लोन | सावधि ऋण (Term Loan) |  |
 | batch_english_02 | ट्रांसफर | अंतरण (Transfer) | स्थानांतरण |
 | batch_english_02 | फिक्स्ड | स्थिर (Fixed) | निश्चित |
 | batch_english_02 | बास्केट | समूह (Basket) | गुच्छ |
+| batch_english_02 | बेस | आधार (Base) |  |
+| batch_english_02 | बेस रेट | आधार दर (Base Rate) |  |
 | batch_english_02 | मर्चेंट | व्यापारी (Merchant) | वणिक् |
 | batch_english_03 | लार्ज | बृहत् (Large) | बड़ा |
 | batch_english_03 | स्मॉल | लघु (Small) | छोटा |
@@ -352,12 +687,45 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_03 | फीडबैक | प्रतिपुष्टि (Feedback) | राय |
 | batch_english_03 | लॉक करें | रोक दें (Lock) | अवरुद्ध करना |
 | batch_english_03 | मैनुअल | हाथ से किया जाने वाला (Manual) | हस्तचालित |
+| batch_english_bracketed | बैंक खाता | अधिकोष खाता (Bank Account) |  |
 | batch_english_bracketed | रिटर्न | प्रतिफल (Return) | लाभ |
 | batch_english_bracketed | आयकर रिटर्न | आयकर विवरणी (Income Tax Return) |  |
 | batch_english_bracketed | इंटरेस्ट | ब्याज (Interest) |  |
+| batch_english_bracketed | इक्विटी फंड | अंश निधि (Equity Fund) |  |
+| batch_english_bracketed | शेयरहोल्डर इक्विटी | अंशधारक पूँजी (Shareholders' Equity) |  |
 | batch_english_bracketed | शेयर | अंश (Share) |  |
+| batch_english_bracketed | शेयर करना | साझा करना |  |
+| batch_english_bracketed | फंड | निधि (Fund) | कोष |
+| batch_english_bracketed | फंड मैनेजर | निधि प्रबंधक (Fund Manager) |  |
+| batch_english_bracketed | फंड हाउस | निधि संस्थान (Fund House) |  |
+| batch_english_bracketed | आपात फंड | आपातकालीन निधि (Emergency Fund) |  |
+| batch_english_bracketed | फंड करना | धन देना | वित्तपोषण करना |
+| batch_english_bracketed | म्यूचुअल | पारस्परिक (Mutual) | साझा |
+| batch_english_bracketed | म्यूचुअल ट्रांसफर | पारस्परिक स्थानांतरण |  |
+| batch_english_bracketed | एसआईपी | नियमित निवेश योजना (SIP) | क्रमबद्ध निवेश योजना |
+| batch_english_bracketed | एसआईपी रोकना | नियमित निवेश रोकना |  |
 | batch_english_bracketed | इश्यू | निर्गम (Issue) |  |
+| batch_english_bracketed | प्रीमियम पर | अंकित मूल्य से ऊपर (Premium) |  |
+| batch_english_bracketed | प्रीमियम सेवा | उत्तम सेवा (Premium) |  |
+| batch_english_bracketed | पोर्टफोलियो | निवेश-संग्रह (Portfolio) | निवेश-सूची |
+| batch_english_bracketed | पोर्टफोलियो मैनेजर | निवेश-संग्रह प्रबंधक (Portfolio Manager) |  |
+| batch_english_bracketed | बॉन्ड | ऋणपत्र (Bond) | बंधपत्र |
+| batch_english_bracketed | बॉन्ड भरना | बंधपत्र भरना |  |
+| batch_english_bracketed | सरकारी बॉन्ड | राजकीय ऋणपत्र (Government Bond) |  |
 | batch_english_bracketed | ऑप्शन | विकल्प अनुबंध (Option) |  |
+| batch_english_bracketed | कॉल ऑप्शन ख़रीदना | क्रय-विकल्प लेना |  |
+| batch_english_bracketed | इंडेक्स फ्यूचर्स | सूचकांक अग्रिम अनुबंध (Index Futures) |  |
+| batch_english_bracketed | हेज | जोखिम-रक्षा (Hedge) | बचाव |
+| batch_english_bracketed | हेज करना | जोखिम से रक्षा करना |  |
+| batch_english_bracketed | लाभ मार्जिन | लाभ-अंतर (Profit Margin) |  |
+| batch_english_bracketed | मार्जिन मनी | अग्रिम निजी धन (Margin Money) |  |
+| batch_english_bracketed | ब्रोकर | मध्यस्थ (Broker) |  |
+| batch_english_bracketed | रियल एस्टेट ब्रोकर | भू-संपदा मध्यस्थ (Real Estate Broker) |  |
+| batch_english_bracketed | डीमैट | अभौतिक अंश-खाता (Demat) |  |
+| batch_english_bracketed | इंडेक्स | सूचकांक (Index) |  |
+| batch_english_bracketed | इंडेक्स फंड | सूचकांक निधि (Index Fund) |  |
+| batch_english_bracketed | चार्ट | आरेख (Chart) | तालिका |
+| batch_english_bracketed | डाइट चार्ट | आहार-तालिका |  |
 | batch_english_bracketed | सपोर्ट | आधार-स्तर (Support) | समर्थन |
 | batch_english_bracketed | करेक्शन | भाव-सुधार (Correction) | गिरावट |
 | batch_english_bracketed | क्रैश | भारी गिरावट (Crash) | धराशायी होना |
@@ -367,23 +735,161 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | सेक्टर | क्षेत्र (Sector) |  |
 | batch_english_bracketed | चार्ज | शुल्क (Charge) | प्रभार |
 | batch_english_bracketed | बजट | आय-व्यय लेखा (Budget) | आय-व्ययक |
+| batch_english_bracketed | ऑडिट | लेखा-परीक्षा (Audit) |  |
+| batch_english_bracketed | ऑडिट रिपोर्ट | लेखा-परीक्षा प्रतिवेदन (Audit Report) |  |
 | batch_english_bracketed | एंट्री | प्रविष्टि (Entry) |  |
+| batch_english_bracketed | सर्कुलर | परिपत्र (Circular) |  |
+| batch_english_bracketed | सर्कुलर जारी करना | परिपत्र निर्गत करना |  |
+| batch_english_bracketed | बीमा कंपनी | आश्वासन संस्थान (Insurance Company) |  |
 | batch_english_bracketed | गोल्ड | स्वर्ण (Gold) | सोना |
 | batch_english_bracketed | डेटा | आँकड़े (Data) |  |
 | batch_english_bracketed | रिकॉर्ड | अभिलेख (Record) | कीर्तिमान |
+| batch_english_bracketed | रिकॉर्ड रखना | अभिलेख रखना |  |
 | batch_english_bracketed | अलर्ट | चेतावनी (Alert) | सूचना |
+| batch_english_bracketed | डिजिटल | अंकीय (Digital) |  |
 | batch_english_bracketed | लिंक | कड़ी (Link) |  |
+| batch_english_domain_01 | काउंटर | पटल (Counter) |  |
+| batch_english_domain_01 | ब्रेक | विराम (Break) |  |
+| batch_english_domain_01 | ब्रेक लगाना | रोक लगाना |  |
+| batch_english_general_01 | पेपर | पत्र (Paper) |  |
+| batch_english_general_01 | पेपर ट्रेडिंग | काल्पनिक धन से अभ्यास-व्यापार (Paper Trading) |  |
+| batch_english_general_01 | प्रश्न पेपर | प्रश्न-पत्र |  |
+| batch_english_general_01 | बुक | पुस्तक (Book) |  |
+| batch_english_general_02 | लाइव भाव | तात्कालिक भाव (Live) |  |
+| batch_english_general_02 | लाइव प्रसारण | सीधा प्रसारण (Live) |  |
+| batch_english_ui_tech_01 | फ़ोन करना | दूरभाष करना |  |
+| batch_english_ui_tech_02 | स्क्रीन | पटल (Screen) |  |
+| batch_english_ui_tech_02 | स्क्रीन टाइम | पटल-समय (Screen Time) |  |
+| batch_wave2_001 | नक़दी | रोकड़ | तरल धन |
+| batch_wave2_001 | नक़दी संकट | रोकड़ संकट |  |
 | batch_wave2_001 | वसूली | उगाही | संग्रहण |
 | batch_wave2_001 | वसूली करना | उगाही करना |  |
+| batch_wave2_001 | वसूली एजेंट | उगाही अभिकर्ता (Recovery Agent) |  |
 | batch_wave2_001 | हवाला | संदर्भ | उल्लेख |
 | batch_wave2_001 | हवाला कारोबार | अवैध धन-अंतरण |  |
+| batch_wave2_001 | पेशगी | अग्रिम राशि | अग्रधन |
+| batch_wave2_001 | पेशगी कर | अग्रिम कर (Advance Tax) |  |
 | batch_wave2_001 | तरक़्क़ी | उन्नति | प्रगति |
 | batch_wave2_001 | पद में तरक़्क़ी | पदोन्नति |  |
+| batch_wave2_001 | तरक़्क़ी करना | उन्नति करना |  |
+| batch_wave2_001 | नफ़रत | घृणा | द्वेष |
+| batch_wave2_001 | नफ़रत करना | घृणा करना |  |
 | batch_wave2_001 | क़बूल | स्वीकार | अंगीकार |
 | batch_wave2_001 | क़बूल करना | स्वीकार करना | मान लेना |
+| batch_wave2_001 | क़बूलनामा | स्वीकृति-पत्र |  |
+| batch_wave2_001 | इज़हार | अभिव्यक्ति | प्रकटीकरण |
+| batch_wave2_001 | इज़हार करना | व्यक्त करना |  |
 | batch_wave2_001 | जारी | निर्गत | लागू |
 | batch_wave2_001 | जारी करना | निर्गत करना | निकालना |
 | batch_wave2_001 | जारी रखना | चालू रखना | बनाए रखना |
+| batch_wave2_002 | गिरफ़्तार करना | बंदी बनाना |  |
+| batch_wave2_002 | ज़िद | हठ | आग्रह |
+| batch_wave2_002 | ज़िद करना | हठ करना |  |
 | batch_wave2_002 | तैयार | उद्यत | तत्पर |
+| batch_wave2_002 | तैयार माल | निर्मित वस्तु |  |
+| batch_wave2_002 | बराबर | समान | तुल्य |
+| batch_wave2_002 | बराबर करना | चुकता करना | समतल करना |
+| batch_wave2_002 | बराबरी का | समानता का |  |
+| batch_wave2_002 | साया | छाया | आश्रय |
+| batch_wave2_002 | साये में | छाया में |  |
+| batch_wave2_002 | निशान | चिह्न | संकेत |
+| batch_wave2_002 | चुनाव निशान | चुनाव चिह्न |  |
+| batch_wave2_002 | निशान लगाना | चिह्न लगाना |  |
+| batch_wave2_002 | सिलसिला | क्रम | शृंखला |
+| batch_wave2_002 | क़ायम | स्थापित | अटल |
+| batch_wave2_002 | क़ायम रखना | बनाए रखना |  |
 | batch_wave2_002 | क़दम | पग | उपाय |
 | batch_wave2_002 | क़दम उठाना | उपाय करना |  |
+| batch_wave2_002 | क़दम क़दम पर | हर पग पर |  |
+| batch_wave2_003 | मोर्चा | अग्रभाग | गठबंधन |
+| batch_wave2_003 | मोर्चा खोलना | अभियान छेड़ना |  |
+| batch_wave2_003 | शिकायत | परिवाद | आपत्ति |
+| batch_wave2_003 | शिकायत पेटी | परिवाद-पेटिका |  |
+| batch_wave2_003 | वापसी | लौटना | प्रत्यावर्तन |
+| batch_wave2_003 | धन वापसी | प्रतिदाय (Refund) |  |
+| batch_wave2_003 | वापस | लौटाकर |  |
+| batch_wave2_003 | वापस लेना | लौटा लेना | निरस्त करना |
+| batch_wave2_003 | बदला | प्रतिशोध | प्रतिकार |
+| batch_wave2_003 | जेब | थैली | गोलक |
+| batch_wave2_003 | जेब खर्च | निजी व्यय (Pocket Money) |  |
+| batch_wave2_003 | जेब काटना | अधिक दाम वसूलना |  |
+| batch_wave2_003 | पर्चा | पत्रक | पत्र |
+| batch_wave2_003 | सिक्का | मुद्रा | टंक |
+| batch_wave2_003 | दौरान | के समय | की अवधि में |
+| batch_wave2_003 | इस दौरान | इस बीच |  |
+| batch_wave2_003 | सुस्त | मंद | शिथिल |
+| batch_wave2_003 | सुस्त पड़ना | धीमा पड़ना |  |
+| batch_wave2_003 | सुस्ती | मंदी | शिथिलता |
+| batch_wave2_003 | सुस्ती दूर करना | आलस्य हटाना |  |
+| batch_wave2_003 | निगरानी | पर्यवेक्षण | देखरेख |
+| batch_wave2_003 | निगरानी सूची | पर्यवेक्षण सूची (Watchlist) |  |
+| batch_wave2_003 | दाख़िल | प्रस्तुत | प्रविष्ट |
+| batch_wave2_003 | दाख़िल होना | प्रवेश करना |  |
+| batch_wave2_003 | पेशकश | प्रस्ताव | अर्पण |
+| batch_wave2_003 | पेशकश ठुकराना | प्रस्ताव अस्वीकार करना |  |
+| batch_wave2_003 | तंग | संकीर्ण | कसा हुआ |
+| batch_wave2_003 | तंग करना | उत्पीड़न करना |  |
+| batch_wave2_003 | रास्ता | मार्ग | पथ |
+| batch_wave2_003 | रास्ता निकालना | उपाय खोजना |  |
+| batch_wave2_003 | किनारा | तट | छोर |
+| batch_wave2_003 | अंदर | भीतर |  |
+| batch_wave2_003 | तौर | रूप | प्रकार |
+| batch_wave2_003 | नमूना | प्रतिदर्श | बानगी |
+| batch_wave2_003 | नमूना सर्वेक्षण | प्रतिदर्श सर्वेक्षण (Sample Survey) |  |
+| batch_wave2_003 | पैमाना | मापदंड | मानक |
+| batch_wave2_003 | मद | शीर्षक | विषय |
+| batch_wave2_003 | मुहर | मुद्रा | छाप |
+| batch_wave2_003 | वज़न | भार | तौल |
+| batch_wave2_003 | मिज़ाज | स्वभाव | प्रकृति |
+| batch_wave2_003 | नज़रिया | दृष्टिकोण | दृष्टि |
+| batch_wave2_003 | नज़रिया रखना | दृष्टिकोण रखना |  |
+| batch_wave2_003 | सुराग़ | संकेत | सूत्र |
+| batch_wave2_003 | सुराग़ लगाना | पता लगाना |  |
+| batch_wave2_004 | याद | स्मरण | स्मृति |
+| batch_wave2_004 | याद रखना | स्मरण रखना |  |
+| batch_wave2_004 | याद दिलाना | स्मरण कराना |  |
+| batch_wave2_004 | दर्ज | अंकित | लिखित |
+| batch_wave2_004 | दर्ज करना | अंकित करना |  |
+| batch_wave2_004 | दर्ज कराना | पंजीकृत कराना |  |
+| batch_wave2_004 | आबादी | जनसंख्या | बसावट |
+| batch_wave2_004 | आबादी भूमि | बस्ती की भूमि |  |
+| batch_wave2_004 | फ़सल | उपज | शस्य |
+| batch_wave2_004 | फ़सल बीमा | उपज आश्वासन (Crop Insurance) |  |
+| batch_wave2_004 | क़तार | पंक्ति | श्रेणी |
+| batch_wave2_004 | क़तार में | प्रतीक्षा-क्रम में |  |
+| batch_wave2_004 | मरम्मत | सुधार-कार्य | जीर्णोद्धार |
+| batch_wave2_004 | मरम्मत खर्च | अनुरक्षण व्यय (Repair Expense) |  |
+| batch_wave2_004 | जिंस | पण्य-वस्तु | सामग्री |
+| batch_wave2_004 | बारीक | सूक्ष्म | पतला |
+| batch_wave2_004 | बारीक अक्षर | छोटे अक्षर (Fine Print) |  |
+| batch_wave2_004 | राह | मार्ग | पथ |
+| batch_wave2_004 | राह देखना | प्रतीक्षा करना |  |
+| batch_wave2_004 | दबदबा | प्रभुत्व | वर्चस्व |
+| batch_wave2_004 | दबदबा बनाना | प्रभुत्व स्थापित करना |  |
+| batch_wave2_004 | गुज़ारा | निर्वाह | भरण-पोषण |
+| batch_wave2_004 | गुज़ारा भत्ता | भरण-पोषण भत्ता (Alimony) |  |
+| batch_wave2_004 | किरायेदार | भाटकदार | पट्टेदार |
+| batch_wave2_004 | किरायेदार सत्यापन | भाटकदार की जाँच (Tenant Verification) |  |
+| batch_wave2_004 | बरी | दोषमुक्त | निर्दोष घोषित |
+| batch_wave2_004 | बरी होना | दोषमुक्त होना |  |
+| batch_wave2_004 | वज़ीर | मंत्री | अमात्य |
+| batch_wave2_004 | सराफ़ा | स्वर्ण-विपणि | आभूषण-मंडी |
+| batch_wave2_004 | सराफ़ा बाज़ार | आभूषण विपणि |  |
+| batch_wave2_004 | परवाना | आज्ञापत्र | अनुमति-पत्र |
+| batch_wave2_004 | फ़रमान | आदेश | राजाज्ञा |
+| batch_wave2_004 | फ़रमान सुनाना | आदेश सुनाना |  |
+| batch_wave2_004 | मुजरिम | अपराधी | दोषी |
+| batch_wave2_004 | मुजरिम ठहराना | दोषी ठहराना |  |
+| batch_wave2_004 | मुल्ज़िम | अभियुक्त | आरोपी |
+| batch_wave2_004 | मुल्ज़िम बनाना | अभियुक्त बनाना |  |
+| batch_wave2_004 | पैरवी | पक्ष-समर्थन | अनुसरण |
+| batch_wave2_004 | पैरवी करना | पक्ष रखना |  |
+| batch_wave2_004 | जिरह | प्रति-परीक्षण | तर्क-वितर्क |
+| batch_wave2_004 | जिरह करना | प्रति-परीक्षण करना |  |
+| batch_wave2_004 | महसूल | कर | शुल्क |
+| batch_wave2_004 | हक़दार | अधिकारी | पात्र |
+| batch_wave2_004 | असली हक़दार | वास्तविक पात्र |  |
+| batch_wave2_004 | देनदार | ऋणी | अधमर्ण |
+| batch_wave2_004 | विविध देनदार | विविध ऋणी (Sundry Debtors) |  |
+| batch_wave2_004 | लेनदार | ऋणदाता | उत्तमर्ण |
+| batch_wave2_004 | विविध लेनदार | विविध ऋणदाता (Sundry Creditors) |  |
