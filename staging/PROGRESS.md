@@ -31,6 +31,7 @@ it cannot judge whether a suggestion reads well. Its loanword lists are partial 
 | batch_english_02 | 28 | pass |
 | batch_english_03 | 30 | pass |
 | batch_008 | 35 | pass |
+| batch_009 | 30 | pass |
 
 ### batch_001 words
 Fixed Deposit, Recurring Deposit, बिल्कुल, चश्मा, रोज़मर्रा, अक़लमंदी, कदर, कमीज़, कैद, फुर्सत, बदतर, ख़ामी, बावजूद, संज्ञानात्मक, विवेकपूर्ण, प्रवृत्ति, पूर्णतः, तिजोरी, मलबा, अफ़वाह, आदत, आराम, आवाज़, औसत, कानूनी, किराया, किश्त, किस्त, कुर्सी, ख़रीद, ख़रीदना, ख़ाली, गिरवी, जमा, ज़ब्त, दस्तावेज़, नक़द, नशा, नीयत, नौकरी, पेशेवर, बजाय, बनाम, बहाना, बाज़ार, बीमा, लिफाफा, शतरंज, शर्त, शहर, शामिल, शिकंजा, शिकार, शोर, संगमरमर, सफ़ाई, सरकार, सलाहकार, सौदा, सौदेबाज़ी, कारोबारी दिन, जबकि, नकदी-प्रवाह, बाजार व्यापकता, मुनाफ़ावसूली, लालफीताशाही, सट्टेबाज़, सट्टेबाज़ी, सरल चलता औसत, हिस्सेदार, हिस्सेदारी, शेयरधारक
@@ -82,3 +83,6 @@ OTM, इंसेंटिव, इन्स्ट्रूमेंट, इम�
 ## Context pass 1
 45 senses added to high-value entries (light-verb phrases, postposition and idiom uses), each with a
 different-sense counterexample. Base senses now skip those phrases. See `staging/context_depth.json` for the rest.
+
+### batch_009: 30 entries, 31 senses, 0 need review
+असमंजस, अख़बार, मकान, वाकई, हकीकत, खूबसूरत, ज़ोर, बर्बादी, रफ़्तार, सज़ा, सबक, पसंद, अंदरूनी, एहसास, किस्म, तयशुदा, परवाह, सुकून, अंदेशा, आज़ादी, इमारत, ज़हरीला, तस्वीर, मक़सद, सैलाब, अंदाज़ा, अफ़सोस, इस्तीफ़ा, खामोशी, गुंजाइश
