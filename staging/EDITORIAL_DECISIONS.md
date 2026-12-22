@@ -117,3 +117,10 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - All `बीमा` compounds use the `सुरक्षा-अनुबंध` placeholder and `gov_glossary_check: pending_manual_rbi_tax_legal`.
 - Loanword scan: a `क`/`ग` swapped spelling counts only if it is itself a listed loanword.
 - All live-register loanword hits have a draft entry with a loan-free suggestion.
+
+## Engine and first dry run
+- `--staging-rules` runs draft rules alone, as advice. It never fails a build and does not consult the approved register. Default behaviour is unchanged.
+- Indic homographs (`जान`, `आम`, `मद` and loan words that are also Indic words) get no all-senses fallback.
+- `बिना` ("without") is Indic; only `इस/उस/किस बिना पर` is flagged.
+- `जबकि` is excluded, under the same ruling as `कि`.
+- `जाता/जाती/जाते` are verb forms, not `ज़ात`.

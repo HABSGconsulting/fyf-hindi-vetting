@@ -5,3 +5,5 @@ inc: बही खाता बहीखाता दाँव किरान�
 inc: मिला मिली मिले मिलें मिलना
 # maintainer rulings 2026-12-22; बंदी (captive) is Sanskrit
 inc: दूरी हल्का हलका रंग ताला भाड़ा बंदी
+# verb forms of जाना; folding the nukta would otherwise read them as ज़ात
+inc: जाता जाती जाते

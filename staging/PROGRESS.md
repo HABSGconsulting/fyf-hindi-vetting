@@ -202,7 +202,7 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 बेईमानी, तंगी, गंदगी, नापसंद, बेकारी, बेक़सूर, सादगी, हमदर्द, हमसफ़र, तरफ़दार, दग़ाबाज़, ख़बरदार, शख़्सियत, किरदार, गिरफ़्तार, ज़िद, तैयार, बरबाद, बराबर, ज़ात, साया, निशान, सिलसिला, क़ायम, क़ातिल, क़दम, गुमान, ख़ता, दस्तक, जादू
 
 ## Where to resume
-- Repair pass done: no overlaps inside an entry, no unexplained blocks. Rules are in `EDITORIAL_DECISIONS.md`.
-- Open: phrase overlaps between different entries (for example `आम` and `आम बजट`) are not checked yet.
-- Open: rulings on the `awaiting_user_ruling` words, then the remaining `queue_wave2.jsonl` words.
+- Done: cross-entry overlap gate; opt-in engine (`hindi-vet --staging-rules staging/batches`); first corpus dry run (details only in `.cache/v110_dryrun.json`).
+- Open: wording of the most frequent suggestions (`बाज़ार`, `वापसी`, `वापस`), gender breaks such as masculine `फंड` to feminine `निधि`, and missing phrases (`ऑर्डर बुक`, `फ़ोन करना`, `टी-बिल`).
+- Open: rulings on the `awaiting_user_ruling` words, then promotion versus more Wave 2.
 - Run `bash scripts/lexicon/run_checks.sh` unpiped before every commit.

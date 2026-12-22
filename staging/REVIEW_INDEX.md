@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (222)
+## Needs review (224)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -36,7 +36,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला |  |
 | batch_001c_keep_as_is_and_mixed | सलाहकार | परामर्शदाता |  |
 | batch_001c_keep_as_is_and_mixed | घाटे का सौदा | हानिकारक व्यवहार |  |
-| batch_001c_keep_as_is_and_mixed | जबकि | परंतु | वहीं; यद्यपि |
 | batch_001c_keep_as_is_and_mixed | बाजार व्यापकता | विपणि-विस्तार |  |
 | batch_001c_keep_as_is_and_mixed | लालफीताशाही | कार्यालयी विलंब | लालफीता-तंत्र |
 | batch_001c_keep_as_is_and_mixed | सट्टेबाज़ | परिकल्पी | दाँव लगाने वाला |
@@ -75,11 +74,11 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_014 | अलबत्ता | हाँ, पर | किंतु |
 | batch_014 | उधार की हद | उधार सीमा (Credit Limit) |  |
 | batch_015 | साफ़ इनकार किया | स्पष्ट अस्वीकार किया |  |
+| batch_016 | दावा करना | कथन करना | कहना; बताना |
 | batch_016 | दावा ठोकना | अधिकार जताना |  |
 | batch_016 | दलाल स्ट्रीट | दलाल पथ (Dalal Street) |  |
 | batch_016 | बीमा दलाल | सुरक्षा-अनुबंध अभिकर्ता (Insurance Broker) |  |
 | batch_016 | तहसील | उपखंड | राजस्व-क्षेत्र |
-| batch_016 | बिना किसी | किसी भी के बिना |  |
 | batch_016 | दवा दुकान | औषधि भंडार |  |
 | batch_016 | खून पसीने की कमाई | कठिन परिश्रम की कमाई |  |
 | batch_016 | हवा | वायु | पवन |
@@ -181,6 +180,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_002 | दस्तक | खटखटाहट | आहट |
 | batch_wave2_003 | वापसी | पुनरागमन | प्रत्यावर्तन; लौटना |
 | batch_wave2_003 | वापस | लौटाकर |  |
+| batch_wave2_003 | वापस आता | लौट आता |  |
 | batch_wave2_003 | बदला हुआ | परिवर्तित |  |
 | batch_wave2_003 | चुनाव पर्चा | नामांकन-पत्र |  |
 | batch_wave2_003 | सिक्का जमाना | प्रभुत्व स्थापित करना |  |
@@ -211,7 +211,9 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_005 | क़ाबिज़ | अधिकार में लिए हुए | आधिपत्य वाला |
 | batch_wave2_005 | देर रात | बहुत रात गए |  |
 | batch_wave2_005 | हलक़ा | क्षेत्र | मंडल |
+| batch_wave2_006 | पूरी तरह से | पूर्ण रूप से |  |
 | batch_wave2_006 | बंद | रुका हुआ | ठप |
+| batch_wave2_006 | बंद स्तर | समापन स्तर |  |
 | batch_wave2_006 | बंद करना | रोकना | समाप्त करना |
 | batch_wave2_006 | बंद होना | रुक जाना |  |
 | batch_wave2_006 | औसतन | सामान्यतः | माध्य रूप से |
@@ -229,7 +231,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_007 | शटडाउन | कार्य-ठहराव | कार्य-स्थगन |
 | batch_wave2_007 | लॉकआउट | कार्य-स्थगन | कार्य-ठहराव |
 
-## Context-dependent senses (734)
+## Context-dependent senses (733)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -600,7 +602,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_015 | नाज़ | गर्व | अभिमान |
 | batch_015 | नाज़ करना | गर्व करना |  |
 | batch_016 | दावा | माँग | अध्यर्थन |
-| batch_016 | दावा करना | कहना | बताना |
 | batch_016 | दावा निपटान | अध्यर्थन निपटान (Claim Settlement) |  |
 | batch_016 | दावा प्रपत्र | अध्यर्थन-पत्र (Claim Form) |  |
 | batch_016 | हक | अधिकार | स्वत्व |
@@ -623,7 +624,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_016 | कमी करना | घटाना |  |
 | batch_016 | कमी पूरी करना | घाटा भरना |  |
 | batch_016 | की कमी | का अभाव |  |
-| batch_016 | बिना | के अभाव में | रहित |
 | batch_016 | दवा | औषधि | भेषज |
 | batch_016 | दर्द | पीड़ा | वेदना |
 | batch_016 | सिर दर्द | शिरोवेदना | सिर की पीड़ा |
@@ -827,6 +827,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_001 | जारी | निर्गत | लागू |
 | batch_wave2_001 | जारी करना | निर्गत करना | निकालना |
 | batch_wave2_001 | जारी रखना | चालू रखना | बनाए रखना |
+| batch_wave2_001 | जारी है | चालू है |  |
 | batch_wave2_002 | गिरफ़्तार करना | बंदी बनाना |  |
 | batch_wave2_002 | ज़िद | हठ | आग्रह |
 | batch_wave2_002 | ज़िद करना | हठ करना |  |

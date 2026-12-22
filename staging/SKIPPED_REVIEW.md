@@ -84,7 +84,7 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | लीग | 0 | संघ | easy |
 | रीडिंग | 0 | पठन; माप | depends on sense |
 
-## No proposal yet, mostly app or English words (74)
+## No proposal yet, mostly app or English words (75)
 
 | Word | Hits |
 |---|---:|
@@ -162,6 +162,7 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | गोश्त | 0 |
 | बदन | 0 |
 | गुम | 0 |
+| जबकि | 0 |
 
 ## Rare, poetic or archaic: safely skipped (29)
 
