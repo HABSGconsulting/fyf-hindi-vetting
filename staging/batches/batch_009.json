@@ -424,7 +424,7 @@
  {
   "lemma": "रफ़्तार",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -439,6 +439,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "पकड़ना",
+      "पकड़ता",
+      "पकड़ती",
+      "पकड़ते",
+      "पकड़ा",
+      "पकड़ी",
+      "पकड़े",
+      "पकड़ें",
+      "पकड़ो"
      ]
     },
     "pos": "noun",
@@ -463,8 +474,35 @@
     "examples": [
      "वृद्धि की रफ़्तार घटी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बिक्री ने रफ़्तार पकड़ना शुरू किया।"
+    ]
+   },
+   {
+    "id": "रफ़्तार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रफ़्तार पकड़ना",
+      "गति पकड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिक्री ने रफ़्तार पकड़ना शुरू किया।"
+    ],
+    "counterexamples": [
+     "वृद्धि की रफ़्तार घटी।"
+    ]
    }
   ],
   "variants": [],
@@ -532,7 +570,7 @@
  {
   "lemma": "सबक",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -547,6 +585,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "सिखाना",
+      "सिखाता",
+      "सिखाती",
+      "सिखाते",
+      "सिखाया",
+      "सिखाई",
+      "सिखाए",
+      "सिखाएँ",
+      "सिखाओ"
      ]
     },
     "pos": "noun",
@@ -567,8 +616,36 @@
     "examples": [
      "गिरावट से सबक लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "विपणि लालची को सबक सिखाना जानती है।"
+    ]
+   },
+   {
+    "id": "सबक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सबक सिखाना",
+      "दंड देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विपणि लालची को सबक सिखाना जानती है।"
+    ],
+    "counterexamples": [
+     "गिरावट से सबक लें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1342,7 +1419,7 @@
  {
   "lemma": "अफ़सोस",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1357,6 +1434,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1377,8 +1465,35 @@
     "examples": [
      "उसे निर्णय पर अफ़सोस है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बाद में अफ़सोस करना व्यर्थ है।"
+    ]
+   },
+   {
+    "id": "अफ़सोस.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "अफ़सोस करना",
+      "खेद करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बाद में अफ़सोस करना व्यर्थ है।"
+    ],
+    "counterexamples": [
+     "उसे निर्णय पर अफ़सोस है।"
+    ]
    }
   ],
   "variants": [],
@@ -1392,7 +1507,7 @@
  {
   "lemma": "इस्तीफ़ा",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1407,6 +1522,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1429,8 +1555,35 @@
     "examples": [
      "उसने इस्तीफ़ा दे दिया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "निदेशक को इस्तीफ़ा देना पड़ा।"
+    ]
+   },
+   {
+    "id": "इस्तीफ़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इस्तीफ़ा देना",
+      "पद त्यागना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निदेशक को इस्तीफ़ा देना पड़ा।"
+    ],
+    "counterexamples": [
+     "उसने इस्तीफ़ा दे दिया।"
+    ]
    }
   ],
   "variants": [],
