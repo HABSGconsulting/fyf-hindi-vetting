@@ -1,0 +1,1423 @@
+[
+ {
+  "lemma": "अख़लाक़",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अख़लाक़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अख़लाक़",
+      "आचरण"
+     ],
+     [
+      "अख़लाक़ों",
+      "आचरणों"
+     ]
+    ],
+    "alternatives": [
+     "शिष्टाचार"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसके अख़लाक़ की सब प्रशंसा करते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "अलम",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अलम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अलम",
+      "ध्वज"
+     ],
+     [
+      "अलमों",
+      "ध्वजों"
+     ]
+    ],
+    "alternatives": [
+     "पताका"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "जुलूस में अलम उठाया गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "क़फ़स",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "क़फ़स.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़फ़स",
+      "पिंजरा"
+     ],
+     [
+      "क़फ़सों",
+      "पिंजरों"
+     ]
+    ],
+    "alternatives": [
+     "पिंजड़ा"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पंछी क़फ़स में बंद था।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "क़रीना",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "क़रीना.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़रीना",
+      "ढंग"
+     ],
+     [
+      "क़रीने",
+      "ढंग"
+     ],
+     [
+      "क़रीनों",
+      "ढंगों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुस्तकें क़रीने से रखी थीं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "क़हर",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "क़हर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़हर",
+      "प्रकोप"
+     ],
+     [
+      "क़हरों",
+      "प्रकोपों"
+     ]
+    ],
+    "alternatives": [
+     "विपत्ति"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पहाड़ पर वर्षा का क़हर टूटा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कारवाँ",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कारवाँ.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कारवाँ",
+      "दल"
+     ],
+     [
+      "कारवाँों",
+      "दलों"
+     ]
+    ],
+    "alternatives": [
+     "जत्था"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यात्रियों का कारवाँ आगे बढ़ा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "unattested_forms": [
+     "कारवाँों"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़िज़ाँ",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़िज़ाँ.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़िज़ाँ",
+      "पतझड़"
+     ],
+     [
+      "ख़िज़ाँें",
+      "पतझड़ें"
+     ],
+     [
+      "ख़िज़ाँों",
+      "पतझड़ों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ख़िज़ाँ में पत्ते झड़ जाते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "unattested_forms": [
+     "खिजाँें",
+     "खिजाँों"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़ूँख़ार",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़ूँख़ार.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ख़ूँख़ार",
+      "हिंसक"
+     ]
+    ],
+    "alternatives": [
+     "भयानक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "जंगल में ख़ूँख़ार पशु रहते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "गंद",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "गंद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "गंद",
+      "कूड़ा-करकट"
+     ]
+    ],
+    "alternatives": [
+     "मैल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "नाली में गंद भर गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: कूड़ा-करकट",
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "चीख़",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "चीख़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "चीख़",
+      "चिल्लाहट"
+     ],
+     [
+      "चीख़ों",
+      "चिल्लाहटों"
+     ]
+    ],
+    "alternatives": [
+     "पुकार"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "रात में एक चीख़ सुनाई दी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "जलाल",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "जलाल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जलाल",
+      "तेज"
+     ],
+     [
+      "जलालों",
+      "तेजों"
+     ]
+    ],
+    "alternatives": [
+     "प्रताप"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसके मुख पर जलाल था।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ज़मीनदोज़",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ज़मीनदोज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ज़मीनदोज़",
+      "भूमिगत"
+     ]
+    ],
+    "alternatives": [
+     "ध्वस्त"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "नगर में ज़मीनदोज़ नाली बनी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तक़दीर",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तक़दीर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तक़दीर",
+      "भाग्य"
+     ],
+     [
+      "तक़दीरें",
+      "भाग्य"
+     ],
+     [
+      "तक़दीरों",
+      "भाग्यों"
+     ]
+    ],
+    "alternatives": [
+     "प्रारब्ध"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "मेहनत से तक़दीर बदलती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तस्लीम",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तस्लीम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तस्लीम",
+      "स्वीकार"
+     ],
+     [
+      "तस्लीमें",
+      "स्वीकार"
+     ],
+     [
+      "तस्लीमों",
+      "स्वीकारों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "उसने अपनी भूल तस्लीम की।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नज़्म",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नज़्म.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नज़्म",
+      "कविता"
+     ],
+     [
+      "नज़्में",
+      "कविताएँ"
+     ],
+     [
+      "नज़्मों",
+      "कविताओं"
+     ]
+    ],
+    "alternatives": [
+     "पद्य"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "कवि ने एक नज़्म पढ़ी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पाकीज़ा",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पाकीज़ा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "पाकीज़ा",
+      "पवित्र"
+     ],
+     [
+      "पाकीज़े",
+      "पवित्र"
+     ],
+     [
+      "पाकीज़ी",
+      "पवित्र"
+     ]
+    ],
+    "alternatives": [
+     "निर्मल"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "उसके विचार पाकीज़ा थे।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पुरज़ा",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पुरज़ा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पुरज़ा",
+      "यंत्र-भाग"
+     ],
+     [
+      "पुरज़े",
+      "यंत्र-भाग"
+     ],
+     [
+      "पुरज़ों",
+      "यंत्र-भागों"
+     ]
+    ],
+    "alternatives": [
+     "टुकड़ा"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "घड़ी का एक पुरज़ा टूट गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फरिश्ता",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फरिश्ता.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फरिश्ता",
+      "देवदूत"
+     ],
+     [
+      "फरिश्ते",
+      "देवदूत"
+     ],
+     [
+      "फरिश्तों",
+      "देवदूतों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह बच्चे के लिए फरिश्ता बनकर आया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बला",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बला.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बला",
+      "विपत्ति"
+     ],
+     [
+      "बलाएँ",
+      "विपत्तियाँ"
+     ],
+     [
+      "बलाओं",
+      "विपत्तियों"
+     ]
+    ],
+    "alternatives": [
+     "आपदा"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "किसी तरह बला टली।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बियाबान",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बियाबान.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बियाबान",
+      "निर्जन वन"
+     ],
+     [
+      "बियाबानों",
+      "निर्जन वनों"
+     ]
+    ],
+    "alternatives": [
+     "उजाड़"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यात्री बियाबान में भटक गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मग़रिब",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मग़रिब.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मग़रिब",
+      "पश्चिम"
+     ],
+     [
+      "मग़रिबों",
+      "पश्चिमों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सूरज मग़रिब में डूबा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रिआया",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रिआया.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रिआया",
+      "प्रजा"
+     ],
+     [
+      "रिआयाएँ",
+      "प्रजाएँ"
+     ],
+     [
+      "रिआयाओं",
+      "प्रजाओं"
+     ]
+    ],
+    "alternatives": [
+     "जनता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "राजा अपनी रिआया का ध्यान रखता था।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "unattested_forms": [
+     "रिआयाएँ",
+     "रिआयाओं"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "लुग़त",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "लुग़त.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लुग़त",
+      "शब्दकोश"
+     ],
+     [
+      "लुग़तों",
+      "शब्दकोशों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस शब्द का अर्थ लुग़त में देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वहशी",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वहशी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "वहशी",
+      "बर्बर"
+     ]
+    ],
+    "alternatives": [
+     "जंगली"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "वहशी व्यवहार की सब ने निंदा की।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "हुज़ूर",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "हुज़ूर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हुज़ूर",
+      "श्रीमान"
+     ],
+     [
+      "हुज़ूरों",
+      "श्रीमानों"
+     ]
+    ],
+    "alternatives": [
+     "महोदय"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सेवक बोला, हुज़ूर, भोजन तैयार है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "हौल",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "हौल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हौल",
+      "भय"
+     ],
+     [
+      "हौलों",
+      "भयों"
+     ]
+    ],
+    "alternatives": [
+     "घबराहट"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "ख़बर सुनकर दिल में हौल उठा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "दोग़ला",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "news",
+   "literature"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "दोग़ला.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "दोग़ला",
+      "दोमुँहा"
+     ],
+     [
+      "दोग़ले",
+      "दोमुँहे"
+     ],
+     [
+      "दोग़ली",
+      "दोमुँही"
+     ]
+    ],
+    "alternatives": [
+     "कपटी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "दोग़ले व्यवहार से भरोसा टूटता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ }
+]

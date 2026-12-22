@@ -322,5 +322,11 @@
   "lemma": "दरवान",
   "sense": "दरवान.1",
   "reason": "gender unknown: द्वारपाल"
+ },
+ {
+  "batch": "batch_wave2_016.json",
+  "lemma": "गंद",
+  "sense": "गंद.1",
+  "reason": "gender unknown: कूड़ा-करकट"
  }
 ]
