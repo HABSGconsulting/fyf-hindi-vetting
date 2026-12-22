@@ -130,5 +130,17 @@
   "lemma": "दस्तक",
   "sense": "दस्तक.1",
   "reason": "gender unknown: खटखटाहट"
+ },
+ {
+  "batch": "batch_wave2_003.json",
+  "lemma": "मोर्चा",
+  "sense": "मोर्चा.1",
+  "reason": "gender unknown: अग्रभाग"
+ },
+ {
+  "batch": "batch_wave2_003.json",
+  "lemma": "वापसी",
+  "sense": "वापसी.1",
+  "reason": "gender unknown: लौटना"
  }
 ]
