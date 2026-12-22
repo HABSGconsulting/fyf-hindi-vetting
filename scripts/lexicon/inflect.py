@@ -101,9 +101,11 @@ def verb(phrase):
         forms = VERBS[last].split()[:9]
     elif last.endswith("ना") and len(last) > 3:
         stem = last[:-2]
-        if stem.endswith(("ा", "े", "ो", "ी", "ू")):
+        if stem.endswith(("े", "ो", "ी", "ू")):
             return None
-        forms = [stem + s for s in ("ना", "ता", "ती", "ते", "ा", "ी", "े", "ें", "ो")]
+        endings = ("ना", "ता", "ती", "ते", "या", "ई", "ए", "एँ", "ओ") if stem.endswith("ा") \
+            else ("ना", "ता", "ती", "ते", "ा", "ी", "े", "ें", "ो")
+        forms = [stem + s for s in endings]
     else:
         return None
     return [_join(head, form, bracket) for form in forms]
@@ -122,7 +124,7 @@ def expand(pos, pairs):
         else:
             reason = "verb not regular"
     elif set(core.split()) & POSTPOSITIONS or set(target.split(" (")[0].split()) & POSTPOSITIONS:
-        reason = "postposition phrase: inflect by hand"
+        reason = "postposition phrase: inflect by hand" if pos == "noun" else None
     elif pos == "noun":
         g1, g2 = gender_of(source), gender_of(target)
         changes = bool(g1 and g2 and g1 != g2)

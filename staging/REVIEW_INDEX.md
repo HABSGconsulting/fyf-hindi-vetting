@@ -36,7 +36,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_002_ambiguous_and_prefixes | गैर-बैंकिंग | बैंकेतर |  |
 | batch_english_bracketed | बैंक | अधिकोष (Bank) |  |
 | batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | साम्या |
-| batch_english_bracketed | म्यूचुअल फंड | पारस्परिक निधि (Mutual Fund) | साझा निधि |
+| batch_english_bracketed | म्यूचुअल फंड | साझा निधि (Mutual Fund) | पारस्परिक निधि; साझा कोष |
 | batch_english_bracketed | ईएमआई | मासिक भाग-भुगतान (EMI) | समान मासिक अंशिका |
 | batch_english_bracketed | ज़ीएमपी | अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) |  |
 | batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | आश्वासन-अंशिका |
@@ -52,19 +52,23 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | जर्नल | पंजी (Journal) | दैनिकी |
 | batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | न माँगी गई राशि |
 | batch_english_bracketed | कंपनी | समवाय (Company) | प्रमंडल |
-| batch_english_bracketed | ऑनलाइन | जालस्थ (Online) | अंतर्जाल पर |
+| batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
 
-## Context-dependent senses (61)
+## Context-dependent senses (96)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
+| batch_001a_existing_fixes_and_unsure | बिल्कुल | पूर्ण रूप से | पूर्णतया |
 | batch_001a_existing_fixes_and_unsure | इस कदर | इतना | इस सीमा तक |
 | batch_001a_existing_fixes_and_unsure | कदर | सम्मान | आदर; महत्त्व |
 | batch_001a_existing_fixes_and_unsure | कैद | कारावास | बंदीगृह |
 | batch_001a_existing_fixes_and_unsure | कैद | बँधा | अवरुद्ध |
+| batch_001b_keep_as_is | आराम | विश्राम | चैन; सुविधा |
+| batch_001b_keep_as_is | आवाज़ | स्वर | ध्वनि; वाणी |
 | batch_001b_keep_as_is | औसत | माध्य | मध्यमान |
 | batch_001b_keep_as_is | औसत | सामान्य | साधारण |
+| batch_001b_keep_as_is | कुर्सी | आसन | पीठिका |
 | batch_001b_keep_as_is | जमा करना | डालना | एकत्र करना |
 | batch_001b_keep_as_is | बाज़ार | हाट | पण्य-क्षेत्र |
 | batch_001b_keep_as_is | शर्त | प्रतिबंध | अनुबंध-नियम |
@@ -73,6 +77,8 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001c_keep_as_is_and_mixed | का शिकार | से पीड़ित | की चपेट में |
 | batch_001c_keep_as_is_and_mixed | सफ़ाई | स्वच्छता |  |
 | batch_001c_keep_as_is_and_mixed | सफ़ाई देना | स्पष्टीकरण देना |  |
+| batch_001c_keep_as_is_and_mixed | सरकार | शासन |  |
+| batch_001c_keep_as_is_and_mixed | सौदा | लेन-देन | क्रय-विक्रय |
 | batch_002_ambiguous_and_prefixes | कम | थोड़ा | अल्प |
 | batch_002_ambiguous_and_prefixes | कम करना | घटाना | न्यून करना |
 | batch_002_ambiguous_and_prefixes | कम होना | घटना | गिरना |
@@ -102,14 +108,19 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_002_ambiguous_and_prefixes | ज़िम्मेदारी | उत्तरदायित्व | दायित्व |
 | batch_002_ambiguous_and_prefixes | ख़रीदार | क्रेता | ग्राहक |
 | batch_002_ambiguous_and_prefixes | ख़रीदारी | क्रय | मोल लेना |
+| batch_002_ambiguous_and_prefixes | क़लम | लेखनी |  |
 | batch_002_ambiguous_and_prefixes | बेरोज़गार | आजीविकाहीन | कामहीन |
 | batch_002_ambiguous_and_prefixes | बेरोज़गारी | आजीविकाहीनता | कामहीनता |
 | batch_002_ambiguous_and_prefixes | लापरवाह | असावधान | अचेत |
 | batch_002_ambiguous_and_prefixes | लापरवाही | असावधानी | चूक |
+| batch_003 | साल | वर्ष | बरस |
 | batch_003 | ज़रूरी | आवश्यक | अनिवार्य |
 | batch_003 | ज़रूरत | आवश्यकता |  |
+| batch_003 | अमीर | धनी | धनवान |
 | batch_003 | गरीब | निर्धन | दीन |
 | batch_003 | गरीबी | निर्धनता | दरिद्रता |
+| batch_003 | ज़मीन | भूमि | धरती |
+| batch_003 | जवाब | उत्तर | प्रत्युत्तर |
 | batch_003 | मुश्किल | कठिन | दुष्कर |
 | batch_003 | मुश्किल में | संकट में | कठिनाई में |
 | batch_003 | हिसाब | लेखा-जोखा | गणना |
@@ -120,3 +131,27 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_004 | जल्दबाज़ी | हड़बड़ी | उतावली |
 | batch_004 | शुरू | आरंभ | प्रारंभ |
 | batch_004 | शुरुआत | आरंभ | श्रीगणेश |
+| batch_004 | हासिल | प्राप्त | अर्जित |
+| batch_004 | ख़बर | समाचार | सूचना |
+| batch_004 | तय | निश्चित | निर्धारित |
+| batch_english_bracketed | रिटर्न | प्रतिफल (Return) | लाभ |
+| batch_english_bracketed | आयकर रिटर्न | आयकर विवरणी (Income Tax Return) |  |
+| batch_english_bracketed | इंटरेस्ट | ब्याज (Interest) |  |
+| batch_english_bracketed | शेयर | अंश (Share) |  |
+| batch_english_bracketed | इश्यू | निर्गम (Issue) |  |
+| batch_english_bracketed | ऑप्शन | विकल्प अनुबंध (Option) |  |
+| batch_english_bracketed | सपोर्ट | आधार-स्तर (Support) | समर्थन |
+| batch_english_bracketed | करेक्शन | भाव-सुधार (Correction) | गिरावट |
+| batch_english_bracketed | क्रैश | भारी गिरावट (Crash) | धराशायी होना |
+| batch_english_bracketed | रैली | तीव्र चढ़ाव (Rally) |  |
+| batch_english_bracketed | रिकवरी | पुनरुत्थान (Recovery) | पुनर्प्राप्ति |
+| batch_english_bracketed | वॉल्यूम | व्यापार-मात्रा (Volume) |  |
+| batch_english_bracketed | सेक्टर | क्षेत्र (Sector) |  |
+| batch_english_bracketed | चार्ज | शुल्क (Charge) | प्रभार |
+| batch_english_bracketed | बजट | आय-व्यय लेखा (Budget) | आय-व्ययक |
+| batch_english_bracketed | एंट्री | प्रविष्टि (Entry) |  |
+| batch_english_bracketed | गोल्ड | स्वर्ण (Gold) | सोना |
+| batch_english_bracketed | डेटा | आँकड़े (Data) |  |
+| batch_english_bracketed | रिकॉर्ड | अभिलेख (Record) | कीर्तिमान |
+| batch_english_bracketed | अलर्ट | चेतावनी (Alert) | सूचना |
+| batch_english_bracketed | लिंक | कड़ी (Link) |  |

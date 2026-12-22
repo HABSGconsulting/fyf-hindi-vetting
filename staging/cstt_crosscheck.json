@@ -27,7 +27,9 @@
    "कनिष्ठ लेखापाल"
   ],
   "drafted": true,
-  "draft_matched": []
+  "draft_matched": [
+   "लेखापाल"
+  ]
  },
  {
   "lemma": "अनइंस्टॉल",
@@ -1135,7 +1137,9 @@
    "चार्ज भरण प्रभार"
   ],
   "drafted": true,
-  "draft_matched": []
+  "draft_matched": [
+   "प्रभार"
+  ]
  },
  {
   "lemma": "चार्ट",
@@ -1704,7 +1708,9 @@
    "पारण शब्द"
   ],
   "drafted": true,
-  "draft_matched": []
+  "draft_matched": [
+   "पारण शब्द"
+  ]
  },
  {
   "lemma": "पी/ई रेश्यो",
@@ -2581,7 +2587,9 @@
    "म्यूचुअल फंड"
   ],
   "drafted": true,
-  "draft_matched": []
+  "draft_matched": [
+   "साझा कोष"
+  ]
  },
  {
   "lemma": "म्यूच्यूअल",
