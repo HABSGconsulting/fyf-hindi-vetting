@@ -634,7 +634,7 @@
  {
   "lemma": "लगाम",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -649,6 +649,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "लगाना",
+      "लगाता",
+      "लगाती",
+      "लगाते",
+      "लगाया",
+      "लगाई",
+      "लगाए",
+      "लगाएँ",
+      "लगाओ"
      ]
     },
     "pos": "noun",
@@ -663,10 +674,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "खर्च पर लगाम लगाएँ।"
+     "खर्च की लगाम आपके हाथ में है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "महँगाई पर लगाम लगाना कठिन है।"
+    ]
+   },
+   {
+    "id": "लगाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "लगाम लगाना",
+      "अंकुश लगाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई पर लगाम लगाना कठिन है।"
+    ],
+    "counterexamples": [
+     "खर्च की लगाम आपके हाथ में है।"
+    ]
    }
   ],
   "variants": [],
@@ -884,7 +922,7 @@
  {
   "lemma": "हिफ़ाज़त",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -899,6 +937,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -921,10 +970,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "काग़ज़ों की हिफ़ाज़त करें।"
+     "यह आपकी हिफ़ाज़त के लिए है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अपने गुप्त अंक की हिफ़ाज़त करना सीखें।"
+    ]
+   },
+   {
+    "id": "हिफ़ाज़त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हिफ़ाज़त करना",
+      "रक्षा करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अपने गुप्त अंक की हिफ़ाज़त करना सीखें।"
+    ],
+    "counterexamples": [
+     "यह आपकी हिफ़ाज़त के लिए है।"
+    ]
    }
   ],
   "variants": [],
@@ -1494,7 +1570,7 @@
  {
   "lemma": "सूद",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1509,6 +1585,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "समेत"
      ]
     },
     "pos": "noun",
@@ -1529,8 +1608,35 @@
     "examples": [
      "महाजन भारी सूद लेता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने सूद समेत राशि लौटाई।"
+    ]
+   },
+   {
+    "id": "सूद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सूद समेत",
+      "ब्याज सहित"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने सूद समेत राशि लौटाई।"
+    ],
+    "counterexamples": [
+     "महाजन भारी सूद लेता है।"
+    ]
    }
   ],
   "variants": [],
@@ -1544,7 +1650,7 @@
  {
   "lemma": "फ़ीस",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1559,6 +1665,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "स्कूल"
      ]
     },
     "pos": "noun",
@@ -1581,8 +1690,35 @@
     "examples": [
      "सालाना फ़ीस देखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "स्कूल फ़ीस के लिए बचत करें।"
+    ]
+   },
+   {
+    "id": "फ़ीस.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्कूल फ़ीस",
+      "विद्यालय शुल्क"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "स्कूल फ़ीस के लिए बचत करें।"
+    ],
+    "counterexamples": [
+     "सालाना फ़ीस देखें।"
+    ]
    }
   ],
   "variants": [],
