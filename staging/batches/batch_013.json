@@ -52,7 +52,7 @@
  {
   "lemma": "मालिक",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -67,6 +67,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "मकान"
      ]
     },
     "pos": "noun",
@@ -87,8 +90,35 @@
     "examples": [
      "खाते का मालिक वही है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "मकान मालिक ने भाटक बढ़ाया।"
+    ]
+   },
+   {
+    "id": "मालिक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मकान मालिक",
+      "गृहस्वामी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मकान मालिक ने भाटक बढ़ाया।"
+    ],
+    "counterexamples": [
+     "खाते का मालिक वही है।"
+    ]
    }
   ],
   "variants": [],
@@ -202,7 +232,7 @@
  {
   "lemma": "पेशा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -233,8 +263,35 @@
     "examples": [
      "आपका पेशा क्या है?"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह पेशे से शिक्षक है।"
+    ]
+   },
+   {
+    "id": "पेशा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पेशे से",
+      "व्यवसाय से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह पेशे से शिक्षक है।"
+    ],
+    "counterexamples": [
+     "आपका पेशा क्या है?"
+    ]
    }
   ],
   "variants": [],
@@ -557,7 +614,7 @@
  {
   "lemma": "ग़म",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -572,6 +629,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "खाना",
+      "खाता",
+      "खाती",
+      "खाते",
+      "खाया",
+      "खाई",
+      "खाए",
+      "खाएँ",
+      "खाओ"
      ]
     },
     "pos": "noun",
@@ -588,8 +656,36 @@
     "examples": [
      "हानि का ग़म न करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "छोटी बातों पर ग़म खाना सीखें।"
+    ]
+   },
+   {
+    "id": "ग़म.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ग़म खाना",
+      "सह लेना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "छोटी बातों पर ग़म खाना सीखें।"
+    ],
+    "counterexamples": [
+     "हानि का ग़म न करें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -603,7 +699,7 @@
  {
   "lemma": "मुसीबत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -618,6 +714,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "में"
      ]
     },
     "pos": "noun",
@@ -640,10 +739,37 @@
     ],
     "agreement_check": true,
     "examples": [
-     "मुसीबत में निधि काम आती है।"
+     "मुसीबत आने पर निधि काम आती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उधार लेकर मुसीबत में पड़ना आसान है।"
+    ]
+   },
+   {
+    "id": "मुसीबत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मुसीबत में पड़ना",
+      "संकट में पड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उधार लेकर मुसीबत में पड़ना आसान है।"
+    ],
+    "counterexamples": [
+     "मुसीबत आने पर निधि काम आती है।"
+    ]
    }
   ],
   "variants": [],
@@ -657,7 +783,7 @@
  {
   "lemma": "आसानी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -672,6 +798,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "से"
      ]
     },
     "pos": "noun",
@@ -694,10 +823,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "आसानी से पैसा निकलता है।"
+     "ऐप से काम में आसानी हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पैसा आसानी से निकल जाता है।"
+    ]
+   },
+   {
+    "id": "आसानी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आसानी से",
+      "सरलता से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पैसा आसानी से निकल जाता है।"
+    ],
+    "counterexamples": [
+     "ऐप से काम में आसानी हुई।"
+    ]
    }
   ],
   "variants": [],
@@ -1113,7 +1269,7 @@
  {
   "lemma": "सेहत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1128,6 +1284,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "वित्तीय"
      ]
     },
     "pos": "noun",
@@ -1152,8 +1311,35 @@
     "examples": [
      "सेहत पर खर्च करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कंपनी की वित्तीय सेहत जाँचें।"
+    ]
+   },
+   {
+    "id": "सेहत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वित्तीय सेहत",
+      "वित्तीय दशा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी की वित्तीय सेहत जाँचें।"
+    ],
+    "counterexamples": [
+     "सेहत पर खर्च करें।"
+    ]
    }
   ],
   "variants": [],
@@ -1167,7 +1353,7 @@
  {
   "lemma": "तालीम",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1182,6 +1368,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1206,8 +1403,35 @@
     "examples": [
      "बच्चों की तालीम के लिए बचाएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बच्चों को बचत की तालीम देना अच्छा है।"
+    ]
+   },
+   {
+    "id": "तालीम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तालीम देना",
+      "शिक्षा देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बच्चों को बचत की तालीम देना अच्छा है।"
+    ],
+    "counterexamples": [
+     "बच्चों की तालीम के लिए बचाएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -1221,7 +1445,7 @@
  {
   "lemma": "अंजाम",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1236,6 +1460,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1256,8 +1491,35 @@
     "examples": [
      "लालच का अंजाम बुरा है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "चोरों ने वारदात को अंजाम देना चाहा।"
+    ]
+   },
+   {
+    "id": "अंजाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "अंजाम देना",
+      "पूरा करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "चोरों ने वारदात को अंजाम देना चाहा।"
+    ],
+    "counterexamples": [
+     "लालच का अंजाम बुरा है।"
+    ]
    }
   ],
   "variants": [],
@@ -1321,7 +1583,7 @@
  {
   "lemma": "हाज़िर",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1336,6 +1598,18 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "होना",
+      "होता",
+      "होती",
+      "होते",
+      "हुआ",
+      "हुई",
+      "हुए",
+      "हों",
+      "हो",
+      "भाव"
      ]
     },
     "pos": "adjective",
@@ -1352,8 +1626,62 @@
     "examples": [
      "सुनवाई में हाज़िर रहें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अगली तारीख पर हाज़िर होना होगा।"
+    ]
+   },
+   {
+    "id": "हाज़िर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हाज़िर होना",
+      "उपस्थित होना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अगली तारीख पर हाज़िर होना होगा।"
+    ],
+    "counterexamples": [
+     "सुनवाई में हाज़िर रहें।"
+    ]
+   },
+   {
+    "id": "हाज़िर.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "हाज़िर भाव",
+      "तत्काल भाव (Spot Price)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सोने का हाज़िर भाव देखें।"
+    ],
+    "counterexamples": [
+     "सुनवाई में हाज़िर रहें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1393,7 +1721,16 @@
       "लिए",
       "लें",
       "लो",
-      "ले"
+      "ले",
+      "सौंपना",
+      "सौंपता",
+      "सौंपती",
+      "सौंपते",
+      "सौंपा",
+      "सौंपी",
+      "सौंपे",
+      "सौंपें",
+      "सौंपो"
      ]
     },
     "pos": "noun",
@@ -1470,6 +1807,32 @@
     ],
     "counterexamples": [
      "भुगतान का ज़िम्मा किसका?"
+    ]
+   },
+   {
+    "id": "ज़िम्मा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ज़िम्मा सौंपना",
+      "कार्यभार देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "घर का हिसाब उसे ज़िम्मा सौंपना पड़ा।"
+    ],
+    "counterexamples": [
+     "यह ज़िम्मा आपका है।"
     ]
    }
   ],
@@ -1552,7 +1915,16 @@
      ],
      "not_next_any": [
       "आया",
-      "तय"
+      "तय",
+      "तोड़ना",
+      "तोड़ता",
+      "तोड़ती",
+      "तोड़ते",
+      "तोड़ा",
+      "तोड़ी",
+      "तोड़े",
+      "तोड़ें",
+      "तोड़ो"
      ]
     },
     "pos": "noun",
@@ -1607,6 +1979,32 @@
      "पैसे से रिश्ता समझें।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "रिश्ता.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रिश्ता तोड़ना",
+      "संबंध तोड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कर्ज़ पर रिश्ता तोड़ना महँगा पड़ा।"
+    ],
+    "counterexamples": [
+     "पैसे से रिश्ता समझें।"
+    ]
    }
   ],
   "variants": [],
