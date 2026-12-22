@@ -91,8 +91,8 @@ def validate(batches, loan, indic):
         for entry in entries:
             where = f"{name}: {entry.get('lemma', '?')}"
             errors += [f"{where}: missing {k}" for k in ENTRY_KEYS if k not in entry]
-            if entry.get("status") != "draft":
-                errors.append(f"{where}: status must be draft")
+            if entry.get("status") not in ("draft", "approved"):
+                errors.append(f"{where}: status must be draft or approved")
             if {"gloss", "glosses"} & set(entry.get("provenance", {})):
                 errors.append(f"{where}: provenance must not carry dictionary glosses")
             key = folded(entry.get("lemma", ""))

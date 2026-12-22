@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (64)
+## Needs review (110)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -44,6 +44,12 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_008 | वसीयत | इच्छापत्र | रिक्थ-पत्र |
 | batch_011 | सही करना | हस्ताक्षर करना |  |
 | batch_011 | कर्ज़ माफ़ी | ऋण-मोचन |  |
+| batch_013 | मौत | मृत्यु | निधन |
+| batch_013 | दवा की ख़ुराक | औषधि की मात्रा |  |
+| batch_013 | रिश्ता आया | विवाह-प्रस्ताव आया |  |
+| batch_014 | अलबत्ता | हाँ, पर | किंतु |
+| batch_016 | तहसील | उपखंड | राजस्व-क्षेत्र |
+| batch_016 | हवा | वायु | पवन |
 | batch_compounds_and_legal_admin | वकील | अधिवक्ता | विधिवक्ता |
 | batch_compounds_and_legal_admin | कुर्की | संपत्ति-अधिग्रहण | आसंजन |
 | batch_english_02 | डिस्पोज़िशन | लाभ बेचने और हानि थामने की प्रवृत्ति (Disposition) |  |
@@ -70,8 +76,48 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | कंपनी | समवाय (Company) | प्रमंडल |
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
+| batch_english_domain_01 | टिकर | अंश-संकेत (Ticker) |  |
+| batch_english_domain_01 | डिलीवरी | सुपुर्दगी (Delivery) |  |
+| batch_english_domain_01 | पोजीशन | खुली स्थिति (Position) |  |
+| batch_english_domain_01 | स्केल | स्तर (Scale) |  |
+| batch_english_domain_01 | सील | मुद्रा-चिह्न (Seal) |  |
+| batch_english_general_01 | कसीनो | द्यूत-गृह (Casino) |  |
+| batch_english_general_01 | कॉल | पुकार (Call) |  |
+| batch_english_general_01 | डायरी | दैनंदिनी (Diary) |  |
+| batch_english_general_01 | डेस्क | सहायता-पटल (Desk) |  |
+| batch_english_general_01 | पार्टी | पक्ष (Party) |  |
+| batch_english_general_01 | मास्क | मुखावरण (Mask) |  |
+| batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) |  |
+| batch_english_general_02 | लाइव | सीधा प्रसारण (Live) |  |
+| batch_english_general_02 | हैंडल करें | सँभालें (Handle) |  |
+| batch_english_ui_tech_01 | अनइंस्टॉल करें | हटाएँ (Uninstall) |  |
+| batch_english_ui_tech_01 | अनसब्सक्राइब करें | सदस्यता छोड़ें (Unsubscribe) |  |
+| batch_english_ui_tech_01 | इंटरफ़ेस | अंतरापृष्ठ (Interface) |  |
+| batch_english_ui_tech_01 | इनपुट | निविष्टि (Input) |  |
+| batch_english_ui_tech_01 | ईमेल | विद्युत-पत्र (Email) |  |
+| batch_english_ui_tech_01 | ऑफ़लाइन | अंतर्जाल के बिना (Offline) |  |
+| batch_english_ui_tech_01 | क्लिक करें | दबाएँ (Click) |  |
+| batch_english_ui_tech_01 | टाइमर | समय-गणक (Timer) |  |
+| batch_english_ui_tech_01 | फ़िल्टर | छननी (Filter) |  |
+| batch_english_ui_tech_01 | फ़ोन | दूरभाष (Phone) |  |
+| batch_english_ui_tech_01 | बटन | घुंडी (Button) |  |
+| batch_english_ui_tech_01 | बायोमेट्रिक | जैवमितीय (Biometric) |  |
+| batch_english_ui_tech_01 | लैपटॉप | गोद-संगणक (Laptop) |  |
+| batch_english_ui_tech_01 | वाई-फाई | बेतार अंतर्जाल (Wi-Fi) |  |
+| batch_english_ui_tech_01 | विंडो | खिड़की (Window) |  |
+| batch_english_ui_tech_01 | वीडियो | चलचित्र (Video) |  |
+| batch_english_ui_tech_02 | सर्वर | सेवक-संगणक (Server) |  |
+| batch_english_ui_tech_02 | स्क्रॉल करें | सरकाएँ (Scroll) |  |
+| batch_english_ui_tech_02 | स्मार्टफोन | चतुर दूरभाष (Smartphone) |  |
+| batch_english_ui_tech_02 | स्वाइप करें | सरकाएँ (Swipe) |  |
+| batch_wave2_001 | वकालत | अधिवक्ता-कर्म | पक्षधरता |
+| batch_wave2_001 | निशानदार | चिह्नित |  |
+| batch_wave2_001 | बकायेदार | चूककर्ता | अदाता |
+| batch_wave2_002 | गिरफ़्तार | बंदी |  |
+| batch_wave2_002 | तैयार करना | रचना | बनाना |
+| batch_wave2_002 | दस्तक | खटखटाहट | आहट |
 
-## Context-dependent senses (235)
+## Context-dependent senses (266)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -264,6 +310,23 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_011 | की जगह | के स्थान पर |  |
 | batch_011 | क़ाबिल | योग्य | समर्थ |
 | batch_011 | क़ाबिलियत | योग्यता | सामर्थ्य |
+| batch_012 | शक | संदेह | संशय |
+| batch_012 | शक की गुंजाइश | संदेह की संभावना |  |
+| batch_013 | ख़ुराक | आहार | मात्रा |
+| batch_013 | ज़िम्मा | उत्तरदायित्व | भार |
+| batch_013 | ज़िम्मा लेना | उत्तरदायित्व लेना |  |
+| batch_013 | रिश्ता | संबंध | नाता |
+| batch_014 | मोहलत | अतिरिक्त समय | अनुग्रह-अवधि |
+| batch_014 | मोहलत माँगना | अतिरिक्त समय माँगना |  |
+| batch_014 | हद | सीमा | मर्यादा |
+| batch_014 | हद से ज़्यादा | अत्यधिक | सीमा से अधिक |
+| batch_015 | पैदा | उत्पन्न | जनित |
+| batch_015 | पैदा होना | जन्म लेना | उत्पन्न होना |
+| batch_015 | तरफ़ | ओर | दिशा |
+| batch_015 | की तरफ़ से | की ओर से |  |
+| batch_015 | साफ़ | स्पष्ट | स्वच्छ |
+| batch_015 | साफ़ सुथरा | स्वच्छ |  |
+| batch_015 | साफ़ करना | स्वच्छ करना | धोना |
 | batch_compounds_and_legal_admin | इनकार | अस्वीकार | अस्वीकृति |
 | batch_compounds_and_legal_admin | इनकार करना | अस्वीकार करना |  |
 | batch_compounds_and_legal_admin | मंज़ूर | स्वीकृत | अनुमोदित |
@@ -310,3 +373,17 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | रिकॉर्ड | अभिलेख (Record) | कीर्तिमान |
 | batch_english_bracketed | अलर्ट | चेतावनी (Alert) | सूचना |
 | batch_english_bracketed | लिंक | कड़ी (Link) |  |
+| batch_wave2_001 | वसूली | उगाही | संग्रहण |
+| batch_wave2_001 | वसूली करना | उगाही करना |  |
+| batch_wave2_001 | हवाला | संदर्भ | उल्लेख |
+| batch_wave2_001 | हवाला कारोबार | अवैध धन-अंतरण |  |
+| batch_wave2_001 | तरक़्क़ी | उन्नति | प्रगति |
+| batch_wave2_001 | पद में तरक़्क़ी | पदोन्नति |  |
+| batch_wave2_001 | क़बूल | स्वीकार | अंगीकार |
+| batch_wave2_001 | क़बूल करना | स्वीकार करना | मान लेना |
+| batch_wave2_001 | जारी | निर्गत | लागू |
+| batch_wave2_001 | जारी करना | निर्गत करना | निकालना |
+| batch_wave2_001 | जारी रखना | चालू रखना | बनाए रखना |
+| batch_wave2_002 | तैयार | उद्यत | तत्पर |
+| batch_wave2_002 | क़दम | पग | उपाय |
+| batch_wave2_002 | क़दम उठाना | उपाय करना |  |

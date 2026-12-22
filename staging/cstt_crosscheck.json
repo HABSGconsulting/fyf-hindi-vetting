@@ -53,7 +53,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -103,7 +103,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -163,8 +163,10 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "कलन-विधि"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -190,7 +192,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -253,9 +255,13 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
-  "draft_matched_in_subject": []
+  "drafted": true,
+  "draft_matched": [
+   "अभियंता"
+  ],
+  "draft_matched_in_subject": [
+   "अभियंता"
+  ]
  },
  {
   "lemma": "इंटरनेट",
@@ -267,7 +273,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -283,8 +289,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "अंतरापृष्ठ"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -295,7 +303,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -452,7 +460,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -467,7 +475,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -540,7 +548,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -555,7 +563,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -594,7 +602,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -628,7 +636,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -776,8 +784,10 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "कलन-विधि"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -864,7 +874,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -908,7 +918,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1018,7 +1028,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1077,7 +1087,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1093,7 +1103,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1109,7 +1119,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1125,7 +1135,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1195,7 +1205,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1214,8 +1224,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "संपर्क"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -1262,7 +1274,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1293,8 +1305,10 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "स्तंभ"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -1334,7 +1348,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1384,7 +1398,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1418,7 +1432,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1492,8 +1506,10 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "खेल"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -1560,8 +1576,10 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "समूह"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -1692,7 +1710,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1740,8 +1758,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "क्षेत्र"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -1790,7 +1810,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1806,7 +1826,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1821,7 +1841,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1835,7 +1855,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1876,7 +1896,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1892,7 +1912,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1928,7 +1948,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2012,7 +2032,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2062,8 +2082,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "यातायात"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -2110,8 +2132,10 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "गतिशील"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -2122,9 +2146,13 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
-  "draft_matched_in_subject": []
+  "drafted": true,
+  "draft_matched": [
+   "दैनंदिनी"
+  ],
+  "draft_matched_in_subject": [
+   "दैनंदिनी"
+  ]
  },
  {
   "lemma": "डिजिटल",
@@ -2165,7 +2193,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2256,7 +2284,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2268,7 +2296,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2299,9 +2327,13 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
-  "draft_matched_in_subject": []
+  "drafted": true,
+  "draft_matched": [
+   "प्रारूप"
+  ],
+  "draft_matched_in_subject": [
+   "प्रारूप"
+  ]
  },
  {
   "lemma": "थीमैटिक",
@@ -2342,7 +2374,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2357,7 +2389,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2374,7 +2406,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2418,7 +2450,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2437,8 +2469,10 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "शक्ति"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -2522,7 +2556,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2586,7 +2620,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2669,7 +2703,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2688,9 +2722,13 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
-  "draft_matched_in_subject": []
+  "drafted": true,
+  "draft_matched": [
+   "मंच"
+  ],
+  "draft_matched_in_subject": [
+   "मंच"
+  ]
  },
  {
   "lemma": "फंड",
@@ -2726,7 +2764,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2743,7 +2781,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2762,8 +2800,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "आवृत्ति"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -2862,8 +2902,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "भावना"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -2874,7 +2916,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2892,8 +2934,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "सूत्र"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -2925,7 +2969,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -2998,7 +3042,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3076,8 +3120,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "सीमा"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3088,7 +3134,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3125,7 +3171,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3262,7 +3308,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3362,7 +3408,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3393,8 +3439,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "यंत्र"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3489,7 +3537,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3521,8 +3569,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "मिस्त्री"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3629,8 +3679,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "मानचित्र"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3643,8 +3695,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "विवाह"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3662,8 +3716,10 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "संदेश"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3681,9 +3737,13 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
-  "draft_matched_in_subject": []
+  "drafted": true,
+  "draft_matched": [
+   "प्रतिरूप"
+  ],
+  "draft_matched_in_subject": [
+   "प्रतिरूप"
+  ]
  },
  {
   "lemma": "मॉर्टम",
@@ -3818,7 +3878,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3854,8 +3914,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "वास्तविक"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3902,7 +3964,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3914,7 +3976,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -3998,7 +4060,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4013,8 +4075,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "यादृच्छिक"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -4056,7 +4120,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4075,7 +4139,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4092,7 +4156,7 @@
   "subject_match": false,
   "general_only": true,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4187,8 +4251,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "यकृत"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -4290,7 +4356,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4362,7 +4428,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4377,7 +4443,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4389,7 +4455,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4401,7 +4467,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4476,7 +4542,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4517,7 +4583,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4652,7 +4718,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4767,7 +4833,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4801,9 +4867,13 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
-  "draft_matched_in_subject": []
+  "drafted": true,
+  "draft_matched": [
+   "तंत्र"
+  ],
+  "draft_matched_in_subject": [
+   "तंत्र"
+  ]
  },
  {
   "lemma": "सिस्टमैटिक",
@@ -4839,7 +4909,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4857,8 +4927,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "केंद्र"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -4890,7 +4962,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4902,7 +4974,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4921,8 +4993,10 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "विद्यालय"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -4940,7 +5014,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4958,7 +5032,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -4986,7 +5060,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -5106,7 +5180,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -5118,7 +5192,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -5184,7 +5258,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -5198,7 +5272,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -5273,7 +5347,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -5297,7 +5371,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
