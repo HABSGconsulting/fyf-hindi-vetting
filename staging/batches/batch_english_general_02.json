@@ -391,7 +391,7 @@
  {
   "lemma": "लाइव",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -405,6 +405,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "भाव",
+      "भावों"
      ]
     },
     "pos": "adjective",
@@ -419,9 +423,36 @@
     "examples": [
      "भाव लाइव देखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "लाइव भाव देखकर आदेश दें।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "लाइव.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लाइव भाव",
+      "तात्कालिक भाव (Live)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "लाइव भाव देखकर आदेश दें।"
+    ],
+    "counterexamples": [
+     "भाव लाइव देखें।"
+    ]
    }
   ],
   "variants": [],
