@@ -328,5 +328,23 @@
   "lemma": "गंद",
   "sense": "गंद.1",
   "reason": "gender unknown: कूड़ा-करकट"
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "lemma": "अदा",
+  "sense": "अदा.1",
+  "reason": "gender unknown: भंगिमा"
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "lemma": "वसीक़ा",
+  "sense": "वसीक़ा.1",
+  "reason": "gender unknown: विलेख"
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "lemma": "क़ब्ज़",
+  "sense": "क़ब्ज़.1",
+  "reason": "gender unknown: मलावरोध"
  }
 ]
