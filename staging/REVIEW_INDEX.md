@@ -55,7 +55,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
 
-## Context-dependent senses (96)
+## Context-dependent senses (120)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -134,6 +134,30 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_004 | हासिल | प्राप्त | अर्जित |
 | batch_004 | ख़बर | समाचार | सूचना |
 | batch_004 | तय | निश्चित | निर्धारित |
+| batch_005 | ख्याल | विचार | ध्यान |
+| batch_005 | बीमार | रोगी | अस्वस्थ |
+| batch_005 | बीमार पड़ | रोगग्रस्त हो | अस्वस्थ हो |
+| batch_005 | हाल | स्थिति | दशा |
+| batch_005 | हाल ही में | कुछ समय पहले | अभी-अभी |
+| batch_005 | ख़ास | विशेष | मुख्य |
+| batch_005 | ख़ास तौर पर | विशेष रूप से | मुख्यतः |
+| batch_005 | मौक़ा | अवसर | सुयोग |
+| batch_005 | मौक़े पर | घटनास्थल पर | ठीक समय पर |
+| batch_005 | आख़िर | अंततः | अंत में |
+| batch_005 | आख़िर में | अंत में |  |
+| batch_006 | मगर | पर | किंतु |
+| batch_006 | असल | मूलधन | मूल राशि |
+| batch_006 | असल | वास्तविक | सच्चा |
+| batch_006 | हफ़्ता | सप्ताह | सात दिन |
+| batch_006 | नज़र | दृष्टि | ध्यान |
+| batch_006 | राय | मत | विचार |
+| batch_006 | ताज़ा | नया | नवीन |
+| batch_007 | सादा | सरल | साधारण |
+| batch_007 | कारोबारी | व्यवसायी | व्यापारी |
+| batch_007 | दौर | काल | समय |
+| batch_007 | असली | वास्तविक | सच्चा |
+| batch_007 | के करीब | के पास | के निकट |
+| batch_007 | करीब | लगभग | प्रायः |
 | batch_english_bracketed | रिटर्न | प्रतिफल (Return) | लाभ |
 | batch_english_bracketed | आयकर रिटर्न | आयकर विवरणी (Income Tax Return) |  |
 | batch_english_bracketed | इंटरेस्ट | ब्याज (Interest) |  |
