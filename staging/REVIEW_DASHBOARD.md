@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1053, senses: 1554 (1.48 per entry)
-- Senses with a different-sense counterexample: 806
-- Senses marked `counterexample_needed`: 748
+- Entries: 1053, senses: 1562 (1.48 per entry)
+- Senses with a different-sense counterexample: 812
+- Senses marked `counterexample_needed`: 750
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ glossaries. A missing CSTT match here is not a failed check.
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (274 senses)
+## 1. Needs review (282 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) | marked |
@@ -230,6 +230,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_wave2_003 | वापसी | निकासी | marked |
 | batch_wave2_003 | पर वापसी | पर लौटना | marked |
 | batch_wave2_003 | सामान्य स्तर पर वापसी | सामान्य स्तर पर लौटना | marked |
+| batch_wave2_003 | स्तर पर वापसी का | स्तर पर पुनर्प्राप्ति का | marked |
 | batch_wave2_003 | वापस आना | लौटना | marked |
 | batch_wave2_003 | वापस लौटना | लौटना | marked |
 | batch_wave2_003 | वापस लौटाना | लौटाना | marked |
@@ -268,6 +269,13 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_wave2_005 | बदल सकता | परिवर्तित कर सकता | marked |
 | batch_wave2_005 | बदल सकता | परिवर्तित हो सकता | marked |
 | batch_wave2_005 | के बदले में | के स्थान पर | marked |
+| batch_wave2_005 | बदलने लगा | परिवर्तित होने लगा | marked |
+| batch_wave2_005 | बदलने लगा | परिवर्तित करने लगा | marked |
+| batch_wave2_005 | बदलता | परिवर्तित करता | marked |
+| batch_wave2_005 | बदलने | परिवर्तित करने | marked |
+| batch_wave2_005 | बदलता | परिवर्तित होता | marked |
+| batch_wave2_005 | बदलता | परिवर्तित होता | marked |
+| batch_wave2_005 | बदलती परिस्थितियाँ | परिवर्तित होती परिस्थितियाँ | marked |
 | batch_wave2_005 | जानी दुश्मन | प्राणघातक शत्रु | marked |
 | batch_wave2_005 | मसाला | व्यंजन-द्रव्य | marked |
 | batch_wave2_005 | मसाला फिल्म | लोकरंजक चलचित्र | marked |

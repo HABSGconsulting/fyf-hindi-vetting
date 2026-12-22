@@ -5,6 +5,9 @@ import json
 from common import BATCHES, ROOT, folded, read_json
 
 
+CLEANUP = {"कमीज़": "replaces a Persian loanword with bare English; remove or replace before promoting"}
+
+
 def main():
     register = read_json(ROOT / "hindi_vetting/hindi_register.json")
     flat = {folded(k.strip("* ")): v for k, v in register["urdu_to_hindi"].items()}
@@ -13,6 +16,10 @@ def main():
              for form in [rule.get("source", ""), *rule.get("forms", [])] if form}
     approved = [e for p in sorted(BATCHES.glob("*.json")) for e in read_json(p) if e["status"] == "approved"]
     conflicts = 0
+    # Maintainer cleanup that must travel with any promotion.
+    for source, reason in CLEANUP.items():
+        if folded(source) in flat:
+            print(f"  ! live register {source} -> {flat[folded(source)]}: {reason}")
     for entry in approved:
         for sense in entry["senses"]:
             forms = [source for source, _ in sense["replace"]]

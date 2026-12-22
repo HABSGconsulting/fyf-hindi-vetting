@@ -155,3 +155,31 @@ def test_cleanup_rulings():
     assert first("वापस कहीं")["वापस"] == "पुनः"
     assert first("कई बदलावों पर")["बदलावों"] == "परिवर्तनों"
     assert "कमीज़" not in first("नई कमीज़ लें")
+
+
+def test_compound_noun_takes_no_agreement_warning():
+    warned = lambda text: any(staging.AGREEMENT in f["advisories"] for f in staging.vet_text(text, real())
+                              if f["term"] == "बाज़ार")
+    for text in ("सटीक बाज़ार मूल्य", "कुल बाज़ार मूल्य", "बड़ा बाज़ार पूंजीकरण"):
+        assert not warned(text), text
+    for text in ("गिरता बाज़ार", "खुले बाज़ार में"):
+        assert warned(text), text
+
+
+def test_long_run_microfixes():
+    def first(text):
+        return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
+    assert first("पाठ पर वापसी")["पर वापसी"] == "पर लौटना"
+    assert "पर वापसी" not in first("पुराने स्तर पर वापसी की गति")
+    assert first("पुराने स्तर पर वापसी की गति")["स्तर पर वापसी की"] == "स्तर पर पुनर्प्राप्ति की"
+    assert first("भाव बदलने लगा")["बदलने लगा"] == "परिवर्तित होने लगा"
+    assert first("वह अपना मिश्रण बदलता है")["बदलता"] == "परिवर्तित करता"
+
+
+def test_leak_guard_catches_copied_text(tmp_path):
+    sys.path.insert(0, str(ROOT / "scripts/lexicon"))
+    from leak_guard import leaks
+    (tmp_path / "a.hi.md").write_text("यह एक बनाई हुई परीक्षण पंक्ति है। दूसरा वाक्य।\n", encoding="utf-8")
+    batch = {"b": [{"senses": [{"id": "x.1", "examples": ["एक बनाई हुई परीक्षण", "दूसरा वाक्य"],
+                                "counterexamples": ["बिल्कुल नया वाक्य यहाँ लिखा", "वाक्य है"]}]}]}
+    assert sorted(t for _, _, t in leaks(batch, tmp_path)) == ["एक बनाई हुई परीक्षण", "दूसरा वाक्य"]

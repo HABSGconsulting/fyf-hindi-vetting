@@ -147,3 +147,11 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - `तरलता वापस लेना` → `तरलता निकालना` (`समेटना`, `अवशोषण`); `धन वापस ले जाना` → `धन निकाल ले जाना`.
 - `बदलाव` → `परिवर्तन`. `बदलना`: `ने`, `को`, `देना` or passive give `परिवर्तित करना`; `जाना` or a bare question gives `होना`; both only when nothing decides.
 - For your manual check: the Hindi text of the Companies Act appears to use `कंपनी`, not `समवाय`. Not verified here.
+
+## Autonomous run from `de73858`
+- Git history is left as it is (maintainer). A leak guard now fails validation on copied guide text; it replaced four short copies.
+- `स्तर पर वापसी का/की/के` → `पुनर्प्राप्ति`; a `पर वापसी` not followed by a genitive stays `पर लौटना`.
+- A noun used before another noun (`बाज़ार मूल्य`) raises no agreement warning.
+- `बदलना` cues added: `लगा/लगी/लगे`, `अपना/अपनी`, and a few fixed neighbour nouns. Everything else keeps two choices.
+- Bare `वापस → पुनः` (13 guide lines): no repeated verb pattern that a phrase would improve; `पुनः` is kept.
+- **Promotion:** the live register's `कमीज़ → शर्ट` (Persian to bare English) must be removed or replaced then. `कमीज़` has no draft.

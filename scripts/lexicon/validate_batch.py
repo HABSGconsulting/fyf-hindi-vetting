@@ -4,6 +4,7 @@ import json
 import sys
 
 from common import BATCHES, GAP_TOKENS, STAGING, folded, loan_hit, origin_indexes, tokens, write_json
+from leak_guard import guide_dir, leaks
 from hindi_vetting.staging import matched_spans, vet_text, Rules
 
 ENTRY_KEYS = ("lemma", "origin", "homograph", "domain", "status", "senses", "provenance")
@@ -34,10 +35,10 @@ def overlaps(entry):
             if a is b:
                 continue
             texts = list(b.get("examples", []))
-            needs = b.get("when", {}).get("prev_any") or b.get("when", {}).get("next_any")
+            needs = any(b.get("when", {}).get(k) for k in ("prev_any", "next_any", "earlier_any"))
             phrases = [] if needs else [s for s, _ in b.get("replace", []) if len(tokens(s)) > 1]
             # A bare phrase has no context, so only senses without required context are tested against it.
-            if not (a.get("when", {}).get("prev_any") or a.get("when", {}).get("next_any")):
+            if not any(a.get("when", {}).get(k) for k in ("prev_any", "next_any", "earlier_any")):
                 texts += phrases
             hit = next((t for t in texts if sense_matches(a, t)), None)
             if hit:
@@ -209,6 +210,13 @@ def load(paths):
 def main():
     batches = load(sorted(BATCHES.glob("*.json")))
     errors = validate(batches, *origin_indexes())
+    root = guide_dir()
+    if root:
+        found = leaks(batches, root)
+        errors += [f"{name}: {sid}: example copies guide text" for name, sid, _ in found]
+        print(f"guide leak check: {len(found)} hit(s)")
+    else:
+        print("guide leak check: skipped, no guide checkout")
     for error in errors:
         print(error)
     entries = sum(len(v) for v in batches.values())

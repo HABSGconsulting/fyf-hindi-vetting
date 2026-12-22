@@ -34,18 +34,24 @@ GENITIVE = _words("का की के")
 MODIFIERS = _words("""मेरा मेरी मेरे तेरा तेरी तेरे हमारा हमारी हमारे तुम्हारा तुम्हारी तुम्हारे आपका आपकी आपके
 उसका उसकी उसके इसका इसकी इसके उनका उनकी उनके इनका इनकी इनके जिसका जिसकी जिसके अपना अपनी अपने
 अच्छा अच्छी अच्छे बड़ा बड़ी बड़े छोटा छोटी छोटे लंबा लंबी लंबे ऊँचा ऊँची ऊँचे नया नयी नई नये नए पुराना पुरानी पुराने
-पूरा पूरी पूरे सारा सारी सारे गहरा गहरी गहरे खुला खुली खुले कैसा कैसी कैसे ऐसा ऐसी ऐसे वैसा वैसी वैसे जैसा जैसी जैसे""")
+पूरा पूरी पूरे सारा सारी सारे गहरा गहरी गहरे खुला खुली खुले कैसा कैसी कैसे ऐसा ऐसी ऐसे वैसा वैसी वैसे जैसा जैसी जैसे
+गिरता गिरती गिरते चढ़ता चढ़ती चढ़ते बढ़ता बढ़ती बढ़ते घटता घटती घटते उभरता उभरती उभरते""")
 # After the noun: only verbs and predicates can agree with it, and not once a postposition intervenes.
 PREDICATES = MODIFIERS | _words("""हुआ हुई हुए होता होती होते रहता रहती रहते रहा रही रहे गया गई गए था थी थे सकता सकती सकते
 गिरा गिरी गिरे चढ़ा चढ़ी चढ़े टूटा टूटी टूटे बढ़ा बढ़ी बढ़े घटा घटी घटे वाला वाली वाले करता करती करते पड़ता पड़ती पड़ते""")
 POSTPOSITIONS = _words("का की के को से में पर तक ने")
 # "के बाद विपणि": this के belongs to बाद, not to the noun that follows.
 COMPOUND_TAILS = _words("बाद लिए साथ अनुसार पहले दौरान बीच पास ऊपर नीचे कारण बिना अलावा समय")
+# "बाज़ार मूल्य": the noun only qualifies the next one, so agreement belongs to that head noun.
+COMPOUND_HEADS = _words("""मूल्य मूल्यों दर दरें दरों भाव पूंजीकरण पूँजीकरण प्रबंधक खाता खाते खातों अधिनियम प्रतिफल आँकड़े आँकड़ों
+विनिमय चक्र प्रवाह संतुलन जोखिम उतार विश्लेषण अनुसंधान सूचकांक पूँजी व्यवस्था प्रणाली समिति विभाग निरीक्षक""")
 HABITUAL = re.compile(r"(ता|ती|ते)$")
 COPULA = _words("है हैं था थी थे")
 
 
 def _agreement_at_risk(words, start, end):
+    if end + 1 < len(words) and words[end + 1] in COMPOUND_HEADS:
+        return False
     before = words[max(0, start - 3):start]
     for i, word in enumerate(before):
         if (word in MODIFIERS or word in GENITIVE) and not (i + 1 < len(before) and before[i + 1] in COMPOUND_TAILS):
