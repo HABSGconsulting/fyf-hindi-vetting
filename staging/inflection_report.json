@@ -214,5 +214,11 @@
   "lemma": "जासूस",
   "sense": "जासूस.1",
   "reason": "gender unknown: गुप्तचर"
+ },
+ {
+  "batch": "batch_wave2_009.json",
+  "lemma": "तकरार",
+  "sense": "तकरार.1",
+  "reason": "gender unknown: कहा-सुनी"
  }
 ]
