@@ -304,5 +304,23 @@
   "lemma": "तक़ाज़ा",
   "sense": "तक़ाज़ा.1",
   "reason": "gender unknown: तगादा"
+ },
+ {
+  "batch": "batch_wave2_015.json",
+  "lemma": "जंग",
+  "sense": "जंग.1",
+  "reason": "gender unknown: जंग"
+ },
+ {
+  "batch": "batch_wave2_015.json",
+  "lemma": "शह",
+  "sense": "शह.1",
+  "reason": "gender unknown: शह"
+ },
+ {
+  "batch": "batch_wave2_015.json",
+  "lemma": "दरवान",
+  "sense": "दरवान.1",
+  "reason": "gender unknown: द्वारपाल"
  }
 ]
