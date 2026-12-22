@@ -2,7 +2,7 @@
  {
   "lemma": "बैंक",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -20,6 +20,11 @@
      "not_prev_any": [
       "ब्लड",
       "पावर"
+     ],
+     "not_next_any": [
+      "खाता",
+      "खाते",
+      "खातों"
      ]
     },
     "pos": "noun",
@@ -42,6 +47,32 @@
      "यात्रा में पावर बैंक साथ रखें।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "बैंक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बैंक खाता",
+      "अधिकोष खाता (Bank Account)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक खाता खोलें।"
+    ],
+    "counterexamples": [
+     "बैंक में खाता खोलें।"
+    ]
    }
   ],
   "variants": [],
@@ -367,7 +398,7 @@
  {
   "lemma": "शेयर",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -386,7 +417,14 @@
       "करें",
       "करना",
       "किया",
-      "करो"
+      "करो",
+      "करता",
+      "करती",
+      "करते",
+      "की",
+      "किए",
+      "बाजार",
+      "बाजारों"
      ]
     },
     "pos": "noun",
@@ -407,6 +445,32 @@
     ],
     "counterexamples": [
      "यह संदेश सबको शेयर करें।"
+    ]
+   },
+   {
+    "id": "शेयर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "शेयर करना",
+      "साझा करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अपना गुप्त अंक किसी से शेयर करना ठीक नहीं।"
+    ],
+    "counterexamples": [
+     "कंपनी का शेयर गिरा।"
     ]
    }
   ],
@@ -733,7 +797,7 @@
  {
   "lemma": "एसआईपी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -747,6 +811,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "रोकना",
+      "रोकता",
+      "रोकती",
+      "रोकते",
+      "रोका",
+      "रोकी",
+      "रोके",
+      "रोकें",
+      "रोको"
      ]
     },
     "pos": "noun",
@@ -771,8 +846,35 @@
     "examples": [
      "एसआईपी हर महीने कटती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "गिरावट में एसआईपी रोकना भूल है।"
+    ]
+   },
+   {
+    "id": "एसआईपी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "एसआईपी रोकना",
+      "नियमित निवेश रोकना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "गिरावट में एसआईपी रोकना भूल है।"
+    ],
+    "counterexamples": [
+     "एसआईपी हर महीने कटती है।"
+    ]
    }
   ],
   "variants": [],
@@ -1100,7 +1202,7 @@
  {
   "lemma": "प्रीमियम",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1116,7 +1218,10 @@
       "तो"
      ],
      "not_next_any": [
-      "सेवा"
+      "सेवा",
+      "पर",
+      "सेवाएँ",
+      "सेवाओं"
      ]
     },
     "pos": "noun",
@@ -1141,6 +1246,58 @@
      "प्रीमियम सेवा का शुल्क अधिक है।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "प्रीमियम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "प्रीमियम पर",
+      "अंकित मूल्य से ऊपर (Premium)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अंश प्रीमियम पर सूचीबद्ध हुआ।"
+    ],
+    "counterexamples": [
+     "बीमे का प्रीमियम भरें।"
+    ]
+   },
+   {
+    "id": "प्रीमियम.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "प्रीमियम सेवा",
+      "उत्तम सेवा (Premium)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "प्रीमियम सेवा का शुल्क अलग है।"
+    ],
+    "counterexamples": [
+     "बीमे का प्रीमियम भरें।"
+    ]
    }
   ],
   "variants": [],
@@ -1264,7 +1421,7 @@
  {
   "lemma": "पोर्टफोलियो",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1278,6 +1435,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "मैनेजर",
+      "मैनेजरों"
      ]
     },
     "pos": "noun",
@@ -1298,8 +1459,35 @@
     "examples": [
      "अपना पोर्टफोलियो जाँचें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पोर्टफोलियो मैनेजर शुल्क लेता है।"
+    ]
+   },
+   {
+    "id": "पोर्टफोलियो.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पोर्टफोलियो मैनेजर",
+      "निवेश-संग्रह प्रबंधक (Portfolio Manager)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पोर्टफोलियो मैनेजर शुल्क लेता है।"
+    ],
+    "counterexamples": [
+     "अपना पोर्टफोलियो जाँचें।"
+    ]
    }
   ],
   "variants": [],
@@ -1472,7 +1660,7 @@
  {
   "lemma": "ऑप्शन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1489,6 +1677,9 @@
      ],
      "not_prev_any": [
       "दूसरा"
+     ],
+     "not_next_any": [
+      "खरीदना"
      ]
     },
     "pos": "noun",
@@ -1509,6 +1700,32 @@
     ],
     "counterexamples": [
      "कोई दूसरा ऑप्शन चुनें।"
+    ]
+   },
+   {
+    "id": "ऑप्शन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कॉल ऑप्शन ख़रीदना",
+      "क्रय-विकल्प लेना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने कॉल ऑप्शन ख़रीदना शुरू किया।"
+    ],
+    "counterexamples": [
+     "ऑप्शन में हानि तेज़ होती है।"
     ]
    }
   ],
@@ -1620,7 +1837,7 @@
  {
   "lemma": "फ्यूचर्स",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1634,6 +1851,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "इंडेक्स"
      ]
     },
     "pos": "noun",
@@ -1654,9 +1874,36 @@
     "examples": [
      "फ्यूचर्स में मार्जिन लगता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "इंडेक्स फ्यूचर्स में जोखिम ऊँचा है।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "फ्यूचर्स.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इंडेक्स फ्यूचर्स",
+      "सूचकांक अग्रिम अनुबंध (Index Futures)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इंडेक्स फ्यूचर्स में जोखिम ऊँचा है।"
+    ],
+    "counterexamples": [
+     "फ्यूचर्स में मार्जिन लगता है।"
+    ]
    }
   ],
   "variants": [],
@@ -1671,7 +1918,7 @@
  {
   "lemma": "हेज",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1685,6 +1932,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1705,8 +1963,35 @@
     "examples": [
      "सोना एक हेज है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "किसान भाव को हेज करना चाहता है।"
+    ]
+   },
+   {
+    "id": "हेज.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हेज करना",
+      "जोखिम से रक्षा करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किसान भाव को हेज करना चाहता है।"
+    ],
+    "counterexamples": [
+     "सोना एक हेज है।"
+    ]
    }
   ],
   "variants": [],
@@ -1880,6 +2165,9 @@
      ],
      "not_prev_any": [
       "लाभ"
+     ],
+     "not_next_any": [
+      "मनी"
      ]
     },
     "pos": "noun",
@@ -1926,6 +2214,32 @@
     "agreement_check": false,
     "examples": [
      "कंपनी का लाभ मार्जिन घटा।"
+    ],
+    "counterexamples": [
+     "मार्जिन जमा करें।"
+    ]
+   },
+   {
+    "id": "मार्जिन.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मार्जिन मनी",
+      "अग्रिम निजी धन (Margin Money)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ऋण के लिए मार्जिन मनी चाहिए।"
     ],
     "counterexamples": [
      "मार्जिन जमा करें।"
@@ -2408,7 +2722,7 @@
  {
   "lemma": "डीमैट",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -2422,6 +2736,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "खाता",
+      "खाते",
+      "खातों"
      ]
     },
     "pos": "noun",
@@ -2438,10 +2757,38 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
+     "अंश डीमैट रूप में रखें।"
+    ],
+    "counterexamples": [
+     "डीमैट खाता खोलें।"
+    ]
+   },
+   {
+    "id": "डीमैट.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "डीमैट खाता",
+      "अभौतिक अंश-खाता (Demat Account)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
      "डीमैट खाता खोलें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अंश डीमैट रूप में रखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -2456,7 +2803,7 @@
  {
   "lemma": "इंडेक्स",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -2470,6 +2817,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "फंड",
+      "फंडों"
      ]
     },
     "pos": "noun",
@@ -2488,8 +2839,35 @@
     "examples": [
      "इंडेक्स ऊपर गया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "इंडेक्स फंड का शुल्क कम होता है।"
+    ]
+   },
+   {
+    "id": "इंडेक्स.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इंडेक्स फंड",
+      "सूचकांक निधि (Index Fund)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इंडेक्स फंड का शुल्क कम होता है।"
+    ],
+    "counterexamples": [
+     "इंडेक्स ऊपर गया।"
+    ]
    }
   ],
   "variants": [],
@@ -2616,7 +2994,8 @@
       "तो"
      ],
      "not_prev_any": [
-      "डाइट"
+      "डाइट",
+      "कैंडलस्टिक"
      ]
     },
     "pos": "noun",
@@ -2666,6 +3045,33 @@
     "counterexamples": [
      "चार्ट में गिरावट है।"
     ]
+   },
+   {
+    "id": "चार्ट.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कैंडलस्टिक चार्ट",
+      "दीप-आरेख (Candlestick Chart)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कैंडलस्टिक चार्ट भाव दिखाता है।"
+    ],
+    "counterexamples": [
+     "चार्ट में गिरावट है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -5428,7 +5834,7 @@
  {
   "lemma": "रिकॉर्ड",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -5445,7 +5851,18 @@
      ],
      "not_next_any": [
       "ऊँचाई",
-      "स्तर"
+      "स्तर",
+      "तोड़ना",
+      "रखना",
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -5469,6 +5886,86 @@
     "counterexamples": [
      "अंश रिकॉर्ड ऊँचाई पर पहुँचे।"
     ]
+   },
+   {
+    "id": "रिकॉर्ड.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रिकॉर्ड तोड़ना",
+      "कीर्तिमान तोड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सूचकांक ने रिकॉर्ड तोड़ना जारी रखा।"
+    ],
+    "counterexamples": [
+     "लेन-देन का रिकॉर्ड रखें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "रिकॉर्ड.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रिकॉर्ड रखना",
+      "अभिलेख रखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर भुगतान का रिकॉर्ड रखना चाहिए।"
+    ],
+    "counterexamples": [
+     "लेन-देन का रिकॉर्ड रखें।"
+    ]
+   },
+   {
+    "id": "रिकॉर्ड.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रिकॉर्ड करना",
+      "ध्वनि अथवा चित्र अंकित करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सुरक्षा के लिए कॉल रिकॉर्ड करना आम है।"
+    ],
+    "counterexamples": [
+     "लेन-देन का रिकॉर्ड रखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
