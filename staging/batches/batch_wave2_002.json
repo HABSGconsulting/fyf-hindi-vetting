@@ -908,7 +908,7 @@
  {
   "lemma": "बराबर",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -923,6 +923,18 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो",
+      "आता"
      ]
     },
     "pos": "adjective",
@@ -939,8 +951,64 @@
     "examples": [
      "दोनों दरें बराबर हैं।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने पुराना हिसाब बराबर करना चाहा।"
+    ]
+   },
+   {
+    "id": "बराबर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बराबर करना",
+      "चुकता करना"
+     ]
+    ],
+    "alternatives": [
+     "समतल करना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसने पुराना हिसाब बराबर करना चाहा।"
+    ],
+    "counterexamples": [
+     "दोनों दरें बराबर हैं।"
+    ]
+   },
+   {
+    "id": "बराबर.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "बराबर आता रहा",
+      "निरंतर आता रहा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसका संदेश बराबर आता रहा।"
+    ],
+    "counterexamples": [
+     "दोनों दरें बराबर हैं।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
