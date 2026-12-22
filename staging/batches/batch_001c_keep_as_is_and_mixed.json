@@ -155,6 +155,11 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "का",
+      "के",
+      "की"
      ]
     },
     "pos": "noun",
@@ -173,8 +178,9 @@
     "examples": [
      "राजा शिकार पर गया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह ठगी का शिकार हुआ।"
+    ]
    },
    {
     "id": "शिकार.2",
@@ -200,8 +206,7 @@
      "वह ठगी का शिकार हुआ।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -323,6 +328,11 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "देना",
+      "दी",
+      "दिया"
      ]
     },
     "pos": "noun",
@@ -345,8 +355,9 @@
     "examples": [
      "घर की सफ़ाई करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कंपनी ने घाटे पर सफ़ाई दी।"
+    ]
    },
    {
     "id": "सफ़ाई.2",
@@ -357,15 +368,43 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "verb",
     "replace": [
      [
       "सफ़ाई देना",
       "स्पष्टीकरण देना"
      ],
      [
-      "सफ़ाई दी",
+      "सफ़ाई देता",
+      "स्पष्टीकरण देता"
+     ],
+     [
+      "सफ़ाई देती",
+      "स्पष्टीकरण देती"
+     ],
+     [
+      "सफ़ाई देते",
+      "स्पष्टीकरण देते"
+     ],
+     [
+      "सफ़ाई दिया",
       "स्पष्टीकरण दिया"
+     ],
+     [
+      "सफ़ाई दी",
+      "स्पष्टीकरण दी"
+     ],
+     [
+      "सफ़ाई दिए",
+      "स्पष्टीकरण दिए"
+     ],
+     [
+      "सफ़ाई दें",
+      "स्पष्टीकरण दें"
+     ],
+     [
+      "सफ़ाई दो",
+      "स्पष्टीकरण दो"
      ]
     ],
     "alternatives": [],
@@ -374,8 +413,7 @@
      "कंपनी ने घाटे पर सफ़ाई दी।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: सफ़ाई देना, स्पष्टीकरण देना"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -403,6 +441,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "जी"
      ]
     },
     "pos": "noun",
@@ -425,8 +466,9 @@
     "examples": [
      "सरकार ने कर नियम बदले।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "जी सरकार, अभी आया।"
+    ]
    }
   ],
   "variants": [],
@@ -499,6 +541,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "सुलफ"
      ]
     },
     "pos": "noun",
@@ -523,8 +568,9 @@
     "examples": [
      "हर सौदा लिखकर रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "दुकान से सौदा सुलफ ले आओ।"
+    ]
    }
   ],
   "variants": [],
