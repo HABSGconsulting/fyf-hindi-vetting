@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.0
+- Add context-aware tiered replacement and preserve rules, selective nukta matching, and register integrity validation.
+- Keep learner-generated pending words in their existing warning-only format while supporting structured draft rules.
+
 ## 1.8.0
 - Flags common Urdu/Persian words the register missed: फ़ायदेमंद, हालांकि (anusvara spelling), माहौल, तलाश, बावजूद, चूंकि, हालात, मामले, ख़बरें, आमतौर, मुक़ाबले, हद, पेश, जल्द, बारीकी, ताकि, शुरुआत, शुरुआती, पैदा, चीज़, तरफ़, साफ़.
 - पेश, हद, जल्द and साफ़ match exactly only (so पेशेवर, हदें-like forms are not caught by inflection).
