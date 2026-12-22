@@ -2872,7 +2872,7 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "धन वापस आता है।"
+     "वह शाम को घर वापस आता है।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,
@@ -3408,7 +3408,7 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "लाभांश भी वापस जोड़ता है।"
+     "वह ब्याज को मूल राशि में वापस जोड़ता है।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,
@@ -3768,7 +3768,7 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "इसे वापस लाना होता है।"
+     "उधार दी गई पुस्तक वापस लाना न भूलें।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,
@@ -4459,7 +4459,7 @@
      "आँकड़ा वापस औसत की ओर मुड़ा।"
     ],
     "counterexamples": [
-     "धन वापस आता है।"
+     "वह शाम को घर वापस आता है।"
     ],
     "needs_review": true
    },
@@ -4875,7 +4875,7 @@
      "सरकार ने नियम वापस लेना माना।"
     ],
     "counterexamples": [
-     "धन वापस आता है।"
+     "वह शाम को घर वापस आता है।"
     ],
     "needs_review": true
    },
