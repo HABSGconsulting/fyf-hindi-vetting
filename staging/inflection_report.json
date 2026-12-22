@@ -382,5 +382,23 @@
   "lemma": "औलाद",
   "sense": "औलाद.1",
   "reason": "gender unknown: संतान"
+ },
+ {
+  "batch": "batch_wave2_021.json",
+  "lemma": "कशमकश",
+  "sense": "कशमकश.1",
+  "reason": "gender unknown: उधेड़बुन"
+ },
+ {
+  "batch": "batch_wave2_021.json",
+  "lemma": "तकल्लुफ़",
+  "sense": "तकल्लुफ़.1",
+  "reason": "gender unknown: औपचारिकता"
+ },
+ {
+  "batch": "batch_wave2_021.json",
+  "lemma": "ज़मीर",
+  "sense": "ज़मीर.1",
+  "reason": "gender unknown: अंतरात्मा"
  }
 ]
