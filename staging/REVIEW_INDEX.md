@@ -2,7 +2,7 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (215)
+## Needs review (222)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -28,8 +28,10 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | बहाना | टालमटोल | मिस |
 | batch_001b_keep_as_is | शेयर बाज़ार | अंश विपणि | प्रतिभूति विपणि |
 | batch_001b_keep_as_is | बाज़ार | विपणि (Market) |  |
-| batch_001b_keep_as_is | बीमा | सुरक्षा-अनुबंध | आश्वासन |
+| batch_001b_keep_as_is | बीमा | सुरक्षा-अनुबंध |  |
 | batch_001b_keep_as_is | बीमा कराना | सुरक्षा-अनुबंध कराना |  |
+| batch_001b_keep_as_is | जीवन बीमा | जीवन सुरक्षा-अनुबंध (Life Insurance) |  |
+| batch_001b_keep_as_is | स्वास्थ्य बीमा | स्वास्थ्य सुरक्षा-अनुबंध (Health Insurance) |  |
 | batch_001b_keep_as_is | लिफाफा | पत्र-कोष |  |
 | batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला |  |
 | batch_001c_keep_as_is_and_mixed | सलाहकार | परामर्शदाता |  |
@@ -58,6 +60,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_008 | वसीयत | इच्छापत्र | रिक्थ-पत्र |
 | batch_009 | बर्बादी | विनाश | क्षय |
 | batch_009 | सबक सिखाना | दंड देना |  |
+| batch_010 | सफ़र बीमा | यात्रा सुरक्षा-अनुबंध (Travel Insurance) |  |
 | batch_011 | सही करना | हस्ताक्षर करना |  |
 | batch_011 | कर्ज़ माफ़ी | ऋण-मोचन |  |
 | batch_012 | रोज़ी का ज़रिया | आजीविका का साधन |  |
@@ -71,9 +74,10 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_014 | मुद्दत पूरी होना | अवधि पूरी होना (Maturity) |  |
 | batch_014 | अलबत्ता | हाँ, पर | किंतु |
 | batch_014 | उधार की हद | उधार सीमा (Credit Limit) |  |
-| batch_015 | साफ़ इनकार | स्पष्ट अस्वीकार |  |
+| batch_015 | साफ़ इनकार किया | स्पष्ट अस्वीकार किया |  |
 | batch_016 | दावा ठोकना | अधिकार जताना |  |
 | batch_016 | दलाल स्ट्रीट | दलाल पथ (Dalal Street) |  |
+| batch_016 | बीमा दलाल | सुरक्षा-अनुबंध अभिकर्ता (Insurance Broker) |  |
 | batch_016 | तहसील | उपखंड | राजस्व-क्षेत्र |
 | batch_016 | बिना किसी | किसी भी के बिना |  |
 | batch_016 | दवा दुकान | औषधि भंडार |  |
@@ -100,9 +104,9 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | म्यूचुअल फंड | साझा निधि (Mutual Fund) | पारस्परिक निधि; साझा कोष |
 | batch_english_bracketed | ईएमआई | मासिक भाग-भुगतान (EMI) | समान मासिक अंशिका |
 | batch_english_bracketed | ज़ीएमपी | अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) |  |
-| batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | आश्वासन-अंशिका |
-| batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन आश्वासन (Term Insurance) |  |
-| batch_english_bracketed | पॉलिसी | बीमापत्र (Policy) | नीति |
+| batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | सुरक्षा-अंशिका |
+| batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) |  |
+| batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Policy) | नीति |
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | अंतर |
 | batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) |  |
@@ -116,6 +120,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | जर्नल | पंजी (Journal) | दैनिकी |
 | batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | न माँगी गई राशि |
 | batch_english_bracketed | कंपनी | समवाय (Company) | प्रमंडल |
+| batch_english_bracketed | बीमा कंपनी | सुरक्षा-अनुबंध संस्थान (Insurance Company) |  |
 | batch_english_bracketed | रिकॉर्ड तोड़ना | कीर्तिमान तोड़ना |  |
 | batch_english_bracketed | रिकॉर्ड करना | ध्वनि अथवा चित्र अंकित करना |  |
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
@@ -188,7 +193,9 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_003 | मुहर लगाना | स्वीकृति देना |  |
 | batch_wave2_003 | बात में वज़न | बात में दम |  |
 | batch_wave2_003 | मिज़ाज पुर्सी | हालचाल पूछना |  |
+| batch_wave2_004 | फ़सल बीमा कराना | उपज सुरक्षा-अनुबंध कराना |  |
 | batch_wave2_004 | जिंस विपणि | पण्य-वस्तु विपणि (Commodity Market) |  |
+| batch_wave2_004 | बंदरगाह | पत्तन | जलपत्तन |
 | batch_wave2_004 | शतरंज का वज़ीर | चतुरंग का मंत्री (Queen) |  |
 | batch_wave2_004 | शमा और परवाना | दीप और पतंगा |  |
 | batch_wave2_004 | महसूल चौकी | शुल्क-नाका |  |
@@ -222,7 +229,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_007 | शटडाउन | कार्य-ठहराव | कार्य-स्थगन |
 | batch_wave2_007 | लॉकआउट | कार्य-स्थगन | कार्य-ठहराव |
 
-## Context-dependent senses (740)
+## Context-dependent senses (734)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -264,8 +271,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | बाज़ार | हाट | पण्य-क्षेत्र |
 | batch_001b_keep_as_is | बाज़ार भाव | प्रचलित भाव |  |
 | batch_001b_keep_as_is | काला बाज़ार | अवैध व्यापार |  |
-| batch_001b_keep_as_is | जीवन बीमा | जीवन आश्वासन (Life Insurance) |  |
-| batch_001b_keep_as_is | स्वास्थ्य बीमा | स्वास्थ्य आश्वासन (Health Insurance) |  |
 | batch_001b_keep_as_is | शर्त | प्रतिबंध | अनुबंध-नियम |
 | batch_001b_keep_as_is | शर्त लगाना | दाँव लगाना | होड़ करना |
 | batch_001c_keep_as_is_and_mixed | शामिल | सम्मिलित |  |
@@ -492,7 +497,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_010 | बयान | वक्तव्य | कथन |
 | batch_010 | बयान करना | वर्णन करना | कहना |
 | batch_010 | सफ़र | यात्रा | प्रवास |
-| batch_010 | सफ़र बीमा | यात्रा आश्वासन (Travel Insurance) |  |
 | batch_010 | अमल | पालन | क्रियान्वयन |
 | batch_010 | अमल में लाना | लागू करना |  |
 | batch_010 | इंतज़ाम | प्रबंध | व्यवस्था |
@@ -604,7 +608,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_016 | अर्जी | आवेदन-पत्र | प्रार्थना-पत्र |
 | batch_016 | अर्जी देना | आवेदन करना |  |
 | batch_016 | दलाल | मध्यस्थ | अभिकर्ता |
-| batch_016 | बीमा दलाल | आश्वासन अभिकर्ता (Insurance Broker) |  |
 | batch_016 | मसला | विषय | प्रश्न |
 | batch_016 | मसला सुलझाना | विवाद निपटाना |  |
 | batch_016 | रसीद | पावती | प्राप्ति-पत्र |
@@ -782,7 +785,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | एंट्री | प्रविष्टि (Entry) |  |
 | batch_english_bracketed | सर्कुलर | परिपत्र (Circular) |  |
 | batch_english_bracketed | सर्कुलर जारी करना | परिपत्र निर्गत करना |  |
-| batch_english_bracketed | बीमा कंपनी | आश्वासन संस्थान (Insurance Company) |  |
 | batch_english_bracketed | गोल्ड | स्वर्ण (Gold) | सोना |
 | batch_english_bracketed | डेटा | आँकड़े (Data) |  |
 | batch_english_bracketed | रिकॉर्ड | अभिलेख (Record) | कीर्तिमान |
@@ -897,7 +899,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_004 | आबादी | जनसंख्या | बसावट |
 | batch_wave2_004 | आबादी भूमि | बस्ती की भूमि |  |
 | batch_wave2_004 | फ़सल | उपज | शस्य |
-| batch_wave2_004 | फ़सल बीमा | उपज आश्वासन (Crop Insurance) |  |
 | batch_wave2_004 | क़तार | पंक्ति | श्रेणी |
 | batch_wave2_004 | क़तार में | पंक्ति में | प्रतीक्षा-सूची में |
 | batch_wave2_004 | मरम्मत | सुधार-कार्य | जीर्णोद्धार |

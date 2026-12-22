@@ -472,7 +472,7 @@
     "replace": [
      [
       "बीमा दलाल",
-      "आश्वासन अभिकर्ता (Insurance Broker)"
+      "सुरक्षा-अनुबंध अभिकर्ता (Insurance Broker)"
      ]
     ],
     "alternatives": [],
@@ -482,7 +482,8 @@
     ],
     "counterexamples": [
      "दलाल शुल्क लेता है।"
-    ]
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -491,7 +492,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
  },
  {
   "lemma": "मसौदा",

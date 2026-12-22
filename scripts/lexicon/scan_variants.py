@@ -20,7 +20,9 @@ def main():
             if token in indic:
                 continue
             for form, how in variants(token):
-                hit = loan_hit(form, loan, indic)
+                # A swapped spelling must be a listed word itself; stripping endings from it too
+                # turns real words into false hits (रोकना -> रोगना -> रोगन).
+                hit = loan_hit(form, loan, indic) if how == "as written" else (form if form in loan and form not in indic else None)
                 if hit:
                     rows.append({"where": where, "source": key, "suggestion": text, "token": token,
                                  "matches": hit, "how": how})

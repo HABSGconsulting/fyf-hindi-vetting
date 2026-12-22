@@ -11,15 +11,15 @@ Every entry is an unreviewed draft. Passing the validator does not show that a s
 ## Awaiting your ruling (20 words)
 बदलना, चाय, टी, कॉफ़ी, सेब, अचार, गिलास, प्याज़, जनवरी, शर्ट, अलमारी, कैंची, कैंडल, तौलिया, बाल्टी, लिफ्ट, स्टेशन, रडार, माउस, हज़ार
 
-## Government glossary check still pending (60 English entries)
+## Government glossary check still pending (63 English entries)
 These are banking, tax or law terms. padkosh has no such subjects, so check them against RBI, tax and legal
 glossaries. A missing CSTT match here is not a failed check.
 
-बीमा, टैक्स-हार्वेस्टिंग, ट्रांसफर, फिक्स्ड, बैंक, लोन, रिटर्न, इंटरेस्ट, इक्विटी, शेयर, फंड, म्यूचुअल फंड, एसआईपी, ईएमआई, एनएवी, आईपीओ, इश्यू, लिस्टिंग, प्रीमियम, टर्म इंश्योरेंस, पॉलिसी, बॉन्ड, डेरिवेटिव, ऑप्शन, कॉल ऑप्शन, पुट ऑप्शन, फ्यूचर्स, मार्जिन, मार्जिन कॉल, ब्रोकर, ब्रोकिंग, डीमैट, प्रमोटर, शेयरहोल्डिंग, बोनस, कमीशन, चार्ज, कस्टम, ड्यूटी, ऑडिट, जर्नल, लेजर, एंट्री, बैलेंस शीट, क्रेडिट स्कोर, अनसिक्योर्ड, अनक्लेम्ड, लॉक-इन, गारंटी, गारंटीड, लाइसेंस, रेगुलेशन, सर्कुलर, फाइलिंग, सर्किट ब्रेकर, शॉर्ट सेलिंग, कंपनी, पासबुक, अल्फ़ा, केस
+बीमा, सफ़र, दलाल, टैक्स-हार्वेस्टिंग, ट्रांसफर, फिक्स्ड, बैंक, लोन, रिटर्न, इंटरेस्ट, इक्विटी, शेयर, फंड, म्यूचुअल फंड, एसआईपी, ईएमआई, एनएवी, आईपीओ, इश्यू, लिस्टिंग, प्रीमियम, टर्म इंश्योरेंस, पॉलिसी, बॉन्ड, डेरिवेटिव, ऑप्शन, कॉल ऑप्शन, पुट ऑप्शन, फ्यूचर्स, मार्जिन, मार्जिन कॉल, ब्रोकर, ब्रोकिंग, डीमैट, प्रमोटर, शेयरहोल्डिंग, बोनस, कमीशन, चार्ज, कस्टम, ड्यूटी, ऑडिट, जर्नल, लेजर, एंट्री, बैलेंस शीट, क्रेडिट स्कोर, अनसिक्योर्ड, अनक्लेम्ड, लॉक-इन, गारंटी, गारंटीड, लाइसेंस, रेगुलेशन, सर्कुलर, फाइलिंग, सर्किट ब्रेकर, शॉर्ट सेलिंग, कंपनी, पासबुक, अल्फ़ा, केस, फ़सल
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (215 senses)
+## 1. Needs review (222 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) | marked |
@@ -46,6 +46,8 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_001b_keep_as_is | बाज़ार | विपणि (Market) | marked |
 | batch_001b_keep_as_is | बीमा | सुरक्षा-अनुबंध | marked |
 | batch_001b_keep_as_is | बीमा कराना | सुरक्षा-अनुबंध कराना | marked |
+| batch_001b_keep_as_is | जीवन बीमा | जीवन सुरक्षा-अनुबंध (Life Insurance) | marked |
+| batch_001b_keep_as_is | स्वास्थ्य बीमा | स्वास्थ्य सुरक्षा-अनुबंध (Health Insurance) | marked |
 | batch_001b_keep_as_is | लिफाफा | पत्र-कोष | marked |
 | batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला | marked |
 | batch_001c_keep_as_is_and_mixed | सलाहकार | परामर्शदाता | unattested forms |
@@ -74,6 +76,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_008 | वसीयत | इच्छापत्र | unattested forms |
 | batch_009 | बर्बादी | विनाश | unattested forms |
 | batch_009 | सबक सिखाना | दंड देना | marked |
+| batch_010 | सफ़र बीमा | यात्रा सुरक्षा-अनुबंध (Travel Insurance) | marked |
 | batch_011 | सही करना | हस्ताक्षर करना | marked |
 | batch_011 | कर्ज़ माफ़ी | ऋण-मोचन | marked |
 | batch_012 | रोज़ी का ज़रिया | आजीविका का साधन | marked |
@@ -87,9 +90,10 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_014 | मुद्दत पूरी होना | अवधि पूरी होना (Maturity) | marked |
 | batch_014 | अलबत्ता | हाँ, पर | marked |
 | batch_014 | उधार की हद | उधार सीमा (Credit Limit) | marked |
-| batch_015 | साफ़ इनकार | स्पष्ट अस्वीकार | marked |
+| batch_015 | साफ़ इनकार किया | स्पष्ट अस्वीकार किया | marked |
 | batch_016 | दावा ठोकना | अधिकार जताना | marked |
 | batch_016 | दलाल स्ट्रीट | दलाल पथ (Dalal Street) | marked |
+| batch_016 | बीमा दलाल | सुरक्षा-अनुबंध अभिकर्ता (Insurance Broker) | marked |
 | batch_016 | तहसील | उपखंड | marked |
 | batch_016 | बिना किसी | किसी भी के बिना | marked |
 | batch_016 | दवा दुकान | औषधि भंडार | marked |
@@ -117,8 +121,8 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_bracketed | ईएमआई | मासिक भाग-भुगतान (EMI) | marked |
 | batch_english_bracketed | ज़ीएमपी | अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) | marked |
 | batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | marked |
-| batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन आश्वासन (Term Insurance) | marked |
-| batch_english_bracketed | पॉलिसी | बीमापत्र (Policy) | marked |
+| batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) | marked |
+| batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Policy) | marked |
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | marked |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | marked |
 | batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) | marked |
@@ -132,6 +136,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_bracketed | जर्नल | पंजी (Journal) | marked |
 | batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | marked |
 | batch_english_bracketed | कंपनी | समवाय (Company) | marked |
+| batch_english_bracketed | बीमा कंपनी | सुरक्षा-अनुबंध संस्थान (Insurance Company) | marked |
 | batch_english_bracketed | रिकॉर्ड तोड़ना | कीर्तिमान तोड़ना | marked |
 | batch_english_bracketed | रिकॉर्ड करना | ध्वनि अथवा चित्र अंकित करना | marked |
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | marked |
@@ -204,7 +209,9 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_wave2_003 | मुहर लगाना | स्वीकृति देना | marked |
 | batch_wave2_003 | बात में वज़न | बात में दम | marked |
 | batch_wave2_003 | मिज़ाज पुर्सी | हालचाल पूछना | marked |
+| batch_wave2_004 | फ़सल बीमा कराना | उपज सुरक्षा-अनुबंध कराना | marked |
 | batch_wave2_004 | जिंस विपणि | पण्य-वस्तु विपणि (Commodity Market) | marked |
+| batch_wave2_004 | बंदरगाह | पत्तन | marked |
 | batch_wave2_004 | शतरंज का वज़ीर | चतुरंग का मंत्री (Queen) | marked |
 | batch_wave2_004 | शमा और परवाना | दीप और पतंगा | marked |
 | batch_wave2_004 | महसूल चौकी | शुल्क-नाका | marked |
@@ -471,7 +478,7 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_english_bracketed | एनएवी | एनएवी.1 | एनएवी → प्रति इकाई शुद्ध संपत्ति-मूल्य (NAV) |
 | batch_english_bracketed | ज़ीएमपी | ज़ीएमपी.1 | ज़ीएमपी → अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) |
 | batch_english_bracketed | लिस्टिंग | लिस्टिंग.1 | लिस्टिंग → सूचीकरण (Listing) |
-| batch_english_bracketed | पॉलिसी | पॉलिसी.1 | पॉलिसी → बीमापत्र (Policy) |
+| batch_english_bracketed | पॉलिसी | पॉलिसी.1 | पॉलिसी → सुरक्षा-अनुबंध पत्र (Policy) |
 | batch_english_bracketed | हेज | हेज.1 | हेज → जोखिम-रक्षा (Hedge) |
 | batch_english_bracketed | हेज | हेज.2 | हेज करना → जोखिम से रक्षा करना |
 | batch_english_bracketed | मार्जिन कॉल | मार्जिन कॉल.1 | मार्जिन कॉल → अतिरिक्त अग्रिम-धन की माँग (Margin Call) |
@@ -493,7 +500,7 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_english_bracketed | शॉर्ट सेलिंग | शॉर्ट सेलिंग.1 | शॉर्ट सेलिंग → उधार अंश बेचना (Short Selling) |
 | batch_english_bracketed | अंडरलाइंग | अंडरलाइंग.1 | अंडरलाइंग → आधारभूत संपत्ति (Underlying) |
 | batch_english_bracketed | कंपनी | कंपनी.1 | कंपनी → समवाय (Company) |
-| batch_english_bracketed | कंपनी | कंपनी.2 | बीमा कंपनी → आश्वासन संस्थान (Insurance Company) |
+| batch_english_bracketed | कंपनी | कंपनी.2 | बीमा कंपनी → सुरक्षा-अनुबंध संस्थान (Insurance Company) |
 | batch_english_bracketed | मार्केटिंग | मार्केटिंग.1 | मार्केटिंग → विपणन (Marketing) |
 | batch_english_bracketed | मैन्युफैक्चरिंग | मैन्युफैक्चरिंग.1 | मैन्युफैक्चरिंग → विनिर्माण (Manufacturing) |
 | batch_english_bracketed | अलर्ट | अलर्ट.1 | अलर्ट → चेतावनी (Alert) |

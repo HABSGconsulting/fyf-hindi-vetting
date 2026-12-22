@@ -107,3 +107,13 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 |---|---|---|
 | Longest match | Decided | A sense does not fire inside a sibling sense's longer phrase (`when.not_within`). The register engine cannot express this yet. |
 | Blocks | Decided | A blocked neighbour stays only if a sibling flags that phrase, a counterexample shows another meaning, or `scripts/lexicon/data/block_notes.tsv` gives a reason. |
+
+## Cross-entry pass (after `9328ec6`)
+- A compound wins over a single word inside it (global longest match). The validator now fails any other collision between two entries.
+- Two real conflicts were fixed with a longer phrase: `साफ़ इनकार किया` and `फ़सल बीमा कराना/कराते`.
+- `धनवापसी` contains `वापसी`, so it is a source word; `प्रतिदान` is preferred.
+- Spelling is `उष्ण`, not `ऊष्ण`.
+- `बंदरगाह`: Kaikki tags it feminine, common usage is masculine. Treated as masculine and kept `needs_review`.
+- All `बीमा` compounds use the `सुरक्षा-अनुबंध` placeholder and `gov_glossary_check: pending_manual_rbi_tax_legal`.
+- Loanword scan: a `क`/`ग` swapped spelling counts only if it is itself a listed loanword.
+- All live-register loanword hits have a draft entry with a loan-free suggestion.

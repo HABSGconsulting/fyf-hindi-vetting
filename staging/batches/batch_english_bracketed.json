@@ -1311,7 +1311,7 @@
      ]
     ],
     "alternatives": [
-     "आश्वासन-अंशिका"
+     "सुरक्षा-अंशिका"
     ],
     "agreement_check": false,
     "examples": [
@@ -1407,11 +1407,11 @@
     "replace": [
      [
       "टर्म इंश्योरेंस",
-      "सावधि जीवन आश्वासन (Term Insurance)"
+      "सावधि जीवन सुरक्षा-अनुबंध (Term Insurance)"
      ],
      [
       "टर्म इंश्योरेंसों",
-      "सावधि जीवन आश्वासनों (Term Insurance)"
+      "सावधि जीवन सुरक्षा-अनुबंधों (Term Insurance)"
      ]
     ],
     "alternatives": [],
@@ -1459,15 +1459,15 @@
     "replace": [
      [
       "पॉलिसी",
-      "बीमापत्र (Policy)"
+      "सुरक्षा-अनुबंध पत्र (Policy)"
      ],
      [
       "पॉलिसियाँ",
-      "बीमापत्र (Policy)"
+      "सुरक्षा-अनुबंध पत्र (Policy)"
      ],
      [
       "पॉलिसियों",
-      "बीमापत्रों (Policy)"
+      "सुरक्षा-अनुबंध पत्रों (Policy)"
      ]
     ],
     "alternatives": [
@@ -5596,7 +5596,7 @@
     "replace": [
      [
       "बीमा कंपनी",
-      "आश्वासन संस्थान (Insurance Company)"
+      "सुरक्षा-अनुबंध संस्थान (Insurance Company)"
      ]
     ],
     "alternatives": [],
@@ -5606,7 +5606,8 @@
     ],
     "counterexamples": [
      "कंपनी ने परिणाम घोषित किए।"
-    ]
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],

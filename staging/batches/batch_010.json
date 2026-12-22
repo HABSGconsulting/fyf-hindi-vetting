@@ -816,7 +816,7 @@
     "replace": [
      [
       "सफ़र बीमा",
-      "यात्रा आश्वासन (Travel Insurance)"
+      "यात्रा सुरक्षा-अनुबंध (Travel Insurance)"
      ]
     ],
     "alternatives": [],
@@ -826,7 +826,8 @@
     ],
     "counterexamples": [
      "सफ़र का बीमा लें।"
-    ]
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -835,7 +836,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
  },
  {
   "lemma": "अंबार",

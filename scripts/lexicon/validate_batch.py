@@ -42,7 +42,11 @@ def spans(words, phrase, gaps):
 
 
 def sense_matches(sense, text):
-    words = tokens(text)
+    return any(True for _ in matched_spans(sense, tokens(text)))
+
+
+def matched_spans(sense, words):
+    """(start, end) of every place in `words` where the sense fires."""
     when = sense.get("when", {})
     gaps = {folded(g) for g in when.get("allow_gap_tokens", [])}
     cond = {k: {folded(w) if w != "#NUM" else w for w in when.get(k, [])}
@@ -61,8 +65,7 @@ def sense_matches(sense, text):
                 continue
             if _side_ok(words, end, 1, cond["not_next_any"], gaps):
                 continue
-            return True
-    return False
+            yield start, end
 
 
 def trivial_counterexample(sense, text):
@@ -158,6 +161,34 @@ def find_cycles(edges):
     return cycles
 
 
+def cross_overlaps(batches):
+    """(winner id, other id, text): another entry's sense collides with a sense on its own example.
+
+    Global longest match resolves a shorter match lying inside a longer one. Anything else
+    (equal length, partial overlap, or the other entry being longer) is a real conflict.
+    """
+    senses = [(e["lemma"], s) for entries in batches.values() for e in entries for s in e["senses"]]
+    index = {}
+    for i, (_, sense) in enumerate(senses):
+        for source, _target in sense.get("replace", []):
+            index.setdefault(tokens(source)[0], set()).add(i)
+    found = []
+    for lemma, sense in senses:
+        for text in sense.get("examples", []):
+            words = tokens(text)
+            mine = list(matched_spans(sense, words))
+            for i in sorted({i for w in words for i in index.get(w, ())}):
+                other_lemma, other = senses[i]
+                if other_lemma == lemma:
+                    continue
+                for a, z in matched_spans(other, words):
+                    clash = [(x, y) for x, y in mine if a <= y and x <= z]
+                    if clash and not any(x <= a and z <= y and y - x > z - a for x, y in mine):
+                        found.append((sense["id"], other["id"], text))
+                        break
+    return found
+
+
 def validate(batches, loan, indic):
     """batches: {name: [entries]}. Returns a list of error strings."""
     errors, lemmas, ids, edges, sources = [], {}, {}, {}, {}
@@ -213,6 +244,7 @@ def validate(batches, loan, indic):
                             errors.append(f"{here}: {key_name[:-1]} {problem}: {text}")
                         if not expected and trivial_counterexample(sense, text):
                             errors.append(f"{here}: trivial counterexample: {text}")
+    errors += [f"cross-entry overlap: {a} and {b}: {t}" for a, b, t in cross_overlaps(batches)]
     errors += ["cycle: " + " -> ".join(c) for c in find_cycles(edges)]
     return errors
 

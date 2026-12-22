@@ -2391,9 +2391,7 @@
       "सुरक्षा-अनुबंधों"
      ]
     ],
-    "alternatives": [
-     "आश्वासन"
-    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
      "बीमा समय पर नया कराएँ।"
@@ -2476,7 +2474,7 @@
     "replace": [
      [
       "जीवन बीमा",
-      "जीवन आश्वासन (Life Insurance)"
+      "जीवन सुरक्षा-अनुबंध (Life Insurance)"
      ]
     ],
     "alternatives": [],
@@ -2486,7 +2484,8 @@
     ],
     "counterexamples": [
      "बीमा समय पर नया कराएँ।"
-    ]
+    ],
+    "needs_review": true
    },
    {
     "id": "बीमा.4",
@@ -2502,7 +2501,7 @@
     "replace": [
      [
       "स्वास्थ्य बीमा",
-      "स्वास्थ्य आश्वासन (Health Insurance)"
+      "स्वास्थ्य सुरक्षा-अनुबंध (Health Insurance)"
      ]
     ],
     "alternatives": [],
@@ -2512,7 +2511,8 @@
     ],
     "counterexamples": [
      "बीमा समय पर नया कराएँ।"
-    ]
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],

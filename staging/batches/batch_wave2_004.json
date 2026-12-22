@@ -317,6 +317,8 @@
       "तो"
      ],
      "not_within": [
+      "फ़सल बीमा कराना",
+      "फ़सल बीमा कराते",
       "फ़सल बीमा"
      ]
     },
@@ -359,8 +361,16 @@
     "pos": "noun",
     "replace": [
      [
+      "फ़सल बीमा कराना",
+      "उपज सुरक्षा-अनुबंध कराना"
+     ],
+     [
+      "फ़सल बीमा कराते",
+      "उपज सुरक्षा-अनुबंध कराते"
+     ],
+     [
       "फ़सल बीमा",
-      "उपज आश्वासन (Crop Insurance)"
+      "उपज सुरक्षा-अनुबंध (Crop Insurance)"
      ]
     ],
     "alternatives": [],
@@ -370,7 +380,8 @@
     ],
     "counterexamples": [
      "इस वर्ष फ़सल अच्छी रही।"
-    ]
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -379,7 +390,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
  },
  {
   "lemma": "क़तार",
@@ -675,7 +687,8 @@
      "माल बंदरगाह पर रुका।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
