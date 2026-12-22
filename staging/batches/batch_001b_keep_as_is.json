@@ -121,6 +121,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "से"
      ]
     },
     "pos": "noun",
@@ -142,8 +145,9 @@
     "examples": [
      "काम के बाद आराम करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "किश्त आराम से भर सकते हैं।"
+    ]
    }
   ],
   "variants": [],
@@ -170,6 +174,11 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "उठाएँ",
+      "उठाना",
+      "उठाई"
      ]
     },
     "pos": "noun",
@@ -195,8 +204,9 @@
     "examples": [
      "फ़ोन पर अनजान आवाज़ से सावधान रहें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "गलत शुल्क पर आवाज़ उठाएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -520,6 +530,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "बचाने"
      ]
     },
     "pos": "noun",
@@ -544,8 +557,9 @@
     "examples": [
      "वह कुर्सी पर बैठा है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह कुर्सी बचाने में लगा रहा।"
+    ]
    }
   ],
   "variants": [],
@@ -1277,8 +1291,7 @@
      "सोने के बजाय निधि चुनें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1322,8 +1335,7 @@
      "सावधि निक्षेप बनाम सोना"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1415,6 +1427,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "शेयर"
      ]
     },
     "pos": "noun",
@@ -1435,8 +1450,9 @@
     "examples": [
      "सब्ज़ी का बाज़ार पास है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "शेयर बाज़ार में जोखिम है।"
+    ]
    },
    {
     "id": "बाज़ार.2",
@@ -1687,15 +1703,43 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "verb",
     "replace": [
      [
       "शर्त लगाना",
       "दाँव लगाना"
      ],
      [
-      "शर्त लगाई",
+      "शर्त लगाता",
+      "दाँव लगाता"
+     ],
+     [
+      "शर्त लगाती",
+      "दाँव लगाती"
+     ],
+     [
+      "शर्त लगाते",
+      "दाँव लगाते"
+     ],
+     [
+      "शर्त लगाया",
       "दाँव लगाया"
+     ],
+     [
+      "शर्त लगाई",
+      "दाँव लगाई"
+     ],
+     [
+      "शर्त लगाए",
+      "दाँव लगाए"
+     ],
+     [
+      "शर्त लगाएँ",
+      "दाँव लगाएँ"
+     ],
+     [
+      "शर्त लगाओ",
+      "दाँव लगाओ"
      ]
     ],
     "alternatives": [
@@ -1706,8 +1750,7 @@
      "बाज़ार गिरने पर शर्त लगाना जोखिम भरा है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: शर्त लगाना, दाँव लगाना"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
