@@ -1019,6 +1019,32 @@
     "counterexamples": [
      "सोना ख़रीदना महँगा पड़ा।"
     ]
+   },
+   {
+    "id": "ख़रीदना.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़रीदने की ताक़त",
+      "क्रय-शक्ति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई से ख़रीदने की ताक़त घटती है।"
+    ],
+    "counterexamples": [
+     "सोना ख़रीदना महँगा पड़ा।"
+    ]
    }
   ],
   "variants": [],
