@@ -2,7 +2,7 @@
  {
   "lemma": "अदालत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -17,6 +17,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "का"
      ]
     },
     "pos": "noun",
@@ -41,8 +44,35 @@
     "examples": [
      "अदालत ने आदेश दिया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अदालत का आदेश सबको मानना होगा।"
+    ]
+   },
+   {
+    "id": "अदालत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अदालत का आदेश",
+      "न्यायालय का आदेश"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अदालत का आदेश सबको मानना होगा।"
+    ],
+    "counterexamples": [
+     "अदालत ने आदेश दिया।"
+    ]
    }
   ],
   "variants": [],
@@ -56,7 +86,7 @@
  {
   "lemma": "ज़मानत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -71,6 +101,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "जब्त",
+      "पर"
      ]
     },
     "pos": "noun",
@@ -95,8 +129,63 @@
     "examples": [
      "ऋण के लिए ज़मानत माँगी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "चुनाव में उसकी ज़मानत ज़ब्त होना तय था।"
+    ]
+   },
+   {
+    "id": "ज़मानत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़मानत ज़ब्त होना",
+      "प्रतिभूति-राशि अधिहृत होना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "चुनाव में उसकी ज़मानत ज़ब्त होना तय था।"
+    ],
+    "counterexamples": [
+     "ऋण के लिए ज़मानत माँगी।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "ज़मानत.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़मानत पर रिहा",
+      "प्रतिबंध-पत्र पर मुक्त"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आरोपी ज़मानत पर रिहा हुआ।"
+    ],
+    "counterexamples": [
+     "ऋण के लिए ज़मानत माँगी।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -110,7 +199,7 @@
  {
   "lemma": "जुर्माना",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -125,6 +214,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "भरना",
+      "भरता",
+      "भरती",
+      "भरते",
+      "भरा",
+      "भरी",
+      "भरे",
+      "भरें",
+      "भरो"
      ]
     },
     "pos": "noun",
@@ -149,8 +249,35 @@
     "examples": [
      "देरी पर जुर्माना लगता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "देर हुई तो जुर्माना भरना होगा।"
+    ]
+   },
+   {
+    "id": "जुर्माना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जुर्माना भरना",
+      "अर्थदंड चुकाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "देर हुई तो जुर्माना भरना होगा।"
+    ],
+    "counterexamples": [
+     "देरी पर जुर्माना लगता है।"
+    ]
    }
   ],
   "variants": [],
@@ -164,7 +291,7 @@
  {
   "lemma": "मुक़दमा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -179,6 +306,18 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "दायर",
+      "लड़ना",
+      "लड़ता",
+      "लड़ती",
+      "लड़ते",
+      "लड़ा",
+      "लड़ी",
+      "लड़े",
+      "लड़ें",
+      "लड़ो"
      ]
     },
     "pos": "noun",
@@ -203,8 +342,61 @@
     "examples": [
      "उसने बैंक पर मुक़दमा किया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ग्राहक मुक़दमा दायर करना चाहता है।"
+    ]
+   },
+   {
+    "id": "मुक़दमा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मुक़दमा दायर करना",
+      "वाद प्रस्तुत करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ग्राहक मुक़दमा दायर करना चाहता है।"
+    ],
+    "counterexamples": [
+     "उसने बैंक पर मुक़दमा किया।"
+    ]
+   },
+   {
+    "id": "मुक़दमा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मुक़दमा लड़ना",
+      "वाद लड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मुक़दमा लड़ना महँगा पड़ता है।"
+    ],
+    "counterexamples": [
+     "उसने बैंक पर मुक़दमा किया।"
+    ]
    }
   ],
   "variants": [],
@@ -218,7 +410,7 @@
  {
   "lemma": "वकील",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -233,6 +425,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना"
      ]
     },
     "pos": "noun",
@@ -253,12 +448,39 @@
     "examples": [
      "वकील से सलाह लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "उसे वकील करना पड़ा।"
+    ],
     "unattested_forms": [
      "अधिवक्तों"
     ],
     "needs_review": true
+   },
+   {
+    "id": "वकील.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वकील करना",
+      "अधिवक्ता नियुक्त करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसे वकील करना पड़ा।"
+    ],
+    "counterexamples": [
+     "वकील से सलाह लें।"
+    ]
    }
   ],
   "variants": [],
@@ -322,7 +544,7 @@
  {
   "lemma": "क़ब्ज़ा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -337,6 +559,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -361,8 +594,35 @@
     "examples": [
      "मकान पर बैंक का क़ब्ज़ा हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "किसी की भूमि पर क़ब्ज़ा करना अपराध है।"
+    ]
+   },
+   {
+    "id": "क़ब्ज़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "क़ब्ज़ा करना",
+      "अधिकार करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किसी की भूमि पर क़ब्ज़ा करना अपराध है।"
+    ],
+    "counterexamples": [
+     "मकान पर बैंक का क़ब्ज़ा हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -376,7 +636,7 @@
  {
   "lemma": "जायदाद",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -391,6 +651,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "पुश्तैनी"
      ]
     },
     "pos": "noun",
@@ -415,8 +678,35 @@
     "examples": [
      "जायदाद का बँटवारा हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पुश्तैनी जायदाद में सबका भाग है।"
+    ]
+   },
+   {
+    "id": "जायदाद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पुश्तैनी जायदाद",
+      "पैतृक संपत्ति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुश्तैनी जायदाद में सबका भाग है।"
+    ],
+    "counterexamples": [
+     "जायदाद का बँटवारा हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -430,7 +720,7 @@
  {
   "lemma": "मिल्कियत",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -445,6 +735,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "का"
      ]
     },
     "pos": "noun",
@@ -467,8 +760,36 @@
     "examples": [
      "ज़मीन की मिल्कियत जाँचें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "भूमि की मिल्कियत का कागज सँभालें।"
+    ]
+   },
+   {
+    "id": "मिल्कियत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मिल्कियत का कागज",
+      "स्वामित्व-पत्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "भूमि की मिल्कियत का कागज सँभालें।"
+    ],
+    "counterexamples": [
+     "ज़मीन की मिल्कियत जाँचें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -482,7 +803,7 @@
  {
   "lemma": "इल्ज़ाम",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -497,6 +818,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "लगाना",
+      "लगाता",
+      "लगाती",
+      "लगाते",
+      "लगाया",
+      "लगाई",
+      "लगाए",
+      "लगाएँ",
+      "लगाओ"
      ]
     },
     "pos": "noun",
@@ -517,8 +849,35 @@
     "examples": [
      "उस पर इल्ज़ाम लगा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बिना प्रमाण इल्ज़ाम लगाना ठीक नहीं।"
+    ]
+   },
+   {
+    "id": "इल्ज़ाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इल्ज़ाम लगाना",
+      "आरोप लगाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिना प्रमाण इल्ज़ाम लगाना ठीक नहीं।"
+    ],
+    "counterexamples": [
+     "उस पर इल्ज़ाम लगा।"
+    ]
    }
   ],
   "variants": [],
@@ -532,7 +891,7 @@
  {
   "lemma": "क़सूर",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -547,6 +906,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "बे"
      ]
     },
     "pos": "noun",
@@ -567,8 +929,35 @@
     "examples": [
      "इसमें ग्राहक का क़सूर नहीं।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "जाँच में वह बे क़सूर निकला।"
+    ]
+   },
+   {
+    "id": "क़सूर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "बे क़सूर",
+      "निर्दोष"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "जाँच में वह बे क़सूर निकला।"
+    ],
+    "counterexamples": [
+     "इसमें ग्राहक का क़सूर नहीं।"
+    ]
    }
   ],
   "variants": [],
@@ -582,7 +971,7 @@
  {
   "lemma": "गुनाह",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -597,6 +986,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -617,8 +1017,35 @@
     "examples": [
      "करचोरी गुनाह है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने कोई गुनाह करना नहीं चाहा।"
+    ]
+   },
+   {
+    "id": "गुनाह.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "गुनाह करना",
+      "अपराध करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने कोई गुनाह करना नहीं चाहा।"
+    ],
+    "counterexamples": [
+     "करचोरी गुनाह है।"
+    ]
    }
   ],
   "variants": [],
@@ -632,7 +1059,7 @@
  {
   "lemma": "इंसाफ़",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -647,6 +1074,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -665,8 +1103,35 @@
     "examples": [
      "उसे इंसाफ़ मिला।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पंच को इंसाफ़ करना चाहिए।"
+    ]
+   },
+   {
+    "id": "इंसाफ़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इंसाफ़ करना",
+      "न्याय करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पंच को इंसाफ़ करना चाहिए।"
+    ],
+    "counterexamples": [
+     "उसे इंसाफ़ मिला।"
+    ]
    }
   ],
   "variants": [],
@@ -680,7 +1145,7 @@
  {
   "lemma": "क़ायदा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -695,6 +1160,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "से"
      ]
     },
     "pos": "noun",
@@ -719,8 +1187,37 @@
     "examples": [
      "क़ायदा पढ़ें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "सारा काम क़ायदे से करें।"
+    ]
+   },
+   {
+    "id": "क़ायदा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़ायदे से",
+      "नियमानुसार"
+     ]
+    ],
+    "alternatives": [
+     "विधिवत"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सारा काम क़ायदे से करें।"
+    ],
+    "counterexamples": [
+     "क़ायदा पढ़ें।"
+    ]
    }
   ],
   "variants": [],
@@ -970,7 +1467,7 @@
  {
   "lemma": "हुक्म",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -985,6 +1482,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1005,8 +1513,35 @@
     "examples": [
      "अदालत का हुक्म मानें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अधिकारी ने जाँच का हुक्म देना ठीक समझा।"
+    ]
+   },
+   {
+    "id": "हुक्म.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हुक्म देना",
+      "आदेश देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अधिकारी ने जाँच का हुक्म देना ठीक समझा।"
+    ],
+    "counterexamples": [
+     "अदालत का हुक्म मानें।"
+    ]
    }
   ],
   "variants": [],
@@ -1020,7 +1555,7 @@
  {
   "lemma": "इक़रार",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1055,8 +1590,37 @@
     "examples": [
      "लिखित इक़रार रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "इक़रारनामा पर दोनों ने हस्ताक्षर किए।"
+    ]
+   },
+   {
+    "id": "इक़रार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इक़रारनामा",
+      "अनुबंध-पत्र"
+     ]
+    ],
+    "alternatives": [
+     "सहमति-पत्र"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "इक़रारनामा पर दोनों ने हस्ताक्षर किए।"
+    ],
+    "counterexamples": [
+     "लिखित इक़रार रखें।"
+    ]
    }
   ],
   "variants": [],
@@ -1122,7 +1686,7 @@
  {
   "lemma": "कुर्की",
   "origin": "unverified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1137,6 +1701,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "आदेश",
+      "आदेशों"
      ]
     },
     "pos": "noun",
@@ -1161,9 +1729,36 @@
     "examples": [
      "बकाया पर कुर्की हो सकती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "बकाया पर कुर्की आदेश निकला।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "कुर्की.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कुर्की आदेश",
+      "अधिग्रहण आदेश"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बकाया पर कुर्की आदेश निकला।"
+    ],
+    "counterexamples": [
+     "बकाया पर कुर्की हो सकती है।"
+    ]
    }
   ],
   "variants": [],
@@ -1307,7 +1902,7 @@
  {
   "lemma": "मंज़ूरी",
   "origin": "unverified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1322,6 +1917,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1346,8 +1952,35 @@
     "examples": [
      "ऋण की मंज़ूरी मिली।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बोर्ड ने योजना को मंज़ूरी देना टाल दिया।"
+    ]
+   },
+   {
+    "id": "मंज़ूरी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मंज़ूरी देना",
+      "स्वीकृति देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बोर्ड ने योजना को मंज़ूरी देना टाल दिया।"
+    ],
+    "counterexamples": [
+     "ऋण की मंज़ूरी मिली।"
+    ]
    }
   ],
   "variants": [],
@@ -1453,7 +2086,7 @@
  {
   "lemma": "रेहन",
   "origin": "unverified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1468,6 +2101,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "रखना",
+      "रखता",
+      "रखती",
+      "रखते",
+      "रखा",
+      "रखी",
+      "रखे",
+      "रखें",
+      "रखो"
      ]
     },
     "pos": "noun",
@@ -1484,10 +2128,37 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "खेत रेहन रखा।"
+     "रेहन की शर्तें पढ़ें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "घर रेहन रखना पड़ा।"
+    ]
+   },
+   {
+    "id": "रेहन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रेहन रखना",
+      "बंधक रखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "घर रेहन रखना पड़ा।"
+    ],
+    "counterexamples": [
+     "रेहन की शर्तें पढ़ें।"
+    ]
    }
   ],
   "variants": [],
@@ -1501,7 +2172,7 @@
  {
   "lemma": "बयाना",
   "origin": "unverified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1516,6 +2187,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "राशि",
+      "राशियाँ",
+      "राशियों"
      ]
     },
     "pos": "noun",
@@ -1532,8 +2208,43 @@
     "examples": [
      "सौदे का बयाना दिया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बयाना राशि निविदा के साथ जमा होती है।"
+    ]
+   },
+   {
+    "id": "बयाना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बयाना राशि",
+      "अग्रिम निक्षेप"
+     ],
+     [
+      "बयाना राशियाँ",
+      "अग्रिम निक्षेप"
+     ],
+     [
+      "बयाना राशियों",
+      "अग्रिम निक्षेपों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बयाना राशि निविदा के साथ जमा होती है।"
+    ],
+    "counterexamples": [
+     "सौदे का बयाना दिया।"
+    ]
    }
   ],
   "variants": [],
@@ -1547,7 +2258,7 @@
  {
   "lemma": "मुआवज़ा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1562,6 +2273,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1586,8 +2308,67 @@
     "examples": [
      "भूमि का मुआवज़ा मिला।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कंपनी को मुआवज़ा देना पड़ा।"
+    ]
+   },
+   {
+    "id": "मुआवज़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मुआवज़ा देना",
+      "क्षतिपूर्ति देना"
+     ],
+     [
+      "मुआवज़ा देता",
+      "क्षतिपूर्ति देता"
+     ],
+     [
+      "मुआवज़ा देती",
+      "क्षतिपूर्ति देती"
+     ],
+     [
+      "मुआवज़ा देते",
+      "क्षतिपूर्ति देते"
+     ],
+     [
+      "मुआवज़ा दिया",
+      "क्षतिपूर्ति दिया"
+     ],
+     [
+      "मुआवज़ा दी",
+      "क्षतिपूर्ति दी"
+     ],
+     [
+      "मुआवज़ा दिए",
+      "क्षतिपूर्ति दिए"
+     ],
+     [
+      "मुआवज़ा दें",
+      "क्षतिपूर्ति दें"
+     ],
+     [
+      "मुआवज़ा दो",
+      "क्षतिपूर्ति दो"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "कंपनी को मुआवज़ा देना पड़ा।"
+    ],
+    "counterexamples": [
+     "भूमि का मुआवज़ा मिला।"
+    ]
    }
   ],
   "variants": [],
@@ -1601,7 +2382,7 @@
  {
   "lemma": "हर्जाना",
   "origin": "unverified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1616,6 +2397,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "भरना",
+      "भरता",
+      "भरती",
+      "भरते",
+      "भरा",
+      "भरी",
+      "भरे",
+      "भरें",
+      "भरो"
      ]
     },
     "pos": "noun",
@@ -1640,8 +2432,35 @@
     "examples": [
      "बिल्डर ने हर्जाना दिया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ठेकेदार को हर्जाना भरना पड़ा।"
+    ]
+   },
+   {
+    "id": "हर्जाना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हर्जाना भरना",
+      "क्षतिपूर्ति चुकाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "ठेकेदार को हर्जाना भरना पड़ा।"
+    ],
+    "counterexamples": [
+     "बिल्डर ने हर्जाना दिया।"
+    ]
    }
   ],
   "variants": [],
@@ -1655,7 +2474,7 @@
  {
   "lemma": "रियायत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1670,6 +2489,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1694,8 +2524,35 @@
     "examples": [
      "वरिष्ठ नागरिकों को रियायत मिलती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "सरकार बुज़ुर्गों को रियायत देना चाहती है।"
+    ]
+   },
+   {
+    "id": "रियायत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रियायत देना",
+      "छूट देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सरकार बुज़ुर्गों को रियायत देना चाहती है।"
+    ],
+    "counterexamples": [
+     "वरिष्ठ नागरिकों को रियायत मिलती है।"
+    ]
    }
   ],
   "variants": [],
