@@ -2,7 +2,7 @@
  {
   "lemma": "नक़दी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -20,7 +20,9 @@
      ],
      "not_next_any": [
       "प्रवाहों",
-      "प्रवाह"
+      "प्रवाह",
+      "संकट",
+      "संकटों"
      ]
     },
     "pos": "noun",
@@ -39,6 +41,32 @@
     ],
     "counterexamples": [
      "कंपनी का नक़दी प्रवाह घटा।"
+    ]
+   },
+   {
+    "id": "नक़दी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नक़दी संकट",
+      "रोकड़ संकट"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कारोबार पर नक़दी संकट आया।"
+    ],
+    "counterexamples": [
+     "घर में कम नक़दी रखें।"
     ]
    }
   ],
