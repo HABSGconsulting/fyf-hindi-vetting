@@ -214,6 +214,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "इन्वेस्टमेंट प्लान"
      ]
     },
     "pos": "adjective",
@@ -230,8 +233,12 @@
     "examples": [
      "सिस्टमैटिक निकासी योजना लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "सिस्टमैटिक इन्वेस्टमेंट प्लान एक योजना का नाम है।"
+    ],
+    "block_notes": {
+     "इन्वेस्टमेंट प्लान": "other meaning, see counterexample: सिस्टमैटिक इन्वेस्टमेंट प्लान एक योजना का नाम है।"
+    }
    }
   ],
   "variants": [],
@@ -348,7 +355,7 @@
  {
   "lemma": "होल्डिंग",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -362,6 +369,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "होल्डिंग कंपनी"
      ]
     },
     "pos": "noun",
@@ -382,8 +392,35 @@
     "examples": [
      "अपनी होल्डिंग जाँचें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "होल्डिंग कंपनी के अधीन कई इकाइयाँ हैं।"
+    ]
+   },
+   {
+    "id": "होल्डिंग.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "होल्डिंग कंपनी",
+      "नियंत्रक संस्थान (Holding Company)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "होल्डिंग कंपनी के अधीन कई इकाइयाँ हैं।"
+    ],
+    "counterexamples": [
+     "अपनी होल्डिंग जाँचें।"
+    ]
    }
   ],
   "variants": [],
@@ -1027,7 +1064,7 @@
  {
   "lemma": "लिस्ट",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1041,6 +1078,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "लिस्ट होना",
+      "लिस्ट हुए",
+      "लिस्ट हुई"
      ]
     },
     "pos": "noun",
@@ -1063,8 +1105,43 @@
     "examples": [
      "खर्च की लिस्ट बनाएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कंपनी के अंश लिस्ट हुए।"
+    ]
+   },
+   {
+    "id": "लिस्ट.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "लिस्ट होना",
+      "सूचीबद्ध होना (List)"
+     ],
+     [
+      "लिस्ट हुए",
+      "सूचीबद्ध हुए (List)"
+     ],
+     [
+      "लिस्ट हुई",
+      "सूचीबद्ध हुई (List)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी के अंश लिस्ट हुए।"
+    ],
+    "counterexamples": [
+     "खर्च की लिस्ट बनाएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -1241,6 +1318,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "बंदूक का"
      ]
     },
     "pos": "noun",
@@ -1261,8 +1341,12 @@
     "examples": [
      "बिक्री का ट्रिगर तय करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बंदूक का ट्रिगर न दबाएँ।"
+    ],
+    "block_notes": {
+     "बंदूक का": "other meaning, see counterexample: बंदूक का ट्रिगर न दबाएँ।"
+    }
    }
   ],
   "variants": [],

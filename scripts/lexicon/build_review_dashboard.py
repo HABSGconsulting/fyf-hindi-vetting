@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 """Write staging/REVIEW_DASHBOARD.md from the current batches and reports."""
+import json
+
 from common import BATCHES, STAGING, loan_hit, origin_indexes, read_json, tokens
 
 
@@ -33,6 +35,8 @@ def main():
     other = [r["lemma"] for r in cstt if r.get("wrong_subject_risk")]
     senses = [s for _, e in entries for s in e["senses"]]
     pending = [e["lemma"] for _, e in entries if e.get("gov_glossary_check")]
+    waiting = [r["lemma"] for r in map(json.loads, (STAGING / "skipped_low_value.jsonl").read_text(encoding="utf-8").splitlines())
+               if r["reason"] == "awaiting_user_ruling"]
     text = f"""# Review dashboard
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
@@ -42,6 +46,9 @@ Every entry is an unreviewed draft. Passing the validator does not show that a s
 - Senses marked `counterexample_needed`: {sum(bool(s.get("counterexample_needed")) for s in senses)}
 - Loanwords found in any replacement or alternative: **{len(leaks)}**
   (checked against the pipeline's own loanword lists, which are incomplete)
+
+## Awaiting your ruling ({len(waiting)} words)
+{", ".join(waiting)}
 
 ## Government glossary check still pending ({len(pending)} English entries)
 These are banking, tax or law terms. padkosh has no such subjects, so check them against RBI, tax and legal

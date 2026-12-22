@@ -444,6 +444,16 @@
  },
  {
   "batch": "batch_english_03.json",
+  "sense": "सिस्टमैटिक.1",
+  "side": "before",
+  "words": [
+   "इन्वेस्टमेंट प्लान"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: सिस्टमैटिक इन्वेस्टमेंट प्लान एक योजना का नाम है।"
+ },
+ {
+  "batch": "batch_english_03.json",
   "sense": "स्मॉल.1",
   "side": "before",
   "words": [
@@ -501,6 +511,16 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: मशीन का मैनुअल पढ़ें।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "ट्रिगर.1",
+  "side": "after",
+  "words": [
+   "बंदूक का"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: बंदूक का ट्रिगर न दबाएँ।"
  },
  {
   "batch": "batch_english_bracketed.json",
@@ -731,5 +751,25 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: आधार को खाते से लिंक करें।"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "sense": "अल्फ़ा.1",
+  "side": "before",
+  "words": [
+   "टेस्टिंग"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: ऐप की अल्फ़ा टेस्टिंग चल रही है।"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "sense": "सर्किट.1",
+  "side": "before",
+  "words": [
+   "हाउस"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: मंत्री सर्किट हाउस में रुके।"
  }
 ]

@@ -802,7 +802,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1557,7 +1557,7 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },
@@ -1931,8 +1931,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "दूरदर्शन"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -2587,8 +2589,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "विराम"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -3949,8 +3953,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "पठन"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -4764,8 +4770,10 @@
   "subject_match": false,
   "general_only": false,
   "wrong_subject_risk": true,
-  "drafted": false,
-  "draft_matched": [],
+  "drafted": true,
+  "draft_matched": [
+   "परिपथ"
+  ],
   "draft_matched_in_subject": []
  },
  {
@@ -4819,7 +4827,7 @@
   "subject_match": true,
   "general_only": false,
   "wrong_subject_risk": false,
-  "drafted": false,
+  "drafted": true,
   "draft_matched": [],
   "draft_matched_in_subject": []
  },

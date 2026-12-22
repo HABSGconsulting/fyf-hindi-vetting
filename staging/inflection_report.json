@@ -84,6 +84,24 @@
   "reason": "gender unknown: अलामत"
  },
  {
+  "batch": "batch_english_bracketed_02.json",
+  "lemma": "पॉज़",
+  "sense": "पॉज़.1",
+  "reason": "gender unknown: पॉज़"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "lemma": "ऑक्सीजन",
+  "sense": "ऑक्सीजन.1",
+  "reason": "gender unknown: ऑक्सीजन"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "lemma": "सर्जरी",
+  "sense": "सर्जरी.1",
+  "reason": "gender unknown: सर्जरी"
+ },
+ {
   "batch": "batch_wave2_001.json",
   "lemma": "ज़मींदार",
   "sense": "ज़मींदार.1",
@@ -178,5 +196,11 @@
   "lemma": "लेनदार",
   "sense": "लेनदार.1",
   "reason": "gender unknown: लेनदार"
+ },
+ {
+  "batch": "batch_wave2_006.json",
+  "lemma": "आइना",
+  "sense": "आइना.1",
+  "reason": "gender unknown: आइना"
  }
 ]

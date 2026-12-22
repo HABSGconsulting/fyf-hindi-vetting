@@ -394,6 +394,10 @@
       "विनाश"
      ],
      [
+      "बरबादी",
+      "विनाश"
+     ],
+     [
       "बर्बादियाँ",
       "विनाश"
      ],
@@ -410,10 +414,16 @@
      "धन की बर्बादी रोकें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "unattested_forms": [
+     "बरबादी"
+    ],
+    "needs_review": true
    }
   ],
-  "variants": [],
+  "variants": [
+   "बरबादी"
+  ],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",

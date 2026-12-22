@@ -101,6 +101,10 @@ it cannot judge whether a suggestion reads well. Its loanword lists are partial 
 | batch_english_ui_tech_02 | 10 | pass |
 | batch_wave2_001 | 30 | pass |
 | batch_wave2_003 | 29 | pass |
+| batch_english_bracketed_02 | 8 | pass |
+| batch_wave2_005 | 17 | pass |
+| batch_wave2_006 | 29 | pass |
+| batch_wave2_007 | 8 | pass |
 
 ### batch_001 words
 Fixed Deposit, Recurring Deposit, बिल्कुल, चश्मा, रोज़मर्रा, अक़लमंदी, कदर, कमीज़, कैद, फुर्सत, बदतर, ख़ामी, बावजूद, संज्ञानात्मक, विवेकपूर्ण, प्रवृत्ति, पूर्णतः, तिजोरी, मलबा, अफ़वाह, आदत, आराम, आवाज़, औसत, कानूनी, किराया, किश्त, किस्त, कुर्सी, ख़रीद, ख़रीदना, ख़ाली, गिरवी, जमा, ज़ब्त, दस्तावेज़, नक़द, नशा, नीयत, नौकरी, पेशेवर, बजाय, बनाम, बहाना, बाज़ार, बीमा, लिफाफा, शतरंज, शर्त, शहर, शामिल, शिकंजा, शिकार, शोर, संगमरमर, सफ़ाई, सरकार, सलाहकार, सौदा, सौदेबाज़ी, कारोबारी दिन, जबकि, नकदी-प्रवाह, बाजार व्यापकता, मुनाफ़ावसूली, लालफीताशाही, सट्टेबाज़, सट्टेबाज़ी, सरल चलता औसत, हिस्सेदार, हिस्सेदारी, शेयरधारक
@@ -198,7 +202,7 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 बेईमानी, तंगी, गंदगी, नापसंद, बेकारी, बेक़सूर, सादगी, हमदर्द, हमसफ़र, तरफ़दार, दग़ाबाज़, ख़बरदार, शख़्सियत, किरदार, गिरफ़्तार, ज़िद, तैयार, बरबाद, बराबर, ज़ात, साया, निशान, सिलसिला, क़ायम, क़ातिल, क़दम, गुमान, ख़ता, दस्तक, जादू
 
 ## Where to resume
-- Stage 2 (deepening) has had four passes; many single-sense entries remain (`staging/context_depth.json`).
-- Next new batch: `staging/authoring/batch_wave2_005.txt`, from `बदल` (queue_wave2 rank 722), ordered by
-  `staging/corpus_priority.json`. 29 words found in the guides are still undrafted and unlogged.
+- Repair pass done: no overlaps inside an entry, no unexplained blocks. Rules are in `EDITORIAL_DECISIONS.md`.
+- Open: phrase overlaps between different entries (for example `आम` and `आम बजट`) are not checked yet.
+- Open: rulings on the `awaiting_user_ruling` words, then the remaining `queue_wave2.jsonl` words.
 - Run `bash scripts/lexicon/run_checks.sh` unpiped before every commit.

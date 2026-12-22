@@ -463,6 +463,16 @@
   "score": 5
  },
  {
+  "batch": "batch_compounds_and_legal_admin",
+  "lemma": "मिल्कियत",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 5
+ },
+ {
   "batch": "batch_wave2_001",
   "lemma": "ज़मींदार",
   "senses": 1,
@@ -524,19 +534,19 @@
   "score": 5
  },
  {
-  "batch": "batch_002_ambiguous_and_prefixes",
-  "lemma": "रोज़",
-  "senses": 3,
+  "batch": "batch_wave2_006",
+  "lemma": "खूब",
+  "senses": 1,
   "real_counterexample": false,
   "reasons": [
-   "4 current senses in Kaikki"
+   "5 current senses in Kaikki"
   ],
-  "score": 4
+  "score": 5
  },
  {
   "batch": "batch_002_ambiguous_and_prefixes",
-  "lemma": "बाज़ी",
-  "senses": 2,
+  "lemma": "रोज़",
+  "senses": 3,
   "real_counterexample": false,
   "reasons": [
    "4 current senses in Kaikki"
@@ -764,6 +774,16 @@
   "score": 4
  },
  {
+  "batch": "batch_wave2_006",
+  "lemma": "फर्ज",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "4 current senses in Kaikki"
+  ],
+  "score": 4
+ },
+ {
   "batch": "batch_001b_keep_as_is",
   "lemma": "आवाज़",
   "senses": 1,
@@ -797,16 +817,6 @@
   "batch": "batch_001c_keep_as_is_and_mixed",
   "lemma": "जबकि",
   "senses": 1,
-  "real_counterexample": false,
-  "reasons": [
-   "3 current senses in Kaikki"
-  ],
-  "score": 3
- },
- {
-  "batch": "batch_002_ambiguous_and_prefixes",
-  "lemma": "नाज़ुक",
-  "senses": 2,
   "real_counterexample": false,
   "reasons": [
    "3 current senses in Kaikki"
@@ -1154,6 +1164,36 @@
   "score": 3
  },
  {
+  "batch": "batch_wave2_003",
+  "lemma": "मद",
+  "senses": 1,
+  "real_counterexample": true,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "पुल",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "शराब",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "3 current senses in Kaikki"
+  ],
+  "score": 3
+ },
+ {
   "batch": "batch_001a_existing_fixes_and_unsure",
   "lemma": "चश्मा",
   "senses": 1,
@@ -1217,16 +1257,6 @@
   "batch": "batch_001c_keep_as_is_and_mixed",
   "lemma": "शिकंजा",
   "senses": 1,
-  "real_counterexample": false,
-  "reasons": [
-   "2 current senses in Kaikki"
-  ],
-  "score": 2
- },
- {
-  "batch": "batch_002_ambiguous_and_prefixes",
-  "lemma": "आदमी",
-  "senses": 2,
   "real_counterexample": false,
   "reasons": [
    "2 current senses in Kaikki"
@@ -2116,6 +2146,86 @@
  {
   "batch": "batch_wave2_003",
   "lemma": "रसद",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_005",
+  "lemma": "बदल",
+  "senses": 3,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_005",
+  "lemma": "जानी",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "बाद",
+  "senses": 2,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "मेज़",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "ईमान",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "कसम",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "चाकू",
+  "senses": 1,
+  "real_counterexample": false,
+  "reasons": [
+   "2 current senses in Kaikki"
+  ],
+  "score": 2
+ },
+ {
+  "batch": "batch_wave2_006",
+  "lemma": "जिस्म",
   "senses": 1,
   "real_counterexample": false,
   "reasons": [

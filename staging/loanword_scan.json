@@ -166,5 +166,13 @@
   "token": "रोकना",
   "matches": "रोगन",
   "how": "क→ग"
+ },
+ {
+  "where": "batch_wave2_006",
+  "source": "बंद.2",
+  "suggestion": "रोकना",
+  "token": "रोकना",
+  "matches": "रोगन",
+  "how": "क→ग"
  }
 ]
