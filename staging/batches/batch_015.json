@@ -17,6 +17,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "adjective",
@@ -33,8 +44,9 @@
     "examples": [
      "इससे भ्रम पैदा होता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अफ़वाह घबराहट पैदा करना जानती है।"
+    ]
    },
    {
     "id": "पैदा.2",
@@ -95,6 +107,32 @@
     "counterexamples": [
      "नया भ्रम पैदा न करें।"
     ]
+   },
+   {
+    "id": "पैदा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "पैदा करना",
+      "उत्पन्न करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अफ़वाह घबराहट पैदा करना जानती है।"
+    ],
+    "counterexamples": [
+     "इससे भ्रम पैदा होता है।"
+    ]
    }
   ],
   "variants": [],
@@ -108,7 +146,7 @@
  {
   "lemma": "चीज़",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -123,6 +161,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "की"
      ]
     },
     "pos": "noun",
@@ -139,9 +180,36 @@
     "examples": [
      "हर चीज़ महँगी हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "खाने की चीज़ महँगी हुई।"
+    ],
     "inflection_gap": "gender unknown: चीज़"
+   },
+   {
+    "id": "चीज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "खाने की चीज़",
+      "खाद्य पदार्थ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "खाने की चीज़ महँगी हुई।"
+    ],
+    "counterexamples": [
+     "हर चीज़ महँगी हुई।"
+    ]
    }
   ],
   "variants": [],
@@ -260,7 +328,8 @@
       "किए",
       "करें",
       "करो",
-      "कर"
+      "कर",
+      "इनकार"
      ]
     },
     "pos": "adjective",
@@ -366,6 +435,33 @@
     "counterexamples": [
      "कंपनी ने साफ़ कहा।"
     ]
+   },
+   {
+    "id": "साफ़.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "साफ़ इनकार",
+      "स्पष्ट अस्वीकार"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक ने साफ़ इनकार किया।"
+    ],
+    "counterexamples": [
+     "शर्तें साफ़ लिखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -471,7 +567,7 @@
  {
   "lemma": "ज़मीनी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -486,6 +582,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "स्तर",
+      "स्तरों"
      ]
     },
     "pos": "adjective",
@@ -502,8 +602,35 @@
     "examples": [
      "ज़मीनी हालात अलग हैं।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ज़मीनी स्तर पर काम हुआ।"
+    ]
+   },
+   {
+    "id": "ज़मीनी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़मीनी स्तर",
+      "धरातल स्तर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ज़मीनी स्तर पर काम हुआ।"
+    ],
+    "counterexamples": [
+     "ज़मीनी हालात अलग हैं।"
+    ]
    }
   ],
   "variants": [],
@@ -707,7 +834,7 @@
  {
   "lemma": "सफ़ाया",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -722,6 +849,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -738,8 +876,35 @@
     "examples": [
      "बचत का सफ़ाया हो गया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ठगों का सफ़ाया करना कठिन है।"
+    ]
+   },
+   {
+    "id": "सफ़ाया.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सफ़ाया करना",
+      "पूर्णतः हटाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ठगों का सफ़ाया करना कठिन है।"
+    ],
+    "counterexamples": [
+     "बचत का सफ़ाया हो गया।"
+    ]
    }
   ],
   "variants": [],
@@ -807,7 +972,7 @@
  {
   "lemma": "ख़ामोश",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -822,6 +987,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "रहना",
+      "रहता",
+      "रहती",
+      "रहते",
+      "रहा",
+      "रही",
+      "रहे",
+      "रहें",
+      "रहो"
      ]
     },
     "pos": "adjective",
@@ -836,10 +1012,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "कंपनी ख़ामोश रही।"
+     "कंपनी इस पर ख़ामोश है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "सेबी ख़ामोश रहना नहीं चाहता।"
+    ]
+   },
+   {
+    "id": "ख़ामोश.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़ामोश रहना",
+      "चुप रहना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सेबी ख़ामोश रहना नहीं चाहता।"
+    ],
+    "counterexamples": [
+     "कंपनी इस पर ख़ामोश है।"
+    ]
    }
   ],
   "variants": [],
@@ -1000,7 +1203,7 @@
  {
   "lemma": "दरकार",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1015,6 +1218,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "की"
      ]
     },
     "pos": "noun",
@@ -1029,10 +1235,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "पूँजी की दरकार है।"
+     "उन्हें सहायता दरकार थी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अधिक पूँजी की दरकार है।"
+    ]
+   },
+   {
+    "id": "दरकार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "की दरकार है",
+      "की आवश्यकता है"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अधिक पूँजी की दरकार है।"
+    ],
+    "counterexamples": [
+     "उन्हें सहायता दरकार थी।"
+    ]
    }
   ],
   "variants": [],
@@ -1192,7 +1425,7 @@
  {
   "lemma": "नाज़",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1207,6 +1440,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1223,8 +1467,35 @@
     "examples": [
      "हमें आप पर नाज़ है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "देश को उन पर नाज़ करना चाहिए।"
+    ]
+   },
+   {
+    "id": "नाज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "नाज़ करना",
+      "गर्व करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "देश को उन पर नाज़ करना चाहिए।"
+    ],
+    "counterexamples": [
+     "हमें आप पर नाज़ है।"
+    ]
    }
   ],
   "variants": [],
