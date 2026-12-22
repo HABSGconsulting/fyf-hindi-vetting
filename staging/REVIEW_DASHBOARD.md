@@ -8,6 +8,14 @@ Every entry is an unreviewed draft. Passing the validator does not show that a s
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
+## Government glossary check still pending (58 English entries)
+These are banking, tax or law terms. padkosh has no such subjects, so check them against RBI, tax and legal
+glossaries. A missing CSTT match here is not a failed check.
+
+टैक्स-हार्वेस्टिंग, ट्रांसफर, फिक्स्ड, बैंक, लोन, रिटर्न, इंटरेस्ट, इक्विटी, शेयर, फंड, म्यूचुअल फंड, एसआईपी, ईएमआई, एनएवी, आईपीओ, इश्यू, लिस्टिंग, प्रीमियम, टर्म इंश्योरेंस, पॉलिसी, बॉन्ड, डेरिवेटिव, ऑप्शन, कॉल ऑप्शन, पुट ऑप्शन, फ्यूचर्स, मार्जिन, मार्जिन कॉल, ब्रोकर, ब्रोकिंग, डीमैट, प्रमोटर, शेयरहोल्डिंग, बोनस, कमीशन, चार्ज, कस्टम, ड्यूटी, ऑडिट, जर्नल, लेजर, एंट्री, बैलेंस शीट, क्रेडिट स्कोर, अनसिक्योर्ड, अनक्लेम्ड, लॉक-इन, गारंटी, गारंटीड, लाइसेंस, रेगुलेशन, सर्कुलर, फाइलिंग, सर्किट ब्रेकर, शॉर्ट सेलिंग, कंपनी, पासबुक, केस
+
+## CSTT hits from a relevant subject: 60 drafted terms (listed in section 5)
+
 ## 1. Needs review (110 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|

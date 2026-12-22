@@ -13,6 +13,8 @@ from inflect import expand, unattested
 
 KEYS = {"next": "next_any", "prev": "prev_any", "!next": "not_next_any", "!prev": "not_prev_any"}
 TODAY = "2026-12-22"
+# English banking, tax and law terms that the CSTT dump cannot check.
+MANUAL_CHECK = set((DATA / "rbi_tax_legal_terms.txt").read_text(encoding="utf-8").split(";"))
 UNCONFIRMED = {folded(w) for w in "तिजोरी दिवालिया मलबा घटिया बहीखाता बही-खाता बारात रूपी".split()}
 
 
@@ -65,6 +67,10 @@ def compile_file(path):
         if key in UNCONFIRMED and not confirmed:
             for sense in entry["senses"]:
                 sense["needs_review"] = True
+    if "english" in path.stem:
+        for entry in entries.values():
+            if entry["lemma"] in MANUAL_CHECK:
+                entry["gov_glossary_check"] = "pending_manual_rbi_tax_legal"
     return list(entries.values())
 
 

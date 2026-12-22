@@ -32,6 +32,7 @@ def main():
     none = [r["lemma"] for r in cstt if r["level"] in ("none", "substring")]
     other = [r["lemma"] for r in cstt if r.get("wrong_subject_risk")]
     senses = [s for _, e in entries for s in e["senses"]]
+    pending = [e["lemma"] for _, e in entries if e.get("gov_glossary_check")]
     text = f"""# Review dashboard
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
@@ -41,6 +42,14 @@ Every entry is an unreviewed draft. Passing the validator does not show that a s
 - Senses marked `counterexample_needed`: {sum(bool(s.get("counterexample_needed")) for s in senses)}
 - Loanwords found in any replacement or alternative: **{len(leaks)}**
   (checked against the pipeline's own loanword lists, which are incomplete)
+
+## Government glossary check still pending ({len(pending)} English entries)
+These are banking, tax or law terms. padkosh has no such subjects, so check them against RBI, tax and legal
+glossaries. A missing CSTT match here is not a failed check.
+
+{", ".join(pending)}
+
+## CSTT hits from a relevant subject: {len(subject)} drafted terms (listed in section 5)
 
 ## 1. Needs review ({len(review)} senses)
 {table(["Batch", "Source", "Suggestion", "Why"], review)}
