@@ -505,7 +505,16 @@
       "मैनेजर",
       "मैनेजरों",
       "हाउस",
-      "हाउसों"
+      "हाउसों",
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ],
      "not_prev_any": [
       "आपात"
@@ -606,6 +615,34 @@
     "agreement_check": false,
     "examples": [
      "छह महीने का आपात फंड रखें।"
+    ],
+    "counterexamples": [
+     "यह फंड पुराना है।"
+    ]
+   },
+   {
+    "id": "फंड.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "फंड करना",
+      "धन देना"
+     ]
+    ],
+    "alternatives": [
+     "वित्तपोषण करना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बैंक ने परियोजना को फंड करना माना।"
     ],
     "counterexamples": [
      "यह फंड पुराना है।"
@@ -3940,7 +3977,7 @@
  {
   "lemma": "बोनस",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -3954,6 +3991,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "शेयर",
+      "शेयरों"
      ]
     },
     "pos": "noun",
@@ -3972,8 +4013,36 @@
     "examples": [
      "कंपनी ने बोनस दिया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "कंपनी ने बोनस शेयर दिए।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बोनस.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बोनस शेयर",
+      "अधिलाभ अंश (Bonus Shares)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी ने बोनस शेयर दिए।"
+    ],
+    "counterexamples": [
+     "कंपनी ने बोनस दिया।"
+    ],
     "needs_review": true
    }
   ],
@@ -4264,7 +4333,7 @@
  {
   "lemma": "ऑडिट",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -4278,6 +4347,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "रिपोर्ट"
      ]
     },
     "pos": "noun",
@@ -4296,8 +4368,35 @@
     "examples": [
      "खातों का ऑडिट हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ऑडिट रिपोर्ट पढ़ें।"
+    ]
+   },
+   {
+    "id": "ऑडिट.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ऑडिट रिपोर्ट",
+      "लेखा-परीक्षा प्रतिवेदन (Audit Report)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ऑडिट रिपोर्ट पढ़ें।"
+    ],
+    "counterexamples": [
+     "खातों का ऑडिट हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -5008,7 +5107,7 @@
  {
   "lemma": "सर्कुलर",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -5022,6 +5121,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "जारी"
      ]
     },
     "pos": "noun",
@@ -5040,8 +5142,35 @@
     "examples": [
      "सेबी का सर्कुलर पढ़ें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "सेबी ने सर्कुलर जारी करना उचित समझा।"
+    ]
+   },
+   {
+    "id": "सर्कुलर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सर्कुलर जारी करना",
+      "परिपत्र निर्गत करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सेबी ने सर्कुलर जारी करना उचित समझा।"
+    ],
+    "counterexamples": [
+     "सेबी का सर्कुलर पढ़ें।"
+    ]
    }
   ],
   "variants": [],
@@ -6180,7 +6309,7 @@
  {
   "lemma": "डिजिटल",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -6194,6 +6323,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "गिरफ्तारी"
      ]
     },
     "pos": "adjective",
@@ -6208,8 +6340,36 @@
     "examples": [
      "डिजिटल लेन-देन बढ़े।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "डिजिटल गिरफ़्तारी एक ठगी है।"
+    ]
+   },
+   {
+    "id": "डिजिटल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "डिजिटल गिरफ़्तारी",
+      "अंकीय बंदीकरण का छल (Digital Arrest)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "डिजिटल गिरफ़्तारी एक ठगी है।"
+    ],
+    "counterexamples": [
+     "डिजिटल लेन-देन बढ़े।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
