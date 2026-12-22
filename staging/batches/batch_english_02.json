@@ -546,7 +546,7 @@
  {
   "lemma": "टर्म",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -562,8 +562,11 @@
       "तो"
      ],
      "not_next_any": [
-      "इंश्योरेंस",
-      "प्लान"
+      "प्लान",
+      "इंश्योरेंसों",
+      "लोन",
+      "लोनों",
+      "इंश्योरेंस"
      ]
     },
     "pos": "noun",
@@ -586,6 +589,32 @@
     ],
     "counterexamples": [
      "टर्म इंश्योरेंस सस्ता होता है।"
+    ]
+   },
+   {
+    "id": "टर्म.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टर्म लोन",
+      "सावधि ऋण (Term Loan)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "व्यापार के लिए टर्म लोन लिया।"
+    ],
+    "counterexamples": [
+     "ऋण का टर्म पाँच साल है।"
     ]
    }
   ],
