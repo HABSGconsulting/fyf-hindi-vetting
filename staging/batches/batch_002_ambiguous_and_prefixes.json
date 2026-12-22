@@ -1506,7 +1506,7 @@
  {
   "lemma": "रुख़",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1521,6 +1521,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1542,8 +1553,36 @@
     "examples": [
      "बैंक का रुख़ बदल गया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "निवेशकों ने सोने की ओर रुख़ करना शुरू किया।"
+    ]
+   },
+   {
+    "id": "रुख़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रुख़ करना",
+      "ओर जाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेशकों ने सोने की ओर रुख़ करना शुरू किया।"
+    ],
+    "counterexamples": [
+     "बैंक का रुख़ बदल गया।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -2206,7 +2245,7 @@
  {
   "lemma": "कमज़ोर",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "policy"
@@ -2221,6 +2260,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "पड़ना",
+      "पड़ता",
+      "पड़ती",
+      "पड़ते",
+      "पड़ा",
+      "पड़ी",
+      "पड़े",
+      "पड़ें",
+      "पड़ो"
      ]
     },
     "pos": "adjective",
@@ -2237,8 +2287,35 @@
     "examples": [
      "रुपया कमज़ोर हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "तेजी का ज़ोर कमज़ोर पड़ना संकेत है।"
+    ]
+   },
+   {
+    "id": "कमज़ोर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "कमज़ोर पड़ना",
+      "ढीला पड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तेजी का ज़ोर कमज़ोर पड़ना संकेत है।"
+    ],
+    "counterexamples": [
+     "रुपया कमज़ोर हुआ।"
+    ]
    }
   ],
   "variants": [],
