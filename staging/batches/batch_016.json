@@ -37,7 +37,8 @@
       "ठोकी",
       "ठोके",
       "ठोकें",
-      "ठोको"
+      "ठोको",
+      "प्रपत्र"
      ]
     },
     "pos": "noun",
@@ -146,6 +147,32 @@
      "बीमा दावा समय पर करें।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "दावा.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दावा प्रपत्र",
+      "अध्यर्थन-पत्र (Claim Form)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दावा प्रपत्र भरकर दें।"
+    ],
+    "counterexamples": [
+     "बीमा दावा समय पर करें।"
+    ]
    }
   ],
   "variants": [],
@@ -159,7 +186,7 @@
  {
   "lemma": "हक",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -174,6 +201,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "में"
      ]
     },
     "pos": "noun",
@@ -194,8 +224,35 @@
     "examples": [
      "यह आपका हक है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "फ़ैसला उसके हक में आया।"
+    ]
+   },
+   {
+    "id": "हक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हक में",
+      "पक्ष में"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "फ़ैसला उसके हक में आया।"
+    ],
+    "counterexamples": [
+     "यह आपका हक है।"
+    ]
    }
   ],
   "variants": [],
@@ -209,7 +266,7 @@
  {
   "lemma": "अर्जी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -224,6 +281,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -248,8 +316,35 @@
     "examples": [
      "अर्जी जमा करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ऋण के लिए अर्जी देना होगा।"
+    ]
+   },
+   {
+    "id": "अर्जी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "अर्जी देना",
+      "आवेदन करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ऋण के लिए अर्जी देना होगा।"
+    ],
+    "counterexamples": [
+     "अर्जी जमा करें।"
+    ]
    }
   ],
   "variants": [],
@@ -335,6 +430,9 @@
      ],
      "not_next_any": [
       "स्ट्रीट"
+     ],
+     "not_prev_any": [
+      "बीमा"
      ]
     },
     "pos": "noun",
@@ -385,6 +483,32 @@
      "दलाल शुल्क लेता है।"
     ],
     "needs_review": true
+   },
+   {
+    "id": "दलाल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बीमा दलाल",
+      "आश्वासन अभिकर्ता (Insurance Broker)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बीमा दलाल ने योजना बताई।"
+    ],
+    "counterexamples": [
+     "दलाल शुल्क लेता है।"
+    ]
    }
   ],
   "variants": [],
@@ -445,7 +569,7 @@
  {
   "lemma": "मसला",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -460,6 +584,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "सुलझाना",
+      "सुलझाता",
+      "सुलझाती",
+      "सुलझाते",
+      "सुलझाया",
+      "सुलझाई",
+      "सुलझाए",
+      "सुलझाएँ",
+      "सुलझाओ"
      ]
     },
     "pos": "noun",
@@ -484,8 +619,35 @@
     "examples": [
      "मसला सुलझा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पंचायत ने मसला सुलझाना चाहा।"
+    ]
+   },
+   {
+    "id": "मसला.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मसला सुलझाना",
+      "विवाद निपटाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पंचायत ने मसला सुलझाना चाहा।"
+    ],
+    "counterexamples": [
+     "मसला सुलझा।"
+    ]
    }
   ],
   "variants": [],
@@ -652,7 +814,7 @@
  {
   "lemma": "रसीद",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -667,6 +829,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "काटना",
+      "काटता",
+      "काटती",
+      "काटते",
+      "काटा",
+      "काटी",
+      "काटे",
+      "काटें",
+      "काटो"
      ]
     },
     "pos": "noun",
@@ -691,8 +864,35 @@
     "examples": [
      "हर भुगतान की रसीद लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "दुकानदार को रसीद काटना चाहिए।"
+    ]
+   },
+   {
+    "id": "रसीद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रसीद काटना",
+      "पावती बनाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दुकानदार को रसीद काटना चाहिए।"
+    ],
+    "counterexamples": [
+     "हर भुगतान की रसीद लें।"
+    ]
    }
   ],
   "variants": [],
@@ -723,7 +923,10 @@
       "तो"
      ],
      "not_next_any": [
-      "पर"
+      "पर",
+      "मुद्रा",
+      "मुद्राएँ",
+      "मुद्राओं"
      ]
     },
     "pos": "noun",
@@ -775,6 +978,32 @@
     "counterexamples": [
      "कागज सँभालकर रखें।"
     ]
+   },
+   {
+    "id": "कागज.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कागज मुद्रा",
+      "पत्र मुद्रा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कागज मुद्रा का चलन है।"
+    ],
+    "counterexamples": [
+     "कागज सँभालकर रखें।"
+    ]
    }
   ],
   "variants": [],
@@ -788,7 +1017,7 @@
  {
   "lemma": "गवाही",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -803,6 +1032,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -827,8 +1067,35 @@
     "examples": [
      "गवाही दर्ज हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने अदालत में गवाही देना माना।"
+    ]
+   },
+   {
+    "id": "गवाही.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "गवाही देना",
+      "साक्ष्य देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने अदालत में गवाही देना माना।"
+    ],
+    "counterexamples": [
+     "गवाही दर्ज हुई।"
+    ]
    }
   ],
   "variants": [],
@@ -842,7 +1109,7 @@
  {
   "lemma": "कार्रवाई",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -857,6 +1124,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "कानूनी"
      ]
     },
     "pos": "noun",
@@ -881,8 +1151,35 @@
     "examples": [
      "बैंक ने कार्रवाई की।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बैंक कानूनी कार्रवाई कर सकता है।"
+    ]
+   },
+   {
+    "id": "कार्रवाई.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कानूनी कार्रवाई",
+      "विधिक कार्यवाही"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक कानूनी कार्रवाई कर सकता है।"
+    ],
+    "counterexamples": [
+     "बैंक ने कार्रवाई की।"
+    ]
    }
   ],
   "variants": [],
@@ -970,6 +1267,9 @@
       "करें",
       "करो",
       "पूरी"
+     ],
+     "not_prev_any": [
+      "की"
      ]
     },
     "pos": "noun",
@@ -992,7 +1292,7 @@
     ],
     "agreement_check": false,
     "examples": [
-     "धन की कमी हुई।"
+     "इस वर्ष वर्षा में कमी रही।"
     ],
     "counterexamples": [
      "खर्च में कमी करना कठिन है।"
@@ -1021,7 +1321,7 @@
      "खर्च में कमी करना कठिन है।"
     ],
     "counterexamples": [
-     "धन की कमी हुई।"
+     "इस वर्ष वर्षा में कमी रही।"
     ]
    },
    {
@@ -1047,7 +1347,33 @@
      "बचत से कमी पूरी करना आसान हुआ।"
     ],
     "counterexamples": [
-     "धन की कमी हुई।"
+     "इस वर्ष वर्षा में कमी रही।"
+    ]
+   },
+   {
+    "id": "कमी.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "की कमी",
+      "का अभाव"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "जानकारी की कमी से हानि होती है।"
+    ],
+    "counterexamples": [
+     "इस वर्ष वर्षा में कमी रही।"
     ]
    }
   ],
@@ -1185,7 +1511,7 @@
  {
   "lemma": "दवा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1200,6 +1526,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "दुकान",
+      "दुकानें",
+      "दुकानों"
      ]
     },
     "pos": "noun",
@@ -1224,8 +1555,36 @@
     "examples": [
      "दवा महँगी हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पास में दवा दुकान है।"
+    ]
+   },
+   {
+    "id": "दवा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दवा दुकान",
+      "औषधि भंडार"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पास में दवा दुकान है।"
+    ],
+    "counterexamples": [
+     "दवा महँगी हुई।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1386,7 +1745,7 @@
  {
   "lemma": "दर्द",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1401,6 +1760,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "सिर"
      ]
     },
     "pos": "noun",
@@ -1421,8 +1783,37 @@
     "examples": [
      "घुटने का दर्द बढ़ा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कागज़ी काम सिर दर्द बन गया।"
+    ]
+   },
+   {
+    "id": "दर्द.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सिर दर्द",
+      "शिरोवेदना"
+     ]
+    ],
+    "alternatives": [
+     "सिर की पीड़ा"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "कागज़ी काम सिर दर्द बन गया।"
+    ],
+    "counterexamples": [
+     "घुटने का दर्द बढ़ा।"
+    ]
    }
   ],
   "variants": [],
@@ -1436,7 +1827,7 @@
  {
   "lemma": "खून",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1451,6 +1842,18 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो",
+      "पसीने"
      ]
     },
     "pos": "noun",
@@ -1469,10 +1872,64 @@
     ],
     "agreement_check": false,
     "examples": [
-     "खून की जाँच कराएँ।"
+     "घाव से खून बहा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "लालच में खून करना तक हुआ।"
+    ]
+   },
+   {
+    "id": "खून.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "खून करना",
+      "हत्या करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "लालच में खून करना तक हुआ।"
+    ],
+    "counterexamples": [
+     "घाव से खून बहा।"
+    ]
+   },
+   {
+    "id": "खून.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "खून पसीने की कमाई",
+      "कठिन परिश्रम की कमाई"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह खून पसीने की कमाई है।"
+    ],
+    "counterexamples": [
+     "घाव से खून बहा।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1486,7 +1943,7 @@
  {
   "lemma": "दिमाग",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1501,6 +1958,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "लगाना",
+      "लगाता",
+      "लगाती",
+      "लगाते",
+      "लगाया",
+      "लगाई",
+      "लगाए",
+      "लगाएँ",
+      "लगाओ"
      ]
     },
     "pos": "noun",
@@ -1521,8 +1989,37 @@
     "examples": [
      "दिमाग शांत रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "निवेश में दिमाग लगाना पड़ता है।"
+    ]
+   },
+   {
+    "id": "दिमाग.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "दिमाग लगाना",
+      "विचार करना"
+     ]
+    ],
+    "alternatives": [
+     "बुद्धि लगाना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "निवेश में दिमाग लगाना पड़ता है।"
+    ],
+    "counterexamples": [
+     "दिमाग शांत रखें।"
+    ]
    }
   ],
   "variants": [],
@@ -1590,7 +2087,7 @@
  {
   "lemma": "हवा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1605,6 +2102,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "निकलना"
      ]
     },
     "pos": "noun",
@@ -1629,11 +2129,39 @@
     "examples": [
      "हवा प्रदूषित है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "तेजी की हवा निकलना तय था।"
+    ],
     "unattested_forms": [
      "वायुें",
      "वायुों"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "हवा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हवा निकलना",
+      "दम निकलना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तेजी की हवा निकलना तय था।"
+    ],
+    "counterexamples": [
+     "हवा प्रदूषित है।"
     ],
     "needs_review": true
    }
