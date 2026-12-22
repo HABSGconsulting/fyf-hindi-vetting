@@ -56,7 +56,7 @@
  {
   "lemma": "उम्मीद",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -71,6 +71,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "रखना",
+      "रखता",
+      "रखती",
+      "रखते",
+      "रखा",
+      "रखी",
+      "रखे",
+      "रखें",
+      "रखो"
      ]
     },
     "pos": "noun",
@@ -95,8 +106,35 @@
     "examples": [
      "अधिक प्रतिफल की उम्मीद न करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पक्के लाभ की उम्मीद रखना भूल है।"
+    ]
+   },
+   {
+    "id": "उम्मीद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "उम्मीद रखना",
+      "आशा रखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पक्के लाभ की उम्मीद रखना भूल है।"
+    ],
+    "counterexamples": [
+     "अधिक प्रतिफल की उम्मीद न करें।"
+    ]
    }
   ],
   "variants": [],
@@ -607,7 +645,7 @@
  {
   "lemma": "वक़्त",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -622,6 +660,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "पर"
      ]
     },
     "pos": "noun",
@@ -640,10 +681,37 @@
     ],
     "agreement_check": false,
     "examples": [
-     "भुगतान वक़्त पर करें।"
+     "वक़्त बदल चुका है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "किश्त वक़्त पर भरें।"
+    ]
+   },
+   {
+    "id": "वक़्त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "वक़्त पर",
+      "समय पर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किश्त वक़्त पर भरें।"
+    ],
+    "counterexamples": [
+     "वक़्त बदल चुका है।"
+    ]
    }
   ],
   "variants": [],
@@ -905,7 +973,7 @@
  {
   "lemma": "ख़तरा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -920,6 +988,18 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "उठाना",
+      "उठाता",
+      "उठाती",
+      "उठाते",
+      "उठाया",
+      "उठाई",
+      "उठाए",
+      "उठाएँ",
+      "उठाओ",
+      "की"
      ]
     },
     "pos": "noun",
@@ -944,8 +1024,61 @@
     "examples": [
      "एक ही जगह सारा धन रखने में ख़तरा है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अधिक लाभ को ख़तरा उठाना पड़ता है।"
+    ]
+   },
+   {
+    "id": "ख़तरा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़तरा उठाना",
+      "जोखिम उठाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अधिक लाभ को ख़तरा उठाना पड़ता है।"
+    ],
+    "counterexamples": [
+     "एक ही जगह सारा धन रखने में ख़तरा है।"
+    ]
+   },
+   {
+    "id": "ख़तरा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़तरे की घंटी",
+      "चेतावनी का संकेत"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह ख़तरे की घंटी है।"
+    ],
+    "counterexamples": [
+     "एक ही जगह सारा धन रखने में ख़तरा है।"
+    ]
    }
   ],
   "variants": [],
@@ -1353,7 +1486,7 @@
  {
   "lemma": "तजुर्बा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1390,8 +1523,35 @@
     "examples": [
      "निवेश का तजुर्बा धीरे आता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "तजुर्बेकार निवेशक घबराता नहीं।"
+    ]
+   },
+   {
+    "id": "तजुर्बा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तजुर्बेकार",
+      "अनुभवी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तजुर्बेकार निवेशक घबराता नहीं।"
+    ],
+    "counterexamples": [
+     "निवेश का तजुर्बा धीरे आता है।"
+    ]
    }
   ],
   "variants": [],
@@ -1575,7 +1735,7 @@
  {
   "lemma": "सवाल",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1590,6 +1750,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1610,8 +1781,61 @@
     "examples": [
      "निवेश से पहले सवाल पूछें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "शुल्क पर सवाल करना आपका अधिकार है।"
+    ]
+   },
+   {
+    "id": "सवाल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सवाल करना",
+      "प्रश्न करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शुल्क पर सवाल करना आपका अधिकार है।"
+    ],
+    "counterexamples": [
+     "निवेश से पहले सवाल पूछें।"
+    ]
+   },
+   {
+    "id": "सवाल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सवालिया निशान",
+      "प्रश्न-चिह्न"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस लेखे पर सवालिया निशान लगा।"
+    ],
+    "counterexamples": [
+     "निवेश से पहले सवाल पूछें।"
+    ]
    }
   ],
   "variants": [],
@@ -2445,7 +2669,7 @@
  {
   "lemma": "सलाह",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -2460,6 +2684,20 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "लेना",
+      "लेता",
+      "लेती",
+      "लेते",
+      "लिया",
+      "ली",
+      "लिए",
+      "लें",
+      "लो",
+      "मशविरा",
+      "मशविरे",
+      "मशविरों"
      ]
     },
     "pos": "noun",
@@ -2484,8 +2722,61 @@
     "examples": [
      "किसी की सलाह पर आँख मूँदकर न चलें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बड़ा निवेश करने से पहले सलाह लेना अच्छा है।"
+    ]
+   },
+   {
+    "id": "सलाह.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सलाह लेना",
+      "परामर्श लेना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बड़ा निवेश करने से पहले सलाह लेना अच्छा है।"
+    ],
+    "counterexamples": [
+     "किसी की सलाह पर आँख मूँदकर न चलें।"
+    ]
+   },
+   {
+    "id": "सलाह.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सलाह मशविरा",
+      "विचार-विमर्श"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "परिवार से सलाह मशविरा करें।"
+    ],
+    "counterexamples": [
+     "किसी की सलाह पर आँख मूँदकर न चलें।"
+    ]
    }
   ],
   "variants": [],
