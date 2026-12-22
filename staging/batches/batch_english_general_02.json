@@ -408,7 +408,8 @@
      ],
      "not_within": [
       "लाइव भाव",
-      "लाइव प्रसारण"
+      "लाइव प्रसारण",
+      "लाइव देखें"
      ]
     },
     "pos": "adjective",
@@ -421,7 +422,7 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "भाव लाइव देखें।"
+     "यह मैच लाइव है।"
     ],
     "counterexamples": [
      "लाइव भाव देखकर आदेश दें।"
@@ -451,7 +452,7 @@
      "लाइव भाव देखकर आदेश दें।"
     ],
     "counterexamples": [
-     "भाव लाइव देखें।"
+     "यह मैच लाइव है।"
     ]
    },
    {
@@ -477,8 +478,34 @@
      "संसद का लाइव प्रसारण देखा।"
     ],
     "counterexamples": [
-     "भाव लाइव देखें।"
+     "यह मैच लाइव है।"
     ]
+   },
+   {
+    "id": "लाइव.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "लाइव देखें",
+      "तत्काल आँकड़े देखें"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पूरी तालिका लाइव देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

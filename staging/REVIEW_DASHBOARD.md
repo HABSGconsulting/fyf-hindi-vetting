@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1053, senses: 1576 (1.50 per entry)
-- Senses with a different-sense counterexample: 814
-- Senses marked `counterexample_needed`: 762
+- Entries: 1053, senses: 1581 (1.50 per entry)
+- Senses with a different-sense counterexample: 816
+- Senses marked `counterexample_needed`: 765
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ glossaries. A missing CSTT match here is not a failed check.
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (295 senses)
+## 1. Needs review (300 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) | marked |
@@ -121,6 +121,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_03 | कैपिटुलेशन | घबराकर बिकवाली (Capitulation) | marked |
 | batch_english_bracketed | बैंक | अधिकोष (Bank) | marked |
 | batch_english_bracketed | पावर बैंक | सुवाह्य विद्युत-भंडार (Power Bank) | marked |
+| batch_english_bracketed | टोटल रिटर्न | कुल प्रतिफल (Total Return) | marked |
 | batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | marked |
 | batch_english_bracketed | इक्विटी शेयर | साम्य अंश (Equity Share) | marked |
 | batch_english_bracketed | शेयर की गई | साझा की गई | marked |
@@ -178,6 +179,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_english_general_01 | मास्क | मुखावरण (Mask) | marked |
 | batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) | marked |
 | batch_english_general_02 | लाइव | सीधा प्रसारण (Live) | marked |
+| batch_english_general_02 | लाइव देखें | तत्काल आँकड़े देखें | marked |
 | batch_english_general_02 | हैंडल करें | सँभालें (Handle) | marked |
 | batch_english_ui_tech_01 | अनइंस्टॉल करें | हटाएँ (Uninstall) | marked |
 | batch_english_ui_tech_01 | अनसब्सक्राइब करें | सदस्यता छोड़ें (Unsubscribe) | marked |
@@ -215,6 +217,7 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_wave2_002 | तैयार करना | रचना | marked |
 | batch_wave2_002 | बराबर आता रहा | निरंतर आता रहा | marked |
 | batch_wave2_002 | सिलसिले में | के संबंध में | marked |
+| batch_wave2_002 | क़दम उठाने | उपाय करने | marked |
 | batch_wave2_002 | दस्तक | खटखटाहट | marked |
 | batch_wave2_003 | बदला | परिवर्तित हुआ | marked |
 | batch_wave2_003 | बदला जाता | परिवर्तित किया जाता | marked |
@@ -303,6 +306,8 @@ glossaries. A missing CSTT match here is not a failed check.
 | batch_wave2_006 | बंद स्तर | समापन स्तर | marked |
 | batch_wave2_006 | बंद करना | रोकना | marked |
 | batch_wave2_006 | बंद होना | रुक जाना | marked |
+| batch_wave2_006 | बंद मूल्य | समापन मूल्य (Closing Price) | marked |
+| batch_wave2_006 | बंद होना | समाप्त होना | marked |
 | batch_wave2_006 | औसतन | सामान्यतः | marked |
 | batch_wave2_006 | नरम रुख | उदार दृष्टिकोण | marked |
 | batch_wave2_006 | मेज़ | पटल | marked |
