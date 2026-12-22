@@ -152,7 +152,7 @@
  {
   "lemma": "ऐतबार",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -167,6 +167,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -187,8 +198,35 @@
     "examples": [
      "अनजान संदेश पर ऐतबार न करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अनजान पर ऐतबार करना ठीक नहीं।"
+    ]
+   },
+   {
+    "id": "ऐतबार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ऐतबार करना",
+      "विश्वास करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अनजान पर ऐतबार करना ठीक नहीं।"
+    ],
+    "counterexamples": [
+     "अनजान संदेश पर ऐतबार न करें।"
+    ]
    }
   ],
   "variants": [],
@@ -1185,7 +1223,7 @@
  {
   "lemma": "ज़िंदगी",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -1200,6 +1238,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "भर"
      ]
     },
     "pos": "noun",
@@ -1220,10 +1261,38 @@
     "alternatives": [],
     "agreement_check": true,
     "examples": [
-     "ज़िंदगी भर की बचत सँभालें।"
+     "ज़िंदगी अनिश्चित है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने ज़िंदगी भर बचत की।"
+    ]
+   },
+   {
+    "id": "ज़िंदगी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़िंदगी भर",
+      "आजीवन"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने ज़िंदगी भर बचत की।"
+    ],
+    "counterexamples": [
+     "ज़िंदगी अनिश्चित है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -2042,7 +2111,7 @@
  {
   "lemma": "तकलीफ़",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -2057,6 +2126,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -2081,8 +2161,35 @@
     "examples": [
      "किश्त भरने में तकलीफ़ हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "छिपे शुल्क तकलीफ़ देना जानते हैं।"
+    ]
+   },
+   {
+    "id": "तकलीफ़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तकलीफ़ देना",
+      "कष्ट देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "छिपे शुल्क तकलीफ़ देना जानते हैं।"
+    ],
+    "counterexamples": [
+     "किश्त भरने में तकलीफ़ हुई।"
+    ]
    }
   ],
   "variants": [],
