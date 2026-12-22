@@ -951,7 +951,7 @@
  {
   "lemma": "फ़ोन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "ui_tech"
   ],
@@ -965,6 +965,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -983,9 +994,36 @@
     "examples": [
      "फ़ोन पर पिन न बताएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "ठग बैंक बनकर फ़ोन करना जानते हैं।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "फ़ोन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "फ़ोन करना",
+      "दूरभाष करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ठग बैंक बनकर फ़ोन करना जानते हैं।"
+    ],
+    "counterexamples": [
+     "फ़ोन पर पिन न बताएँ।"
+    ]
    }
   ],
   "variants": [],
