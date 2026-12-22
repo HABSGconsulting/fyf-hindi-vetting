@@ -1,0 +1,700 @@
+[
+ {
+  "lemma": "बैंक",
+  "english": "Bank",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "लोन",
+  "english": "Loan",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "रिटर्न",
+  "english": "Return",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "इंटरेस्ट",
+  "english": "Interest",
+  "term_found": true,
+  "matched": [
+   "ब्याज"
+  ]
+ },
+ {
+  "lemma": "इक्विटी",
+  "english": "Equity",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "शेयर",
+  "english": "Share",
+  "term_found": true,
+  "matched": [
+   "अंश"
+  ]
+ },
+ {
+  "lemma": "फंड",
+  "english": "Fund",
+  "term_found": true,
+  "matched": [
+   "निधि"
+  ]
+ },
+ {
+  "lemma": "म्यूचुअल फंड",
+  "english": "Mutual Fund",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "म्यूच्यूअल",
+  "english": "Mutual",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "म्यूचुअल",
+  "english": "Mutual",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "एसआईपी",
+  "english": "SIP",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "ईएमआई",
+  "english": "EMI",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "एनएवी",
+  "english": "NAV",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "आईपीओ",
+  "english": "IPO",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "ज़ीएमपी",
+  "english": "Grey Market Premium",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "इश्यू",
+  "english": "Issue",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "लिस्टिंग",
+  "english": "Listing",
+  "term_found": true,
+  "matched": [
+   "सूचीकरण"
+  ]
+ },
+ {
+  "lemma": "प्रीमियम",
+  "english": "Premium",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "टर्म इंश्योरेंस",
+  "english": "Term Insurance",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "पॉलिसी",
+  "english": "Policy",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "पोर्टफोलियो",
+  "english": "Portfolio",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "बॉन्ड",
+  "english": "Bond",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "डेरिवेटिव",
+  "english": "Derivative",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "ऑप्शन",
+  "english": "Option",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "कॉल ऑप्शन",
+  "english": "Call Option",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "पुट ऑप्शन",
+  "english": "Put Option",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "फ्यूचर्स",
+  "english": "Futures",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "हेज",
+  "english": "Hedge",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "हेजिंग",
+  "english": "Hedging",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "आर्बिट्रेज",
+  "english": "Arbitrage",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "लीवरेज",
+  "english": "Leverage",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "मार्जिन",
+  "english": "Margin",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "मार्जिन कॉल",
+  "english": "Margin Call",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "स्टॉप-लॉस",
+  "english": "Stop-loss",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "स्टॉपलॉस",
+  "english": "Stop-loss",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "स्ट्राइक प्राइस",
+  "english": "Strike Price",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "एक्सपायरी",
+  "english": "Expiry",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "ओपन इंटरेस्ट",
+  "english": "Open Interest",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "इंट्राडे",
+  "english": "Intraday",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "ट्रेडर",
+  "english": "Trader",
+  "term_found": true,
+  "matched": [
+   "व्यापारी"
+  ]
+ },
+ {
+  "lemma": "ब्रोकर",
+  "english": "Broker",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "ब्रोकिंग",
+  "english": "Broking",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "डीमैट",
+  "english": "Demat",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "इंडेक्स",
+  "english": "Index",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "इंडिकेटर",
+  "english": "Indicator",
+  "term_found": true,
+  "matched": [
+   "सूचक"
+  ]
+ },
+ {
+  "lemma": "कैंडलस्टिक",
+  "english": "Candlestick",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "चार्ट",
+  "english": "Chart",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "सपोर्ट",
+  "english": "Support",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "रेजिस्टेंस",
+  "english": "Resistance",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "ब्रेकआउट",
+  "english": "Breakout",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "करेक्शन",
+  "english": "Correction",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "क्रैश",
+  "english": "Crash",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "रैली",
+  "english": "Rally",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "रिकवरी",
+  "english": "Recovery",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "वॉल्यूम",
+  "english": "Volume",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "स्मॉलकैप",
+  "english": "Smallcap",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "लार्जकैप",
+  "english": "Largecap",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "ब्लू-चिप",
+  "english": "Blue-chip",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "पेनी स्टॉक",
+  "english": "Penny Stock",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "मल्टीबैगर्स",
+  "english": "Multibaggers",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "प्रमोटर",
+  "english": "Promoter",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "शेयरहोल्डिंग",
+  "english": "Shareholding",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "सेक्टर",
+  "english": "Sector",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "ग्रोथ",
+  "english": "Growth",
+  "term_found": true,
+  "matched": [
+   "वृद्धि"
+  ]
+ },
+ {
+  "lemma": "बोनस",
+  "english": "Bonus",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "कमीशन",
+  "english": "Commission",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "चार्ज",
+  "english": "Charge",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "कस्टम",
+  "english": "Custom",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "ड्यूटी",
+  "english": "Duty",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "बजट",
+  "english": "Budget",
+  "term_found": true,
+  "matched": [
+   "आय-व्ययक"
+  ]
+ },
+ {
+  "lemma": "ऑडिट",
+  "english": "Audit",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "अकाउंटेंट",
+  "english": "Accountant",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "जर्नल",
+  "english": "Journal",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "लेजर",
+  "english": "Ledger",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "एंट्री",
+  "english": "Entry",
+  "term_found": true,
+  "matched": [
+   "प्रविष्टि"
+  ]
+ },
+ {
+  "lemma": "बैलेंस शीट",
+  "english": "Balance Sheet",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "इलिक्विडिटी",
+  "english": "Illiquidity",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "क्रेडिट स्कोर",
+  "english": "Credit Score",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "अनसिक्योर्ड",
+  "english": "Unsecured",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "अनक्लेम्ड",
+  "english": "Unclaimed",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "लॉक-इन",
+  "english": "Lock-in",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "गारंटी",
+  "english": "Guarantee",
+  "term_found": true,
+  "matched": [
+   "प्रत्याभूति"
+  ]
+ },
+ {
+  "lemma": "गारंटीड",
+  "english": "Guaranteed",
+  "term_found": true,
+  "matched": [
+   "प्रत्याभूत"
+  ]
+ },
+ {
+  "lemma": "लाइसेंस",
+  "english": "Licence",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "रेगुलेशन",
+  "english": "Regulation",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "सर्कुलर",
+  "english": "Circular",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "फाइलिंग",
+  "english": "Filing",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "सर्किट ब्रेकर",
+  "english": "Circuit Breaker",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "शॉर्ट सेलिंग",
+  "english": "Short Selling",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "स्लिपेज",
+  "english": "Slippage",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "अंडरलाइंग",
+  "english": "Underlying",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "एक्सचेंज",
+  "english": "Exchange",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "कंपनी",
+  "english": "Company",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "मैनेजर",
+  "english": "Manager",
+  "term_found": true,
+  "matched": [
+   "प्रबंधक"
+  ]
+ },
+ {
+  "lemma": "मैनेजमेंट",
+  "english": "Management",
+  "term_found": true,
+  "matched": [
+   "प्रबंधन"
+  ]
+ },
+ {
+  "lemma": "मार्केटिंग",
+  "english": "Marketing",
+  "term_found": true,
+  "matched": [
+   "विपणन"
+  ]
+ },
+ {
+  "lemma": "मैन्युफैक्चरिंग",
+  "english": "Manufacturing",
+  "term_found": true,
+  "matched": [
+   "विनिर्माण"
+  ]
+ },
+ {
+  "lemma": "टेक्सटाइल",
+  "english": "Textile",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "फार्मा",
+  "english": "Pharma",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "गोल्ड",
+  "english": "Gold",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "डेटा",
+  "english": "Data",
+  "term_found": true,
+  "matched": [
+   "आँकड़े"
+  ]
+ },
+ {
+  "lemma": "रिकॉर्ड",
+  "english": "Record",
+  "term_found": true,
+  "matched": [
+   "अभिलेख"
+  ]
+ },
+ {
+  "lemma": "अलर्ट",
+  "english": "Alert",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "पासवर्ड",
+  "english": "Password",
+  "term_found": true,
+  "matched": []
+ },
+ {
+  "lemma": "पासबुक",
+  "english": "Passbook",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "ऑनलाइन",
+  "english": "Online",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "डिजिटल",
+  "english": "Digital",
+  "term_found": true,
+  "matched": [
+   "अंकीय"
+  ]
+ },
+ {
+  "lemma": "ऐप",
+  "english": "App",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "स्क्रीनशॉट",
+  "english": "Screenshot",
+  "term_found": false,
+  "matched": []
+ },
+ {
+  "lemma": "लिंक",
+  "english": "Link",
+  "term_found": true,
+  "matched": [
+   "कड़ी"
+  ]
+ }
+]
