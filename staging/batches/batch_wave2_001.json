@@ -17,6 +17,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "प्रवाहों",
+      "प्रवाह"
      ]
     },
     "pos": "noun",
@@ -33,8 +37,9 @@
     "examples": [
      "घर में कम नक़दी रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कंपनी का नक़दी प्रवाह घटा।"
+    ]
    }
   ],
   "variants": [],
