@@ -1,0 +1,1667 @@
+[
+ {
+  "lemma": "मुलाज़िम",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मुलाज़िम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मुलाज़िम",
+      "कर्मचारी"
+     ],
+     [
+      "मुलाज़िमों",
+      "कर्मचारियों"
+     ]
+    ],
+    "alternatives": [
+     "कर्मी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सरकारी मुलाज़िम को पेंशन मिलती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मालिक",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मालिक.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मालिक",
+      "स्वामी"
+     ],
+     [
+      "मालिकों",
+      "स्वामियों"
+     ]
+    ],
+    "alternatives": [
+     "अधिपति"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "खाते का मालिक वही है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नौकर",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नौकर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नौकर",
+      "सेवक"
+     ],
+     [
+      "नौकरों",
+      "सेवकों"
+     ]
+    ],
+    "alternatives": [
+     "कर्मी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "घर के नौकर का बीमा कराएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मज़दूर",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मज़दूर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मज़दूर",
+      "श्रमिक"
+     ],
+     [
+      "मज़दूरों",
+      "श्रमिकों"
+     ]
+    ],
+    "alternatives": [
+     "कामगार"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "मज़दूर को पूरा पारिश्रमिक मिले।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पेशा",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पेशा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पेशा",
+      "व्यवसाय"
+     ]
+    ],
+    "alternatives": [
+     "वृत्ति"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "आपका पेशा क्या है?"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मुनीम",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मुनीम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मुनीम",
+      "लेखाकार"
+     ],
+     [
+      "मुनीमों",
+      "लेखाकारों"
+     ]
+    ],
+    "alternatives": [
+     "लिपिक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "मुनीम बही लिखता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तिजारत",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तिजारत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तिजारत",
+      "व्यापार"
+     ],
+     [
+      "तिजारतें",
+      "व्यापार"
+     ],
+     [
+      "तिजारतों",
+      "व्यापारों"
+     ]
+    ],
+    "alternatives": [
+     "वाणिज्य"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "तिजारत बढ़ी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सौदागर",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सौदागर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सौदागर",
+      "व्यापारी"
+     ],
+     [
+      "सौदागरों",
+      "व्यापारियों"
+     ]
+    ],
+    "alternatives": [
+     "वणिक्"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सौदागर भाव लगाता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "क़यास",
+  "origin": "unspecified",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "क़यास.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़यास",
+      "अनुमान"
+     ]
+    ],
+    "alternatives": [
+     "अटकल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "भाव पर क़यास न लगाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: क़यास"
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "हवस",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "हवस.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हवस",
+      "लालसा"
+     ],
+     [
+      "हवसें",
+      "लालसाएँ"
+     ],
+     [
+      "हवसों",
+      "लालसाओं"
+     ]
+    ],
+    "alternatives": [
+     "लोलुपता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "धन की हवस घातक है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "अफ़रा-तफ़री",
+  "origin": "unverified",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अफ़रा-तफ़री.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अफ़रा-तफ़री",
+      "भगदड़"
+     ],
+     [
+      "अफ़रा-तफ़रियाँ",
+      "भगदड़ें"
+     ],
+     [
+      "अफ़रा-तफ़रियों",
+      "भगदड़ों"
+     ]
+    ],
+    "alternatives": [
+     "हड़बड़ी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "विपणि में अफ़रा-तफ़री मची।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ग़म",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ग़म.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ग़म",
+      "दुख"
+     ]
+    ],
+    "alternatives": [
+     "शोक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "हानि का ग़म न करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मुसीबत",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मुसीबत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मुसीबत",
+      "संकट"
+     ],
+     [
+      "मुसीबतें",
+      "संकट"
+     ],
+     [
+      "मुसीबतों",
+      "संकटों"
+     ]
+    ],
+    "alternatives": [
+     "विपत्ति"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "मुसीबत में निधि काम आती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "आसानी",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "आसानी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आसानी",
+      "सरलता"
+     ],
+     [
+      "आसानियाँ",
+      "सरलताएँ"
+     ],
+     [
+      "आसानियों",
+      "सरलताओं"
+     ]
+    ],
+    "alternatives": [
+     "सुगमता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "आसानी से पैसा निकलता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "हमदर्दी",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "हमदर्दी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हमदर्दी",
+      "सहानुभूति"
+     ],
+     [
+      "हमदर्दियाँ",
+      "सहानुभूतियाँ"
+     ],
+     [
+      "हमदर्दियों",
+      "सहानुभूतियों"
+     ]
+    ],
+    "alternatives": [
+     "संवेदना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "हमदर्दी दिखाकर ठगते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "दोस्ती",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "दोस्ती.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दोस्ती",
+      "मित्रता"
+     ],
+     [
+      "दोस्तियाँ",
+      "मित्रताएँ"
+     ],
+     [
+      "दोस्तियों",
+      "मित्रताओं"
+     ]
+    ],
+    "alternatives": [
+     "सख्य"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "दोस्ती में उधार सोचकर दें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "दुश्मन",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "दुश्मन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दुश्मन",
+      "शत्रु"
+     ],
+     [
+      "दुश्मनों",
+      "शत्रुओं"
+     ]
+    ],
+    "alternatives": [
+     "बैरी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई बचत की दुश्मन है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मौत",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मौत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मौत",
+      "मृत्यु"
+     ],
+     [
+      "मौतें",
+      "मृत्युें"
+     ],
+     [
+      "मौतों",
+      "मृत्युों"
+     ]
+    ],
+    "alternatives": [
+     "निधन"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "मौत होने पर दावा करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "unattested_forms": [
+     "मृत्युें",
+     "मृत्युों"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बीमारी",
+  "origin": "unspecified",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बीमारी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बीमारी",
+      "रोग"
+     ],
+     [
+      "बीमारियाँ",
+      "रोग"
+     ],
+     [
+      "बीमारियों",
+      "रोगों"
+     ]
+    ],
+    "alternatives": [
+     "व्याधि"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "गंभीर बीमारी का बीमा लें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़ुराक",
+  "origin": "unspecified",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़ुराक.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_prev_any": [
+      "की"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़ुराक",
+      "आहार"
+     ],
+     [
+      "ख़ुराकें",
+      "आहार"
+     ],
+     [
+      "ख़ुराकों",
+      "आहारों"
+     ]
+    ],
+    "alternatives": [
+     "मात्रा"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "अच्छी ख़ुराक लें।"
+    ],
+    "counterexamples": [
+     "दवा की ख़ुराक न भूलें।"
+    ]
+   },
+   {
+    "id": "ख़ुराक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दवा की ख़ुराक",
+      "औषधि की मात्रा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दवा की ख़ुराक न भूलें।"
+    ],
+    "counterexamples": [
+     "अच्छी ख़ुराक लें।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तंदुरुस्त",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तंदुरुस्त.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "तंदुरुस्त",
+      "स्वस्थ"
+     ]
+    ],
+    "alternatives": [
+     "निरोग"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "तंदुरुस्त रहना भी बचत है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सेहत",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सेहत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सेहत",
+      "स्वास्थ्य"
+     ],
+     [
+      "सेहतें",
+      "स्वास्थ्य"
+     ],
+     [
+      "सेहतों",
+      "स्वास्थ्यों"
+     ]
+    ],
+    "alternatives": [
+     "आरोग्य"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "सेहत पर खर्च करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तालीम",
+  "origin": "unspecified",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तालीम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तालीम",
+      "शिक्षा"
+     ],
+     [
+      "तालीमें",
+      "शिक्षाएँ"
+     ],
+     [
+      "तालीमों",
+      "शिक्षाओं"
+     ]
+    ],
+    "alternatives": [
+     "पढ़ाई"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बच्चों की तालीम के लिए बचाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "अंजाम",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अंजाम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अंजाम",
+      "परिणाम"
+     ],
+     [
+      "अंजामों",
+      "परिणामों"
+     ]
+    ],
+    "alternatives": [
+     "फल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "लालच का अंजाम बुरा है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वजूद",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वजूद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वजूद",
+      "अस्तित्व"
+     ],
+     [
+      "वजूदों",
+      "अस्तित्वों"
+     ]
+    ],
+    "alternatives": [
+     "सत्ता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी का वजूद नहीं था।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "हाज़िर",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "हाज़िर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "हाज़िर",
+      "उपस्थित"
+     ]
+    ],
+    "alternatives": [
+     "प्रस्तुत"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सुनवाई में हाज़िर रहें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ज़िम्मा",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ज़िम्मा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "लेना",
+      "लेता",
+      "लेती",
+      "लेते",
+      "लिया",
+      "ली",
+      "लिए",
+      "लें",
+      "लो",
+      "ले"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़िम्मा",
+      "उत्तरदायित्व"
+     ]
+    ],
+    "alternatives": [
+     "भार"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यह ज़िम्मा आपका है।"
+    ],
+    "counterexamples": [
+     "ऋण का ज़िम्मा लेना सोचकर।"
+    ]
+   },
+   {
+    "id": "ज़िम्मा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ज़िम्मा लेना",
+      "उत्तरदायित्व लेना"
+     ],
+     [
+      "ज़िम्मा लेता",
+      "उत्तरदायित्व लेता"
+     ],
+     [
+      "ज़िम्मा लेती",
+      "उत्तरदायित्व लेती"
+     ],
+     [
+      "ज़िम्मा लेते",
+      "उत्तरदायित्व लेते"
+     ],
+     [
+      "ज़िम्मा लिया",
+      "उत्तरदायित्व लिया"
+     ],
+     [
+      "ज़िम्मा ली",
+      "उत्तरदायित्व ली"
+     ],
+     [
+      "ज़िम्मा लिए",
+      "उत्तरदायित्व लिए"
+     ],
+     [
+      "ज़िम्मा लें",
+      "उत्तरदायित्व लें"
+     ],
+     [
+      "ज़िम्मा लो",
+      "उत्तरदायित्व लो"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "ऋण का ज़िम्मा लेना सोचकर।"
+    ],
+    "counterexamples": [
+     "भुगतान का ज़िम्मा किसका?"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ताल्लुक़",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ताल्लुक़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ताल्लुक़",
+      "संबंध"
+     ],
+     [
+      "ताल्लुक़ों",
+      "संबंधों"
+     ]
+    ],
+    "alternatives": [
+     "नाता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "इसका कर से ताल्लुक़ है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रिश्ता",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रिश्ता.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "आया",
+      "तय"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रिश्ता",
+      "संबंध"
+     ],
+     [
+      "रिश्ते",
+      "संबंध"
+     ],
+     [
+      "रिश्तों",
+      "संबंधों"
+     ]
+    ],
+    "alternatives": [
+     "नाता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पैसे से रिश्ता समझें।"
+    ],
+    "counterexamples": [
+     "बेटी के लिए रिश्ता आया।"
+    ]
+   },
+   {
+    "id": "रिश्ता.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रिश्ता आया",
+      "विवाह-प्रस्ताव आया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बेटी के लिए रिश्ता आया।"
+    ],
+    "counterexamples": [
+     "पैसे से रिश्ता समझें।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रिश्तेदार",
+  "origin": "unspecified",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रिश्तेदार.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रिश्तेदार",
+      "संबंधी"
+     ]
+    ],
+    "alternatives": [
+     "बंधु"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "रिश्तेदार को उधार दिया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: संबंधी"
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ }
+]
