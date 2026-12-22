@@ -1180,6 +1180,32 @@
     "counterexamples": [
      "अपने खर्च पर नज़र रखें।"
     ]
+   },
+   {
+    "id": "नज़र.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "नज़र रखना",
+      "ध्यान रखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "खर्च पर नज़र रखना ज़रूरी है।"
+    ],
+    "counterexamples": [
+     "इस पर विशेषज्ञ की नज़र है।"
+    ]
    }
   ],
   "variants": [],
