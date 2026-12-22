@@ -15,6 +15,10 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "ब्लड",
+      "पावर"
      ]
     },
     "pos": "noun",
@@ -33,8 +37,9 @@
     "examples": [
      "बैंक में खाता खोलें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "यात्रा में पावर बैंक साथ रखें।"
+    ],
     "needs_review": true
    }
   ],
@@ -97,7 +102,7 @@
  {
   "lemma": "रिटर्न",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -110,6 +115,11 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "आयकर",
+      "टैक्स",
+      "जीएसटी"
      ]
     },
     "pos": "noun",
@@ -130,8 +140,46 @@
     "examples": [
      "सालाना रिटर्न देखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आयकर रिटर्न समय पर भरें।"
+    ]
+   },
+   {
+    "id": "रिटर्न.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आयकर रिटर्न",
+      "आयकर विवरणी (Income Tax Return)"
+     ],
+     [
+      "टैक्स रिटर्न",
+      "कर विवरणी (Tax Return)"
+     ],
+     [
+      "जीएसटी रिटर्न",
+      "जीएसटी विवरणी (GST Return)"
+     ],
+     [
+      "आयकर रिटर्नों",
+      "आयकर विवरणियों (Income Tax Return)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "आयकर रिटर्न समय पर भरें।"
+    ],
+    "counterexamples": [
+     "शेयर का रिटर्न अच्छा रहा।"
+    ]
    }
   ],
   "variants": [],
@@ -158,6 +206,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "नहीं"
      ]
     },
     "pos": "noun",
@@ -176,8 +227,9 @@
     "examples": [
      "इस पर इंटरेस्ट मिलता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "मुझे इसमें इंटरेस्ट नहीं है।"
+    ]
    }
   ],
   "variants": [],
@@ -257,6 +309,12 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "करें",
+      "करना",
+      "किया",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -275,8 +333,9 @@
     "examples": [
      "कंपनी का शेयर गिरा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यह संदेश सबको शेयर करें।"
+    ]
    }
   ],
   "variants": [],
@@ -357,15 +416,16 @@
     "replace": [
      [
       "म्यूचुअल फंड",
-      "पारस्परिक निधि (Mutual Fund)"
+      "साझा निधि (Mutual Fund)"
      ],
      [
       "म्यूचुअल फंडों",
-      "पारस्परिक निधियों (Mutual Fund)"
+      "साझा निधियों (Mutual Fund)"
      ]
     ],
     "alternatives": [
-     "साझा निधि"
+     "पारस्परिक निधि",
+     "साझा कोष"
     ],
     "agreement_check": true,
     "examples": [
@@ -402,7 +462,7 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "adjective",
     "replace": [
      [
       "म्यूच्यूअल",
@@ -417,8 +477,7 @@
      "म्यूच्यूअल निवेश समझें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: पारस्परिक (Mutual)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -447,7 +506,7 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "adjective",
     "replace": [
      [
       "म्यूचुअल",
@@ -462,8 +521,7 @@
      "म्यूचुअल योजना चुनें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: पारस्परिक (Mutual)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -744,6 +802,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "नहीं"
      ]
     },
     "pos": "noun",
@@ -762,8 +823,9 @@
     "examples": [
      "यह इश्यू कल खुलेगा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "मुझे कोई इश्यू नहीं है।"
+    ]
    }
   ],
   "variants": [],
@@ -840,6 +902,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "सेवा"
      ]
     },
     "pos": "noun",
@@ -860,8 +925,9 @@
     "examples": [
      "बीमे का प्रीमियम भरें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "प्रीमियम सेवा का शुल्क अधिक है।"
+    ],
     "needs_review": true
    }
   ],
@@ -936,6 +1002,10 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "प्राइवेसी",
+      "निजता"
      ]
     },
     "pos": "noun",
@@ -943,18 +1013,26 @@
      [
       "पॉलिसी",
       "बीमापत्र (Policy)"
+     ],
+     [
+      "पॉलिसियाँ",
+      "बीमापत्र (Policy)"
+     ],
+     [
+      "पॉलिसियों",
+      "बीमापत्रों (Policy)"
      ]
     ],
     "alternatives": [
      "नीति"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "पॉलिसी के नियम पढ़ें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: बीमापत्र (Policy)",
+    "counterexamples": [
+     "निजता पॉलिसी पढ़ें।"
+    ],
     "needs_review": true
    }
   ],
@@ -1124,6 +1202,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "दूसरा"
      ]
     },
     "pos": "noun",
@@ -1142,8 +1223,9 @@
     "examples": [
      "ऑप्शन में हानि तेज़ होती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कोई दूसरा ऑप्शन चुनें।"
+    ]
    }
   ],
   "variants": [],
@@ -1269,6 +1351,10 @@
      [
       "फ्यूचर्स",
       "अग्रिम अनुबंध (Futures)"
+     ],
+     [
+      "फ्यूचर्सों",
+      "अग्रिम अनुबंधों (Futures)"
      ]
     ],
     "alternatives": [
@@ -1280,7 +1366,6 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: फ्यूचर्स",
     "needs_review": true
    }
   ],
@@ -1552,6 +1637,10 @@
      [
       "मार्जिन कॉल",
       "अतिरिक्त अग्रिम-धन की माँग (Margin Call)"
+     ],
+     [
+      "मार्जिन कॉलों",
+      "अतिरिक्त अग्रिम-धन की माँगों (Margin Call)"
      ]
     ],
     "alternatives": [],
@@ -1560,8 +1649,7 @@
      "मार्जिन कॉल आ गया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1791,8 +1879,7 @@
      "ओपन इंटरेस्ट बढ़ा।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1836,8 +1923,7 @@
      "इंट्राडे में हानि होती है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1963,6 +2049,14 @@
      [
       "ब्रोकिंग",
       "मध्यस्थता (Broking)"
+     ],
+     [
+      "ब्रोकिंगें",
+      "मध्यस्थताएँ (Broking)"
+     ],
+     [
+      "ब्रोकिंगों",
+      "मध्यस्थताओं (Broking)"
      ]
     ],
     "alternatives": [],
@@ -1971,8 +2065,7 @@
      "ब्रोकिंग शुल्क देखें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: मध्यस्थता (Broking)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -2234,6 +2327,10 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "ग्राहक",
+      "कस्टमर"
      ]
     },
     "pos": "noun",
@@ -2254,8 +2351,9 @@
     "examples": [
      "भाव सपोर्ट पर रुका।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ग्राहक सपोर्ट से बात करें।"
+    ]
    }
   ],
   "variants": [],
@@ -2374,6 +2472,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "विंडो"
      ]
     },
     "pos": "noun",
@@ -2394,8 +2495,9 @@
     "examples": [
      "विपणि में करेक्शन आया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आवेदन की करेक्शन विंडो खुली है।"
+    ]
    }
   ],
   "variants": [],
@@ -2422,6 +2524,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "ऐप"
      ]
     },
     "pos": "noun",
@@ -2442,8 +2547,9 @@
     "examples": [
      "विपणि क्रैश हो गई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कल ऐप क्रैश हो गया।"
+    ]
    }
   ],
   "variants": [],
@@ -2470,6 +2576,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "चुनावी"
      ]
     },
     "pos": "noun",
@@ -2492,8 +2601,9 @@
     "examples": [
      "अंशों में रैली आई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "शहर में चुनावी रैली हुई।"
+    ]
    }
   ],
   "variants": [],
@@ -2520,6 +2630,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "एजेंट"
      ]
     },
     "pos": "noun",
@@ -2544,8 +2657,9 @@
     "examples": [
      "धीरे-धीरे रिकवरी हुई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बैंक ने रिकवरी एजेंट भेजा।"
+    ]
    }
   ],
   "variants": [],
@@ -2572,6 +2686,10 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "घटाएँ",
+      "बढ़ाएँ"
      ]
     },
     "pos": "noun",
@@ -2590,8 +2708,9 @@
     "examples": [
      "आज वॉल्यूम कम है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "टीवी का वॉल्यूम घटाएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -2901,6 +3020,14 @@
      [
       "शेयरहोल्डिंग",
       "अंशधारिता (Shareholding)"
+     ],
+     [
+      "शेयरहोल्डिंगें",
+      "अंशधारिताएँ (Shareholding)"
+     ],
+     [
+      "शेयरहोल्डिंगों",
+      "अंशधारिताओं (Shareholding)"
      ]
     ],
     "alternatives": [],
@@ -2909,8 +3036,7 @@
      "शेयरहोल्डिंग देखें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: अंशधारिता (Shareholding)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -2937,6 +3063,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "#NUM"
      ]
     },
     "pos": "noun",
@@ -2955,8 +3084,9 @@
     "examples": [
      "बैंक सेक्टर गिरा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह सेक्टर 15 में रहता है।"
+    ]
    }
   ],
   "variants": [],
@@ -3080,6 +3210,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "वेतन"
      ]
     },
     "pos": "noun",
@@ -3100,8 +3233,9 @@
     "examples": [
      "बिक्री पर कमीशन कटता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "वेतन कमीशन की रिपोर्ट आई।"
+    ],
     "needs_review": true
    }
   ],
@@ -3129,6 +3263,10 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "करें",
+      "करना"
      ]
     },
     "pos": "noun",
@@ -3142,13 +3280,16 @@
       "शुल्कों (Charge)"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "प्रभार"
+    ],
     "agreement_check": false,
     "examples": [
      "सालाना चार्ज देखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "रात को फ़ोन चार्ज करें।"
+    ]
    }
   ],
   "variants": [],
@@ -3175,6 +3316,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "रिपोर्ट"
      ]
     },
     "pos": "noun",
@@ -3193,8 +3337,9 @@
     "examples": [
      "कस्टम विभाग ने जाँच की।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "अपनी कस्टम रिपोर्ट बनाएँ।"
+    ],
     "needs_review": true
    }
   ],
@@ -3222,6 +3367,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "पर"
      ]
     },
     "pos": "noun",
@@ -3246,8 +3394,9 @@
     "examples": [
      "आयात पर ड्यूटी लगती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "वह ड्यूटी पर है।"
+    ],
     "needs_review": true
    }
   ],
@@ -3275,6 +3424,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "फ़ोन"
      ]
     },
     "pos": "noun",
@@ -3295,8 +3447,9 @@
     "examples": [
      "महीने का बजट बनाएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यह एक बजट फ़ोन है।"
+    ]
    }
   ],
   "variants": [],
@@ -3382,7 +3535,9 @@
       "लेखाकारों (Accountant)"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "लेखापाल"
+    ],
     "agreement_check": false,
     "examples": [
      "अकाउंटेंट से पूछें।"
@@ -3422,6 +3577,14 @@
      [
       "जर्नल",
       "पंजी (Journal)"
+     ],
+     [
+      "जर्नलें",
+      "पंजियाँ (Journal)"
+     ],
+     [
+      "जर्नलों",
+      "पंजियों (Journal)"
      ]
     ],
     "alternatives": [
@@ -3433,7 +3596,6 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: जर्नल, पंजी (Journal)",
     "needs_review": true
    }
   ],
@@ -3507,6 +3669,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "नो"
      ]
     },
     "pos": "noun",
@@ -3529,8 +3694,9 @@
     "examples": [
      "यह एंट्री जाँचें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "इस गली में नो एंट्री है।"
+    ]
    }
   ],
   "variants": [],
@@ -3705,7 +3871,7 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "adjective",
     "replace": [
      [
       "अनसिक्योर्ड",
@@ -3718,8 +3884,7 @@
      "अनसिक्योर्ड ऋण महँगा होता है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: अनसिक्योर्ड, अप्रतिभूत (Unsecured)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -3748,7 +3913,7 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "adjective",
     "replace": [
      [
       "अनक्लेम्ड",
@@ -3764,7 +3929,6 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: अनक्लेम्ड, अयाचित (Unclaimed)",
     "needs_review": true
    }
   ],
@@ -3892,7 +4056,7 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "adjective",
     "replace": [
      [
       "गारंटीड",
@@ -3907,8 +4071,7 @@
      "गारंटीड लाभ का दावा झूठा है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: गारंटीड, प्रत्याभूत (Guaranteed)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -4036,6 +4199,10 @@
      [
       "सर्कुलर",
       "परिपत्र (Circular)"
+     ],
+     [
+      "सर्कुलरों",
+      "परिपत्रों (Circular)"
      ]
     ],
     "alternatives": [],
@@ -4044,8 +4211,7 @@
      "सेबी का सर्कुलर पढ़ें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: परिपत्र (Circular)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -4185,8 +4351,7 @@
      "शॉर्ट सेलिंग जोखिम भरी है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: उधार अंश बेचना (Short Selling)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -4696,6 +4861,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "मेडल"
      ]
     },
     "pos": "noun",
@@ -4716,8 +4884,9 @@
     "examples": [
      "गोल्ड में निवेश करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने गोल्ड मेडल जीता।"
+    ]
    }
   ],
   "variants": [],
@@ -4744,6 +4913,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_prev_any": [
+      "मोबाइल"
      ]
     },
     "pos": "noun",
@@ -4766,8 +4938,9 @@
     "examples": [
      "पिछले डेटा देखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "मोबाइल डेटा बंद करें।"
+    ]
    }
   ],
   "variants": [],
@@ -4794,6 +4967,10 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "ऊँचाई",
+      "स्तर"
      ]
     },
     "pos": "noun",
@@ -4814,8 +4991,9 @@
     "examples": [
      "लेन-देन का रिकॉर्ड रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अंश रिकॉर्ड ऊँचाई पर पहुँचे।"
+    ]
    }
   ],
   "variants": [],
@@ -4842,6 +5020,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "रहें"
      ]
     },
     "pos": "noun",
@@ -4862,8 +5043,9 @@
     "examples": [
      "बैंक से अलर्ट आया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ठगी से अलर्ट रहें।"
+    ]
    }
   ],
   "variants": [],
@@ -4904,7 +5086,8 @@
      ]
     ],
     "alternatives": [
-     "कूट-शब्द"
+     "कूट-शब्द",
+     "पारण शब्द"
     ],
     "agreement_check": false,
     "examples": [
@@ -4990,15 +5173,15 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "adjective",
     "replace": [
      [
       "ऑनलाइन",
-      "जालस्थ (Online)"
+      "अंतर्जाल पर (Online)"
      ]
     ],
     "alternatives": [
-     "अंतर्जाल पर"
+     "जालस्थ"
     ],
     "agreement_check": false,
     "examples": [
@@ -5006,7 +5189,6 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: ऑनलाइन",
     "needs_review": true
    }
   ],
@@ -5036,7 +5218,7 @@
       "नहीं"
      ]
     },
-    "pos": "noun",
+    "pos": "adjective",
     "replace": [
      [
       "डिजिटल",
@@ -5049,8 +5231,7 @@
      "डिजिटल लेन-देन बढ़े।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "inflection_gap": "gender unknown: डिजिटल, अंकीय (Digital)"
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -5170,6 +5351,9 @@
       "ही",
       "भी",
       "नहीं"
+     ],
+     "not_next_any": [
+      "करें"
      ]
     },
     "pos": "noun",
@@ -5188,8 +5372,9 @@
     "examples": [
      "अनजान लिंक न खोलें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आधार को खाते से लिंक करें।"
+    ]
    }
   ],
   "variants": [],
