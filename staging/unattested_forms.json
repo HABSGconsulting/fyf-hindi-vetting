@@ -35,6 +35,14 @@
   ]
  },
  {
+  "batch": "batch_013.json",
+  "sense": "मौत.1",
+  "forms": [
+   "मृत्युें",
+   "मृत्युों"
+  ]
+ },
+ {
   "batch": "batch_compounds_and_legal_admin.json",
   "sense": "वकील.1",
   "forms": [

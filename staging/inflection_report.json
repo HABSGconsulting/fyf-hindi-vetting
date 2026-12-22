@@ -1,1 +1,44 @@
-[]
+[
+ {
+  "batch": "batch_012.json",
+  "lemma": "मज़बूती",
+  "sense": "मज़बूती.1",
+  "reason": "gender unknown: मज़बूती"
+ },
+ {
+  "batch": "batch_012.json",
+  "lemma": "लम्हा",
+  "sense": "लम्हा.1",
+  "reason": "gender unknown: लम्हा"
+ },
+ {
+  "batch": "batch_013.json",
+  "lemma": "क़यास",
+  "sense": "क़यास.1",
+  "reason": "gender unknown: क़यास"
+ },
+ {
+  "batch": "batch_013.json",
+  "lemma": "रिश्तेदार",
+  "sense": "रिश्तेदार.1",
+  "reason": "gender unknown: संबंधी"
+ },
+ {
+  "batch": "batch_015.json",
+  "lemma": "चीज़",
+  "sense": "चीज़.1",
+  "reason": "gender unknown: चीज़"
+ },
+ {
+  "batch": "batch_015.json",
+  "lemma": "चश्मदीद",
+  "sense": "चश्मदीद.1",
+  "reason": "gender unknown: चश्मदीद"
+ },
+ {
+  "batch": "batch_015.json",
+  "lemma": "फ़ौज",
+  "sense": "फ़ौज.1",
+  "reason": "gender unknown: सेना"
+ }
+]
