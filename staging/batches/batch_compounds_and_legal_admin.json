@@ -224,7 +224,16 @@
       "भरी",
       "भरे",
       "भरें",
-      "भरो"
+      "भरो",
+      "लगाना",
+      "लगाता",
+      "लगाती",
+      "लगाते",
+      "लगाया",
+      "लगाई",
+      "लगाए",
+      "लगाएँ",
+      "लगाओ"
      ]
     },
     "pos": "noun",
@@ -274,6 +283,32 @@
     "agreement_check": true,
     "examples": [
      "देर हुई तो जुर्माना भरना होगा।"
+    ],
+    "counterexamples": [
+     "देरी पर जुर्माना लगता है।"
+    ]
+   },
+   {
+    "id": "जुर्माना.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जुर्माना लगाना",
+      "अर्थदंड लगाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सेबी ने जुर्माना लगाना तय किया।"
     ],
     "counterexamples": [
      "देरी पर जुर्माना लगता है।"
@@ -494,7 +529,7 @@
  {
   "lemma": "वारिस",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -509,6 +544,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_prev_any": [
+      "कानूनी"
      ]
     },
     "pos": "noun",
@@ -529,8 +567,35 @@
     "examples": [
      "वारिस का नाम दर्ज कराएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कानूनी वारिस को राशि मिलती है।"
+    ]
+   },
+   {
+    "id": "वारिस.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कानूनी वारिस",
+      "विधिक उत्तराधिकारी (Legal Heir)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कानूनी वारिस को राशि मिलती है।"
+    ],
+    "counterexamples": [
+     "वारिस का नाम दर्ज कराएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -654,6 +719,10 @@
      ],
      "not_prev_any": [
       "पुश्तैनी"
+     ],
+     "not_next_any": [
+      "कर",
+      "करों"
      ]
     },
     "pos": "noun",
@@ -703,6 +772,32 @@
     "agreement_check": false,
     "examples": [
      "पुश्तैनी जायदाद में सबका भाग है।"
+    ],
+    "counterexamples": [
+     "जायदाद का बँटवारा हुआ।"
+    ]
+   },
+   {
+    "id": "जायदाद.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जायदाद कर",
+      "संपत्ति कर (Property Tax)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "जायदाद कर हर वर्ष भरें।"
     ],
     "counterexamples": [
      "जायदाद का बँटवारा हुआ।"
@@ -1634,7 +1729,7 @@
  {
   "lemma": "हलफ़नामा",
   "origin": "unverified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1649,6 +1744,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "देना",
+      "देता",
+      "देती",
+      "देते",
+      "दिया",
+      "दी",
+      "दिए",
+      "दें",
+      "दो"
      ]
     },
     "pos": "noun",
@@ -1671,8 +1777,35 @@
     "examples": [
      "हलफ़नामा जमा करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आवेदक को हलफ़नामा देना होता है।"
+    ]
+   },
+   {
+    "id": "हलफ़नामा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हलफ़नामा देना",
+      "शपथ-पत्र देना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आवेदक को हलफ़नामा देना होता है।"
+    ],
+    "counterexamples": [
+     "हलफ़नामा जमा करें।"
+    ]
    }
   ],
   "variants": [],
@@ -1848,7 +1981,7 @@
  {
   "lemma": "तसदीक़",
   "origin": "unverified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1863,6 +1996,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1887,8 +2031,35 @@
     "examples": [
      "दस्तावेज़ की तसदीक़ कराएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बैंक को पहचान की तसदीक़ करना होता है।"
+    ]
+   },
+   {
+    "id": "तसदीक़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तसदीक़ करना",
+      "पुष्टि करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक को पहचान की तसदीक़ करना होता है।"
+    ],
+    "counterexamples": [
+     "दस्तावेज़ की तसदीक़ कराएँ।"
+    ]
    }
   ],
   "variants": [],
@@ -2040,7 +2211,7 @@
  {
   "lemma": "नाबालिग",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -2055,6 +2226,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "खाता",
+      "खाते",
+      "खातों"
      ]
     },
     "pos": "adjective",
@@ -2071,8 +2247,35 @@
     "examples": [
      "नाबालिग के खाते का संरक्षक होता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "नाबालिग खाता माता-पिता चलाते हैं।"
+    ]
+   },
+   {
+    "id": "नाबालिग.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नाबालिग खाता",
+      "अवयस्क खाता (Minor Account)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "नाबालिग खाता माता-पिता चलाते हैं।"
+    ],
+    "counterexamples": [
+     "नाबालिग के खाते का संरक्षक होता है।"
+    ]
    }
   ],
   "variants": [],
