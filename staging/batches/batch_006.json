@@ -1265,7 +1265,7 @@
  {
   "lemma": "इशारा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -1280,6 +1280,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1304,8 +1315,35 @@
     "examples": [
      "आँकड़े मंदी का इशारा देते हैं।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आँकड़े मंदी की ओर इशारा करना शुरू करते हैं।"
+    ]
+   },
+   {
+    "id": "इशारा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इशारा करना",
+      "संकेत करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आँकड़े मंदी की ओर इशारा करना शुरू करते हैं।"
+    ],
+    "counterexamples": [
+     "आँकड़े मंदी का इशारा देते हैं।"
+    ]
    }
   ],
   "variants": [],
@@ -1579,7 +1617,7 @@
  {
   "lemma": "साबित",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -1594,6 +1632,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "adjective",
@@ -1610,8 +1659,35 @@
     "examples": [
      "यह दावा झूठा साबित हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "दावा साबित करना होगा।"
+    ]
+   },
+   {
+    "id": "साबित.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "साबित करना",
+      "सिद्ध करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दावा साबित करना होगा।"
+    ],
+    "counterexamples": [
+     "यह दावा झूठा साबित हुआ।"
+    ]
    }
   ],
   "variants": [],
