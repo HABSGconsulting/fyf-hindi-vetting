@@ -82,5 +82,53 @@
   "lemma": "अलामत",
   "sense": "अलामत.1",
   "reason": "gender unknown: अलामत"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "ज़मींदार",
+  "sense": "ज़मींदार.1",
+  "reason": "gender unknown: ज़मींदार, भूस्वामी"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "किफ़ायत",
+  "sense": "किफ़ायत.1",
+  "reason": "gender unknown: मितव्यय"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "मुद्दई",
+  "sense": "मुद्दई.1",
+  "reason": "gender unknown: वादी"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "बकायेदार",
+  "sense": "बकायेदार.1",
+  "reason": "gender unknown: बकायेदार, चूककर्ता"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "बेईमानी",
+  "sense": "बेईमानी.1",
+  "reason": "gender unknown: कपट"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "हमसफ़र",
+  "sense": "हमसफ़र.1",
+  "reason": "gender unknown: सहयात्री"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "किरदार",
+  "sense": "किरदार.1",
+  "reason": "gender unknown: किरदार"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "दस्तक",
+  "sense": "दस्तक.1",
+  "reason": "gender unknown: खटखटाहट"
  }
 ]
