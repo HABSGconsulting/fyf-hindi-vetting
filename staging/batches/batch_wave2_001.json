@@ -184,7 +184,8 @@
       "किए",
       "करें",
       "करो",
-      "कर"
+      "कर",
+      "एजेंट"
      ]
     },
     "pos": "noun",
@@ -266,6 +267,32 @@
     "agreement_check": true,
     "examples": [
      "बकाया की वसूली करना बैंक का काम है।"
+    ],
+    "counterexamples": [
+     "कर वसूली बढ़ी।"
+    ]
+   },
+   {
+    "id": "वसूली.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वसूली एजेंट",
+      "उगाही अभिकर्ता (Recovery Agent)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वसूली एजेंट धमका नहीं सकता।"
     ],
     "counterexamples": [
      "कर वसूली बढ़ी।"
@@ -514,7 +541,7 @@
  {
   "lemma": "पेशगी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -529,6 +556,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "कर",
+      "करों"
      ]
     },
     "pos": "noun",
@@ -553,8 +584,35 @@
     "examples": [
      "पेशगी देकर रसीद लें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पेशगी कर समय पर भरें।"
+    ]
+   },
+   {
+    "id": "पेशगी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पेशगी कर",
+      "अग्रिम कर (Advance Tax)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पेशगी कर समय पर भरें।"
+    ],
+    "counterexamples": [
+     "पेशगी देकर रसीद लें।"
+    ]
    }
   ],
   "variants": [],
@@ -730,6 +788,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -752,10 +821,11 @@
     ],
     "agreement_check": false,
     "examples": [
-     "परिवार ने तरक़्क़ी की।"
+     "गाँव में तरक़्क़ी दिखती है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "हर परिवार तरक़्क़ी करना चाहता है।"
+    ]
    },
    {
     "id": "तरक़्क़ी.2",
@@ -780,7 +850,33 @@
      "उसे पद में तरक़्क़ी मिली।"
     ],
     "counterexamples": [
-     "परिवार ने तरक़्क़ी की।"
+     "गाँव में तरक़्क़ी दिखती है।"
+    ]
+   },
+   {
+    "id": "तरक़्क़ी.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तरक़्क़ी करना",
+      "उन्नति करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर परिवार तरक़्क़ी करना चाहता है।"
+    ],
+    "counterexamples": [
+     "गाँव में तरक़्क़ी दिखती है।"
     ]
    }
   ],
@@ -795,7 +891,7 @@
  {
   "lemma": "नफ़रत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -810,6 +906,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -826,8 +933,35 @@
     "examples": [
      "नफ़रत से बचें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "कर्ज़ से नफ़रत करना हल नहीं।"
+    ]
+   },
+   {
+    "id": "नफ़रत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "नफ़रत करना",
+      "घृणा करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कर्ज़ से नफ़रत करना हल नहीं।"
+    ],
+    "counterexamples": [
+     "नफ़रत से बचें।"
+    ]
    }
   ],
   "variants": [],
@@ -972,8 +1106,9 @@
     "examples": [
      "उसने दोष क़बूल लिया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आरोपी का क़बूलनामा दर्ज हुआ।"
+    ]
    },
    {
     "id": "क़बूल.2",
@@ -1033,6 +1168,32 @@
     ],
     "counterexamples": [
      "यह शर्त उसे क़बूल है।"
+    ]
+   },
+   {
+    "id": "क़बूल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "क़बूलनामा",
+      "स्वीकृति-पत्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आरोपी का क़बूलनामा दर्ज हुआ।"
+    ],
+    "counterexamples": [
+     "उसने दोष क़बूल लिया।"
     ]
    }
   ],
@@ -1193,7 +1354,7 @@
  {
   "lemma": "इज़हार",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1208,6 +1369,17 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "करता",
+      "करती",
+      "करते",
+      "किया",
+      "की",
+      "किए",
+      "करें",
+      "करो"
      ]
     },
     "pos": "noun",
@@ -1226,10 +1398,37 @@
     ],
     "agreement_check": true,
     "examples": [
-     "चिंता का इज़हार किया।"
+     "यह प्रेम का इज़हार था।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने चिंता का इज़हार करना चाहा।"
+    ]
+   },
+   {
+    "id": "इज़हार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इज़हार करना",
+      "व्यक्त करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने चिंता का इज़हार करना चाहा।"
+    ],
+    "counterexamples": [
+     "यह प्रेम का इज़हार था।"
+    ]
    }
   ],
   "variants": [],
