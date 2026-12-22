@@ -25,6 +25,7 @@ it cannot judge whether a suggestion reads well. Its loanword lists are partial 
 | batch_003 | 28 | pass |
 | batch_004 | 30 | pass |
 | batch_english_bracketed | 110 | pass |
+| batch_005 | 31 | pass |
 
 ### batch_001 words
 Fixed Deposit, Recurring Deposit, बिल्कुल, चश्मा, रोज़मर्रा, अक़लमंदी, कदर, कमीज़, कैद, फुर्सत, बदतर, ख़ामी, बावजूद, संज्ञानात्मक, विवेकपूर्ण, प्रवृत्ति, पूर्णतः, तिजोरी, मलबा, अफ़वाह, आदत, आराम, आवाज़, औसत, कानूनी, किराया, किश्त, किस्त, कुर्सी, ख़रीद, ख़रीदना, ख़ाली, गिरवी, जमा, ज़ब्त, दस्तावेज़, नक़द, नशा, नीयत, नौकरी, पेशेवर, बजाय, बनाम, बहाना, बाज़ार, बीमा, लिफाफा, शतरंज, शर्त, शहर, शामिल, शिकंजा, शिकार, शोर, संगमरमर, सफ़ाई, सरकार, सलाहकार, सौदा, सौदेबाज़ी, कारोबारी दिन, जबकि, नकदी-प्रवाह, बाजार व्यापकता, मुनाफ़ावसूली, लालफीताशाही, सट्टेबाज़, सट्टेबाज़ी, सरल चलता औसत, हिस्सेदार, हिस्सेदारी, शेयरधारक
@@ -54,3 +55,6 @@ Fixed Deposit, Recurring Deposit, बिल्कुल, चश्मा, रो
   `scripts/lexicon/data/gender.txt` (editorial). Generated forms are not individually proofread.
 - CSTT lookup (110 drafted English terms): term found 72 exact or normalized (was 67 exact), 9 more by
   substring only; a drafted word matches 23 (was 19). OCR source: check spelling and subject.
+
+### batch_005: 31 entries, 36 senses, 0 need review
+इम्तिहान, ईमानदार, ईमानदारी, ऐतबार, कमज़ोरी, ख्याल, ख़याल, ताकतवर, तारीफ, दायरा, मर्ज़, बीमार, वफ़ादारी, शातिर, शौक, बेहतरीन, हाल, खुशी, दोस्त, शायद, ज़िंदगी, आसान, ख़ास, इस्तेमाल, मौक़ा, तरीक़ा, हालत, ख़ुद, आख़िर, आख़िरकार, तकलीफ़
