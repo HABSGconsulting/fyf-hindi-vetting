@@ -59,7 +59,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
 
-## Context-dependent senses (139)
+## Context-dependent senses (147)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -162,6 +162,14 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_007 | असली | वास्तविक | सच्चा |
 | batch_007 | के करीब | के पास | के निकट |
 | batch_007 | करीब | लगभग | प्रायः |
+| batch_008 | दिल | हृदय | मन |
+| batch_008 | इलाज | उपचार | चिकित्सा |
+| batch_008 | अंदाज़ | ढंग | शैली |
+| batch_008 | अंदाज़ लगाएँ | अनुमान लगाएँ | आकलन करें |
+| batch_008 | कमाल | अद्भुत | विलक्षण |
+| batch_008 | करिश्मा | चमत्कार | अद्भुत काम |
+| batch_008 | होशियार | चतुर | सावधान |
+| batch_008 | होशियार रहें | सावधान रहें | सचेत रहें |
 | batch_english_02 | इन्स्ट्रूमेंट | निवेश-साधन (Instrument) | लिखत |
 | batch_english_02 | ऑपरेटिंग | परिचालन (Operating) | प्रचालन |
 | batch_english_02 | गेंस | लाभ (Gains) |  |
