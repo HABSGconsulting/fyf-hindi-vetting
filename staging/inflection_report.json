@@ -238,5 +238,11 @@
   "lemma": "जुदाई",
   "sense": "जुदाई.1",
   "reason": "gender unknown: विरह"
+ },
+ {
+  "batch": "batch_wave2_012.json",
+  "lemma": "अलविदा",
+  "sense": "अलविदा.1",
+  "reason": "gender unknown: विदाई"
  }
 ]
