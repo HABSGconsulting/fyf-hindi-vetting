@@ -220,5 +220,23 @@
   "lemma": "तकरार",
   "sense": "तकरार.1",
   "reason": "gender unknown: कहा-सुनी"
+ },
+ {
+  "batch": "batch_wave2_011.json",
+  "lemma": "शरारत",
+  "sense": "शरारत.1",
+  "reason": "gender unknown: नटखटपन"
+ },
+ {
+  "batch": "batch_wave2_011.json",
+  "lemma": "शराफ़त",
+  "sense": "शराफ़त.1",
+  "reason": "gender unknown: भलमनसी"
+ },
+ {
+  "batch": "batch_wave2_011.json",
+  "lemma": "जुदाई",
+  "sense": "जुदाई.1",
+  "reason": "gender unknown: विरह"
  }
 ]
