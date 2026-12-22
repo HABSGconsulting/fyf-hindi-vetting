@@ -40,5 +40,47 @@
   "lemma": "फ़ौज",
   "sense": "फ़ौज.1",
   "reason": "gender unknown: सेना"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "मसौदा",
+  "sense": "मसौदा.1",
+  "reason": "gender unknown: मसौदा"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "कारखाना",
+  "sense": "कारखाना.1",
+  "reason": "gender unknown: उद्योगशाला"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "मरीज",
+  "sense": "मरीज.1",
+  "reason": "gender unknown: मरीज, रोगी"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "शाम",
+  "sense": "शाम.1",
+  "reason": "gender unknown: शाम"
+ },
+ {
+  "batch": "batch_017.json",
+  "lemma": "खात्मा",
+  "sense": "खात्मा.1",
+  "reason": "gender unknown: खात्मा"
+ },
+ {
+  "batch": "batch_017.json",
+  "lemma": "सरोकार",
+  "sense": "सरोकार.1",
+  "reason": "gender unknown: सरोकार"
+ },
+ {
+  "batch": "batch_017.json",
+  "lemma": "अलामत",
+  "sense": "अलामत.1",
+  "reason": "gender unknown: अलामत"
  }
 ]

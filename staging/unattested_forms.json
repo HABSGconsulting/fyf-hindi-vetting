@@ -43,6 +43,14 @@
   ]
  },
  {
+  "batch": "batch_016.json",
+  "sense": "हवा.1",
+  "forms": [
+   "वायुें",
+   "वायुों"
+  ]
+ },
+ {
   "batch": "batch_compounds_and_legal_admin.json",
   "sense": "वकील.1",
   "forms": [
