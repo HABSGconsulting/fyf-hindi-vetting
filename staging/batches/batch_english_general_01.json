@@ -285,7 +285,7 @@
  {
   "lemma": "कॉल",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -299,6 +299,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "करना",
+      "लेना"
      ]
     },
     "pos": "noun",
@@ -317,8 +321,63 @@
     "examples": [
      "अनजान कॉल पर भरोसा न करें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "सहायता के लिए कॉल करना पड़ा।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "कॉल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कॉल करना",
+      "दूरभाष करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सहायता के लिए कॉल करना पड़ा।"
+    ],
+    "counterexamples": [
+     "अनजान कॉल पर भरोसा न करें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "कॉल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मार्जिन कॉल लेना",
+      "अतिरिक्त अग्रिम-धन भरना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने मार्जिन कॉल लेना टाल दिया।"
+    ],
+    "counterexamples": [
+     "अनजान कॉल पर भरोसा न करें।"
+    ],
     "needs_review": true
    }
   ],
