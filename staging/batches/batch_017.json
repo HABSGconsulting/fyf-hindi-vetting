@@ -426,7 +426,7 @@
  {
   "lemma": "जान",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -441,6 +441,18 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "लेना",
+      "लेता",
+      "लेती",
+      "लेते",
+      "लिया",
+      "ली",
+      "लिए",
+      "लें",
+      "लो",
+      "बूझकर"
      ]
     },
     "pos": "noun",
@@ -457,8 +469,63 @@
     "examples": [
      "जान का जोखिम है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "निवेश से पहले नियम जान लेना ज़रूरी है।"
+    ]
+   },
+   {
+    "id": "जान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जान लेना",
+      "समझ लेना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेश से पहले नियम जान लेना ज़रूरी है।"
+    ],
+    "counterexamples": [
+     "जान का जोखिम है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "जान.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जान बूझकर",
+      "सोच-समझकर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने जान बूझकर जानकारी छिपाई।"
+    ],
+    "counterexamples": [
+     "जान का जोखिम है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
