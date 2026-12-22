@@ -71,7 +71,7 @@ class VetTests(unittest.TestCase):
         self.assertNotEqual(norm("ढ़"), norm("ढ"))
 
     def test_hyphenated_parts_are_each_checked(self):
-        for text in ("साल-दर-साल", "साल-भर", "कर्ज़-मुक्त", "ज़्यादा-से-ज़्यादा", "गैर-बैंकिंग"):
+        for text in ("साल-दर-साल", "साल-भर", "कर्ज़-मुक्त", "ज़्यादा-से-ज़्यादा", "गैर-बैंकिंग", "गैर-वित्तीय"):
             self.assertTrue(terms(text), text)
 
     def test_explicit_prefix_rules_match_only_listed_compounds(self):
@@ -325,6 +325,24 @@ class RegressionTests(unittest.TestCase):
                 with self.assertRaises(SystemExit) as exit_info:
                     h.main()
             self.assertEqual(exit_info.exception.code, 2)
+
+
+class CompoundTests(unittest.TestCase):
+    def test_peshi_is_not_a_profession(self):
+        self.assertEqual(found("पेशी"), [])
+        self.assertEqual([s for _, s in found("पेशे से")], ["व्यवसाय"])
+        self.assertEqual([s for _, s in found("पेशों")], ["व्यवसायों"])
+
+    def test_settled_gair_compounds_get_pure_hindi(self):
+        expected = {"गैर-सरकारी": "अशासकीय", "गैर कानूनी": "अवैध", "गैरकानूनी": "अवैध",
+                    "गैर-निष्पादित": "अनर्जक", "गैर-ज़रूरी": "अनावश्यक", "गैर-ज़िम्मेदार": "अनुत्तरदायी"}
+        for text, suggestion in expected.items():
+            self.assertEqual([s for _, s in found(text)], [suggestion], text)
+
+    def test_gair_banking_warns_without_the_bare_suggestion(self):
+        findings = h.vet_text("गैर-बैंकिंग वित्तीय कंपनी", REG)
+        self.assertEqual([f["severity"] for f in findings], ["warn"])
+        self.assertNotIn("पराए", [f["suggestion"] for f in findings])
 
 
 class LocalRegisterTests(unittest.TestCase):

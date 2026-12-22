@@ -11,6 +11,10 @@
 - तेज़ी से → तीव्रता से is an approved phrase rule; तेज़ी → उछाल / तीव्र वृद्धि.
 - New suggestions: ख़राब → बुरा, नाज़ुक → संवेदनशील, क़लम → लेखनी, फौरन → तुरंत, ग़लत → अनुचित / अशुद्ध,
   ग़लती → भूल / त्रुटि, बाज़ी → दाँव, घटिया → निकृष्ट, कर्ज़ → ऋण, यकीन → विश्वास.
+- Intentionally new against v1.8.0: कारोबारी is flagged inside कारोबारी दिनों, and words before । or ॥ are flagged.
+- Settled गैर- compounds have pure-Hindi rules (अशासकीय, अवैध, अनर्जक, अनावश्यक, अनुत्तरदायी, अनुपस्थित).
+  गैर-बैंकिंग is a warning until official terminology is checked. Other गैर- compounds still flag bare गैर.
+- पेशी is no longer matched (it can mean muscle or a court appearance; queued for v1.10).
 - No longer flagged: तुरंत and तात्कालिक (Indic words), दराज (awaiting a pure-Hindi equivalent), and नौकरी and कानूनी
   (approved in `keep_as_is`, queued for v1.10).
 - Draft rules only add findings; they never hide or downgrade an approved one.

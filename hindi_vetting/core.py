@@ -57,6 +57,11 @@ def merge_local(register, local):
     return merged
 
 
+@lru_cache(maxsize=4096)
+def _norm_form(form):
+    return norm(form)
+
+
 def norm(s):
     """Normalize Unicode and fold only the five Perso-Arabic nukta consonants."""
     return folded(s)
@@ -85,9 +90,9 @@ def _form_sources(rule):
     return {source: str(rule.get("preferred", ""))}
 
 
+@lru_cache(maxsize=4096)
 def _pattern(form, match_type="word"):
-    value = re.escape(norm(form))
-    return BOUNDARY_LEFT + value + BOUNDARY_RIGHT
+    return re.compile(BOUNDARY_LEFT + re.escape(norm(form)) + BOUNDARY_RIGHT)
 
 
 def _overlaps(span, locked):
@@ -102,8 +107,9 @@ def _structured_matches(line, rules, tier, locked):
         if rule.get("tier") != tier:
             continue
         for source, target in _form_sources(rule).items():
-            regex = re.compile(_pattern(source, rule.get("match_type", "word")))
-            for match in regex.finditer(line):
+            if _norm_form(source) not in line:  # cheap test before the regex
+                continue
+            for match in _pattern(source, rule.get("match_type", "word")).finditer(line):
                 key = (match.start(), match.end(), rule.get("id"), source)
                 if key in seen or _overlaps(match.span(), locked):
                     continue
@@ -181,12 +187,38 @@ def _legacy_lookup(word, by_term, exact):
     return None
 
 
-def _mask_line(line, mask):
-    """Drop link targets and blank out approved words and phrases, matching them whole only."""
+def _mask_line(line, mask, compound_patterns=()):
+    """Drop link targets and blank out approved words and phrases, matching them whole only.
+
+    An approved word inside a longer approved compound rule (कानूनी in गैर-कानूनी) is left for that rule.
+    """
     clean = re.sub(r"\(https?://[^)]+\)", "", line)
     clean = re.sub(r"\(/[^)]+\)", "", clean)
     clean = norm(clean)
-    return mask.sub(" ", clean) if mask else clean
+    if not mask:
+        return clean
+    compounds = [
+        match.span()
+        for form, pattern in compound_patterns
+        if form in clean
+        for match in pattern.finditer(clean)
+    ]
+
+    def blank(match):
+        start, end = match.span()
+        inside = any(a <= start and end <= b and (b - a) > (end - start) for a, b in compounds)
+        return match.group(0) if inside else " "
+
+    return mask.sub(blank, clean)
+
+
+def _compound_patterns(register, domain=None):
+    return [
+        (_norm_form(source), _pattern(source))
+        for rule in _active_rules(register, domain=domain)
+        if rule.get("match_type") == "phrase"
+        for source in _form_sources(rule)
+    ]
 
 
 def _legacy_matches(line, line_no, locked, compiled):
@@ -248,8 +280,10 @@ def _line_findings(line, line_no, register, compiled, include_drafts=False, doma
     replace = [r for r in approved if r.get("action") == "replace"]
     findings = _rule_findings(line, line_no, replace, 2, locked)
     findings += _rule_findings(line, line_no, replace, 1, locked)
+    # A compound under review outranks the bare words inside it; single-word advice comes last.
+    findings += _rule_findings(line, line_no, [r for r in replace if r.get("match_type") == "phrase"], 3, locked)
     findings += _legacy_matches(line, line_no, locked, compiled)
-    findings += _rule_findings(line, line_no, replace, 3, locked)
+    findings += _rule_findings(line, line_no, [r for r in replace if r.get("match_type") != "phrase"], 3, locked)
 
     # Drafts are a separate pass: they add information and can never hide an approved finding.
     draft_locked = list(preserved)
@@ -266,6 +300,7 @@ def vet_text(text, register=None, include_drafts=False, domain=None):
     reg = register if register is not None else load_register()
     findings = []
     compiled = _compiled(reg)
+    compounds = _compound_patterns(reg, domain)
     in_front_matter = False
     for line_no, line in enumerate(text.splitlines(), 1):
         stripped = line.strip()
@@ -276,7 +311,7 @@ def vet_text(text, register=None, include_drafts=False, domain=None):
             if stripped == "---":
                 in_front_matter = False
             continue
-        masked = _mask_line(line, compiled[3])
+        masked = _mask_line(line, compiled[3], compounds)
         if not masked.strip():
             continue
         findings.extend(_line_findings(masked, line_no, reg, compiled, include_drafts, domain))
@@ -315,7 +350,7 @@ def _example_matches_rule(register, rule, text):
 def _rule_matches(rule, text):
     normalized = norm(text)
     for source in _form_sources(rule):
-        if re.search(_pattern(source, rule.get("match_type", "word")), normalized):
+        if _pattern(source, rule.get("match_type", "word")).search(normalized):
             return True
     return False
 

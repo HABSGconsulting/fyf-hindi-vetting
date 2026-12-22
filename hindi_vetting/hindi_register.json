@@ -534,7 +534,9 @@
     "ज़िम्मेदारियाँ": "उत्तरदायित्व",
     "ज़िम्मेदारियों": "उत्तरदायित्वों",
     "ख़रीदारियाँ": "क्रय",
-    "ख़रीदारियों": "क्रय"
+    "ख़रीदारियों": "क्रय",
+    "पेशे": "व्यवसाय",
+    "पेशों": "व्यवसायों"
   },
   "exact_only": [
     "अक्ल",
@@ -643,7 +645,10 @@
     "ज़िम्मेदारियाँ",
     "ज़िम्मेदारियों",
     "ख़रीदारियाँ",
-    "ख़रीदारियों"
+    "ख़रीदारियों",
+    "पेशा",
+    "पेशे",
+    "पेशों"
   ],
   "keep_as_is": [
     "OTM",
@@ -2564,6 +2569,247 @@
         "न्यूनतम"
       ],
       "guidance": "एक सार्वभौमिक विकल्प नहीं; संदर्भ के अनुसार वाक्यांश जाँचें।"
+    },
+    {
+      "id": "gair-sarkari",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-सरकारी",
+      "forms": [
+        "गैर सरकारी",
+        "गैरसरकारी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "यह गैर-सरकारी संस्था है।"
+      ],
+      "counterexamples": [
+        "यह अशासकीय संस्था है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अशासकीय",
+      "alternatives": []
+    },
+    {
+      "id": "gair-kanuni",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-कानूनी",
+      "forms": [
+        "गैर कानूनी",
+        "गैरकानूनी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "गैर-कानूनी वसूली पर रोक है।"
+      ],
+      "counterexamples": [
+        "अवैध वसूली पर रोक है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अवैध",
+      "alternatives": []
+    },
+    {
+      "id": "gair-nishpadit",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-निष्पादित",
+      "forms": [
+        "गैर निष्पादित",
+        "गैरनिष्पादित"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "बैंक की गैर-निष्पादित परिसंपत्ति बढ़ी।"
+      ],
+      "counterexamples": [
+        "बैंक की अनर्जक परिसंपत्ति बढ़ी।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनर्जक",
+      "alternatives": []
+    },
+    {
+      "id": "gair-zaruri",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-ज़रूरी",
+      "forms": [
+        "गैर ज़रूरी",
+        "गैरज़रूरी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "गैर-ज़रूरी खर्च घटाएँ।"
+      ],
+      "counterexamples": [
+        "अनावश्यक व्यय घटाएँ।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनावश्यक",
+      "alternatives": []
+    },
+    {
+      "id": "gair-zimmedar",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-ज़िम्मेदार",
+      "forms": [
+        "गैर ज़िम्मेदार",
+        "गैरज़िम्मेदार"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "यह गैर-ज़िम्मेदार व्यवहार है।"
+      ],
+      "counterexamples": [
+        "यह अनुत्तरदायी व्यवहार है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनुत्तरदायी",
+      "alternatives": []
+    },
+    {
+      "id": "gair-zimmedari",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-ज़िम्मेदारी",
+      "forms": [
+        "गैर ज़िम्मेदारी",
+        "गैरज़िम्मेदारी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "यह गैर-ज़िम्मेदारी है।"
+      ],
+      "counterexamples": [
+        "यह अनुत्तरदायित्व है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "noun",
+      "sense": "negated compound",
+      "preferred": "अनुत्तरदायित्व",
+      "alternatives": []
+    },
+    {
+      "id": "gair-hazir",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-हाज़िर",
+      "forms": [
+        "गैर हाज़िर",
+        "गैरहाज़िर"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "वह बैठक से गैर-हाज़िर रहा।"
+      ],
+      "counterexamples": [
+        "वह बैठक से अनुपस्थित रहा।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनुपस्थित",
+      "alternatives": []
+    },
+    {
+      "id": "gair-banking-terminology-pending",
+      "tier": 3,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-बैंकिंग",
+      "forms": [
+        "गैर बैंकिंग",
+        "गैरबैंकिंग"
+      ],
+      "status": "approved",
+      "severity": "warn",
+      "examples": [
+        "गैर-बैंकिंग वित्तीय कंपनी के नियम"
+      ],
+      "counterexamples": [
+        "बैंकिंग नियम"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Warn until official GoI/CSTT terminology is checked in v1.10; not an exemption."
+      },
+      "pos": "adjective",
+      "sense": "non-banking (financial company)",
+      "preferred": "",
+      "alternatives": [],
+      "guidance": "इस शब्द का आधिकारिक हिंदी रूप अभी निश्चित होना शेष है (CSTT शब्दावली से मिलान होगा)।"
     }
   ]
 }

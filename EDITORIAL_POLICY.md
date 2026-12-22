@@ -22,8 +22,8 @@ This policy is settled. Audience: Hindi-medium readers and students in Uttar Pra
 
 ## Open items for v1.10
 
-- **गैर- compounds.** No preserve rule exists. गैर is flagged, including in गैर-बैंकिंग, and its current suggestion
-  (पराए) does not work as a prefix. Align with official Government of India Hindi terminology, and treat an exact
+- **गैर- compounds.** No preserve rule exists. Settled compounds have their own rules; गैर-बैंकिंग is a warning;
+  any other compound still flags bare गैर with a suggestion (पराए) that does not work as a prefix. Align with official Government of India Hindi terminology, and treat an exact
   statutory Act or regulator title quoted verbatim separately from ordinary prose.
 - **दराज.** The old suggestions were removed (घर्रा was wrong, दराज़ changed nothing). It is not allowed; it needs a
   pure-Hindi equivalent.
