@@ -82,7 +82,7 @@
    "batch": "batch_wave2_003"
   },
   "बॉन्ड": {
-   "hits": 166,
+   "hits": 165,
    "files": 27,
    "batch": "batch_english_bracketed"
   },
@@ -252,7 +252,7 @@
    "batch": "batch_wave2_002"
   },
   "मार्जिन": {
-   "hits": 52,
+   "hits": 53,
    "files": 9,
    "batch": "batch_english_bracketed"
   },
@@ -311,15 +311,15 @@
    "files": 4,
    "batch": "batch_english_bracketed"
   },
+  "प्रीमियम": {
+   "hits": 34,
+   "files": 6,
+   "batch": "batch_english_bracketed"
+  },
   "कॉल": {
    "hits": 33,
    "files": 9,
    "batch": "batch_english_general_01"
-  },
-  "प्रीमियम": {
-   "hits": 33,
-   "files": 6,
-   "batch": "batch_english_bracketed"
   },
   "बीमा": {
    "hits": 33,
@@ -825,6 +825,11 @@
    "hits": 4,
    "files": 2,
    "batch": "batch_005"
+  },
+  "कमीज़": {
+   "hits": 4,
+   "files": 1,
+   "batch": "batch_rulings_03"
   },
   "कमीशन": {
    "hits": 4,
@@ -1375,6 +1380,11 @@
    "hits": 1,
    "files": 1,
    "batch": "batch_english_03"
+  },
+  "डिबेंचर": {
+   "hits": 1,
+   "files": 1,
+   "batch": "batch_english_bracketed"
   },
   "डिलीवरी": {
    "hits": 1,
@@ -2193,10 +2203,6 @@
   "गैर-": {
    "hits": 5,
    "files": 3
-  },
-  "कमीज़": {
-   "hits": 4,
-   "files": 1
   },
   "दिवालिया": {
    "hits": 4,

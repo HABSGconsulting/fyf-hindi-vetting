@@ -2,13 +2,13 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (428)
+## Needs review (457)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | खाता-बही |
 | batch_001a_existing_fixes_and_unsure | बिल्कुल नहीं | कदापि नहीं |  |
-| batch_001a_existing_fixes_and_unsure | चश्मा | उपनेत्र |  |
+| batch_001a_existing_fixes_and_unsure | चश्मा | उपनेत्र (Spectacles) |  |
 | batch_001a_existing_fixes_and_unsure | तिजोरी | कोष-पेटी | धन-पेटी |
 | batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | टूट-फूट का ढेर |
 | batch_001b_keep_as_is | आदत | बान | स्वभाव; अभ्यास |
@@ -33,7 +33,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | नक़द | रोकड़ |  |
 | batch_001b_keep_as_is | राज्य बनाम | राज्य विरुद्ध |  |
 | batch_001b_keep_as_is | बहाना | टालमटोल | मिस |
-| batch_001b_keep_as_is | बीमा | सुरक्षा-अनुबंध |  |
+| batch_001b_keep_as_is | बीमा | सुरक्षा-अनुबंध (Insurance) |  |
 | batch_001b_keep_as_is | बीमा कराना | सुरक्षा-अनुबंध कराना |  |
 | batch_001b_keep_as_is | जीवन बीमा | जीवन सुरक्षा-अनुबंध (Life Insurance) |  |
 | batch_001b_keep_as_is | स्वास्थ्य बीमा | स्वास्थ्य सुरक्षा-अनुबंध (Health Insurance) |  |
@@ -94,7 +94,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_015 | साफ़ इनकार किया | स्पष्ट अस्वीकार किया |  |
 | batch_016 | दावा करना | कथन करना | कहना; बताना |
 | batch_016 | दावा ठोकना | अधिकार जताना |  |
-| batch_016 | दलाल स्ट्रीट | दलाल पथ (Dalal Street) |  |
+| batch_016 | दलाल | विपणन मध्यस्थ | आढ़तिया; अभिकर्ता |
 | batch_016 | बीमा दलाल | सुरक्षा-अनुबंध अभिकर्ता (Insurance Broker) |  |
 | batch_016 | तहसील | उपखंड | राजस्व-क्षेत्र |
 | batch_016 | दवा दुकान | औषधि भंडार |  |
@@ -114,6 +114,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_02 | गैप अप | ऊपर अंतराल से खुलना (Gap Up) |  |
 | batch_english_02 | तबादला ट्रांसफर | स्थानांतरण |  |
 | batch_english_02 | डिस्पोज़िशन | लाभ बेचने और हानि थामने की प्रवृत्ति (Disposition) |  |
+| batch_english_02 | फिक्स्ड चार्ज | नियत शुल्क (Fixed Charge) |  |
 | batch_english_02 | मैक्रो | समष्टि (Macro) | स्थूल |
 | batch_english_03 | लार्ज कैप | बृहत् पूँजीकरण (Large-cap) |  |
 | batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) |  |
@@ -124,42 +125,57 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | बैंक | अधिकोष (Bank) |  |
 | batch_english_bracketed | पावर बैंक | सुवाह्य विद्युत-भंडार (Power Bank) |  |
 | batch_english_bracketed | टोटल रिटर्न | कुल प्रतिफल (Total Return) |  |
-| batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | साम्या |
+| batch_english_bracketed | रिटर्न | विवरणी (Tax Return) |  |
+| batch_english_bracketed | आयकर का रिटर्न | आयकर की विवरणी (Tax Return) |  |
+| batch_english_bracketed | इंटरेस्ट | रुचि |  |
+| batch_english_bracketed | कॉन्फ्लिक्ट ऑफ इंटरेस्ट | हित-टकराव (Conflict of Interest) |  |
+| batch_english_bracketed | इक्विटी | अंश-पूँजी (Equity) | समता पूँजी; साम्या |
 | batch_english_bracketed | इक्विटी शेयर | साम्य अंश (Equity Share) |  |
 | batch_english_bracketed | शेयर की गई | साझा की गई |  |
 | batch_english_bracketed | फंड ऑफ फंड्स | निधियों की निधि (Fund of Funds) |  |
 | batch_english_bracketed | म्यूचुअल फंड | पारस्परिक निधि (Mutual Fund) | साझा निधि |
-| batch_english_bracketed | ईएमआई | मासिक भाग-भुगतान (EMI) | समान मासिक अंशिका |
+| batch_english_bracketed | ईएमआई | समान मासिक भुगतान (EMI) |  |
 | batch_english_bracketed | ज़ीएमपी | अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) |  |
-| batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | सुरक्षा-अंशिका |
+| batch_english_bracketed | कोई इश्यू | कोई विषय |  |
+| batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) |  |
+| batch_english_bracketed | प्रीमियम | सुरक्षा-अनुबंध शुल्क (Insurance Premium) | नियत शुल्क |
+| batch_english_bracketed | शेयर प्रीमियम | अधिमूल्य (Share Premium) |  |
+| batch_english_bracketed | बीमा प्रीमियम | सुरक्षा-अनुबंध शुल्क (Insurance Premium) |  |
 | batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) |  |
-| batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Policy) | नीति |
+| batch_english_bracketed | पॉलिसी | नीति (Policy) |  |
 | batch_english_bracketed | मौद्रिक पॉलिसी | मौद्रिक नीति (Monetary Policy) |  |
 | batch_english_bracketed | बीमा पॉलिसी | सुरक्षा-अनुबंध पत्र (Insurance Policy) |  |
+| batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Insurance Policy) |  |
 | batch_english_bracketed | पोर्टफोलियो निवेश | संग्रह निवेश (Portfolio Investment) |  |
 | batch_english_bracketed | डेरिवेटिव अनुबंध | व्युत्पन्न अनुबंध (Derivative) |  |
 | batch_english_bracketed | ऑप्शन अनुबंध | विकल्प अनुबंध (Option) |  |
 | batch_english_bracketed | कॉल ऑप्शन ख़रीदा | क्रय-विकल्प लिया |  |
 | batch_english_bracketed | पुट ऑप्शन ख़रीदा | विक्रय-विकल्प लिया |  |
-| batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध |
-| batch_english_bracketed | फ्यूचर्स अनुबंध | अग्रिम अनुबंध (Futures) |  |
-| batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | अंतर |
+| batch_english_bracketed | फ्यूचर्स | भावी अनुबंध (Futures) | भविष्य अनुबंध |
+| batch_english_bracketed | फ्यूचर्स अनुबंध | भावी अनुबंध (Futures) |  |
+| batch_english_bracketed | मार्जिन | सुरक्षा-राशि (Margin) | सीमांत राशि |
 | batch_english_bracketed | परिचालन मार्जिन | परिचालन-अंतर (Margin) |  |
+| batch_english_bracketed | मार्जिन राशि | सुरक्षा-राशि (Margin) |  |
+| batch_english_bracketed | ब्रोकिंग | आढ़त सेवा (Broking) | क्रय-विक्रय मध्यस्थ सेवा |
 | batch_english_bracketed | डीमैट खाता | अभौतिक खाता (Demat Account) |  |
 | batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | दीपवर्तिका-आरेख |
 | batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) |  |
 | batch_english_bracketed | सेक्टर फंड | क्षेत्रीय निधि (Sector Fund) |  |
-| batch_english_bracketed | बोनस | अधिलाभ (Bonus) |  |
-| batch_english_bracketed | बोनस शेयर | अधिलाभ अंश (Bonus Shares) |  |
+| batch_english_bracketed | बोनस | अतिरिक्त लाभांश (Bonus) | अधिलाभ |
+| batch_english_bracketed | बोनस शेयर | निःशुल्क अतिरिक्त अंश (Bonus Shares) |  |
+| batch_english_bracketed | बोनस | अतिरिक्त पारिश्रमिक (Bonus) |  |
 | batch_english_bracketed | कमीशन | आढ़त (Commission) | आढ़त |
 | batch_english_bracketed | वेतन कमीशन | वेतन आयोग |  |
+| batch_english_bracketed | वित्त कमीशन | वित्त आयोग |  |
+| batch_english_bracketed | चार्ज सँभाला | प्रभार सँभाला |  |
 | batch_english_bracketed | कस्टम | सीमा-शुल्क (Custom) |  |
 | batch_english_bracketed | ड्यूटी | शुल्क (Duty) | कर्तव्य |
 | batch_english_bracketed | ड्यूटी पर | कार्य पर |  |
+| batch_english_bracketed | अपनी ड्यूटी | अपना कर्तव्य |  |
 | batch_english_bracketed | बजट बनाना | व्यय-योजना बनाना |  |
 | batch_english_bracketed | कम बजट | सीमित व्यय |  |
-| batch_english_bracketed | जर्नल | पंजी (Journal) | दैनिकी |
-| batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | न माँगी गई राशि |
+| batch_english_bracketed | जर्नल | दैनिक बही (Journal) | दैनिकी |
+| batch_english_bracketed | अनक्लेम्ड | अगृहीत (Unclaimed) | अप्राप्त; अस्वामीकृत |
 | batch_english_bracketed | लॉक-इन अवधि | अनिवार्य रोक-अवधि (Lock-in Period) |  |
 | batch_english_bracketed | कोई गारंटी नहीं | कोई निश्चितता नहीं |  |
 | batch_english_bracketed | कंपनी | समवाय (Company) | प्रमंडल |
@@ -171,6 +187,8 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | ऑनलाइन | अंतर्जाल पर (Online) | जालस्थ |
 | batch_english_bracketed | डिजिटल गिरफ़्तारी | अंकीय बंदीकरण का छल (Digital Arrest) |  |
 | batch_english_bracketed | स्क्रीनशॉट | पटल-छवि (Screenshot) |  |
+| batch_english_bracketed | फ़ॉरवर्ड अनुबंध | अग्रिम अनुबंध (Forward) |  |
+| batch_english_bracketed | डिबेंचर | ऋणपत्र (Debenture) |  |
 | batch_english_bracketed_02 | अल्फ़ा | अतिरिक्त प्रतिफल (Alpha) |  |
 | batch_english_bracketed_02 | मीटर रीडिंग | मापक का अंक (Meter Reading) |  |
 | batch_english_bracketed_02 | अपर सर्किट | ऊपरी मूल्य-सीमा (Upper Circuit) |  |
@@ -197,6 +215,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_general_01 | ऑर्डर बुक | आदेश बही (Order Book) | क्रय-विक्रय बही |
 | batch_english_general_01 | बुक की गई | आरक्षित की गई |  |
 | batch_english_general_01 | पहले बुक करना | पहले से आरक्षित करना |  |
+| batch_english_general_01 | कैश बुक | रोकड़ बही (Cash Book) |  |
 | batch_english_general_01 | मास्क | मुखावरण (Mask) |  |
 | batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) |  |
 | batch_english_general_02 | लाइव | सीधा प्रसारण (Live) |  |
@@ -233,7 +252,8 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_rulings_01 | बाल्टी | डोल |  |
 | batch_rulings_01 | स्टेशन | स्थानक (Station) | विराम-स्थल |
 | batch_rulings_01 | गिलास | पात्र (Glass) |  |
-| batch_rulings_03 | बंदूक़ | आग्नेयास्त्र | नालास्त्र; शस्त्र |
+| batch_rulings_03 | बंदूक़ | अग्निअस्त्र (Gun) | आग्नेयास्त्र; नालास्त्र; शस्त्र |
+| batch_rulings_03 | कमीज़ | ऊपरी वस्त्र (Shirt) |  |
 | batch_wave2_001 | वकालत | अधिवक्ता-कर्म | पक्षधरता |
 | batch_wave2_001 | निशानदार | चिह्नित |  |
 | batch_wave2_001 | बकायेदार | चूककर्ता | अदाता |
@@ -294,7 +314,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_003 | वापस ख़रीदना | पुनः क्रय करना |  |
 | batch_wave2_004 | फ़सल बीमा कराना | उपज सुरक्षा-अनुबंध कराना |  |
 | batch_wave2_004 | जिंस विपणि | पण्य-वस्तु विपणि (Commodity Market) |  |
-| batch_wave2_004 | बंदरगाह | पत्तन | जलपत्तन |
+| batch_wave2_004 | बंदरगाह | पत्तन (Port) | जलपत्तन |
 | batch_wave2_004 | शतरंज का वज़ीर | चतुरंग का मंत्री (Queen) |  |
 | batch_wave2_004 | शमा और परवाना | दीप और पतंगा |  |
 | batch_wave2_004 | महसूल चौकी | शुल्क-नाका |  |
@@ -359,9 +379,12 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_009 | हौसले बुलंद | मनोबल ऊँचा |  |
 | batch_wave2_009 | मज़ा किरकिरा | आनंद फीका |  |
 | batch_wave2_009 | ज़िंदा लाश | चलता-फिरता शव |  |
+| batch_wave2_011 | नस्ल | वंश | प्रजाति |
 | batch_wave2_011 | हरकत | गतिविधि | चाल |
 | batch_wave2_012 | इंतहा | पराकाष्ठा | सीमा |
 | batch_wave2_012 | औक़ात | सामर्थ्य |  |
+| batch_wave2_012 | कसर | न्यूनता | त्रुटि |
+| batch_wave2_012 | बरामद | प्राप्त | मिला हुआ |
 | batch_wave2_013 | जमाल | सौंदर्य | शोभा |
 | batch_wave2_013 | मीज़ान | योग | कुल जोड़ |
 | batch_wave2_013 | शामत | दुर्दशा | विपत्ति |
@@ -385,6 +408,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_014 | क़ौम | समुदाय | जाति |
 | batch_wave2_015 | वास्ता | संबंध |  |
 | batch_wave2_015 | का वास्ता देकर | की शपथ देकर |  |
+| batch_wave2_015 | साज़ | वाद्य | बाजा |
 | batch_wave2_015 | शह | प्रोत्साहन | बढ़ावा |
 | batch_wave2_015 | हदफ़ | लक्ष्य |  |
 | batch_wave2_015 | हाजत | आवश्यकता |  |
@@ -401,6 +425,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_016 | ज़मीनदोज़ | भूमिगत | ध्वस्त |
 | batch_wave2_016 | तस्लीम | स्वीकार |  |
 | batch_wave2_016 | नज़्म | कविता | पद्य |
+| batch_wave2_016 | पुरज़ा | यंत्र-भाग | टुकड़ा |
 | batch_wave2_016 | बला | विपत्ति | आपदा |
 | batch_wave2_016 | मग़रिब | पश्चिम |  |
 | batch_wave2_016 | रिआया | प्रजा | जनता |
@@ -409,14 +434,17 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_017 | वसीक़ा | विलेख | लिखित अनुबंध |
 | batch_wave2_017 | इजमाली | साझा | अविभाजित |
 | batch_wave2_017 | मजहब | धर्म | पंथ |
+| batch_wave2_017 | जिगर | यकृत | कलेजा |
 | batch_wave2_018 | आगाही | चेतावनी | पूर्व-सूचना |
 | batch_wave2_018 | आतिश | अग्नि | ज्वाला |
 | batch_wave2_018 | आलम | दशा | स्थिति |
 | batch_wave2_018 | इख़लास | निष्कपटता | सच्ची निष्ठा |
+| batch_wave2_018 | उर्फ़ | उपनाम |  |
 | batch_wave2_018 | ख़ुराफ़ात | उपद्रव |  |
 | batch_wave2_018 | गिला | उलाहना |  |
 | batch_wave2_018 | नक़ाब | मुखावरण | घूँघट |
 | batch_wave2_018 | नख़रा | चोंचला |  |
+| batch_wave2_018 | प्यादा | पैदल सैनिक |  |
 | batch_wave2_018 | मशरिक़ | पूर्व दिशा |  |
 | batch_wave2_018 | मसलहत | औचित्य | हित-विचार |
 | batch_wave2_018 | लब | होंठ | अधर |
@@ -426,6 +454,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_019 | दायर | प्रस्तुत |  |
 | batch_wave2_019 | तामील | पालन | क्रियान्वयन |
 | batch_wave2_019 | समन की तामील | आह्वान-पत्र की प्राप्ति करवाना |  |
+| batch_wave2_019 | बतौर | के रूप में |  |
 | batch_wave2_019 | ख़ालिस | शुद्ध |  |
 | batch_wave2_020 | गुफ़्तगू | वार्तालाप | बातचीत |
 | batch_wave2_020 | बड़ी तादाद में | बड़ी संख्या में |  |
@@ -435,7 +464,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_022 | तासीर | गुण | प्रभाव |
 | batch_wave2_022 | तालिब | जिज्ञासु | विद्यार्थी |
 
-## Context-dependent senses (815)
+## Context-dependent senses (812)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -815,7 +844,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_016 | हक में | पक्ष में |  |
 | batch_016 | अर्जी | आवेदन-पत्र | प्रार्थना-पत्र |
 | batch_016 | अर्जी देना | आवेदन करना |  |
-| batch_016 | दलाल | मध्यस्थ | अभिकर्ता |
 | batch_016 | मसला | विषय | प्रश्न |
 | batch_016 | मसला सुलझाना | विवाद निपटाना |  |
 | batch_016 | रसीद | पावती | प्राप्ति-पत्र |
@@ -963,15 +991,15 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | प्रीमियम सेवा | उत्तम सेवा (Premium) |  |
 | batch_english_bracketed | पोर्टफोलियो | निवेश-संग्रह (Portfolio) | निवेश-सूची |
 | batch_english_bracketed | पोर्टफोलियो मैनेजर | निवेश-संग्रह प्रबंधक (Portfolio Manager) |  |
-| batch_english_bracketed | बॉन्ड | ऋणपत्र (Bond) | बंधपत्र |
+| batch_english_bracketed | बॉन्ड | बंधपत्र (Bond) |  |
 | batch_english_bracketed | बॉन्ड भरना | बंधपत्र भरना |  |
-| batch_english_bracketed | सरकारी बॉन्ड | राजकीय ऋणपत्र (Government Bond) |  |
+| batch_english_bracketed | सरकारी बॉन्ड | राजकीय बंधपत्र (Government Bond) |  |
 | batch_english_bracketed | डेरिवेटिव | व्युत्पन्न अनुबंध (Derivative) |  |
 | batch_english_bracketed | ऑप्शन | विकल्प अनुबंध (Option) |  |
 | batch_english_bracketed | कॉल ऑप्शन ख़रीदना | क्रय-विकल्प लेना |  |
 | batch_english_bracketed | कॉल ऑप्शन | क्रय-विकल्प (Call Option) |  |
 | batch_english_bracketed | पुट ऑप्शन | विक्रय-विकल्प (Put Option) |  |
-| batch_english_bracketed | इंडेक्स फ्यूचर्स | सूचकांक अग्रिम अनुबंध (Index Futures) |  |
+| batch_english_bracketed | इंडेक्स फ्यूचर्स | सूचकांक भावी अनुबंध (Index Futures) |  |
 | batch_english_bracketed | हेज | जोखिम-रक्षा (Hedge) | बचाव |
 | batch_english_bracketed | हेज करना | जोखिम से रक्षा करना |  |
 | batch_english_bracketed | लाभ मार्जिन | लाभ-अंतर (Profit Margin) |  |
@@ -1219,7 +1247,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_011 | जश्न | उत्सव |  |
 | batch_wave2_011 | जश्न मनाना | उत्सव मनाना |  |
 | batch_wave2_011 | हरकत में आना | सक्रिय होना |  |
-| batch_wave2_012 | कसर | न्यूनता | त्रुटि |
 | batch_wave2_012 | कसर पूरी | भरपाई पूरी |  |
 | batch_wave2_012 | पाबंद | बाध्य |  |
 | batch_wave2_012 | समय का पाबंद | समय का पालक |  |
@@ -1242,7 +1269,6 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_017 | उम्र क़ैद | आजीवन कारावास |  |
 | batch_wave2_017 | नब्ज़ | नाड़ी |  |
 | batch_wave2_017 | की नब्ज़ पकड़ | की दशा भाँप |  |
-| batch_wave2_017 | जिगर | यकृत | कलेजा |
 | batch_wave2_017 | बड़े जिगर | बड़े साहस |  |
 | batch_wave2_020 | इलज़ाम | आरोप | दोष |
 | batch_wave2_020 | इलज़ाम लगाना | आरोप लगाना |  |
