@@ -82,7 +82,7 @@ def init(guides, out):
     old = out.read_text(encoding="utf-8").splitlines() if out.is_file() else []
     rows += [r for r in (line.split("\t") for line in old) if len(r) == len(COLUMNS) and r[1] in ("B", "C")]
     out.write_text(HEADER + "\t".join(COLUMNS) + "\n" + "".join("\t".join(r) + "\n" for r in rows), encoding="utf-8")
-    print(f"{len(rows)} wave A candidate(s) written to {out}; none is approved")
+    print(f"{sum(r[1] == 'A' for r in rows)} wave A candidate(s) written to {out}; none is approved")
 
 
 def approved(path):
