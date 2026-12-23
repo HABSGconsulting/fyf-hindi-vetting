@@ -30,8 +30,13 @@ def write_json(path, data):
     Path(path).write_text(json.dumps(data, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
 
+@functools.lru_cache(maxsize=1 << 17)
+def _tokens(text):
+    return tuple(TOKEN.findall(folded(text)))
+
+
 def tokens(text):
-    return TOKEN.findall(folded(text))
+    return list(_tokens(text))
 
 
 def word_list(name):

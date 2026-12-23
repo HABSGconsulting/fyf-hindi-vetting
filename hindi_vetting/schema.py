@@ -1,3 +1,4 @@
+import functools
 import re
 import unicodedata
 
@@ -25,6 +26,7 @@ NUKTA_FOLD = (
 )
 
 
+@functools.lru_cache(maxsize=1 << 17)
 def folded(value):
     decomposed = unicodedata.normalize("NFD", value)
     for source, target in NUKTA_FOLD:

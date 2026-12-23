@@ -49,14 +49,28 @@ def overlaps(entry):
 POSTPOSITION_BLOCKS = {folded(w) for w in "का के की को से में पर तक".split()}
 
 
+def by_token(senses):
+    """{source token: senses that use it}, built once per list so coverage checks stay linear."""
+    if id(senses) not in _INDEX:
+        index = {}
+        for sense in senses:
+            for token in {t for source, _ in sense.get("replace", []) for t in tokens(source)}:
+                index.setdefault(token, []).append(sense)
+        _INDEX[id(senses)] = (senses, index)
+    return _INDEX[id(senses)][1]
+
+
+_INDEX = {}
+
+
 def covered(sense, senses, word, after):
     """True when another sense flags the blocked phrase, including the blocked sense's own word."""
     for source, _ in sense.get("replace", []):
         own = set(tokens(source))
         phrase = f"{source} {word}" if after else f"{word} {source}"
-        for other in senses:
-            if other is not sense and any(own & set(tokens(s)) for s, _ in other.get("replace", [])) \
-                    and sense_matches(other, phrase):
+        index = by_token(senses)
+        for other in (o for token in own for o in index.get(token, ())):
+            if other is not sense and sense_matches(other, phrase):
                 return True
     return False
 
