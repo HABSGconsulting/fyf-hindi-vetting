@@ -65,16 +65,16 @@ def init(guides, out):
     if out.is_file() and any(line.startswith("approve\t") for line in out.read_text(encoding="utf-8").splitlines()):
         raise SystemExit(f"{out} already holds approvals; not overwriting it")
     rules = engine.load_rules(str(BATCHES))
-    hits = Counter()
+    hits = Counter()  # places per word; a place offering two senses of one word counts once
     for path in Path(guides).rglob("*.hi.md"):
         for finding in engine.vet_text(path.read_text(encoding="utf-8"), rules):
-            hits.update(finding["rule_id"].split(","))
+            hits.update({rule.rsplit(".", 1)[0] for rule in finding["rule_id"].split(",")})
     spots = {b["sense"] for b in read_json(STAGING / "blind_spots.json", []) if not b["note"]}
     rows = []
     for (batch, lemma), entry in drafts().items():
         ids = [s["id"] for s in entry["senses"]]
         # 100 or more guide hits puts an entry in wave B, where it is watched first.
-        if refusals(entry, "A") or sum(hits[i] for i in ids) >= 100 or spots & set(ids):
+        if refusals(entry, "A") or hits[lemma] >= 100 or spots & set(ids):
             continue
         shown = "; ".join(dict.fromkeys(f"{s['replace'][0][0]} → {s['replace'][0][1]}" for s in entry["senses"]))
         rows.append(["candidate", "A", lemma, batch, fingerprint(entry), shown])

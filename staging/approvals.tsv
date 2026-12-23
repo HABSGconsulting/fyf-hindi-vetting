@@ -356,6 +356,7 @@ candidate	A	ख़ासियत	batch_wave2_001.json	586f4bda596e	ख़ास
 candidate	A	तबादला	batch_wave2_001.json	adbee4938e9f	तबादला → स्थानांतरण
 candidate	A	गुमराह	batch_wave2_001.json	36c4db698660	गुमराह → भ्रमित
 candidate	A	इश्तहार	batch_wave2_001.json	3e24c5373e7b	इश्तहार → विज्ञापन
+candidate	A	जारी	batch_wave2_001.json	e0fdba34cdfd	जारी → निर्गत; जारी करना → निर्गत करना; जारी रखना → चालू रखना; जारी है → चालू है; जारी करना → प्रकाशित करना
 candidate	A	गंदगी	batch_wave2_002.json	ef1288638d3f	गंदगी → अस्वच्छता
 candidate	A	बेकारी	batch_wave2_002.json	7bad6b2552e9	बेकारी → आजीविकाहीनता
 candidate	A	बेक़सूर	batch_wave2_002.json	123ae0c0c965	बेक़सूर → निर्दोष
