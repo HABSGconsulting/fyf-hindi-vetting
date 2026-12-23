@@ -78,6 +78,9 @@ def init(guides, out):
             continue
         shown = "; ".join(dict.fromkeys(f"{s['replace'][0][0]} → {s['replace'][0][1]}" for s in entry["senses"]))
         rows.append(["candidate", "A", lemma, batch, fingerprint(entry), shown])
+    # Rows added by hand for other waves survive a rebuild of the wave A list.
+    old = out.read_text(encoding="utf-8").splitlines() if out.is_file() else []
+    rows += [r for r in (line.split("\t") for line in old) if len(r) == len(COLUMNS) and r[1] in ("B", "C")]
     out.write_text(HEADER + "\t".join(COLUMNS) + "\n" + "".join("\t".join(r) + "\n" for r in rows), encoding="utf-8")
     print(f"{len(rows)} wave A candidate(s) written to {out}; none is approved")
 
