@@ -1,5 +1,5 @@
 {
-  "version": "1.4.0",
+  "version": "1.9.0",
   "description": "Single source of truth for clean, accessible Hindi (tatsam/tadbhava/everyday Hindi) vs Urdu/Persian loanwords and stiff academic Sanskrit, plus contextual word-choice rules and market/finance terminology.",
   "urdu_to_hindi": {
     "साल": "वर्ष",
@@ -22,10 +22,8 @@
     "ऐतबार": "विश्वास",
     "कमज़ोर": "दुर्बल",
     "कमज़ोरी": "दुर्बलता",
-    "कर्ज़": "उधार",
     "ख्याल": "विचार",
     "खूबसूरती": "सुंदरता",
-    "गलती": "त्रुटि",
     "गैर": "पराए",
     "गरीब": "निर्धन",
     "चाँद": "चंद्रमा",
@@ -38,7 +36,6 @@
     "दायरा": "सीमा",
     "दिल": "हृदय",
     "नूर": "चमक",
-    "फायदा": "लाभ",
     "फैसला": "निर्णय",
     "मर्ज़": "रोग",
     "मुश्किल": "कठिन",
@@ -51,32 +48,25 @@
     "सवाल": "प्रश्न",
     "शौक": "रुचि",
     "बेहतरीन": "उत्कृष्ट",
-    "यकीन": "भरोसा",
     "इलाका": "क्षेत्र",
     "हाल": "स्थिति",
     "**Fixed Deposit**": "फिक्स्ड डिपॉजिट",
     "**Recurring Deposit**": "रेकरिंग डिपॉजिट",
-    "**SIP**": "SIP",
-    "**SWP**": "SWP",
-    "ज़रूरत": "आवश्यकता",
     "मुनाफ़ा": "लाभ",
-    "फ़ैसला": "निर्णय",
     "हिसाब": "गणना / लेखा-जोखा",
     "खुशी": "सुख / आनंद",
-    "ख़ुशी": "सुख / आनंद",
     "दोस्त": "मित्र",
     "शायद": "संभवतः / हो सकता है",
     "ज़िंदगी": "जीवन",
     "आसान": "सरल",
     "ख़ास": "विशेष",
     "इस्तेमाल": "उपयोग",
-    "ज़िम्मेदारी": "उत्तरदायित्व",
     "मौक़ा": "अवसर",
     "तरीक़ा": "ढंग / विधि",
     "क़ीमत": "मूल्य",
     "रक़म": "राशि",
     "सलाह": "परामर्श",
-    "ग़लती": "भूल",
+    "ग़लती": "भूल / त्रुटि",
     "हालत": "स्थिति",
     "मदद": "सहायता",
     "ख़र्च": "व्यय",
@@ -85,7 +75,6 @@
     "आख़िरकार": "अंततः",
     "सबूत": "प्रमाण",
     "ख़याल": "विचार",
-    "ख़्याल": "विचार",
     "तकलीफ़": "कष्ट",
     "फ़िक्र": "चिंता",
     "मजबूर": "विवश",
@@ -106,7 +95,6 @@
     "तनख़्वाह": "वेतन",
     "आमदनी": "आय",
     "दफ़्तर": "कार्यालय",
-    "ग़रीब": "निर्धन",
     "बिल्कुल": "पूरी तरह",
     "मतलब": "अर्थ (संवाद में: 'कैसे?')",
     "यानी": "अर्थात",
@@ -197,7 +185,7 @@
     "असमंजस": "दुविधा",
     "खोट": "दोष",
     "नफ़ा": "लाभ",
-    "नाज़ुक": "कमज़ोर",
+    "नाज़ुक": "संवेदनशील",
     "वसीयत": "इच्छापत्र",
     "हुनर": "कौशल",
     "अंदाज़": "ढंग",
@@ -249,7 +237,7 @@
     "आज़ादी": "स्वतंत्रता",
     "इमारत": "भवन",
     "कर्ज़दार": "ऋणी",
-    "घटिया": "खराब",
+    "घटिया": "निकृष्ट",
     "ज़रिए": "के सहारे",
     "ज़हरीला": "विषैला",
     "ज़िम्मेदार": "उत्तरदायी",
@@ -331,7 +319,6 @@
     "तवज्जो": "ध्यान",
     "तोहफा": "उपहार",
     "दरकार": "आवश्यकता",
-    "दराज": "दराज़",
     "दस्तखत": "हस्ताक्षर",
     "दिलासा": "सांत्वना",
     "दुरुस्त": "ठीक",
@@ -378,16 +365,14 @@
     "हिफ़ाज़त": "सुरक्षा",
     "हैरत": "आश्चर्य",
     "होशोहवास": "सुध-बुध",
-    "ग़लत": "भूल भरा",
+    "ग़लत": "अनुचित / अशुद्ध",
     "सही": "उचित",
     "ग़ुस्सा": "क्रोध",
     "शुक्रिया": "धन्यवाद",
     "माफ़ी": "क्षमा",
     "मुल्क": "देश",
     "जगह": "स्थान",
-    "इलाक़ा": "क्षेत्र",
-    "क़लम": "कलम",
-    "ख़रीदार": "क्रेता",
+    "क़लम": "लेखनी",
     "ख़ज़ाना": "कोष",
     "ख़र्चा": "व्यय",
     "सूद": "ब्याज",
@@ -432,7 +417,7 @@
     "तरतीब": "क्रम",
     "बेतरतीब": "अव्यवस्थित",
     "सब्र": "धैर्य",
-    "बेसब्र": "बेचैन",
+    "बेसब्र": "उतावला",
     "मौसम": "ऋतु",
     "लम्हा": "क्षण",
     "सदी": "शताब्दी",
@@ -449,8 +434,8 @@
     "मुनीम": "लेखाकार",
     "तिजारत": "व्यापार",
     "सौदागर": "व्यापारी",
-    "तेज़ी": "उछाल",
-    "रुख़": "दिशा",
+    "तेज़ी": "उछाल / तीव्र वृद्धि",
+    "रुख़": "दृष्टिकोण",
     "क़यास": "अनुमान",
     "बाज़ी": "दाँव",
     "हवस": "लालसा",
@@ -488,7 +473,6 @@
     "तहज़ीब": "संस्कृति",
     "मज़ाक": "परिहास",
     "मज़ेदार": "रोचक",
-    "शौक़": "रुचि",
     "मशग़ूल": "व्यस्त",
     "मसरूफ़": "व्यस्त",
     "मोहलत": "अवधि",
@@ -509,12 +493,9 @@
     "हालाँकि": "यद्यपि",
     "चूँकि": "क्योंकि",
     "ज़ोरों": "बल",
-    "फ़र्क़": "अंतर",
     "ख़ामी": "कमी",
     "रंगीन": "बहुरंगी",
     "बहाना": "कारण",
-    "दाँव": "दाँव",
-    "तुरंत": "शीघ्र",
     "फ़ायदेमंद": "लाभदायक",
     "हालांकि": "यद्यपि / तथापि",
     "माहौल": "वातावरण",
@@ -536,7 +517,26 @@
     "पैदा": "उत्पन्न",
     "चीज़": "वस्तु",
     "तरफ़": "ओर",
-    "साफ़": "स्पष्ट / स्वच्छ"
+    "साफ़": "स्पष्ट / स्वच्छ",
+    "कानूनी": "विधिक",
+    "कानूनों": "विधियों",
+    "कारोबारों": "व्यापारों",
+    "कारोबारियों": "व्यवसायियों",
+    "किताबें": "पुस्तकें",
+    "किताबों": "पुस्तकों",
+    "किताबी": "पुस्तकीय",
+    "मौसमों": "ऋतुओं",
+    "मौसमी": "ऋतुगत",
+    "ख़रीदार": "क्रेता",
+    "ख़रीदारों": "क्रेताओं",
+    "ख़रीदारी": "क्रय",
+    "ज़िम्मेदारी": "उत्तरदायित्व",
+    "ज़िम्मेदारियाँ": "उत्तरदायित्व",
+    "ज़िम्मेदारियों": "उत्तरदायित्वों",
+    "ख़रीदारियाँ": "क्रय",
+    "ख़रीदारियों": "क्रय",
+    "पेशे": "व्यवसाय",
+    "पेशों": "व्यवसायों"
   },
   "exact_only": [
     "अक्ल",
@@ -550,8 +550,12 @@
     "कमीज़",
     "कसम",
     "क़लम",
+    "कानून",
+    "कारोबार",
+    "किताब",
     "कैद",
     "खलल",
+    "ख़रीदार",
     "ख़ुश",
     "ख़ौफ़",
     "खुद",
@@ -563,20 +567,20 @@
     "चंद",
     "जगह",
     "जरा",
+    "जल्द",
     "ज़रा",
     "ज़रिए",
     "ज़हन",
     "ज़हमत",
     "ज़हर",
+    "ज़िम्मेदारी",
     "ज़ोर",
     "जामा",
     "जोश",
     "तमगा",
     "तय",
     "तहत",
-    "तुरंत",
     "दफन",
-    "दराज",
     "दिल",
     "दौर",
     "नकल",
@@ -585,6 +589,7 @@
     "नामी",
     "नौबत",
     "पसंद",
+    "पेश",
     "फतह",
     "फर्क",
     "फ़ीस",
@@ -598,6 +603,7 @@
     "मगर",
     "मदद",
     "मौत",
+    "मौसम",
     "यानी",
     "रईस",
     "रद्द",
@@ -614,7 +620,9 @@
     "सफ़र",
     "सबक",
     "सही",
+    "साफ़",
     "सूद",
+    "हद",
     "हराम",
     "हर्ज",
     "हवस",
@@ -623,10 +631,24 @@
     "हालत",
     "हैरत",
     "हौले",
-    "पेश",
-    "हद",
-    "जल्द",
-    "साफ़"
+    "कानूनी",
+    "कानूनों",
+    "कारोबारों",
+    "कारोबारियों",
+    "किताबें",
+    "किताबों",
+    "किताबी",
+    "मौसमों",
+    "मौसमी",
+    "ख़रीदारों",
+    "ख़रीदारी",
+    "ज़िम्मेदारियाँ",
+    "ज़िम्मेदारियों",
+    "ख़रीदारियाँ",
+    "ख़रीदारियों",
+    "पेशा",
+    "पेशे",
+    "पेशों"
   ],
   "keep_as_is": [
     "OTM",
@@ -709,6 +731,7 @@
     "कस्टमाइज़्ड",
     "काउंटर",
     "कानूनी",
+    "कारोबारी दिन",
     "किराना",
     "किराया",
     "किश्त",
@@ -753,6 +776,7 @@
     "ग्रेवी",
     "ग्रोथ",
     "ग्लिच",
+    "चक्रवृद्धि वार्षिक वृद्धि दर",
     "चार्ज",
     "चार्ट",
     "चार्ट्स",
@@ -806,6 +830,7 @@
     "थ्रेड्स",
     "दस्तावेज़",
     "दाम",
+    "दिन के भीतर विस्तार",
     "दिवालिया",
     "नकदी-प्रवाह",
     "नक़द",
@@ -858,6 +883,7 @@
     "फ्री",
     "फ्लैश",
     "फ्लो",
+    "बंद-से-बंद",
     "बजट",
     "बजाय",
     "बटन",
@@ -871,6 +897,7 @@
     "बाइनरी",
     "बाउंड्री",
     "बाज़ार",
+    "बाजार व्यापकता",
     "बायोमेट्रिक",
     "बारात",
     "बास्केट",
@@ -895,6 +922,7 @@
     "मल्टीबैगर्स",
     "मशीन",
     "माउस",
+    "मानक विचलन",
     "मायोपिक",
     "मार्केटिंग",
     "मार्जिन",
@@ -960,9 +988,11 @@
     "लॉक-इन",
     "लॉकआउट",
     "लोन",
+    "वहन लागत",
     "वाई-फाई",
     "विंडो",
     "विश्राम खंड",
+    "विस्तारित आंतरिक प्रतिफल दर",
     "वीडियो",
     "वेबसाइट",
     "वैरिएंस",
@@ -998,10 +1028,12 @@
     "सफ़ाई",
     "सबमिट",
     "सरकार",
+    "सरल चलता औसत",
     "सर्किट",
     "सर्किट ब्रेकर",
     "सर्कुलर",
     "सर्जरी",
+    "सर्वकालिक उच्च",
     "सर्वर",
     "सलाहकार",
     "सस्ता",
@@ -1038,6 +1070,8 @@
     "स्लेट",
     "स्वाइप",
     "हाइड",
+    "हिस्सेदार",
+    "हिस्सेदारी",
     "हेज",
     "हेजिंग",
     "हेडलाइन",
@@ -1046,19 +1080,7 @@
     "हॉट",
     "हॉल",
     "होल्ड",
-    "होल्डिंग",
-    "मानक विचलन",
-    "वहन लागत",
-    "सर्वकालिक उच्च",
-    "चक्रवृद्धि वार्षिक वृद्धि दर",
-    "विस्तारित आंतरिक प्रतिफल दर",
-    "सरल चलता औसत",
-    "बंद-से-बंद",
-    "कारोबारी दिन",
-    "बाजार व्यापकता",
-    "दिन के भीतर विस्तार",
-    "हिस्सेदारी",
-    "हिस्सेदार"
+    "होल्डिंग"
   ],
   "stiff_academic": {
     "संज्ञानात्मक": "मन की (उलझन / आदत)",
@@ -1067,7 +1089,6 @@
     "तंत्रिका": "(मस्तिष्क के अंग न गिनाएँ; 'मन' कहें)",
     "अमिग्डाला": "(हटाएँ)",
     "असममित": "एकतरफ़ा / असमान",
-    "तात्कालिक": "तुरंत वाला",
     "निष्पादन": "काम पूरा करना",
     "अवधारणा": "विचार / बात",
     "विवेकपूर्ण": "समझदारी भरा",
@@ -1078,7 +1099,7 @@
     "प्रवृत्ति": "आदत / झुकाव",
     "परंतु": "पर / किंतु",
     "अपितु": "वरन",
-    "अधीर": "बेचैन",
+    "अधीर": "व्याकुल",
     "पूर्णतः": "पूरी तरह"
   },
   "finance_terms_hi": {
@@ -2427,5 +2448,368 @@
         }
       ]
     }
-  }
+  },
+  "schema_version": 1,
+  "rules": [
+    {
+      "id": "buyer-explicit-forms",
+      "tier": 1,
+      "action": "replace",
+      "match_type": "word",
+      "source": "ख़रीदार",
+      "forms": {
+        "ख़रीदार": "क्रेता",
+        "ख़रीदारों": "क्रेताओं"
+      },
+      "status": "draft",
+      "severity": "error",
+      "examples": [
+        "ख़रीदारों ने वस्तुएँ खरीदीं।"
+      ],
+      "counterexamples": [
+        "ख़रीदारी बढ़ी।"
+      ],
+      "provenance": {
+        "source": "internal editorial draft based on repository audit",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "pending editorial review",
+        "reviewed_at": "not yet reviewed",
+        "rationale": "Draft rule added during matcher migration; verify usage before promotion."
+      },
+      "pos": "noun",
+      "sense": "person who buys",
+      "preferred": "क्रेता",
+      "alternatives": []
+    },
+    {
+      "id": "responsibility-explicit-forms",
+      "tier": 1,
+      "action": "replace",
+      "match_type": "word",
+      "source": "ज़िम्मेदारी",
+      "forms": {
+        "ज़िम्मेदारी": "उत्तरदायित्व",
+        "ज़िम्मेदारियों": "उत्तरदायित्वों"
+      },
+      "status": "draft",
+      "severity": "error",
+      "examples": [
+        "उसकी ज़िम्मेदारियों में लेखा रखना भी शामिल है।"
+      ],
+      "counterexamples": [
+        "वह इस काम के लिए ज़िम्मेदार है।"
+      ],
+      "provenance": {
+        "source": "internal editorial draft based on repository audit",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "pending editorial review",
+        "reviewed_at": "not yet reviewed",
+        "rationale": "Draft rule added during matcher migration; verify usage before promotion."
+      },
+      "pos": "noun",
+      "sense": "duty or responsibility",
+      "preferred": "उत्तरदायित्व",
+      "alternatives": []
+    },
+    {
+      "id": "tezi-se-context",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "तेज़ी से",
+      "forms": [],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "मूल्य तेज़ी से बढ़े।"
+      ],
+      "counterexamples": [
+        "तेज़ी और मंदी दोनों बाज़ार की दशाएँ हैं।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Keep the adverbial phrase apart from the market noun तेज़ी."
+      },
+      "pos": "adverbial phrase",
+      "sense": "rapidly",
+      "preferred": "तीव्रता से",
+      "alternatives": []
+    },
+    {
+      "id": "ambiguous-kam",
+      "tier": 3,
+      "action": "replace",
+      "match_type": "word",
+      "source": "कम",
+      "forms": [],
+      "status": "draft",
+      "severity": "warn",
+      "examples": [
+        "कम जोखिम वाली परिसंपत्ति"
+      ],
+      "counterexamples": [
+        "कमतर मूल्य"
+      ],
+      "provenance": {
+        "source": "internal editorial draft based on repository audit",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "pending editorial review",
+        "reviewed_at": "not yet reviewed",
+        "rationale": "Draft rule added during matcher migration; verify usage before promotion."
+      },
+      "pos": "adjective/adverb",
+      "sense": "context-dependent low amount or degree",
+      "preferred": "",
+      "alternatives": [
+        "अल्प",
+        "घटना",
+        "न्यूनतम"
+      ],
+      "guidance": "एक सार्वभौमिक विकल्प नहीं; संदर्भ के अनुसार वाक्यांश जाँचें।"
+    },
+    {
+      "id": "gair-sarkari",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-सरकारी",
+      "forms": [
+        "गैर सरकारी",
+        "गैरसरकारी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "यह गैर-सरकारी संस्था है।"
+      ],
+      "counterexamples": [
+        "यह अशासकीय संस्था है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अशासकीय",
+      "alternatives": []
+    },
+    {
+      "id": "gair-kanuni",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-कानूनी",
+      "forms": [
+        "गैर कानूनी",
+        "गैरकानूनी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "गैर-कानूनी वसूली पर रोक है।"
+      ],
+      "counterexamples": [
+        "अवैध वसूली पर रोक है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अवैध",
+      "alternatives": []
+    },
+    {
+      "id": "gair-nishpadit",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-निष्पादित",
+      "forms": [
+        "गैर निष्पादित",
+        "गैरनिष्पादित"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "बैंक की गैर-निष्पादित परिसंपत्ति बढ़ी।"
+      ],
+      "counterexamples": [
+        "बैंक की अनर्जक परिसंपत्ति बढ़ी।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनर्जक",
+      "alternatives": []
+    },
+    {
+      "id": "gair-zaruri",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-ज़रूरी",
+      "forms": [
+        "गैर ज़रूरी",
+        "गैरज़रूरी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "गैर-ज़रूरी खर्च घटाएँ।"
+      ],
+      "counterexamples": [
+        "अनावश्यक व्यय घटाएँ।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनावश्यक",
+      "alternatives": []
+    },
+    {
+      "id": "gair-zimmedar",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-ज़िम्मेदार",
+      "forms": [
+        "गैर ज़िम्मेदार",
+        "गैरज़िम्मेदार"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "यह गैर-ज़िम्मेदार व्यवहार है।"
+      ],
+      "counterexamples": [
+        "यह अनुत्तरदायी व्यवहार है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनुत्तरदायी",
+      "alternatives": []
+    },
+    {
+      "id": "gair-zimmedari",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-ज़िम्मेदारी",
+      "forms": [
+        "गैर ज़िम्मेदारी",
+        "गैरज़िम्मेदारी"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "यह गैर-ज़िम्मेदारी है।"
+      ],
+      "counterexamples": [
+        "यह अनुत्तरदायित्व है।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "noun",
+      "sense": "negated compound",
+      "preferred": "अनुत्तरदायित्व",
+      "alternatives": []
+    },
+    {
+      "id": "gair-hazir",
+      "tier": 2,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-हाज़िर",
+      "forms": [
+        "गैर हाज़िर",
+        "गैरहाज़िर"
+      ],
+      "status": "approved",
+      "severity": "error",
+      "examples": [
+        "वह बैठक से गैर-हाज़िर रहा।"
+      ],
+      "counterexamples": [
+        "वह बैठक से अनुपस्थित रहा।"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Settled pure-Hindi equivalent of a गैर- compound."
+      },
+      "pos": "adjective",
+      "sense": "negated compound",
+      "preferred": "अनुपस्थित",
+      "alternatives": []
+    },
+    {
+      "id": "gair-banking-terminology-pending",
+      "tier": 3,
+      "action": "replace",
+      "match_type": "phrase",
+      "source": "गैर-बैंकिंग",
+      "forms": [
+        "गैर बैंकिंग",
+        "गैरबैंकिंग"
+      ],
+      "status": "approved",
+      "severity": "warn",
+      "examples": [
+        "गैर-बैंकिंग वित्तीय कंपनी के नियम"
+      ],
+      "counterexamples": [
+        "बैंकिंग नियम"
+      ],
+      "provenance": {
+        "source": "maintainer editorial decision",
+        "license": "MIT; internally curated text",
+        "reviewed_by": "maintainer",
+        "reviewed_at": "2026-12-22",
+        "rationale": "Warn until official GoI/CSTT terminology is checked in v1.10; not an exemption."
+      },
+      "pos": "adjective",
+      "sense": "non-banking (financial company)",
+      "preferred": "",
+      "alternatives": [],
+      "guidance": "इस शब्द का आधिकारिक हिंदी रूप अभी निश्चित होना शेष है (CSTT शब्दावली से मिलान होगा)।"
+    }
+  ]
 }

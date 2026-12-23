@@ -12,6 +12,8 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install .
       - run: python -m unittest discover -s tests -v
+      - name: Validate rule register
+        run: hindi-vet --validate-register
       - name: CLI smoke test
         run: |
           printf 'हर साल निवेश\n' > /tmp/bad.hi.md

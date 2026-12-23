@@ -14,10 +14,10 @@ on:
     paths: ['**/*.hi.md']
 jobs:
   hindi:
-    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.6.1
+    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.9.0
     with:
       paths: 'content/**/*.hi.md'   # where your Hindi files live
-      version: 'v1.6.1'             # keep the same as the tag above
+      version: 'v1.9.0'             # keep the same as the tag above
 ```
 
 Only Hindi files changed in the pull request are checked, so older files do not block new work.
@@ -26,12 +26,13 @@ Pin the tag: a register update reaches a repo only when you change the tag.
 **2. Locally.**
 
 ```bash
-pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@v1.6.1"
+pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@v1.9.0"
 hindi-vet content/guides/my-guide.hi.md        # files or folders
 hindi-vet content --json                       # machine-readable
 ```
 
-Exit code is 1 when anything is flagged.
+Exit code is 1 for error-severity findings and 2 for a missing path. Use `--report-only` to gather findings without failing;
+structured draft rules are excluded unless `--include-drafts` is supplied.
 
 ## Repo-specific exceptions
 
@@ -51,13 +52,26 @@ Supported keys: `keep_as_is`, `exact_only` (lists) and `urdu_to_hindi`, `stiff_a
 1. The check flags a word you want to allow (or misses one you want flagged).
 2. Edit `hindi_vetting/hindi_register.json` in a pull request here, add a line to `CHANGELOG.md`, bump `__version__`
    in `hindi_vetting/core.py`.
-3. After merge, tag a release (for example `v1.7.0`). Repos adopt it by changing their pinned tag.
+3. After merge, tag a release (for example `v1.9.0`). Repos adopt it by changing their pinned tag.
 
 ## How matching works
 
-- Ignores the nukta, so ज़्यादा, ज्यादा and the single-character form all match.
-- Catches common inflections (सालों, नुकसानों) except for words listed in `exact_only`.
-- Skips front matter, link targets and approved multi-word phrases.
+- Folds only क़/ख़/ग़/ज़/फ़ nukta variants; keeps ड़ and ढ़ distinct.
+- Preserves legacy register matching while structured rules move to explicit forms.
+- Skips front matter, link targets and approved words and phrases (whole matches only).
+- Checks each part of a hyphenated compound.
+- The language rules are in [`EDITORIAL_POLICY.md`](EDITORIAL_POLICY.md).
+- Structured rules run in this order: tier 0 preserve, tier 2 phrase, tier 1 exact/inflected, then tier 3 advisory.
+- Longer phrase/preserve matches lock their spans so shorter rules cannot fire inside them.
+
+New reviewed rules live in the `rules` array of `hindi_vetting/hindi_register.json`; they support
+domain scopes, explicit surface forms, examples/counterexamples and provenance. Only `approved` rules
+run by default. Draft rules are inspected with `--include-drafts`. The learner continues to store
+unreviewed dictionary candidates under `words` in `hindi_vetting/hindi_register.pending.json` and
+reports those as non-failing warnings.
+
+Run `hindi-vet --validate-register` before releasing. The flat legacy dictionaries remain supported
+for compatibility, but still use suffix inference and do not yet carry per-entry provenance.
 
 ## Self-updating register
 

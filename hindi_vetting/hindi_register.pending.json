@@ -1,3 +1,5 @@
 {
- "words": {}
+  "schema_version": 1,
+  "rules": [],
+  "words": {}
 }

@@ -15,6 +15,12 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0 }
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - name: Install package
+        run: pip install .
+      - name: Validate rule register
+        run: hindi-vet --validate-register
       - name: Tag and release
         env:
           GH_TOKEN: ${{ github.token }}

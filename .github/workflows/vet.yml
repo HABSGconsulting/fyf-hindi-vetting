@@ -44,10 +44,13 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: |
           read -ra PATHSPECS <<< "$PATHS"
+          # -z keeps Hindi and spaced filenames intact; plain output quotes them as \340\244... escapes.
+          LIST="$(mktemp)"
           if [ "$ALL_FILES" = "true" ] || [ "$EVENT" != "pull_request" ]; then
-            FILES=$(git ls-files -- "${PATHSPECS[@]}")
+            git ls-files -z -- "${PATHSPECS[@]}" > "$LIST"
           else
-            FILES=$(git diff --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- "${PATHSPECS[@]}")
+            git diff -z --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- "${PATHSPECS[@]}" > "$LIST"
           fi
-          if [ -z "$FILES" ]; then echo "No Hindi files to vet."; exit 0; fi
-          hindi-vet $FILES
+          mapfile -d '' -t FILES < "$LIST"
+          if [ "${#FILES[@]}" -eq 0 ]; then echo "No Hindi files to vet."; exit 0; fi
+          hindi-vet -- "${FILES[@]}"
