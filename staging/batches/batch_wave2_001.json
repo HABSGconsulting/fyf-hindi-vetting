@@ -1750,7 +1750,18 @@
     ],
     "counterexamples": [
      "बैंक नया कार्ड जारी करता है।"
-    ]
+    ],
+    "block_notes": {
+     "जारी करना": "the verb senses report it; with no cue the engine offers both",
+     "जारी करता": "the verb senses report it; with no cue the engine offers both",
+     "जारी करती": "the verb senses report it; with no cue the engine offers both",
+     "जारी करते": "the verb senses report it; with no cue the engine offers both",
+     "जारी किया": "the verb senses report it; with no cue the engine offers both",
+     "जारी की": "the verb senses report it; with no cue the engine offers both",
+     "जारी किए": "the verb senses report it; with no cue the engine offers both",
+     "जारी करें": "the verb senses report it; with no cue the engine offers both",
+     "जारी करो": "the verb senses report it; with no cue the engine offers both"
+    }
    },
    {
     "id": "जारी.2",
