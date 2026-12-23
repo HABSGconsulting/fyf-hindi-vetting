@@ -3,14 +3,14 @@ import subprocess
 import sys
 from pathlib import Path
 
-from hindi_vetting import core, staging
+from hindi_vetting import core, engine
 
 ROOT = Path(__file__).resolve().parents[1]
 BATCHES = ROOT / "staging/batches"
 
 
 def real():
-    return staging.load_rules(str(BATCHES))
+    return engine.load_rules(str(BATCHES))
 
 
 def sense(sid, *pairs, when=None, **extra):
@@ -19,11 +19,11 @@ def sense(sid, *pairs, when=None, **extra):
 
 
 def rules(*entries):
-    return staging.Rules([{"lemma": lemma, "senses": list(senses), **extra} for lemma, senses, extra in entries])
+    return engine.Rules([{"lemma": lemma, "senses": list(senses), **extra} for lemma, senses, extra in entries])
 
 
 def found(text, ruleset):
-    return [(f["found"], f["suggestion"]) for f in staging.vet_text(text, ruleset)]
+    return [(f["found"], f["suggestion"]) for f in engine.vet_text(text, ruleset)]
 
 
 def test_longest_match_locks_span_across_entries():
@@ -44,7 +44,7 @@ def test_phrase_conditions_blocks_and_punctuation():
 
 def test_fallback_lists_every_sense_but_not_for_homographs():
     senses = [sense("x.1", ("कदर", "इतना"), when={"prev_any": ["इस"]}), sense("x.2", ("कदर", "सम्मान"), when={"next_any": ["करें"]})]
-    plain = staging.vet_text("कदर बड़ी चीज़ है", rules(("कदर", senses, {})))
+    plain = engine.vet_text("कदर बड़ी चीज़ है", rules(("कदर", senses, {})))
     assert [(f["suggestion"], f["rule_id"]) for f in plain] == [("इतना / सम्मान", "x.1,x.2")]
     assert "choose by meaning" in plain[0]["advisories"][0]
     assert found("कदर बड़ी चीज़ है", rules(("कदर", senses, {"indic_homograph": True}))) == []
@@ -59,12 +59,12 @@ def test_inline_waivers():
 
 def test_agreement_advisory():
     r = rules(("a", [sense("a.1", ("मकान", "घर"), agreement_check=True)], {}))
-    assert any("agreement" in a for a in staging.vet_text("मेरा मकान", r)[0]["advisories"])
+    assert any("agreement" in a for a in engine.vet_text("मेरा मकान", r)[0]["advisories"])
 
 
 def test_indic_homographs_stay_silent():
     for text in ("मुझे जान लेना था कि दर क्या है", "घर में आम का पेड़ है", "वह धन के मद में चूर है"):
-        assert [f for f in staging.vet_text(text, real()) if f["term"] in ("जान", "आम", "मद")] == []
+        assert [f for f in engine.vet_text(text, real()) if f["term"] in ("जान", "आम", "मद")] == []
 
 
 def test_every_staged_example_and_counterexample():
@@ -73,9 +73,9 @@ def test_every_staged_example_and_counterexample():
         for entry in json.loads(path.read_text(encoding="utf-8")):
             for item in entry["senses"]:
                 for text in item["examples"]:
-                    assert any(item["id"] in f["rule_id"].split(",") for f in staging.vet_text(text, ruleset)), text
+                    assert any(item["id"] in f["rule_id"].split(",") for f in engine.vet_text(text, ruleset)), text
                 for text in item["counterexamples"]:
-                    assert not any(staging.matched_spans(item, list(staging._parts(text)))), text
+                    assert not any(engine.matched_spans(item, list(engine._parts(text)))), text
 
 
 def test_default_behaviour_is_untouched(tmp_path):
@@ -93,14 +93,14 @@ def test_default_behaviour_is_untouched(tmp_path):
 
 def test_agreement_warning_needs_an_agreeing_neighbour():
     r = rules(("a", [sense("a.1", ("फंड", "निधि"), agreement_check=True)], {}))
-    warned = lambda text: any(staging.AGREEMENT in f["advisories"] for f in staging.vet_text(text, r))
+    warned = lambda text: any(engine.AGREEMENT in f["advisories"] for f in engine.vet_text(text, r))
     assert warned("मेरा फंड गिरा")
     assert warned("फंड बहुत अच्छा है")
     assert not warned("फंड खरीदें")
     assert not warned("मेरा नाम और पता तथा फंड")  # more than three tokens away
     assert not warned("यह उसका। फंड")  # across punctuation
-    twice = staging.vet_text("मेरा फंड गिरा\nमेरा फंड गिरा", r)
-    assert [staging.AGREEMENT in f["advisories"] for f in twice] == [True, False]
+    twice = engine.vet_text("मेरा फंड गिरा\nमेरा फंड गिरा", r)
+    assert [engine.AGREEMENT in f["advisories"] for f in twice] == [True, False]
 
 
 def test_english_term_is_bracketed_only_at_first_mention():
@@ -110,12 +110,12 @@ def test_english_term_is_bracketed_only_at_first_mention():
 
 def test_statutory_names_are_not_translated():
     for text in ("भारतीय रिज़र्व बैंक ने कहा", "सेंट्रल केवाईसी रिकॉर्ड्स रजिस्ट्री देखें"):
-        assert staging.vet_text(text, real()) == []
+        assert engine.vet_text(text, real()) == []
 
 
 def test_ruled_wording():
     def first(text):
-        return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
+        return {f["found"]: f["suggestion"] for f in engine.vet_text(text, real())}
     assert first("बाज़ार में")["बाज़ार"] == "विपणि (Market)"
     assert "शाक का हाट" in first("सब्ज़ी का बाज़ार").values()
     assert first("निवेश पर वापसी")["निवेश पर वापसी"] == "निवेश पर प्रतिफल (Return)"
@@ -129,7 +129,7 @@ def test_ruled_wording():
 
 
 def test_agreement_follows_hindi_grammar():
-    warned = lambda text, word: any(staging.AGREEMENT in f["advisories"] for f in staging.vet_text(text, real())
+    warned = lambda text, word: any(engine.AGREEMENT in f["advisories"] for f in engine.vet_text(text, real())
                                     if f["term"] == word)
     assert not warned("विपणि", "बाज़ार")
     assert not warned("बाज़ार के उतार-चढ़ाव", "बाज़ार")
@@ -142,7 +142,7 @@ def test_agreement_follows_hindi_grammar():
 
 def test_cleanup_rulings():
     def first(text):
-        return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
+        return {f["found"]: f["suggestion"] for f in engine.vet_text(text, real())}
     assert first("विवरण पर वापसी")["पर वापसी"] == "पर लौटना"
     assert first("निकाले गए धन (वापसी) को")["वापसी"] == "निकासी"
     assert first("आँकड़ा कैसे बदला")["बदला"] == "परिवर्तित हुआ"
@@ -158,7 +158,7 @@ def test_cleanup_rulings():
 
 
 def test_compound_noun_takes_no_agreement_warning():
-    warned = lambda text: any(staging.AGREEMENT in f["advisories"] for f in staging.vet_text(text, real())
+    warned = lambda text: any(engine.AGREEMENT in f["advisories"] for f in engine.vet_text(text, real())
                               if f["term"] == "बाज़ार")
     for text in ("सटीक बाज़ार मूल्य", "कुल बाज़ार मूल्य", "बड़ा बाज़ार पूंजीकरण"):
         assert not warned(text), text
@@ -168,7 +168,7 @@ def test_compound_noun_takes_no_agreement_warning():
 
 def test_long_run_microfixes():
     def first(text):
-        return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
+        return {f["found"]: f["suggestion"] for f in engine.vet_text(text, real())}
     assert first("पाठ पर वापसी")["पर वापसी"] == "पर लौटना"
     assert "पर वापसी" not in first("पुराने स्तर पर वापसी की गति")
     assert first("पुराने स्तर पर वापसी की गति")["स्तर पर वापसी की"] == "स्तर पर पुनर्प्राप्ति की"
@@ -194,15 +194,15 @@ def test_promotion_cleanup_removes_and_updates_live_rules():
 
 
 def test_rare_words_carry_english_once_and_no_urdu():
-    rules = staging.load_rules(str(BATCHES))
+    rules = engine.load_rules(str(BATCHES))
     for line in (BATCHES.parent / "rare_word_glosses.tsv").read_text(encoding="utf-8").splitlines():
         if line.startswith("#"):
             continue
         pure, english, source = line.split("\t")
-        found = staging.vet_text(f"{source}।\n{source}।", rules)
+        found = engine.vet_text(f"{source}।\n{source}।", rules)
         assert found[0]["suggestion"].startswith(pure) and f"({english})" in found[0]["suggestion"], source
         assert f"({english})" not in found[1]["suggestion"], source
 
 def test_english_gloss_gets_no_second_bracket():
-    found = staging.vet_text("फिक्स्ड डिपॉजिट", real())
+    found = engine.vet_text("फिक्स्ड डिपॉजिट", real())
     assert found[0]["suggestion"].count("(") == 1

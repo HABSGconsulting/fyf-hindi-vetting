@@ -6,7 +6,7 @@ import sys
 from common import BATCHES, GAP_TOKENS, STAGING, folded, loan_hit, origin_indexes, tokens, write_json
 from doubles import doubled, probes
 from leak_guard import guide_dir, leaks
-from hindi_vetting.staging import matched_spans, vet_text, Rules, load_rules
+from hindi_vetting.engine import matched_spans, vet_text, Rules, load_rules
 
 ENTRY_KEYS = ("lemma", "origin", "homograph", "domain", "status", "senses", "provenance")
 SENSE_KEYS = ("id", "when", "pos", "replace", "alternatives", "agreement_check", "examples", "counterexamples")

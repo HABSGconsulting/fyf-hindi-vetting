@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.10.0 (not released)
+- Context engine (`hindi_vetting/engine.py`) with a promoted lexicon in `hindi_vetting/lexicon/`. Lexicon findings
+  are warnings only; register findings and their `error` severity are unchanged. The lexicon ships empty until
+  entries are approved in `staging/approvals.tsv`.
+- `--no-lexicon` gives 1.9 behaviour. `--lexicon DIR` tries another lexicon. `--validate-register` also checks it.
+- `scripts/lexicon/promote.py` promotes only explicitly approved entries.
+
 ## 1.9.0
 - Add context-aware tiered replacement and preserve rules, selective nukta matching, and register integrity validation.
 - Keep learner-generated pending words in their existing warning-only format while supporting structured draft rules.

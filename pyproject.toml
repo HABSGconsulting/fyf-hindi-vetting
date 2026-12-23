@@ -18,7 +18,7 @@ hindi-learn = "hindi_vetting.learn:main"
 packages = ["hindi_vetting"]
 
 [tool.setuptools.package-data]
-hindi_vetting = ["hindi_register.json", "hindi_register.pending.json"]
+hindi_vetting = ["hindi_register.json", "hindi_register.pending.json", "lexicon/*"]
 
 # Keep package metadata aligned with the version bumped by hindi-learn.
 [tool.setuptools.dynamic]

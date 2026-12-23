@@ -1,7 +1,7 @@
-"""Opt-in engine for the draft multi-sense batches in staging/batches/ (v1.10 prototype).
+"""Context engine for multi-sense lexicon entries.
 
-Nothing here runs unless it is asked for (`hindi-vet --staging-rules DIR`). Every finding is
-advisory: the rules are drafts that no person has approved.
+`hindi-vet` runs the approved entries in hindi_vetting/lexicon/ beside the flat register, as warnings
+only. `hindi-vet --staging-rules DIR` runs draft batches on their own, as advice.
 
 Matching is token based and nukta folded. Across all entries the longest source phrase wins and
 locks its tokens; phrases never cross punctuation.
@@ -14,6 +14,10 @@ from functools import lru_cache
 from pathlib import Path
 
 from .schema import folded
+
+LEXICON = Path(__file__).resolve().parent / "lexicon"
+NAMES = "statutory_names.txt"
+WAVES = ("A", "B", "C")
 
 TOKEN = re.compile(r"[\u0900-\u0963\u0966-\u097f\u200c\u200d]+|[A-Za-z]+|[0-9]+")
 BREAK = re.compile(r"[।॥!?;:,|\[\]{}\"“”‘’—–]|\.(?![0-9])")
@@ -173,7 +177,7 @@ class Rules:
                     if parts:
                         self.index.setdefault(parts[0], []).append((parts, source, target, rule))
 
-    def segment(self, words):
+    def segment(self, words, taken=()):
         """[(start, end, [(rule, target)], chosen)] for one punctuation-free run of tokens.
 
         `chosen` is False for the fallback: the word is there but no sense's trigger is, so all
@@ -190,7 +194,7 @@ class Rules:
                     bucket = fired if state == "fires" else idle
                     bucket.setdefault((len(parts), start, end), []).append((rule, target))
         locked, found = set(), []
-        for parts in self.names:
+        for parts in (*self.names, *taken):
             for start in range(len(words) - len(parts) + 1):
                 if tuple(words[start:start + len(parts)]) == parts:
                     locked.update(range(start, start + len(parts)))
@@ -217,9 +221,58 @@ def load_rules(path):
     entries = [e for f in files for e in json.loads(f.read_text(encoding="utf-8"))]
     if not entries:
         raise ValueError(f"no staged entries in {path}")
-    names = (path if path.is_dir() else path.parent).parent / "statutory_names.txt"
-    lines = names.read_text(encoding="utf-8").splitlines() if names.is_file() else []
-    return Rules(entries, [line.strip() for line in lines if line.strip() and not line.startswith("#")])
+    directory = path if path.is_dir() else path.parent
+    return Rules(entries, _names(directory if (directory / NAMES).is_file() else directory.parent))
+
+
+def _names(directory):
+    path = directory / NAMES
+    lines = path.read_text(encoding="utf-8").splitlines() if path.is_file() else []
+    return [line.strip() for line in lines if line.strip() and not line.startswith("#")]
+
+
+@lru_cache(maxsize=4)
+def load_lexicon(directory=LEXICON):
+    """(rules, {sense id: wave}) for the promoted entries, or None when no entry is promoted."""
+    directory = Path(directory)
+    entries, waves = [], {}
+    for wave in WAVES:
+        path = directory / f"wave_{wave.lower()}.json"
+        for entry in json.loads(path.read_text(encoding="utf-8")) if path.is_file() else []:
+            entries.append(entry)
+            waves.update({sense["id"]: wave for sense in entry["senses"]})
+    return (Rules(entries, _names(directory)), waves) if entries else None
+
+
+def lexicon_findings(text, lexicon, taken=None):
+    """Findings in the shape the CLI prints. They warn and never fail a run.
+
+    `taken` is {line number: [words the flat register already flagged]}; those words are left alone.
+    """
+    rules, waves = lexicon
+    return [{"line": f["line"], "term": f["term"], "found": f["found"], "suggestion": f["suggestion"],
+             "alternatives": f["alternatives"], "advisories": f["advisories"], "category": "lexicon",
+             "wave": waves[f["rule_id"].split(",")[0]], "rule_id": f["rule_id"], "severity": "warning",
+             "status": "approved"} for f in vet_text(text, rules, taken)]
+
+
+def validate_lexicon(directory=LEXICON):
+    """Errors in the promoted entries: each example must be reported and each counterexample must not."""
+    lexicon = load_lexicon(directory)
+    if not lexicon:
+        return []
+    rules, waves = lexicon
+    errors = []
+    for wave in WAVES:
+        path = Path(directory) / f"wave_{wave.lower()}.json"
+        for entry in json.loads(path.read_text(encoding="utf-8")) if path.is_file() else []:
+            for sense in entry["senses"]:
+                for key, wanted in (("examples", True), ("counterexamples", False)):
+                    for text in sense.get(key, []):
+                        hit = any(sense["id"] in f["rule_id"].split(",") for f in vet_text(text, rules))
+                        if hit != wanted:
+                            errors.append(f"{sense['id']}: {key[:-1]} {'not ' if wanted else ''}matched: {text!r}")
+    return errors
 
 
 def _finding(line_no, found, hits, chosen, agrees):
@@ -248,7 +301,7 @@ def _finding(line_no, found, hits, chosen, agrees):
     }
 
 
-def vet_text(text, rules):
+def vet_text(text, rules, taken=None):
     """Advisory findings. `<!-- hindi-ok: word, word -->` waives words on its line, or on the next
     line when the comment stands alone."""
     findings, pending, front, comment = [], set(), False, False
@@ -276,7 +329,8 @@ def vet_text(text, rules):
         for segment in BREAK.split(LINK_TARGET.sub(" ", line)):
             matches = list(WORD_OR_BRACKET.finditer(segment))
             words = [folded(m.group(0)) for m in matches]
-            for start, end, hits, chosen in rules.segment(words):
+            flagged = [_parts(word) for word in (taken or {}).get(line_no, ())]
+            for start, end, hits, chosen in rules.segment(words, flagged):
                 found = segment[matches[start].start():matches[end].end()]
                 if folded(found) in waived or folded(hits[0][0].lemma) in waived:
                     continue

@@ -1,0 +1,20 @@
+# Official names of institutions and registries. Staged mode never flags words inside them.
+# One name a line, in the spelling used in text. A one-off name can instead be waived inline:
+#   <!-- hindi-ok: रजिस्ट्री -->
+भारतीय रिज़र्व बैंक
+रिज़र्व बैंक ऑफ इंडिया
+रिज़र्व बैंक
+भारतीय स्टेट बैंक
+स्टेट बैंक ऑफ इंडिया
+सेंट्रल केवाईसी रिकॉर्ड्स रजिस्ट्री
+केवाईसी रिकॉर्ड्स रजिस्ट्री
+क्लीयरिंग कॉर्पोरेशन ऑफ इंडिया
+क्लियरिंग कॉर्पोरेशन ऑफ इंडिया
+फाइनेंशियल बेंचमार्क्स इंडिया प्राइवेट लिमिटेड
+नेशनल स्टॉक एक्सचेंज
+बॉम्बे स्टॉक एक्सचेंज
+दलाल स्ट्रीट
+# statutory titles quoted as they are
+कंपनी अधिनियम
+भारतीय कंपनी अधिनियम
+प्रतिभूति संविदा अधिनियम

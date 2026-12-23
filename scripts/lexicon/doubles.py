@@ -10,7 +10,7 @@ import sys
 from pathlib import Path
 
 from common import BATCHES, CACHE, folded, read_json
-from hindi_vetting import staging
+from hindi_vetting import engine
 
 SPLIT = re.compile(r"[।॥,;:.!?()|\"“”*\[\]\n—–=+/]")
 STEM = re.compile(r"(ओं|ों|ें|एँ)$")
@@ -46,7 +46,7 @@ def doubled(text, rules):
     """[(line, rewritten, pair)] for repeats that the suggestions introduce."""
     hits = []
     by_line = {}
-    for finding in staging.vet_text(text, rules):
+    for finding in engine.vet_text(text, rules):
         by_line.setdefault(finding["line"], []).append(finding)
     lines = text.splitlines()
     for number, findings in by_line.items():
@@ -78,7 +78,7 @@ def probes(batches, generic=False):
 
 
 def main(root):
-    rules = staging.load_rules(str(BATCHES))
+    rules = engine.load_rules(str(BATCHES))
     hits = []
     for path in sorted(Path(root).rglob("*.hi.md")):
         hits += doubled(path.read_text(encoding="utf-8"), rules)
