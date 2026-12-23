@@ -195,7 +195,7 @@
  {
   "lemma": "इलज़ाम",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -211,6 +211,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "इलज़ाम लगाना",
+      "इलज़ाम लगाया",
+      "इलज़ाम लगाते"
      ]
     },
     "pos": "noun",
@@ -231,8 +236,43 @@
     "examples": [
      "उस पर झूठा इलज़ाम लगा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बिना प्रमाण इलज़ाम लगाना अनुचित है।"
+    ]
+   },
+   {
+    "id": "इलज़ाम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इलज़ाम लगाना",
+      "आरोप लगाना"
+     ],
+     [
+      "इलज़ाम लगाया",
+      "आरोप लगाया"
+     ],
+     [
+      "इलज़ाम लगाते",
+      "आरोप लगाते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिना प्रमाण इलज़ाम लगाना अनुचित है।"
+    ],
+    "counterexamples": [
+     "उस पर झूठा इलज़ाम लगा।"
+    ]
    }
   ],
   "variants": [],
@@ -297,7 +337,7 @@
  {
   "lemma": "एलान",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -313,6 +353,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "एलान करना",
+      "एलान किया",
+      "एलान करते",
+      "एलान करेगी"
      ]
     },
     "pos": "noun",
@@ -329,10 +375,49 @@
     "alternatives": [],
     "agreement_check": true,
     "examples": [
-     "सरकार ने नई योजना का एलान किया।"
+     "नई योजना का एलान आज हुआ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बैंक ने नई दर का एलान किया।"
+    ]
+   },
+   {
+    "id": "एलान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "एलान करना",
+      "घोषणा करना"
+     ],
+     [
+      "एलान किया",
+      "घोषणा की"
+     ],
+     [
+      "एलान करते",
+      "घोषणा करते"
+     ],
+     [
+      "एलान करेगी",
+      "घोषणा करेगी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बैंक ने नई दर का एलान किया।"
+    ],
+    "counterexamples": [
+     "नई योजना का एलान आज हुआ।"
+    ]
    }
   ],
   "variants": [],
@@ -937,7 +1022,7 @@
  {
   "lemma": "तादाद",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -953,6 +1038,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "बड़ी तादाद में"
      ]
     },
     "pos": "noun",
@@ -977,8 +1065,36 @@
     "examples": [
      "आवेदकों की तादाद बढ़ी है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "लोग बड़ी तादाद में पहुँचे।"
+    ]
+   },
+   {
+    "id": "तादाद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "बड़ी तादाद में",
+      "बड़ी संख्या में"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "लोग बड़ी तादाद में पहुँचे।"
+    ],
+    "counterexamples": [
+     "आवेदकों की तादाद बढ़ी है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1255,7 +1371,7 @@
  {
   "lemma": "पनाह",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -1271,6 +1387,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "पनाह माँगना",
+      "पनाह माँगते"
      ]
     },
     "pos": "noun",
@@ -1295,8 +1415,39 @@
     "examples": [
      "शरणार्थियों को पनाह मिली।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "महँगाई से लोग पनाह माँगते हैं।"
+    ]
+   },
+   {
+    "id": "पनाह.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "पनाह माँगना",
+      "त्राहि करना"
+     ],
+     [
+      "पनाह माँगते",
+      "त्राहि करते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई से लोग पनाह माँगते हैं।"
+    ],
+    "counterexamples": [
+     "शरणार्थियों को पनाह मिली।"
+    ]
    }
   ],
   "variants": [],

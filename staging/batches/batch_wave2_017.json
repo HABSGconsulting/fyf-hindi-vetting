@@ -848,7 +848,7 @@
  {
   "lemma": "नब्ज़",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "law",
@@ -864,6 +864,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "की नब्ज़ पकड़"
      ]
     },
     "pos": "noun",
@@ -886,8 +889,35 @@
     "examples": [
      "वैद्य ने नब्ज़ देखी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अच्छा नेता जनता की नब्ज़ पकड़ लेता है।"
+    ]
+   },
+   {
+    "id": "नब्ज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "की नब्ज़ पकड़",
+      "की दशा भाँप"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अच्छा नेता जनता की नब्ज़ पकड़ लेता है।"
+    ],
+    "counterexamples": [
+     "वैद्य ने नब्ज़ देखी।"
+    ]
    }
   ],
   "variants": [],

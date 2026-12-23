@@ -48,7 +48,7 @@
  {
   "lemma": "निगाह",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news"
@@ -63,6 +63,13 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "निगाह रखना",
+      "निगाह रखें",
+      "निगाह रखता",
+      "निगाह रखती",
+      "निगाह रखते"
      ]
     },
     "pos": "noun",
@@ -85,8 +92,51 @@
     "examples": [
      "निवेशकों की निगाह इस निर्णय पर है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "अपने खाते पर निगाह रखें।"
+    ]
+   },
+   {
+    "id": "निगाह.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "निगाह रखना",
+      "ध्यान रखना"
+     ],
+     [
+      "निगाह रखें",
+      "ध्यान रखें"
+     ],
+     [
+      "निगाह रखता",
+      "ध्यान रखता"
+     ],
+     [
+      "निगाह रखती",
+      "ध्यान रखती"
+     ],
+     [
+      "निगाह रखते",
+      "ध्यान रखते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "अपने खाते पर निगाह रखें।"
+    ],
+    "counterexamples": [
+     "निवेशकों की निगाह इस निर्णय पर है।"
+    ]
    }
   ],
   "variants": [],
@@ -100,7 +150,7 @@
  {
   "lemma": "परदा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news"
@@ -115,6 +165,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "परदा फ़ाश करना",
+      "परदा फ़ाश किया",
+      "परदा फ़ाश हुआ"
      ]
     },
     "pos": "noun",
@@ -137,8 +192,43 @@
     "examples": [
      "खिड़की पर मोटा परदा लगा है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पत्रकार ने घोटाले का परदा फ़ाश किया।"
+    ]
+   },
+   {
+    "id": "परदा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "परदा फ़ाश करना",
+      "भंडाफोड़ करना"
+     ],
+     [
+      "परदा फ़ाश किया",
+      "भंडाफोड़ किया"
+     ],
+     [
+      "परदा फ़ाश हुआ",
+      "भंडाफोड़ हुआ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पत्रकार ने घोटाले का परदा फ़ाश किया।"
+    ],
+    "counterexamples": [
+     "खिड़की पर मोटा परदा लगा है।"
+    ]
    }
   ],
   "variants": [],
@@ -199,7 +289,7 @@
  {
   "lemma": "रोशनी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news"
@@ -214,6 +304,13 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "पर रोशनी डालना",
+      "पर रोशनी डालता",
+      "पर रोशनी डालती",
+      "पर रोशनी डालते",
+      "पर रोशनी डालें"
      ]
     },
     "pos": "noun",
@@ -238,8 +335,51 @@
     "examples": [
      "कमरे में रोशनी कम है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यह रिपोर्ट ऋण की स्थिति पर रोशनी डालती है।"
+    ]
+   },
+   {
+    "id": "रोशनी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "पर रोशनी डालना",
+      "पर प्रकाश डालना"
+     ],
+     [
+      "पर रोशनी डालता",
+      "पर प्रकाश डालता"
+     ],
+     [
+      "पर रोशनी डालती",
+      "पर प्रकाश डालती"
+     ],
+     [
+      "पर रोशनी डालते",
+      "पर प्रकाश डालते"
+     ],
+     [
+      "पर रोशनी डालें",
+      "पर प्रकाश डालें"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "यह रिपोर्ट ऋण की स्थिति पर रोशनी डालती है।"
+    ],
+    "counterexamples": [
+     "कमरे में रोशनी कम है।"
+    ]
    }
   ],
   "variants": [],
@@ -394,7 +534,7 @@
  {
   "lemma": "जश्न",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news"
@@ -409,6 +549,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "जश्न मनाना",
+      "जश्न मनाया",
+      "जश्न मनाते"
      ]
     },
     "pos": "noun",
@@ -427,8 +572,43 @@
     "examples": [
      "जीत का जश्न देर तक चला।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "पूरे गाँव ने जश्न मनाया।"
+    ]
+   },
+   {
+    "id": "जश्न.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जश्न मनाना",
+      "उत्सव मनाना"
+     ],
+     [
+      "जश्न मनाया",
+      "उत्सव मनाया"
+     ],
+     [
+      "जश्न मनाते",
+      "उत्सव मनाते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पूरे गाँव ने जश्न मनाया।"
+    ],
+    "counterexamples": [
+     "जीत का जश्न देर तक चला।"
+    ]
    }
   ],
   "variants": [],
@@ -488,7 +668,7 @@
  {
   "lemma": "हरकत",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news"
@@ -503,6 +683,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "हरकत में आना",
+      "हरकत में आया",
+      "हरकत में आई",
+      "हरकत में आ"
      ]
     },
     "pos": "noun",
@@ -527,9 +713,48 @@
     "examples": [
      "सीमा पर संदिग्ध हरकत दिखी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "शिकायत के बाद विभाग हरकत में आया।"
+    ],
     "needs_review": true
+   },
+   {
+    "id": "हरकत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हरकत में आना",
+      "सक्रिय होना"
+     ],
+     [
+      "हरकत में आया",
+      "सक्रिय हुआ"
+     ],
+     [
+      "हरकत में आई",
+      "सक्रिय हुई"
+     ],
+     [
+      "हरकत में आ",
+      "सक्रिय हो"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शिकायत के बाद विभाग हरकत में आया।"
+    ],
+    "counterexamples": [
+     "सीमा पर संदिग्ध हरकत दिखी।"
+    ]
    }
   ],
   "variants": [],

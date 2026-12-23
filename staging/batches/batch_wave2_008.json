@@ -254,7 +254,7 @@
  {
   "lemma": "तैनात",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "law",
    "administration",
@@ -270,6 +270,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "तैनात करना",
+      "तैनात किया",
+      "तैनात किए",
+      "तैनात करने"
      ]
     },
     "pos": "adjective",
@@ -284,8 +290,47 @@
     "examples": [
      "चौक पर सिपाही तैनात हैं।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "विभाग ने अतिरिक्त कर्मचारी तैनात किए।"
+    ]
+   },
+   {
+    "id": "तैनात.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तैनात करना",
+      "नियुक्त करना"
+     ],
+     [
+      "तैनात किया",
+      "नियुक्त किया"
+     ],
+     [
+      "तैनात किए",
+      "नियुक्त किए"
+     ],
+     [
+      "तैनात करने",
+      "नियुक्त करने"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विभाग ने अतिरिक्त कर्मचारी तैनात किए।"
+    ],
+    "counterexamples": [
+     "चौक पर सिपाही तैनात हैं।"
+    ]
    }
   ],
   "variants": [],
@@ -987,7 +1032,7 @@
  {
   "lemma": "मिसाल",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "law",
    "administration",
@@ -1003,6 +1048,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "मिसाल क़ायम",
+      "मिसाल के तौर पर"
      ]
     },
     "pos": "noun",
@@ -1025,8 +1074,63 @@
     "examples": [
      "एक मिसाल से बात समझिए।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने ईमानदारी की मिसाल क़ायम की।"
+    ]
+   },
+   {
+    "id": "मिसाल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मिसाल क़ायम",
+      "आदर्श स्थापित"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "उसने ईमानदारी की मिसाल क़ायम की।"
+    ],
+    "counterexamples": [
+     "एक मिसाल से बात समझिए।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "मिसाल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "मिसाल के तौर पर",
+      "उदाहरण के लिए"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मिसाल के तौर पर किराया देखें।"
+    ],
+    "counterexamples": [
+     "एक मिसाल से बात समझिए।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1040,7 +1144,7 @@
  {
   "lemma": "जायज़ा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "law",
    "administration",
@@ -1056,6 +1160,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "जायज़ा लेना",
+      "जायज़ा लेने",
+      "जायज़ा लें",
+      "जायज़ा लिया"
      ]
     },
     "pos": "noun",
@@ -1078,10 +1188,49 @@
     ],
     "agreement_check": false,
     "examples": [
-     "अधिकारी ने हालात का जायज़ा लिया।"
+     "हालात का जायज़ा ज़रूरी है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "टीम ने नुकसान का जायज़ा लिया।"
+    ]
+   },
+   {
+    "id": "जायज़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जायज़ा लेना",
+      "आकलन करना"
+     ],
+     [
+      "जायज़ा लेने",
+      "आकलन करने"
+     ],
+     [
+      "जायज़ा लें",
+      "आकलन करें"
+     ],
+     [
+      "जायज़ा लिया",
+      "आकलन किया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "टीम ने नुकसान का जायज़ा लिया।"
+    ],
+    "counterexamples": [
+     "हालात का जायज़ा ज़रूरी है।"
+    ]
    }
   ],
   "variants": [],
@@ -1254,7 +1403,7 @@
  {
   "lemma": "शिकस्त",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "law",
    "administration",
@@ -1270,6 +1419,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "शिकस्त देना",
+      "शिकस्त दी",
+      "शिकस्त देकर"
      ]
     },
     "pos": "noun",
@@ -1294,8 +1448,43 @@
     "examples": [
      "दल को पहली बार शिकस्त मिली।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने अनुभवी खिलाड़ी को शिकस्त दी।"
+    ]
+   },
+   {
+    "id": "शिकस्त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "शिकस्त देना",
+      "पराजित करना"
+     ],
+     [
+      "शिकस्त दी",
+      "पराजित किया"
+     ],
+     [
+      "शिकस्त देकर",
+      "पराजित करके"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने अनुभवी खिलाड़ी को शिकस्त दी।"
+    ],
+    "counterexamples": [
+     "दल को पहली बार शिकस्त मिली।"
+    ]
    }
   ],
   "variants": [],

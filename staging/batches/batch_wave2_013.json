@@ -713,7 +713,7 @@
  {
   "lemma": "लुत्फ़",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -729,6 +729,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "लुत्फ़ उठाना",
+      "लुत्फ़ उठाया",
+      "लुत्फ़ उठाएँ",
+      "लुत्फ़ उठाते"
      ]
     },
     "pos": "noun",
@@ -747,10 +753,49 @@
     ],
     "agreement_check": false,
     "examples": [
-     "सब ने भोजन का लुत्फ़ उठाया।"
+     "यात्रा का लुत्फ़ ही अलग था।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यात्रियों ने मौसम का लुत्फ़ उठाया।"
+    ]
+   },
+   {
+    "id": "लुत्फ़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "लुत्फ़ उठाना",
+      "आनंद लेना"
+     ],
+     [
+      "लुत्फ़ उठाया",
+      "आनंद लिया"
+     ],
+     [
+      "लुत्फ़ उठाएँ",
+      "आनंद लें"
+     ],
+     [
+      "लुत्फ़ उठाते",
+      "आनंद लेते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यात्रियों ने मौसम का लुत्फ़ उठाया।"
+    ],
+    "counterexamples": [
+     "यात्रा का लुत्फ़ ही अलग था।"
+    ]
    }
   ],
   "variants": [],

@@ -2,7 +2,7 @@
  {
   "lemma": "आफ़त",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -17,6 +17,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "आफ़त मोल लेना",
+      "आफ़त मोल ली"
      ]
     },
     "pos": "noun",
@@ -41,8 +45,39 @@
     "examples": [
      "गाँव पर आफ़त आ पड़ी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बिना पढ़े हस्ताक्षर करके उसने आफ़त मोल ली।"
+    ]
+   },
+   {
+    "id": "आफ़त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "आफ़त मोल लेना",
+      "संकट मोल लेना"
+     ],
+     [
+      "आफ़त मोल ली",
+      "संकट मोल लिया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिना पढ़े हस्ताक्षर करके उसने आफ़त मोल ली।"
+    ],
+    "counterexamples": [
+     "गाँव पर आफ़त आ पड़ी।"
+    ]
    }
   ],
   "variants": [],
@@ -230,7 +265,7 @@
  {
   "lemma": "एहसान",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -245,6 +280,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "एहसान जताना",
+      "एहसान जताता",
+      "एहसान जताते"
      ]
     },
     "pos": "noun",
@@ -263,8 +303,43 @@
     "examples": [
      "मैं आपका एहसान याद रखूँगा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "मदद करके एहसान जताना अच्छा नहीं।"
+    ]
+   },
+   {
+    "id": "एहसान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "एहसान जताना",
+      "उपकार गिनाना"
+     ],
+     [
+      "एहसान जताता",
+      "उपकार गिनाता"
+     ],
+     [
+      "एहसान जताते",
+      "उपकार गिनाते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मदद करके एहसान जताना अच्छा नहीं।"
+    ],
+    "counterexamples": [
+     "मैं आपका एहसान याद रखूँगा।"
+    ]
    }
   ],
   "variants": [],
@@ -380,7 +455,7 @@
  {
   "lemma": "ख़्वाब",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -395,6 +470,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "ख़्वाब में भी"
      ]
     },
     "pos": "noun",
@@ -415,8 +493,36 @@
     "examples": [
      "उसका ख़्वाब अपना घर बनाना है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "मैंने ख़्वाब में भी ऐसा नहीं सोचा था।"
+    ]
+   },
+   {
+    "id": "ख़्वाब.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "ख़्वाब में भी",
+      "कल्पना में भी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मैंने ख़्वाब में भी ऐसा नहीं सोचा था।"
+    ],
+    "counterexamples": [
+     "उसका ख़्वाब अपना घर बनाना है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -650,7 +756,8 @@
       "तो"
      ],
      "not_within": [
-      "तबीयत ख़राब"
+      "तबीयत ख़राब",
+      "तबीयत ख़ुश"
      ]
     },
     "pos": "noun",
@@ -674,7 +781,7 @@
      "दादी की तबीयत ठीक नहीं है।"
     ],
     "counterexamples": [
-     "आज मेरी तबीयत ख़राब है।"
+     "यह दृश्य देखकर तबीयत ख़ुश हो गई।"
     ]
    },
    {
@@ -701,6 +808,33 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true
+   },
+   {
+    "id": "तबीयत.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तबीयत ख़ुश",
+      "मन प्रसन्न"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह दृश्य देखकर तबीयत ख़ुश हो गई।"
+    ],
+    "counterexamples": [
+     "दादी की तबीयत ठीक नहीं है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -714,7 +848,7 @@
  {
   "lemma": "तमीज़",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -729,6 +863,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "अच्छे-बुरे की तमीज़",
+      "अच्छे बुरे की तमीज़"
      ]
     },
     "pos": "noun",
@@ -751,8 +889,40 @@
     "examples": [
      "बच्चों को बोलने की तमीज़ सिखाएँ।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "बच्चे को अच्छे-बुरे की तमीज़ सिखाएँ।"
+    ]
+   },
+   {
+    "id": "तमीज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अच्छे-बुरे की तमीज़",
+      "भले-बुरे का विवेक"
+     ],
+     [
+      "अच्छे बुरे की तमीज़",
+      "भले-बुरे का विवेक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बच्चे को अच्छे-बुरे की तमीज़ सिखाएँ।"
+    ],
+    "counterexamples": [
+     "बच्चों को बोलने की तमीज़ सिखाएँ।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -914,7 +1084,7 @@
  {
   "lemma": "बुलंद",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -929,6 +1099,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "हौसले बुलंद"
      ]
     },
     "pos": "adjective",
@@ -943,8 +1116,36 @@
     "examples": [
      "उसने बुलंद स्वर में घोषणा की।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "जीत से दल के हौसले बुलंद हैं।"
+    ]
+   },
+   {
+    "id": "बुलंद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "हौसले बुलंद",
+      "मनोबल ऊँचा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "जीत से दल के हौसले बुलंद हैं।"
+    ],
+    "counterexamples": [
+     "उसने बुलंद स्वर में घोषणा की।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1191,7 +1392,7 @@
  {
   "lemma": "मज़ा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -1206,6 +1407,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "मज़ा चखाना",
+      "मज़ा चखाया",
+      "मज़ा किरकिरा"
      ]
     },
     "pos": "noun",
@@ -1230,8 +1436,66 @@
     "examples": [
      "पहाड़ की यात्रा में बड़ा मज़ा आया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "सेना ने शत्रु को मज़ा चखाया।"
+    ]
+   },
+   {
+    "id": "मज़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मज़ा चखाना",
+      "पाठ पढ़ाना"
+     ],
+     [
+      "मज़ा चखाया",
+      "पाठ पढ़ाया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सेना ने शत्रु को मज़ा चखाया।"
+    ],
+    "counterexamples": [
+     "पहाड़ की यात्रा में बड़ा मज़ा आया।"
+    ]
+   },
+   {
+    "id": "मज़ा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मज़ा किरकिरा",
+      "आनंद फीका"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वर्षा ने खेल का मज़ा किरकिरा कर दिया।"
+    ],
+    "counterexamples": [
+     "पहाड़ की यात्रा में बड़ा मज़ा आया।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1299,7 +1563,7 @@
  {
   "lemma": "लाश",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -1314,6 +1578,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "ज़िंदा लाश"
      ]
     },
     "pos": "noun",
@@ -1336,8 +1603,36 @@
     "examples": [
      "नदी से एक लाश निकाली गई।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह थककर ज़िंदा लाश बन गया।"
+    ]
+   },
+   {
+    "id": "लाश.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़िंदा लाश",
+      "चलता-फिरता शव"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "वह थककर ज़िंदा लाश बन गया।"
+    ],
+    "counterexamples": [
+     "नदी से एक लाश निकाली गई।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1401,7 +1696,7 @@
  {
   "lemma": "सतह",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -1416,6 +1711,11 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "सतह पर आना",
+      "सतह पर आया",
+      "सतह पर आई"
      ]
     },
     "pos": "noun",
@@ -1438,8 +1738,43 @@
     "examples": [
      "पानी की सतह पर तेल तैरता है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "जाँच के बाद सच सतह पर आया।"
+    ]
+   },
+   {
+    "id": "सतह.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सतह पर आना",
+      "उजागर होना"
+     ],
+     [
+      "सतह पर आया",
+      "उजागर हुआ"
+     ],
+     [
+      "सतह पर आई",
+      "उजागर हुई"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "जाँच के बाद सच सतह पर आया।"
+    ],
+    "counterexamples": [
+     "पानी की सतह पर तेल तैरता है।"
+    ]
    }
   ],
   "variants": [],

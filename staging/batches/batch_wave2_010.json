@@ -57,7 +57,7 @@
  {
   "lemma": "दख़ल",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "law",
    "administration",
@@ -73,6 +73,12 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "दख़ल देना",
+      "दख़ल देने",
+      "दख़ल दें",
+      "दख़ल दिया"
      ]
     },
     "pos": "noun",
@@ -89,10 +95,49 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "सरकार ने मामले में दख़ल दिया।"
+     "इस मामले में सरकारी दख़ल बढ़ा।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "किसी के निजी मामले में दख़ल देना ठीक नहीं।"
+    ]
+   },
+   {
+    "id": "दख़ल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "दख़ल देना",
+      "हस्तक्षेप करना"
+     ],
+     [
+      "दख़ल देने",
+      "हस्तक्षेप करने"
+     ],
+     [
+      "दख़ल दें",
+      "हस्तक्षेप करें"
+     ],
+     [
+      "दख़ल दिया",
+      "हस्तक्षेप किया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किसी के निजी मामले में दख़ल देना ठीक नहीं।"
+    ],
+    "counterexamples": [
+     "इस मामले में सरकारी दख़ल बढ़ा।"
+    ]
    }
   ],
   "variants": [],

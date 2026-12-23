@@ -514,7 +514,7 @@
  {
   "lemma": "कसर",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -530,6 +530,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "कसर पूरी"
      ]
     },
     "pos": "noun",
@@ -554,8 +557,36 @@
     "examples": [
      "उसने मेहनत में कोई कसर नहीं छोड़ी।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "अगली फ़सल ने पिछली कसर पूरी कर दी।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "कसर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कसर पूरी",
+      "भरपाई पूरी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अगली फ़सल ने पिछली कसर पूरी कर दी।"
+    ],
+    "counterexamples": [
+     "उसने मेहनत में कोई कसर नहीं छोड़ी।"
+    ],
     "needs_review": true
    }
   ],

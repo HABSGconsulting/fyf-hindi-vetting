@@ -676,7 +676,7 @@
  {
   "lemma": "ज़ख़्म",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -692,6 +692,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "ज़ख़्म पर नमक"
      ]
     },
     "pos": "noun",
@@ -712,8 +715,36 @@
     "examples": [
      "ज़ख़्म को साफ़ रखें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यह ताना ज़ख़्म पर नमक जैसा था।"
+    ]
+   },
+   {
+    "id": "ज़ख़्म.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़ख़्म पर नमक",
+      "पीड़ा पर और चोट"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "यह ताना ज़ख़्म पर नमक जैसा था।"
+    ],
+    "counterexamples": [
+     "ज़ख़्म को साफ़ रखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -774,7 +805,7 @@
  {
   "lemma": "ज़बानी",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -790,6 +821,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "ज़बानी याद"
      ]
     },
     "pos": "adjective",
@@ -806,8 +840,36 @@
     "examples": [
      "केवल ज़बानी वादे पर धन न दें।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
+    "counterexamples": [
+     "उसे पूरी कविता ज़बानी याद है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "ज़बानी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "ज़बानी याद",
+      "कंठस्थ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसे पूरी कविता ज़बानी याद है।"
+    ],
+    "counterexamples": [
+     "केवल ज़बानी वादे पर धन न दें।"
+    ],
     "needs_review": true
    }
   ],
