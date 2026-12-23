@@ -43,8 +43,7 @@
     "counterexamples": [
      "ग्राहक ने पूरा भुगतान अदा किया।"
     ],
-    "inflection_gap": "gender unknown: भंगिमा",
-    "needs_review": true
+    "inflection_gap": "gender unknown: भंगिमा"
    },
    {
     "id": "अदा.2",
@@ -81,8 +80,7 @@
      "ग्राहक ने पूरा भुगतान अदा किया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -285,7 +283,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "वसीक़ा",
@@ -433,7 +432,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मरज़ी",
@@ -684,8 +684,7 @@
      "खेती ही उनकी रोज़ी का साधन है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -734,8 +733,7 @@
      "इतनी बड़ी बात हज़्म करना कठिन था।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -833,8 +831,7 @@
      "उसे दो दिन से ज़ुकाम है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1012,8 +1009,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: मलावरोध",
-    "needs_review": true
+    "inflection_gap": "gender unknown: मलावरोध"
    }
   ],
   "variants": [],
@@ -1121,8 +1117,7 @@
      "पुरानी क़ब्र पर फूल रखे थे।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1338,8 +1333,7 @@
     ],
     "counterexamples": [
      "यह बड़े जिगर का काम है।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "जिगर.2",
@@ -1364,8 +1358,7 @@
      "यह बड़े जिगर का काम है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1420,8 +1413,7 @@
      "दोपहर की तपिश बढ़ गई।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1481,7 +1473,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "तहलका",

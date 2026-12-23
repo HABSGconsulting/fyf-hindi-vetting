@@ -8,6 +8,7 @@ Conditions: next=a,b prev= !next= !prev=. The counterexample must be a different
 phrase. Leave it empty when there is none: the sense is then marked counterexample_needed.
 Source spelling variants are separated with `~` in the lemma field.
 """
+import re
 from common import BATCHES, DATA, GAP_TOKENS, STAGING, folded, origin_indexes, tokens, write_json, word_list
 from inflect import adjective, expand, gender_of, unattested
 from validate_batch import covered, sense_matches
@@ -18,6 +19,9 @@ TODAY = "2026-12-22"
 # English banking, tax and law terms that the CSTT dump cannot check.
 MANUAL_CHECK = set((DATA / "rbi_tax_legal_terms.txt").read_text(encoding="utf-8").split(";"))
 UNCONFIRMED = {folded(w) for w in "तिजोरी दिवालिया मलबा घटिया बहीखाता बही-खाता बारात रूपी".split()}
+
+
+DEFERRED = {folded(w) for w in (DATA / "deferred.txt").read_text(encoding="utf-8").split()}
 
 
 def agreement(pos, pair, flagged, changes):
@@ -91,6 +95,9 @@ def compile_file(path):
         if key in UNCONFIRMED and not confirmed:
             for sense in entry["senses"]:
                 sense["needs_review"] = True
+    for entry in entries.values():
+        if re.search(r"wave2_0(0[89]|1\d|2[0-2])$", path.stem) and folded(entry["lemma"]) in DEFERRED:
+            entry["promotion_wave"] = "deferred"  # rare or literary, and no hit in the guides
     for entry in entries.values():
             # Every suggestion built on the बीमा placeholder waits for the same IRDAI check.
             insurance = any("सुरक्षा-अ" in target for sense in entry["senses"] for _, target in sense["replace"])

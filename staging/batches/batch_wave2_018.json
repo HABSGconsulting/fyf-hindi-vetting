@@ -100,7 +100,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "आतिश",
@@ -156,7 +157,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "आलम",
@@ -208,7 +210,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "इख़लास",
@@ -257,7 +260,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "उर्फ़",
@@ -293,8 +297,7 @@
      "राम उर्फ़ पप्पू सभा में आया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -403,7 +406,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "गर्द",
@@ -620,7 +624,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "दामन",
@@ -662,8 +667,7 @@
      "माँ के दामन में बच्चा सो गया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -816,7 +820,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "प्यादा",
@@ -860,8 +865,7 @@
      "शतरंज में प्यादा आगे बढ़ा।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -915,7 +919,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "फ़ख़्र",
@@ -966,7 +971,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "फ़लाना",
@@ -1066,7 +1072,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मशरिक़",
@@ -1116,7 +1123,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मसख़रा",
@@ -1155,8 +1163,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: विदूषक",
-    "needs_review": true
+    "inflection_gap": "gender unknown: विदूषक"
    }
   ],
   "variants": [],
@@ -1221,7 +1228,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मुक़ामी",
@@ -1266,7 +1274,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मुतर्जिम",
@@ -1315,7 +1324,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "लब",
@@ -1367,6 +1377,7 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  }
 ]

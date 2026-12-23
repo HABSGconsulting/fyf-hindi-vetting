@@ -41,8 +41,7 @@
     "counterexamples": [
      "लोहे पर जंग लग गया।"
     ],
-    "inflection_gap": "gender unknown: जंग",
-    "needs_review": true
+    "inflection_gap": "gender unknown: जंग"
    },
    {
     "id": "जंग.2",
@@ -72,8 +71,7 @@
     ],
     "counterexamples": [
      "दोनों राज्यों में जंग छिड़ गई।"
-    ],
-    "needs_review": true
+    ]
    }
   ],
   "variants": [],
@@ -166,7 +164,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "साज़",
@@ -208,8 +207,7 @@
      "गायक के साथ साज़ बज रहे थे।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -267,7 +265,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "हदफ़",
@@ -317,7 +316,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "हाजत",
@@ -367,7 +367,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "रवानी",
@@ -422,7 +423,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "वीरान",
@@ -524,7 +526,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मोहताज",
@@ -571,7 +574,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मयस्सर",
@@ -618,7 +622,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "नज़ारा",
@@ -719,7 +724,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "दरमियान",
@@ -764,7 +770,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "गोया",
@@ -811,7 +818,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "आहिस्ता",
@@ -951,8 +959,7 @@
      "नगर में आवारा पशु बढ़ गए हैं।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1059,8 +1066,7 @@
      "वह मेरा पुराना यार है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1117,7 +1123,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मुख़ालिफ़",
@@ -1164,7 +1171,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "सरग़ना",
@@ -1210,8 +1218,7 @@
      "ठग गिरोह का सरग़ना पकड़ा गया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1266,8 +1273,7 @@
      "ईमानदारी की कमाई में बरकत होती है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1327,7 +1333,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "रोज़नामचा",
@@ -1438,7 +1445,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "कलाम",
@@ -1490,6 +1498,7 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  }
 ]

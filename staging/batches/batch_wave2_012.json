@@ -85,8 +85,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: विदाई",
-    "needs_review": true
+    "inflection_gap": "gender unknown: विदाई"
    }
   ],
   "variants": [],
@@ -150,7 +149,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "आगाह",
@@ -400,7 +400,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "औक़ात",
@@ -559,8 +560,7 @@
     ],
     "counterexamples": [
      "अगली फ़सल ने पिछली कसर पूरी कर दी।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "कसर.2",
@@ -586,8 +586,7 @@
     ],
     "counterexamples": [
      "उसने मेहनत में कोई कसर नहीं छोड़ी।"
-    ],
-    "needs_review": true
+    ]
    }
   ],
   "variants": [],
@@ -740,8 +739,7 @@
      "पुल की हालत ख़स्ता है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -904,8 +902,7 @@
      "मज़दूरों के साथ ज़्यादती हुई।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -969,7 +966,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "दुश्मनी",
@@ -1183,7 +1181,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "तनहा",
@@ -1278,8 +1277,7 @@
     ],
     "counterexamples": [
      "हमारे शिक्षक समय का पाबंद व्यक्ति हैं।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "पाबंद.2",
@@ -1304,8 +1302,7 @@
      "हमारे शिक्षक समय का पाबंद व्यक्ति हैं।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1352,8 +1349,7 @@
      "पुलिस ने चोरी का सामान बरामद किया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1409,7 +1405,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मक़बूल",
@@ -1454,7 +1451,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मुहैया",

@@ -153,8 +153,7 @@
      "यह अपमान उसे गवारा न था।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -210,7 +209,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "जमाल",
@@ -262,7 +262,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "दहलीज़",
@@ -357,7 +358,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "पहरा",
@@ -396,8 +398,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: चौकसी",
-    "needs_review": true
+    "inflection_gap": "gender unknown: चौकसी"
    }
   ],
   "variants": [],
@@ -509,7 +510,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "मुंशी",
@@ -548,8 +550,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: लिपिक",
-    "needs_review": true
+    "inflection_gap": "gender unknown: लिपिक"
    }
   ],
   "variants": [],
@@ -653,7 +654,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "रुख़सत",
@@ -855,7 +857,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "शामत",
@@ -911,7 +914,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "हलाकत",
@@ -966,7 +970,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "आतिशबाजी",
@@ -1003,8 +1008,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "postposition phrase: inflect by hand",
-    "needs_review": true
+    "inflection_gap": "postposition phrase: inflect by hand"
    }
   ],
   "variants": [],
@@ -1066,7 +1070,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "आसमानी",
@@ -1106,8 +1111,7 @@
     ],
     "counterexamples": [
      "दीवार पर आसमानी रंग लगाया।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "आसमानी.2",
@@ -1196,7 +1200,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "ग़र्क़",
@@ -1243,7 +1248,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "तनाज़ा",
@@ -1298,7 +1304,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "जलावतन",
@@ -1343,7 +1350,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "ग़ाफ़िल",
@@ -1390,6 +1398,7 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  }
 ]

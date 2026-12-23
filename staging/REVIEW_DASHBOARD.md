@@ -19,7 +19,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (500 senses)
+## 1. Needs review (428 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
@@ -369,61 +369,29 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_008 | मिसाल के तौर पर | उदाहरण के लिए | marked |
 | batch_wave2_008 | इंतक़ाल | देहांत | marked |
 | batch_wave2_008 | इंतक़ाल दर्ज | नामांतरण अंकित (Mutation) | marked |
-| batch_wave2_009 | आइंदा से | आगे से | marked |
 | batch_wave2_009 | ख़्वाब में भी | कल्पना में भी | marked |
 | batch_wave2_009 | तबीयत ख़ुश | मन प्रसन्न | marked |
 | batch_wave2_009 | अच्छे-बुरे की तमीज़ | भले-बुरे का विवेक | marked |
 | batch_wave2_009 | हौसले बुलंद | मनोबल ऊँचा | marked |
-| batch_wave2_009 | मासूम | निर्दोष | marked |
 | batch_wave2_009 | मज़ा किरकिरा | आनंद फीका | marked |
 | batch_wave2_009 | ज़िंदा लाश | चलता-फिरता शव | marked |
-| batch_wave2_011 | चालाक | चतुर | marked |
-| batch_wave2_011 | नस्ल | वंश | marked |
 | batch_wave2_011 | हरकत | गतिविधि | marked |
-| batch_wave2_011 | शरीफ़ | भला | marked |
-| batch_wave2_011 | सर्द | ठंडा | marked |
-| batch_wave2_012 | अलविदा | विदाई | marked |
 | batch_wave2_012 | इंतहा | पराकाष्ठा | marked |
 | batch_wave2_012 | औक़ात | सामर्थ्य | marked |
-| batch_wave2_012 | कसर | न्यूनता | marked |
-| batch_wave2_012 | कसर पूरी | भरपाई पूरी | marked |
-| batch_wave2_012 | ख़स्ता | जर्जर | marked |
-| batch_wave2_012 | ज़्यादती | अन्याय | marked |
-| batch_wave2_012 | पाबंद | बाध्य | marked |
-| batch_wave2_012 | समय का पाबंद | समय का पालक | marked |
-| batch_wave2_012 | बरामद | प्राप्त | marked |
-| batch_wave2_013 | गवारा | स्वीकार्य | marked |
 | batch_wave2_013 | जमाल | सौंदर्य | marked |
-| batch_wave2_013 | पहरा | चौकसी | marked |
 | batch_wave2_013 | मीज़ान | योग | marked |
-| batch_wave2_013 | मुंशी | लिपिक | marked |
 | batch_wave2_013 | शामत | दुर्दशा | marked |
-| batch_wave2_013 | आतिशबाजी | पटाखों का प्रदर्शन | marked |
-| batch_wave2_013 | आसमानी | आकाशीय | marked |
 | batch_wave2_014 | कूच | प्रस्थान | marked |
 | batch_wave2_014 | गर्दिश | दुर्दिन | marked |
 | batch_wave2_014 | की गर्दिश | का चक्कर | marked |
-| batch_wave2_014 | दस्ता | टुकड़ी | marked |
-| batch_wave2_014 | कुल्हाड़ी का दस्ता | कुल्हाड़ी का हत्था | marked |
 | batch_wave2_014 | दीवान | प्रधान मंत्री | marked |
 | batch_wave2_014 | दीवान पर | चौकी पर | marked |
 | batch_wave2_014 | शहादत | बलिदान | marked |
 | batch_wave2_014 | शहादत दर्ज | साक्ष्य अंकित | marked |
-| batch_wave2_014 | तौबा | पश्चाताप | marked |
-| batch_wave2_014 | तौबा करना | भविष्य के लिए त्यागना | marked |
-| batch_wave2_014 | ज़लील | अपमानित | marked |
-| batch_wave2_014 | बेचारा | असहाय | marked |
-| batch_wave2_014 | ताज़गी | स्फूर्ति | marked |
-| batch_wave2_014 | संगीन | गंभीर | marked |
-| batch_wave2_014 | शेर | सिंह | marked |
-| batch_wave2_014 | शेर सुनाया | द्विपदी सुनाई | marked |
 | batch_wave2_014 | इक़बाल-ए-जुर्म | अपराध-स्वीकृति | marked |
-| batch_wave2_014 | मौज | आनंद | marked |
-| batch_wave2_014 | नदी की मौज | नदी की लहर | marked |
 | batch_wave2_014 | हिकमत | युक्ति | marked |
 | batch_wave2_014 | कमान | धनुष | marked |
 | batch_wave2_014 | कमान सँभाली | नेतृत्व सँभाला | marked |
-| batch_wave2_014 | दस्त | अतिसार | marked |
 | batch_wave2_014 | दुआ | प्रार्थना | unattested forms |
 | batch_wave2_014 | बंदिश | प्रतिबंध | marked |
 | batch_wave2_014 | राग की बंदिश | राग की रचना | marked |
@@ -431,20 +399,13 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_014 | तक़ाज़ा | बार-बार माँग | marked |
 | batch_wave2_014 | का तक़ाज़ा | की अपेक्षा | marked |
 | batch_wave2_014 | क़ौम | समुदाय | marked |
-| batch_wave2_015 | जंग | युद्ध | marked |
-| batch_wave2_015 | जंग लग | मंडूर लग | marked |
 | batch_wave2_015 | वास्ता | संबंध | marked |
 | batch_wave2_015 | का वास्ता देकर | की शपथ देकर | marked |
-| batch_wave2_015 | साज़ | वाद्य | marked |
 | batch_wave2_015 | शह | प्रोत्साहन | marked |
 | batch_wave2_015 | हदफ़ | लक्ष्य | marked |
 | batch_wave2_015 | हाजत | आवश्यकता | marked |
 | batch_wave2_015 | साबिक़ | पूर्व | marked |
-| batch_wave2_015 | आवारा | घुमक्कड़ | marked |
 | batch_wave2_015 | इबारत | लेख | marked |
-| batch_wave2_015 | यार | मित्र | marked |
-| batch_wave2_015 | सरग़ना | मुखिया | marked |
-| batch_wave2_015 | बरकत | वृद्धि | marked |
 | batch_wave2_015 | रोज़नामचा | दैनिक पंजी | marked |
 | batch_wave2_015 | कलाम | वाणी | marked |
 | batch_wave2_016 | अख़लाक़ | आचरण | marked |
@@ -452,73 +413,40 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_016 | क़रीना | ढंग | marked |
 | batch_wave2_016 | कारवाँ | दल | unattested forms |
 | batch_wave2_016 | ख़िज़ाँ | पतझड़ | unattested forms |
-| batch_wave2_016 | गंद | कूड़ा-करकट | marked |
 | batch_wave2_016 | जलाल | तेज | marked |
 | batch_wave2_016 | ज़मीनदोज़ | भूमिगत | marked |
 | batch_wave2_016 | तस्लीम | स्वीकार | marked |
 | batch_wave2_016 | नज़्म | कविता | marked |
-| batch_wave2_016 | पुरज़ा | यंत्र-भाग | marked |
 | batch_wave2_016 | बला | विपत्ति | marked |
 | batch_wave2_016 | मग़रिब | पश्चिम | marked |
 | batch_wave2_016 | रिआया | प्रजा | unattested forms |
-| batch_wave2_016 | हुज़ूर | श्रीमान | marked |
-| batch_wave2_016 | दोग़ला | दोमुँहा | marked |
-| batch_wave2_017 | अदा | भंगिमा | marked |
-| batch_wave2_017 | अदा करना | चुकाना | marked |
 | batch_wave2_017 | उम्र | आयु | unattested forms |
 | batch_wave2_017 | के एवज़ में | के स्थान पर | marked |
 | batch_wave2_017 | वसीक़ा | विलेख | marked |
 | batch_wave2_017 | इजमाली | साझा | marked |
 | batch_wave2_017 | मजहब | धर्म | marked |
-| batch_wave2_017 | रोज़ी | जीविका | marked |
-| batch_wave2_017 | हज़्म करना | पचाना | marked |
-| batch_wave2_017 | ज़ुकाम | प्रतिश्याय | marked |
-| batch_wave2_017 | क़ब्ज़ | मलावरोध | marked |
-| batch_wave2_017 | क़ब्र | समाधि | marked |
-| batch_wave2_017 | जिगर | यकृत | marked |
-| batch_wave2_017 | बड़े जिगर | बड़े साहस | marked |
-| batch_wave2_017 | तपिश | ताप | marked |
 | batch_wave2_018 | आगाही | चेतावनी | marked |
 | batch_wave2_018 | आतिश | अग्नि | marked |
 | batch_wave2_018 | आलम | दशा | marked |
 | batch_wave2_018 | इख़लास | निष्कपटता | marked |
-| batch_wave2_018 | उर्फ़ | उपनाम | marked |
 | batch_wave2_018 | ख़ुराफ़ात | उपद्रव | marked |
 | batch_wave2_018 | गिला | उलाहना | marked |
-| batch_wave2_018 | दामन | आँचल | marked |
 | batch_wave2_018 | नक़ाब | मुखावरण | marked |
 | batch_wave2_018 | नख़रा | चोंचला | marked |
-| batch_wave2_018 | प्यादा | पैदल सैनिक | marked |
 | batch_wave2_018 | मशरिक़ | पूर्व दिशा | marked |
-| batch_wave2_018 | मसख़रा | विदूषक | marked |
 | batch_wave2_018 | मसलहत | औचित्य | marked |
 | batch_wave2_018 | लब | होंठ | marked |
-| batch_wave2_019 | हवालात | बंदीगृह | marked |
 | batch_wave2_019 | राज़ीनामा | सहमति-पत्र | marked |
-| batch_wave2_019 | मुक़र्रर | निर्धारित | marked |
 | batch_wave2_019 | बंदोबस्त | व्यवस्था | marked |
 | batch_wave2_019 | भूमि बंदोबस्त | भूमि व्यवस्थापन | marked |
 | batch_wave2_019 | दायर | प्रस्तुत | marked |
 | batch_wave2_019 | तामील | पालन | marked |
 | batch_wave2_019 | समन की तामील | आह्वान-पत्र की प्राप्ति करवाना | marked |
-| batch_wave2_019 | बरक़रार | यथावत | marked |
-| batch_wave2_019 | वारदात | घटना | marked |
-| batch_wave2_019 | बतौर | के रूप में | marked |
 | batch_wave2_019 | ख़ालिस | शुद्ध | marked |
-| batch_wave2_020 | इत्तिफ़ाक़ | संयोग | marked |
-| batch_wave2_020 | ख़ैरात | भिक्षा | marked |
 | batch_wave2_020 | गुफ़्तगू | वार्तालाप | unattested forms |
-| batch_wave2_020 | गुमशुदा | लापता | marked |
 | batch_wave2_020 | बड़ी तादाद में | बड़ी संख्या में | marked |
-| batch_wave2_021 | तकल्लुफ़ | औपचारिकता | marked |
 | batch_wave2_021 | ज़ख़्म पर नमक | पीड़ा पर और चोट | marked |
-| batch_wave2_021 | ज़बानी | मौखिक | marked |
-| batch_wave2_021 | ज़बानी याद | कंठस्थ | marked |
-| batch_wave2_021 | जुर्रत | साहस | marked |
-| batch_wave2_021 | गुनहगार | अपराधी | marked |
-| batch_wave2_021 | के रूबरू | के सम्मुख | marked |
 | batch_wave2_022 | आरज़ू | अभिलाषा | unattested forms |
-| batch_wave2_022 | कारिंदा | कर्मचारी | marked |
 | batch_wave2_022 | जुस्तजू | खोज | unattested forms |
 | batch_wave2_022 | तासीर | गुण | marked |
 | batch_wave2_022 | तालिब | जिज्ञासु | marked |

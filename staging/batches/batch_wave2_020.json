@@ -91,7 +91,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "इंतक़ाम",
@@ -180,8 +181,7 @@
      "यह इत्तिफ़ाक़ था कि हम मिले।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -785,8 +785,7 @@
      "यह सहायता ख़ैरात नहीं, अधिकार है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -952,8 +951,7 @@
      "गुमशुदा बच्चे की सूचना दें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],

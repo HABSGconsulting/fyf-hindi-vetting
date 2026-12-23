@@ -49,7 +49,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "गर्दिश",
@@ -128,7 +129,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "दस्ता",
@@ -181,8 +183,7 @@
     ],
     "counterexamples": [
      "कुल्हाड़ी का दस्ता टूट गया।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "दस्ता.2",
@@ -208,8 +209,7 @@
     ],
     "counterexamples": [
      "पुलिस का दस्ता मौके पर पहुँचा।"
-    ],
-    "needs_review": true
+    ]
    }
   ],
   "variants": [],
@@ -426,8 +426,7 @@
     "counterexamples": [
      "उसने जुए से तौबा कर ली।"
     ],
-    "inflection_gap": "gender unknown: पश्चाताप",
-    "needs_review": true
+    "inflection_gap": "gender unknown: पश्चाताप"
    },
    {
     "id": "तौबा.2",
@@ -456,8 +455,7 @@
      "उसने जुए से तौबा कर ली।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -504,8 +502,7 @@
      "उसे सबके सामने ज़लील किया गया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -514,7 +511,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "परवानगी",
@@ -569,7 +567,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "बेचारा",
@@ -615,8 +614,7 @@
      "बेचारा किसान वर्षा की राह देखता रहा।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -664,8 +662,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: स्फूर्ति",
-    "needs_review": true
+    "inflection_gap": "gender unknown: स्फूर्ति"
    }
   ],
   "variants": [],
@@ -712,8 +709,7 @@
      "उस पर संगीन आरोप लगा है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -769,8 +765,7 @@
     ],
     "counterexamples": [
      "कवि ने एक शेर सुनाया।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "शेर.2",
@@ -800,8 +795,7 @@
     ],
     "counterexamples": [
      "जंगल में शेर दहाड़ा।"
-    ],
-    "needs_review": true
+    ]
    }
   ],
   "variants": [],
@@ -909,8 +903,7 @@
     ],
     "counterexamples": [
      "सागर की मौज किनारे से टकराई।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "मौज.2",
@@ -939,8 +932,7 @@
      "सागर की मौज किनारे से टकराई।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1053,7 +1045,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "कमान",
@@ -1183,8 +1176,7 @@
      "बच्चे को दस्त लगे हैं।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1532,7 +1524,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "क़ौम",
@@ -1639,7 +1632,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": true,
    "date": "2026-12-22"
-  }
+  },
+  "promotion_wave": "deferred"
  },
  {
   "lemma": "आसार",
