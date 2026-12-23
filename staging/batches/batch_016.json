@@ -436,8 +436,10 @@
       "नहीं",
       "तो"
      ],
+     "not_next_any": [
+      "स्ट्रीट"
+     ],
      "not_within": [
-      "दलाल स्ट्रीट",
       "बीमा दलाल"
      ]
     },
@@ -445,14 +447,15 @@
     "replace": [
      [
       "दलाल",
-      "मध्यस्थ"
+      "विपणन मध्यस्थ"
      ],
      [
       "दलालों",
-      "मध्यस्थों"
+      "विपणन मध्यस्थों"
      ]
     ],
     "alternatives": [
+     "आढ़तिया",
      "अभिकर्ता"
     ],
     "agreement_check": false,
@@ -461,37 +464,14 @@
     ],
     "counterexamples": [
      "दलाल स्ट्रीट में हलचल रही।"
-    ]
+    ],
+    "needs_review": true,
+    "block_notes": {
+     "स्ट्रीट": "other meaning, see counterexample: दलाल स्ट्रीट में हलचल रही।"
+    }
    },
    {
     "id": "दलाल.2",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "दलाल स्ट्रीट",
-      "दलाल पथ (Dalal Street)"
-     ]
-    ],
-    "alternatives": [],
-    "agreement_check": false,
-    "examples": [
-     "दलाल स्ट्रीट में हलचल रही।"
-    ],
-    "counterexamples": [
-     "दलाल शुल्क लेता है।"
-    ],
-    "needs_review": true
-   },
-   {
-    "id": "दलाल.3",
     "when": {
      "allow_gap_tokens": [
       "ही",

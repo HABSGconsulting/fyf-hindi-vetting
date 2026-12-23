@@ -991,7 +991,7 @@
  {
   "lemma": "फिक्स्ड",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1008,6 +1008,12 @@
      ],
      "not_next_any": [
       "डिपॉजिट"
+     ],
+     "not_within": [
+      "फिक्स्ड चार्ज",
+      "फिक्स्ड लागत",
+      "फिक्स्ड इनकम",
+      "फिक्स्ड तारीख"
      ]
     },
     "pos": "adjective",
@@ -1027,6 +1033,44 @@
     "counterexamples": [
      "फिक्स्ड डिपॉजिट कराएँ।"
     ]
+   },
+   {
+    "id": "फिक्स्ड.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "फिक्स्ड चार्ज",
+      "नियत शुल्क (Fixed Charge)"
+     ],
+     [
+      "फिक्स्ड लागत",
+      "नियत लागत (Fixed Cost)"
+     ],
+     [
+      "फिक्स्ड इनकम",
+      "नियत आय (Fixed Income)"
+     ],
+     [
+      "फिक्स्ड तारीख",
+      "नियत तिथि"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर महीने फिक्स्ड चार्ज लगता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

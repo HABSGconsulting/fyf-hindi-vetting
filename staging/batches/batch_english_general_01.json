@@ -1472,7 +1472,9 @@
       "पहले से बुक करें",
       "पहले से बुक करने",
       "पहले से बुक किया",
-      "पहले से बुक कर"
+      "पहले से बुक कर",
+      "कैश बुक",
+      "बुक वैल्यू"
      ]
     },
     "pos": "noun",
@@ -1686,6 +1688,36 @@
     "agreement_check": false,
     "examples": [
      "टिकट पहले बुक करना सस्ता पड़ता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "बुक.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कैश बुक",
+      "रोकड़ बही (Cash Book)"
+     ],
+     [
+      "बुक वैल्यू",
+      "बही मूल्य (Book Value)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर दिन कैश बुक भरें।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,

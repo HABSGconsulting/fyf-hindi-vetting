@@ -221,6 +221,19 @@
       "नहीं",
       "तो"
      ],
+     "not_next_any": [
+      "भरना",
+      "भरें",
+      "भरने",
+      "भरनी",
+      "भरा",
+      "भरते",
+      "भरता",
+      "दाखिल",
+      "दाख़िल",
+      "फाइल",
+      "फ़ाइल"
+     ],
      "not_within": [
       "आयकर रिटर्न",
       "टैक्स रिटर्न",
@@ -228,7 +241,8 @@
       "आयकर रिटर्नों",
       "टोटल रिटर्न",
       "रोलिंग रिटर्न",
-      "रोलिंग रिटर्नों"
+      "रोलिंग रिटर्नों",
+      "आयकर का रिटर्न"
      ]
     },
     "pos": "noun",
@@ -324,6 +338,80 @@
     "counterexamples": [],
     "counterexample_needed": true,
     "needs_review": true
+   },
+   {
+    "id": "रिटर्न.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "भरना",
+      "भरें",
+      "भरने",
+      "भरनी",
+      "भरा",
+      "भरते",
+      "भरता",
+      "दाखिल",
+      "दाख़िल",
+      "फाइल",
+      "फ़ाइल"
+     ],
+     "not_within": [
+      "आयकर रिटर्न",
+      "टैक्स रिटर्न",
+      "जीएसटी रिटर्न",
+      "टोटल रिटर्न",
+      "रोलिंग रिटर्न",
+      "आयकर का रिटर्न"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रिटर्न",
+      "विवरणी (Tax Return)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "हर साल रिटर्न दाखिल करें।"
+    ],
+    "counterexamples": [
+     "सालाना रिटर्न देखें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "रिटर्न.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आयकर का रिटर्न",
+      "आयकर की विवरणी (Tax Return)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "आयकर का रिटर्न समय पर भरें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -338,7 +426,7 @@
  {
   "lemma": "इंटरेस्ट",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -354,7 +442,15 @@
       "तो"
      ],
      "not_next_any": [
-      "नहीं"
+      "नहीं",
+      "रखते",
+      "रखता",
+      "रखती",
+      "लेते",
+      "लेता"
+     ],
+     "not_within": [
+      "कॉन्फ्लिक्ट ऑफ इंटरेस्ट"
      ]
     },
     "pos": "noun",
@@ -375,10 +471,71 @@
     ],
     "counterexamples": [
      "मुझे इसमें इंटरेस्ट नहीं है।"
+    ]
+   },
+   {
+    "id": "इंटरेस्ट.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "नहीं",
+      "रखते",
+      "रखता",
+      "रखती",
+      "लेते",
+      "लेता"
+     ],
+     "not_within": [
+      "कॉन्फ्लिक्ट ऑफ इंटरेस्ट"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इंटरेस्ट",
+      "रुचि"
+     ]
     ],
-    "block_notes": {
-     "नहीं": "other meaning, see counterexample: मुझे इसमें इंटरेस्ट नहीं है।"
-    }
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "मुझे इसमें इंटरेस्ट नहीं है।"
+    ],
+    "counterexamples": [
+     "इस पर इंटरेस्ट मिलता है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "इंटरेस्ट.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कॉन्फ्लिक्ट ऑफ इंटरेस्ट",
+      "हित-टकराव (Conflict of Interest)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यहाँ कॉन्फ्लिक्ट ऑफ इंटरेस्ट है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -433,6 +590,7 @@
      ]
     ],
     "alternatives": [
+     "समता पूँजी",
      "साम्या"
     ],
     "agreement_check": false,
@@ -1192,20 +1350,18 @@
     "replace": [
      [
       "ईएमआई",
-      "मासिक भाग-भुगतान (EMI)"
+      "समान मासिक भुगतान (EMI)"
      ],
      [
       "ईएमआइयाँ",
-      "मासिक भाग-भुगतान (EMI)"
+      "समान मासिक भुगतान (EMI)"
      ],
      [
       "ईएमआइयों",
-      "मासिक भाग-भुगतानों (EMI)"
+      "समान मासिक भुगतानों (EMI)"
      ]
     ],
-    "alternatives": [
-     "समान मासिक अंशिका"
-    ],
+    "alternatives": [],
     "agreement_check": true,
     "examples": [
      "ईएमआई समय पर भरें।"
@@ -1247,18 +1403,20 @@
     "replace": [
      [
       "एनएवी",
-      "प्रति इकाई शुद्ध संपत्ति-मूल्य (NAV)"
+      "प्रति इकाई शुद्ध परिसंपत्ति मूल्य (NAV)"
      ],
      [
       "एनएवियाँ",
-      "प्रति इकाई शुद्ध संपत्ति-मूल्य (NAV)"
+      "प्रति इकाई शुद्ध परिसंपत्ति मूल्य (NAV)"
      ],
      [
       "एनएवियों",
-      "प्रति इकाई शुद्ध संपत्ति-मूल्यों (NAV)"
+      "प्रति इकाई शुद्ध परिसंपत्ति मूल्यों (NAV)"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "शुद्ध परिसंपत्ति मूल्य"
+    ],
     "agreement_check": true,
     "examples": [
      "आज की एनएवी देखें।"
@@ -1381,7 +1539,7 @@
  {
   "lemma": "इश्यू",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1396,8 +1554,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "नहीं"
+     "not_within": [
+      "कोई इश्यू"
      ]
     },
     "pos": "noun",
@@ -1418,10 +1576,34 @@
     ],
     "counterexamples": [
      "मुझे कोई इश्यू नहीं है।"
+    ]
+   },
+   {
+    "id": "इश्यू.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कोई इश्यू",
+      "कोई विषय"
+     ]
     ],
-    "block_notes": {
-     "नहीं": "other meaning, see counterexample: मुझे कोई इश्यू नहीं है।"
-    }
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मुझे कोई इश्यू नहीं है।"
+    ],
+    "counterexamples": [
+     "यह इश्यू कल खुलेगा।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1503,9 +1685,27 @@
       "नहीं",
       "तो"
      ],
+     "earlier_any": [
+      "विकल्प",
+      "ऑप्शन",
+      "पुट",
+      "कॉल",
+      "जोखिम",
+      "शेयर",
+      "अंश"
+     ],
+     "not_earlier_any": [
+      "बीमा",
+      "बीमे",
+      "पॉलिसी",
+      "टर्म"
+     ],
      "not_within": [
       "प्रीमियम पर",
-      "प्रीमियम सेवा"
+      "प्रीमियम सेवा",
+      "शेयर प्रीमियम",
+      "अंश प्रीमियम",
+      "इश्यू प्रीमियम"
      ]
     },
     "pos": "noun",
@@ -1519,15 +1719,13 @@
       "अधिमूल्यों (Premium)"
      ]
     ],
-    "alternatives": [
-     "सुरक्षा-अंशिका"
-    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "बीमे का प्रीमियम भरें।"
+     "ऑप्शन का प्रीमियम घट गया।"
     ],
     "counterexamples": [
-     "प्रीमियम सेवा का शुल्क अधिक है।"
+     "बीमे का प्रीमियम भरें।"
     ],
     "needs_review": true
    },
@@ -1582,6 +1780,86 @@
     "counterexamples": [
      "बीमे का प्रीमियम भरें।"
     ]
+   },
+   {
+    "id": "प्रीमियम.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "बीमा",
+      "बीमे",
+      "पॉलिसी",
+      "टर्म"
+     ],
+     "not_within": [
+      "प्रीमियम पर",
+      "प्रीमियम सेवा",
+      "शेयर प्रीमियम",
+      "अंश प्रीमियम",
+      "इश्यू प्रीमियम"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "प्रीमियम",
+      "सुरक्षा-अनुबंध शुल्क (Insurance Premium)"
+     ]
+    ],
+    "alternatives": [
+     "नियत शुल्क"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बीमे का प्रीमियम भरें।"
+    ],
+    "counterexamples": [
+     "ऑप्शन का प्रीमियम घट गया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "प्रीमियम.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "पर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शेयर प्रीमियम",
+      "अधिमूल्य (Share Premium)"
+     ],
+     [
+      "अंश प्रीमियम",
+      "अधिमूल्य (Share Premium)"
+     ],
+     [
+      "इश्यू प्रीमियम",
+      "अधिमूल्य (Share Premium)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "खाते में शेयर प्रीमियम दिखता है।"
+    ],
+    "counterexamples": [
+     "बीमे का प्रीमियम भरें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1660,8 +1938,21 @@
       "नहीं",
       "तो"
      ],
-     "not_prev_any": [
-      "निजता"
+     "earlier_any": [
+      "सरकार",
+      "सरकारी",
+      "आर्थिक",
+      "औद्योगिक",
+      "विदेश",
+      "व्यापार"
+     ],
+     "not_earlier_any": [
+      "बीमा",
+      "बीमे",
+      "टर्म",
+      "क्लेम",
+      "प्रीमियम",
+      "बीमाधारक"
      ],
      "not_within": [
       "मौद्रिक पॉलिसी",
@@ -1674,31 +1965,26 @@
     "replace": [
      [
       "पॉलिसी",
-      "सुरक्षा-अनुबंध पत्र (Policy)"
+      "नीति (Policy)"
      ],
      [
       "पॉलिसियाँ",
-      "सुरक्षा-अनुबंध पत्र (Policy)"
+      "नीतियाँ (Policy)"
      ],
      [
       "पॉलिसियों",
-      "सुरक्षा-अनुबंध पत्रों (Policy)"
+      "नीतियों (Policy)"
      ]
     ],
-    "alternatives": [
-     "नीति"
-    ],
-    "agreement_check": true,
+    "alternatives": [],
+    "agreement_check": false,
     "examples": [
-     "पॉलिसी के नियम पढ़ें।"
+     "सरकार की नई पॉलिसी आई।"
     ],
     "counterexamples": [
-     "निजता पॉलिसी पढ़ें।"
+     "बीमा लेकर पॉलिसी सँभालें।"
     ],
-    "needs_review": true,
-    "block_notes": {
-     "निजता": "other meaning, see counterexample: निजता पॉलिसी पढ़ें।"
-    }
+    "needs_review": true
    },
    {
     "id": "पॉलिसी.2",
@@ -1762,6 +2048,46 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "पॉलिसी.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "बीमा",
+      "बीमे",
+      "टर्म",
+      "क्लेम",
+      "प्रीमियम",
+      "बीमाधारक"
+     ],
+     "not_within": [
+      "मौद्रिक पॉलिसी",
+      "राजकोषीय पॉलिसी",
+      "बीमा पॉलिसी"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पॉलिसी",
+      "सुरक्षा-अनुबंध पत्र (Insurance Policy)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बीमा लेकर पॉलिसी सँभालें।"
+    ],
+    "counterexamples": [
+     "सरकार की नई पॉलिसी आई।"
+    ],
     "needs_review": true
    }
   ],
@@ -1907,23 +2233,18 @@
     "replace": [
      [
       "बॉन्ड",
-      "ऋणपत्र (Bond)"
-     ],
-     [
-      "बॉन्डों",
-      "ऋणपत्रों (Bond)"
+      "बंधपत्र (Bond)"
      ]
     ],
-    "alternatives": [
-     "बंधपत्र"
-    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
      "बॉन्ड पर निश्चित ब्याज मिलता है।"
     ],
     "counterexamples": [
      "नौकरी से पहले बॉन्ड भरना पड़ा।"
-    ]
+    ],
+    "inflection_gap": "gender unknown: बंधपत्र (Bond)"
    },
    {
     "id": "बॉन्ड.2",
@@ -1965,7 +2286,7 @@
     "replace": [
      [
       "सरकारी बॉन्ड",
-      "राजकीय ऋणपत्र (Government Bond)"
+      "राजकीय बंधपत्र (Government Bond)"
      ]
     ],
     "alternatives": [],
@@ -2430,15 +2751,15 @@
     "replace": [
      [
       "फ्यूचर्स",
-      "अग्रिम अनुबंध (Futures)"
+      "भावी अनुबंध (Futures)"
      ],
      [
       "फ्यूचर्सों",
-      "अग्रिम अनुबंधों (Futures)"
+      "भावी अनुबंधों (Futures)"
      ]
     ],
     "alternatives": [
-     "भावी अनुबंध"
+     "भविष्य अनुबंध"
     ],
     "agreement_check": false,
     "examples": [
@@ -2463,7 +2784,7 @@
     "replace": [
      [
       "इंडेक्स फ्यूचर्स",
-      "सूचकांक अग्रिम अनुबंध (Index Futures)"
+      "सूचकांक भावी अनुबंध (Index Futures)"
      ]
     ],
     "alternatives": [],
@@ -2489,11 +2810,11 @@
     "replace": [
      [
       "फ्यूचर्स अनुबंध",
-      "अग्रिम अनुबंध (Futures)"
+      "भावी अनुबंध (Futures)"
      ],
      [
       "फ्यूचर्स अनुबंधों",
-      "अग्रिम अनुबंधों (Futures)"
+      "भावी अनुबंधों (Futures)"
      ]
     ],
     "alternatives": [],
@@ -2767,17 +3088,17 @@
     "replace": [
      [
       "मार्जिन",
-      "अग्रिम-धन (Margin)"
+      "सुरक्षा-राशि (Margin)"
      ],
      [
       "मार्जिनों",
-      "अग्रिम-धनों (Margin)"
+      "सुरक्षा-राशियों (Margin)"
      ]
     ],
     "alternatives": [
-     "अंतर"
+     "सीमांत राशि"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "मार्जिन जमा करें।"
     ],
@@ -2905,11 +3226,11 @@
     "replace": [
      [
       "मार्जिन कॉल",
-      "अतिरिक्त अग्रिम-धन की माँग (Margin Call)"
+      "अतिरिक्त सुरक्षा-राशि की माँग (Margin Call)"
      ],
      [
       "मार्जिन कॉलों",
-      "अतिरिक्त अग्रिम-धन की माँगों (Margin Call)"
+      "अतिरिक्त सुरक्षा-राशि की माँगों (Margin Call)"
      ]
     ],
     "alternatives": [],
@@ -3317,24 +3638,27 @@
     "replace": [
      [
       "ब्रोकिंग",
-      "मध्यस्थता (Broking)"
+      "आढ़त सेवा (Broking)"
      ],
      [
       "ब्रोकिंगें",
-      "मध्यस्थताएँ (Broking)"
+      "आढ़त सेवाएँ (Broking)"
      ],
      [
       "ब्रोकिंगों",
-      "मध्यस्थताओं (Broking)"
+      "आढ़त सेवाओं (Broking)"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "क्रय-विक्रय मध्यस्थ सेवा"
+    ],
     "agreement_check": false,
     "examples": [
      "ब्रोकिंग शुल्क देखें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -4644,6 +4968,19 @@
       "नहीं",
       "तो"
      ],
+     "earlier_any": [
+      "कंपनी",
+      "निवेशक",
+      "निवेशकों",
+      "लाभांश",
+      "शेयरधारक"
+     ],
+     "not_earlier_any": [
+      "वेतन",
+      "कर्मचारी",
+      "कर्मचारियों",
+      "नौकरी"
+     ],
      "not_within": [
       "बोनस शेयर"
      ]
@@ -4652,14 +4989,16 @@
     "replace": [
      [
       "बोनस",
-      "अधिलाभ (Bonus)"
+      "अतिरिक्त लाभांश (Bonus)"
      ],
      [
       "बोनसों",
-      "अधिलाभों (Bonus)"
+      "अतिरिक्त लाभांशों (Bonus)"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "अधिलाभ"
+    ],
     "agreement_check": false,
     "examples": [
      "कंपनी ने बोनस दिया।"
@@ -4683,13 +5022,49 @@
     "replace": [
      [
       "बोनस शेयर",
-      "अधिलाभ अंश (Bonus Shares)"
+      "निःशुल्क अतिरिक्त अंश (Bonus Shares)"
      ]
     ],
     "alternatives": [],
     "agreement_check": false,
     "examples": [
      "कंपनी ने बोनस शेयर दिए।"
+    ],
+    "counterexamples": [
+     "कंपनी ने बोनस दिया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बोनस.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "वेतन",
+      "कर्मचारी",
+      "कर्मचारियों",
+      "नौकरी"
+     ],
+     "not_within": [
+      "बोनस शेयर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बोनस",
+      "अतिरिक्त पारिश्रमिक (Bonus)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर कर्मचारी को बोनस मिला।"
     ],
     "counterexamples": [
      "कंपनी ने बोनस दिया।"
@@ -4726,7 +5101,11 @@
      ],
      "not_within": [
       "वेतन कमीशन",
-      "चुनाव कमीशन"
+      "चुनाव कमीशन",
+      "वित्त कमीशन",
+      "विधि कमीशन",
+      "महिला कमीशन",
+      "योजना कमीशन"
      ]
     },
     "pos": "noun",
@@ -4781,6 +5160,44 @@
     "counterexamples": [],
     "counterexample_needed": true,
     "needs_review": true
+   },
+   {
+    "id": "कमीशन.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वित्त कमीशन",
+      "वित्त आयोग"
+     ],
+     [
+      "विधि कमीशन",
+      "विधि आयोग"
+     ],
+     [
+      "महिला कमीशन",
+      "महिला आयोग"
+     ],
+     [
+      "योजना कमीशन",
+      "योजना आयोग"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वित्त कमीशन की सिफ़ारिश आई।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -4795,7 +5212,7 @@
  {
   "lemma": "चार्ज",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -4812,6 +5229,12 @@
      ],
      "not_next_any": [
       "करें"
+     ],
+     "not_within": [
+      "चार्ज सँभाला",
+      "चार्ज सँभालना",
+      "चार्ज सौंपा",
+      "चार्ज सौंपना"
      ]
     },
     "pos": "noun",
@@ -4838,6 +5261,45 @@
     "block_notes": {
      "करें": "other meaning, see counterexample: रात को फ़ोन चार्ज करें।"
     }
+   },
+   {
+    "id": "चार्ज.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "चार्ज सँभाला",
+      "प्रभार सँभाला"
+     ],
+     [
+      "चार्ज सँभालना",
+      "प्रभार सँभालना"
+     ],
+     [
+      "चार्ज सौंपा",
+      "प्रभार सौंपा"
+     ],
+     [
+      "चार्ज सौंपना",
+      "प्रभार सौंपना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "नए अधिकारी ने चार्ज सँभाला।"
+    ],
+    "counterexamples": [
+     "सालाना चार्ज देखें।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -4924,7 +5386,10 @@
       "तो"
      ],
      "not_within": [
-      "ड्यूटी पर"
+      "ड्यूटी पर",
+      "अपनी ड्यूटी",
+      "ड्यूटी निभाना",
+      "ड्यूटी निभाई"
      ]
     },
     "pos": "noun",
@@ -4975,6 +5440,41 @@
     "agreement_check": false,
     "examples": [
      "कर्मचारी रात को ड्यूटी पर था।"
+    ],
+    "counterexamples": [
+     "आयात पर ड्यूटी लगती है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "ड्यूटी.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अपनी ड्यूटी",
+      "अपना कर्तव्य"
+     ],
+     [
+      "ड्यूटी निभाना",
+      "कर्तव्य निभाना"
+     ],
+     [
+      "ड्यूटी निभाई",
+      "कर्तव्य निभाया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "उसने अपनी ड्यूटी पूरी की।"
     ],
     "counterexamples": [
      "आयात पर ड्यूटी लगती है।"
@@ -5268,15 +5768,15 @@
     "replace": [
      [
       "जर्नल",
-      "पंजी (Journal)"
+      "दैनिक बही (Journal)"
      ],
      [
       "जर्नलें",
-      "पंजियाँ (Journal)"
+      "दैनिक बहियाँ (Journal)"
      ],
      [
       "जर्नलों",
-      "पंजियों (Journal)"
+      "दैनिक बहियों (Journal)"
      ]
     ],
     "alternatives": [
@@ -5625,11 +6125,12 @@
     "replace": [
      [
       "अनक्लेम्ड",
-      "अयाचित (Unclaimed)"
+      "अगृहीत (Unclaimed)"
      ]
     ],
     "alternatives": [
-     "न माँगी गई राशि"
+     "अप्राप्त",
+     "अस्वामीकृत"
     ],
     "agreement_check": false,
     "examples": [
@@ -7480,5 +7981,107 @@
    "etymology_verified": false,
    "date": "2026-12-22"
   }
+ },
+ {
+  "lemma": "फ़ॉरवर्ड अनुबंध",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फ़ॉरवर्ड अनुबंध.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फ़ॉरवर्ड अनुबंध",
+      "अग्रिम अनुबंध (Forward)"
+     ],
+     [
+      "फ़ॉरवर्ड अनुबंधों",
+      "अग्रिम अनुबंधों (Forward)"
+     ],
+     [
+      "फ़ॉरवर्ड कॉन्ट्रैक्ट",
+      "अग्रिम अनुबंध (Forward)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "फ़ॉरवर्ड अनुबंध दो पक्षों के बीच होता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
+ },
+ {
+  "lemma": "डिबेंचर",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "डिबेंचर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "डिबेंचर",
+      "ऋणपत्र (Debenture)"
+     ],
+     [
+      "डिबेंचरों",
+      "ऋणपत्रों (Debenture)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी ने डिबेंचर जारी किए।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
  }
 ]

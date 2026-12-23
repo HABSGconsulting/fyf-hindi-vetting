@@ -20,17 +20,16 @@ This policy is settled. Audience: Hindi-medium readers and students in Uttar Pra
 6. **Staged rollout.** `keep_as_is` stays intact during the v1.9.0 regression fix only. It is not a permanent
    exemption; the audit below is the migration list. Newly flagged words may ship as `warn` first.
 
-## Familiar word in brackets (maintainer ruling, 2026-12-23)
+## One rule for `(English)` in brackets (maintainer ruling, 2026-12-23)
 
-Pure Hindi is still the goal, but some pure words are too hard or too old-fashioned for ordinary readers.
-Such a word carries the everyday Persian or Arabic word used in India, in brackets, at its first mention on a
-page: `आग्नेयास्त्र (बंदूक़)`, `वाग्धारा (मुहावरा)`. After that the pure word stands alone.
+A replacement shows an English word in brackets at its first mention in a file, in two cases only:
 
-- Only the words listed in `staging/familiar_words.tsv` carry a gloss. Prefer a simpler pure word over adding one.
-- The gloss is never part of `preferred` or `alternatives`, which stay free of loanwords.
-- A suggestion that already shows an English term in brackets gets no second bracket.
-- The checker does not flag a listed everyday word when it stands in brackets right after its pure word.
-- The drafts apply this today. The live register cannot express it yet.
+1. An English technical, finance, accounting or taxation term: `अधिकोष (Bank)`, `व्यवस्थित निवेश योजना (SIP)`.
+2. A pure-Hindi word so unfamiliar that a Hindi-medium student might pause: `अग्निअस्त्र (Gun)`,
+   `स्थानक (Station)`. The full set is `staging/rare_word_glosses.tsv`.
+
+Familiar pure words (`पुस्तक`, `ऋण`, `विश्वास`, `समय`, `अधिक`) never carry one. No Urdu or Persian word is printed
+in brackets. The bracket is shown once per file, and the engine never flags it.
 
 ## Documented exceptions (maintainer ruling, 2026-12-22)
 
@@ -42,10 +41,10 @@ These override rule 3. They are not flagged and may appear in a suggestion. The 
 | जनवरी | Gregorian month name used by GoI and NCERT | none set |
 | हज़ार | standard GoI and RBI number word | सहस्र (formal) |
 | चाय, कॉफ़ी, सेब, प्याज़, अचार | everyday food words | none set |
-| अलमारी, शर्ट, कमीज़ | everyday household and clothing words; अंगरखा is not a shirt | none set |
+| अलमारी, शर्ट | everyday household and clothing words | none set |
 | रडार, माउस | technical names, written रडार (Radar), माउस (Mouse) where the English term is meant | none set |
 
-कमीज़ is neither flagged nor replaced. The live register's कमीज़ → शर्ट rule is to be deleted on promotion.
+कमीज़ is replaced by `ऊपरी वस्त्र (Shirt)`, never by bare शर्ट, कुर्ता or अंगरखा. The live कमीज़ → शर्ट rule is deleted on promotion.
 
 ## Open items for v1.10
 

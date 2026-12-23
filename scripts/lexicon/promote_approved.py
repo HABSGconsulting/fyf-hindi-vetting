@@ -6,7 +6,7 @@ from common import BATCHES, ROOT, folded, read_json
 
 
 # Live rules that any promotion must delete (maintainer ruling).
-DELETIONS = {"कमीज़": "documented clothing exception; a Persian word must not become a bare English one"}
+DELETIONS = {"कमीज़": "a Persian word must not become a bare English one; the draft offers ऊपरी वस्त्र (Shirt)"}
 
 
 # Live rules keyed on an English term, which the draft engine cannot express: only the value changes.

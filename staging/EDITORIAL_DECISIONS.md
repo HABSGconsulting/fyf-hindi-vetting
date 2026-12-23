@@ -166,3 +166,15 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - `बंदूक़` → `आग्नेयास्त्र` (`नालास्त्र`, `शस्त्र`), the standard Sanskrit form, confirmed after your follow-up, domain `general`, low priority.
 - Familiar-word gloss: hard pure words carry the everyday Persian or Arabic word once, from `familiar_words.tsv`. The list of words is my choice; strike any you disagree with.
 - Ten suggestions that were themselves Persian or Arabic had passed validation (`सुपुर्दगी`, `तख़्तपोश`, `तगादा`, `मोरचा`, `राय`, `निखालिस`, `भागीदार`, `पट्टेदार`, `भाटकदार`). Replaced and added to `loan_words.txt`.
+
+## Accuracy pass (maintainer, 2026-12-23)
+- One `(English)` gloss rule. Urdu and Persian glosses are removed; `familiar_words.tsv` is deleted.
+- `बंदूक़` -> `अग्निअस्त्र (Gun)` (`आग्नेयास्त्र` alternative). `कमीज़` -> `ऊपरी वस्त्र (Shirt)`. `शर्ट` stays an exception.
+- `दलाल` -> `विपणन मध्यस्थ`; `दलाल स्ट्रीट` is a protected name. `बीमा` -> `सुरक्षा-अनुबंध (Insurance)` pending IRDAI.
+- `ब्रोकिंग` -> `आढ़त सेवा`; `अनक्लेम्ड` -> `अगृहीत` (GoI's `दावा रहित` contains an Arabic word).
+- `फ्यूचर्स` -> `भावी अनुबंध`; `अग्रिम अनुबंध` is kept for forwards. `बॉन्ड` -> `बंधपत्र`; `ऋणपत्र` is debenture.
+- `मार्जिन` -> `सुरक्षा-राशि`; `ईएमआई` -> `समान मासिक भुगतान`; `एनएवी` uses `परिसंपत्ति`; `जर्नल` -> `दैनिक बही`.
+- `रिटर्न`, `प्रीमियम`, `पॉलिसी`, `बोनस` are split by context. Where no cue is present, `प्रीमियम` and `पॉलिसी`
+  offer all meanings and the writer chooses.
+- Bonus: `अतिरिक्त लाभांश` for investors (`अधिलाभ` can read as super-profit). For employees the draft uses
+  `अतिरिक्त पारिश्रमिक`, because a salary bonus is not a dividend. That second term is Claude's choice.

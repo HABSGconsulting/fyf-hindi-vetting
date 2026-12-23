@@ -303,6 +303,16 @@
   "note": "other meaning, see counterexample: करिश्मा कपूर अभिनेत्री हैं।"
  },
  {
+  "batch": "batch_016.json",
+  "sense": "दलाल.1",
+  "side": "before",
+  "words": [
+   "स्ट्रीट"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: दलाल स्ट्रीट में हलचल रही।"
+ },
+ {
   "batch": "batch_017.json",
   "sense": "जान.1",
   "side": "within",
@@ -451,36 +461,6 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: बंदूक का ट्रिगर न दबाएँ।"
- },
- {
-  "batch": "batch_english_bracketed.json",
-  "sense": "इंटरेस्ट.1",
-  "side": "before",
-  "words": [
-   "नहीं"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: मुझे इसमें इंटरेस्ट नहीं है।"
- },
- {
-  "batch": "batch_english_bracketed.json",
-  "sense": "इश्यू.1",
-  "side": "before",
-  "words": [
-   "नहीं"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: मुझे कोई इश्यू नहीं है।"
- },
- {
-  "batch": "batch_english_bracketed.json",
-  "sense": "पॉलिसी.1",
-  "side": "after",
-  "words": [
-   "निजता"
-  ],
-  "postposition": false,
-  "note": "other meaning, see counterexample: निजता पॉलिसी पढ़ें।"
  },
  {
   "batch": "batch_english_bracketed.json",

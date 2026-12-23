@@ -18,6 +18,12 @@ AUTHORITIES = [
 ]
 
 
+# Entries the keywords would file under the wrong authority.
+GROUPS = {"कंपनी": "Companies Act / MCA", "दलाल": "SEBI / Capital Markets", "बीमा": "IRDAI / Insurance",
+          "प्रीमियम": "IRDAI / Insurance", "पॉलिसी": "IRDAI / Insurance", "सफ़र": "IRDAI / Insurance",
+          "रिटर्न": "Income Tax / GST", "डिबेंचर": "Companies Act / MCA"}
+
+
 def authority(text):
     low = text.lower()
     return next((name for name, pattern in AUTHORITIES if re.search(pattern, low)), "CSTT / General")
@@ -30,11 +36,11 @@ def main():
         if entry.get("gov_glossary_check") != "pending_manual_rbi_tax_legal":
             continue
         drafted = [s["replace"][0][1] for s in entry["senses"]]
-        labelled = next((d for d in drafted if ENGLISH.search(d)), drafted[0])
+        labelled = "; ".join(dict.fromkeys(f"{s['replace'][0][0]} → {s['replace'][0][1]}" for s in entry["senses"]))
         terms = " ".join(ENGLISH.findall(" ".join(drafted)))
         note = "needs review" if any(s.get("needs_review") for s in entry["senses"]) else ""
         alternatives = "; ".join(dict.fromkeys(a for s in entry["senses"] for a in s["alternatives"])) or "-"
-        groups.setdefault(authority(terms), []).append((entry["lemma"], labelled, alternatives, note or "-"))
+        groups.setdefault(GROUPS.get(entry["lemma"]) or authority(terms), []).append((entry["lemma"], labelled, alternatives, note or "-"))
     total = sum(map(len, groups.values()))
     lines = ["# Government glossary checklist", "",
              f"{total} entries await a manual check. Grouping is by keyword, so an entry may sit under a "

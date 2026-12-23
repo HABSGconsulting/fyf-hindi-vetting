@@ -159,9 +159,7 @@ def matched_spans(sense, words):
 class Rules:
     """Every staged sense, indexed once by the first token of each source form."""
 
-    def __init__(self, entries, names=(), familiar=()):
-        # A hard pure word may carry the everyday Persian or Arabic word in brackets (EDITORIAL_POLICY.md).
-        self.familiar = {folded(pure): word for pure, word in familiar}
+    def __init__(self, entries, names=()):
         # Official names are quoted as they are: their tokens are locked before any rule runs.
         self.names = tuple(_parts(name) for name in names)
         self.index = {}
@@ -221,10 +219,7 @@ def load_rules(path):
         raise ValueError(f"no staged entries in {path}")
     names = (path if path.is_dir() else path.parent).parent / "statutory_names.txt"
     lines = names.read_text(encoding="utf-8").splitlines() if names.is_file() else []
-    table = names.parent / "familiar_words.tsv"
-    pairs = table.read_text(encoding="utf-8").splitlines() if table.is_file() else []
-    return Rules(entries, [line.strip() for line in lines if line.strip() and not line.startswith("#")],
-                 [line.split("\t")[:2] for line in pairs if line.strip() and not line.startswith("#")])
+    return Rules(entries, [line.strip() for line in lines if line.strip() and not line.startswith("#")])
 
 
 def _finding(line_no, found, hits, chosen, agrees):
@@ -251,26 +246,6 @@ def _finding(line_no, found, hits, chosen, agrees):
         "severity": "info",
         "status": "draft",
     }
-
-
-PLURAL = re.compile(r"(ओं|ाओं|ाएँ|एँ|ें|ों)$")
-
-
-def _familiar_for(rules, text):
-    """(pure word, everyday word) for a suggestion that is one listed hard word, possibly plural."""
-    key = folded(text)
-    for candidate in (key, PLURAL.sub("", key), key + folded("ा")):
-        if candidate in rules.familiar:
-            return candidate, rules.familiar[candidate]
-    return None
-
-
-def _is_gloss(rules, words, start, end):
-    """"आग्नेयास्त्र (बंदूक़)": the bracketed everyday word explains the pure one and is not flagged."""
-    if start < 2 or end + 1 >= len(words) or words[start - 1] != "(" or words[end + 1] != ")":
-        return False
-    found = _familiar_for(rules, words[start - 2])
-    return bool(found) and folded(found[1]) == " ".join(words[start:end + 1])
 
 
 def vet_text(text, rules):
@@ -303,8 +278,6 @@ def vet_text(text, rules):
             words = [folded(m.group(0)) for m in matches]
             for start, end, hits, chosen in rules.segment(words):
                 found = segment[matches[start].start():matches[end].end()]
-                if _is_gloss(rules, words, start, end):
-                    continue
                 if folded(found) in waived or folded(hits[0][0].lemma) in waived:
                     continue
                 finding = _finding(line_no, found, hits, chosen, _agreement_at_risk(words, start, end))
@@ -312,11 +285,6 @@ def vet_text(text, rules):
                     if term in introduced:
                         finding["suggestion"] = finding["suggestion"].replace(term, "")
                     introduced.add(term)
-                gloss = _familiar_for(rules, finding["suggestion"])
-                if gloss and gloss[0] not in introduced:  # first mention only
-                    finding["familiar"] = gloss[1]
-                    finding["suggestion"] += f" ({gloss[1]})"
-                    introduced.add(gloss[0])
                 if AGREEMENT in finding["advisories"]:
                     if finding["term"] in warned:
                         finding["advisories"].remove(AGREEMENT)

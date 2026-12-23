@@ -818,11 +818,11 @@
     "replace": [
      [
       "ज़ुकाम",
-      "प्रतिश्याय"
+      "प्रतिश्याय (Common Cold)"
      ],
      [
       "ज़ुकामों",
-      "प्रतिश्यायों"
+      "प्रतिश्यायों (Common Cold)"
      ]
     ],
     "alternatives": [],
@@ -999,7 +999,7 @@
     "replace": [
      [
       "क़ब्ज़",
-      "मलावरोध"
+      "मलावरोध (Constipation)"
      ]
     ],
     "alternatives": [],
@@ -1009,7 +1009,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: मलावरोध"
+    "inflection_gap": "gender unknown: मलावरोध (Constipation)"
    }
   ],
   "variants": [],

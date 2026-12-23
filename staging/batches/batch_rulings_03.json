@@ -22,15 +22,15 @@
     "replace": [
      [
       "मुहावरा",
-      "वाग्धारा"
+      "वाग्धारा (Idiom)"
      ],
      [
       "मुहावरे",
-      "वाग्धाराएँ"
+      "वाग्धाराएँ (Idiom)"
      ],
      [
       "मुहावरों",
-      "वाग्धाराओं"
+      "वाग्धाराओं (Idiom)"
      ]
     ],
     "alternatives": [
@@ -75,18 +75,19 @@
     "replace": [
      [
       "बंदूक़",
-      "आग्नेयास्त्र"
+      "अग्निअस्त्र (Gun)"
      ],
      [
       "बंदूक़ें",
-      "आग्नेयास्त्र"
+      "अग्निअस्त्र (Gun)"
      ],
      [
       "बंदूक़ों",
-      "आग्नेयास्त्रों"
+      "अग्निअस्त्रों (Gun)"
      ]
     ],
     "alternatives": [
+     "आग्नेयास्त्र",
      "नालास्त्र",
      "शस्त्र"
     ],
@@ -96,7 +97,59 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: बंदूक़",
+    "inflection_gap": "gender unknown: बंदूक़, अग्निअस्त्र (Gun)",
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कमीज़",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कमीज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कमीज़",
+      "ऊपरी वस्त्र (Shirt)"
+     ],
+     [
+      "कमीज़ें",
+      "ऊपरी वस्त्र (Shirt)"
+     ],
+     [
+      "कमीज़ों",
+      "ऊपरी वस्त्रों (Shirt)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "उसने नई कमीज़ पहनी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],

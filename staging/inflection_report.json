@@ -90,6 +90,12 @@
   "reason": "gender unknown: अलामत"
  },
  {
+  "batch": "batch_english_bracketed.json",
+  "lemma": "बॉन्ड",
+  "sense": "बॉन्ड.1",
+  "reason": "gender unknown: बंधपत्र (Bond)"
+ },
+ {
   "batch": "batch_english_bracketed_02.json",
   "lemma": "पॉज़",
   "sense": "पॉज़.1",
@@ -117,7 +123,7 @@
   "batch": "batch_rulings_03.json",
   "lemma": "बंदूक़",
   "sense": "बंदूक़.1",
-  "reason": "gender unknown: बंदूक़"
+  "reason": "gender unknown: बंदूक़, अग्निअस्त्र (Gun)"
  },
  {
   "batch": "batch_wave2_001.json",
@@ -357,7 +363,7 @@
   "batch": "batch_wave2_017.json",
   "lemma": "क़ब्ज़",
   "sense": "क़ब्ज़.1",
-  "reason": "gender unknown: मलावरोध"
+  "reason": "gender unknown: मलावरोध (Constipation)"
  },
  {
   "batch": "batch_wave2_018.json",

@@ -116,7 +116,7 @@ def test_statutory_names_are_not_translated():
 def test_ruled_wording():
     def first(text):
         return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
-    assert first("बाज़ार में")["बाज़ार"] == "विपणि (बाज़ार)"
+    assert first("बाज़ार में")["बाज़ार"] == "विपणि"
     assert "शाक का हाट" in first("सब्ज़ी का बाज़ार").values()
     assert first("निवेश पर वापसी")["निवेश पर वापसी"] == "निवेश पर प्रतिफल (Return)"
     assert first("धन वापस नहीं मिलेगा")["वापस नहीं मिलेगा"] == "पुनः मिलेगा"
@@ -154,7 +154,7 @@ def test_cleanup_rulings():
     assert first("तरलता वापस लेना है")["तरलता वापस लेना"] == "तरलता निकालना"
     assert first("वापस कहीं")["वापस"] == "पुनः"
     assert first("कई बदलावों पर")["बदलावों"] == "परिवर्तनों"
-    assert "कमीज़" not in first("नई कमीज़ लें")
+    assert first("नई कमीज़ लें")["कमीज़"] == "ऊपरी वस्त्र (Shirt)"
 
 
 def test_compound_noun_takes_no_agreement_warning():
@@ -193,14 +193,15 @@ def test_promotion_cleanup_removes_and_updates_live_rules():
     assert "कमीज़" in register["urdu_to_hindi"]
 
 
-def test_hard_word_carries_the_familiar_word_once():
-    found = staging.vet_text("नया मुहावरा और दूसरा मुहावरा", real())
-    assert [f["suggestion"] for f in found] == ["वाग्धारा (मुहावरा)", "वाग्धारा"]
-    assert found[0]["familiar"] == "मुहावरा"
-    assert staging.vet_text("आग्नेयास्त्र (बंदूक़)", real()) == []
-    assert staging.vet_text("बंदूक़", real())
-    assert staging.vet_text("मेरी (बंदूक़)", real())
-
+def test_rare_words_carry_english_once_and_no_urdu():
+    rules = staging.load_rules(str(BATCHES))
+    for line in (BATCHES.parent / "rare_word_glosses.tsv").read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            continue
+        pure, english, source = line.split("\t")
+        found = staging.vet_text(f"{source}।\n{source}।", rules)
+        assert found[0]["suggestion"].startswith(pure) and f"({english})" in found[0]["suggestion"], source
+        assert f"({english})" not in found[1]["suggestion"], source
 
 def test_english_gloss_gets_no_second_bracket():
     found = staging.vet_text("फिक्स्ड डिपॉजिट", real())
