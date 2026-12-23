@@ -123,7 +123,7 @@
   "batch": "batch_rulings_03.json",
   "lemma": "बंदूक़",
   "sense": "बंदूक़.1",
-  "reason": "gender unknown: बंदूक़, अग्निअस्त्र (Gun)"
+  "reason": "gender unknown: बंदूक़"
  },
  {
   "batch": "batch_wave2_001.json",
@@ -292,12 +292,6 @@
   "lemma": "रंज",
   "sense": "रंज.1",
   "reason": "gender unknown: दुख"
- },
- {
-  "batch": "batch_wave2_013.json",
-  "lemma": "आतिशबाजी",
-  "sense": "आतिशबाजी.1",
-  "reason": "postposition phrase: inflect by hand"
  },
  {
   "batch": "batch_wave2_014.json",

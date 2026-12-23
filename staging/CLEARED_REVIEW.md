@@ -12,8 +12,8 @@ No reason was recorded per word at the time; these come from a second reading on
 | सर्द | सर्द → ठंडा | plain synonym |
 | अलविदा | अलविदा → विदाई | plain synonym |
 | कसर | कसर → न्यूनता | **flag restored:** न्यूनता reads stiff and may miss the sense |
-| कसर | कसर पूरी → भरपाई पूरी | idiom has its own sense |
-| ख़स्ता | ख़स्ता → जर्जर | dictionary equivalent |
+| कसर | कसर पूरी → भरपाई पूरी | **fixed:** now पूर्ति करना, review flag on |
+| ख़स्ता | ख़स्ता → जर्जर | **fixed:** fires only on condition and building phrases |
 | ज़्यादती | ज़्यादती → अन्याय | plain synonym |
 | पाबंद | पाबंद → बाध्य | split from punctual sense |
 | पाबंद | समय का पाबंद → समय का पालक | phrase has its own sense |
@@ -21,23 +21,23 @@ No reason was recorded per word at the time; these come from a second reading on
 | गवारा | गवारा → स्वीकार्य | dictionary equivalent |
 | पहरा | पहरा → चौकसी | plain synonym |
 | मुंशी | मुंशी → लिपिक | standard office term |
-| आतिशबाजी | आतिशबाजी → पटाखों का प्रदर्शन | plain description |
+| आतिशबाजी | आतिशबाजी → पटाखों का प्रदर्शन | **fixed:** plain noun पटाखे, display senses split, review flag on |
 | आसमानी | आसमानी → आकाशीय | plain synonym |
 | दस्ता | दस्ता → टुकड़ी | split from handle sense |
 | दस्ता | कुल्हाड़ी का दस्ता → कुल्हाड़ी का हत्था | phrase has its own sense |
 | तौबा | तौबा → पश्चाताप | split from vow sense |
-| तौबा | तौबा करना → भविष्य के लिए त्यागना | verb phrase has its own sense |
+| तौबा | तौबा करना → भविष्य के लिए त्यागना | **fixed:** inflected verb forms, review flag on |
 | ज़लील | ज़लील → अपमानित | plain synonym |
 | बेचारा | बेचारा → असहाय | plain synonym |
 | ताज़गी | ताज़गी → स्फूर्ति | dictionary equivalent |
 | संगीन | संगीन → गंभीर | plain synonym |
 | शेर | शेर → सिंह | split from couplet sense |
-| शेर | शेर सुनाया → द्विपदी सुनाई | couplet phrase has its own sense |
+| शेर | शेर सुनाया → द्विपदी सुनाई | **fixed:** now काव्य-पंक्ति सुनाई, review flag on |
 | मौज | मौज → आनंद | split from wave sense |
 | मौज | नदी की मौज → नदी की लहर | phrase has its own sense |
 | दस्त | दस्त → अतिसार | standard medical term |
 | जंग | जंग → युद्ध | split from rust sense |
-| जंग | जंग लग → मंडूर लग | rust phrase has its own sense |
+| जंग | जंग लग → मंडूर लग | **fixed:** now किट्ट लग (Rust), review flag on |
 | साज़ | साज़ → वाद्य | **flag restored:** also occurs in साज़-सामान and साज़-सज्जा |
 | आवारा | आवारा → घुमक्कड़ | dictionary equivalent |
 | यार | यार → मित्र | plain synonym |
@@ -58,7 +58,7 @@ No reason was recorded per word at the time; these come from a second reading on
 | जिगर | बड़े जिगर → बड़े साहस | courage phrase has its own sense |
 | तपिश | तपिश → ताप | plain synonym |
 | उर्फ़ | उर्फ़ → उपनाम | **flag restored:** उपनाम may not fit between two names |
-| दामन | दामन → आँचल | dictionary equivalent |
+| दामन | दामन → आँचल | **flag restored:** figurative idioms are blocked |
 | प्यादा | प्यादा → पैदल सैनिक | **flag restored:** also the chess pawn |
 | मसख़रा | मसख़रा → विदूषक | dictionary equivalent |
 | हवालात | हवालात → बंदीगृह | accepted equivalent |
@@ -68,7 +68,7 @@ No reason was recorded per word at the time; these come from a second reading on
 | बतौर | बतौर → के रूप में | **flag restored:** word order breaks: बतौर comes before the noun, के रूप में after it |
 | इत्तिफ़ाक़ | इत्तिफ़ाक़ → संयोग | plain synonym |
 | ख़ैरात | ख़ैरात → भिक्षा | plain synonym |
-| गुमशुदा | गुमशुदा → लापता | plain synonym |
+| गुमशुदा | गुमशुदा → लापता | **fixed:** was लापता (Arabic ला-), now खोया हुआ |
 | तकल्लुफ़ | तकल्लुफ़ → औपचारिकता | dictionary equivalent |
 | ज़बानी | ज़बानी → मौखिक | split from by-heart sense |
 | ज़बानी | ज़बानी याद → कंठस्थ | phrase has its own sense |
@@ -76,3 +76,5 @@ No reason was recorded per word at the time; these come from a second reading on
 | गुनहगार | गुनहगार → अपराधी | plain synonym |
 | रूबरू | के रूबरू → के सम्मुख | postposition phrase |
 | कारिंदा | कारिंदा → कर्मचारी | plain synonym |
+
+Rows marked **fixed** show the earlier wording in the middle column.

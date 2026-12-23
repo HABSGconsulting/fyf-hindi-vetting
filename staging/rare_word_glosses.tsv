@@ -1,6 +1,6 @@
 # Pure-Hindi words hard enough to carry (English) at first mention. pure word <TAB> English <TAB> replaces
 # Strike a line, and the matching bracket in staging/authoring/, to drop a gloss.
-अग्निअस्त्र	Gun	बंदूक़
+आग्नेयास्त्र	Gun	बंदूक़
 उत्थापक	Lift	लिफ़्ट
 सिक्थदीप	Candle	कैंडल
 स्थानक	Station	स्टेशन
@@ -10,3 +10,5 @@
 मलावरोध	Constipation	क़ब्ज़
 उपनेत्र	Spectacles	चश्मा
 पत्तन	Port	बंदरगाह
+विपणि	Market	बाज़ार
+किट्ट	Rust	जंग लग

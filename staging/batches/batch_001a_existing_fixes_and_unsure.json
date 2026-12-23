@@ -300,7 +300,13 @@
       "तो"
      ],
      "not_next_any": [
-      "बहता"
+      "बहता",
+      "से देखना",
+      "से देखता",
+      "से देखती",
+      "से देखते",
+      "से देखा",
+      "से देखें"
      ]
     },
     "pos": "noun",
@@ -328,7 +334,13 @@
     ],
     "needs_review": true,
     "block_notes": {
-     "बहता": "other meaning, see counterexample: पहाड़ से चश्मा बहता है।"
+     "बहता": "other meaning, see counterexample: पहाड़ से चश्मा बहता है।",
+     "से देखना": "figurative: a way of looking at things, not spectacles",
+     "से देखता": "figurative: a way of looking at things, not spectacles",
+     "से देखती": "figurative: a way of looking at things, not spectacles",
+     "से देखते": "figurative: a way of looking at things, not spectacles",
+     "से देखा": "figurative: a way of looking at things, not spectacles",
+     "से देखें": "figurative: a way of looking at things, not spectacles"
     }
    }
   ],

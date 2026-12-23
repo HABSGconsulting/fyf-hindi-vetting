@@ -75,19 +75,19 @@
     "replace": [
      [
       "बंदूक़",
-      "अग्निअस्त्र (Gun)"
+      "आग्नेयास्त्र (Gun)"
      ],
      [
       "बंदूक़ें",
-      "अग्निअस्त्र (Gun)"
+      "आग्नेयास्त्र (Gun)"
      ],
      [
       "बंदूक़ों",
-      "अग्निअस्त्रों (Gun)"
+      "आग्नेयास्त्रों (Gun)"
      ]
     ],
     "alternatives": [
-     "आग्नेयास्त्र",
+     "अग्निअस्त्र",
      "नालास्त्र",
      "शस्त्र"
     ],
@@ -97,7 +97,7 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true,
-    "inflection_gap": "gender unknown: बंदूक़, अग्निअस्त्र (Gun)",
+    "inflection_gap": "gender unknown: बंदूक़",
     "needs_review": true
    }
   ],

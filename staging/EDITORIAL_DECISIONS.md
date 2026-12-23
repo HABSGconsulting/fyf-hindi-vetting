@@ -178,3 +178,12 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
   offer all meanings and the writer chooses.
 - Bonus: `अतिरिक्त लाभांश` for investors (`अधिलाभ` can read as super-profit). For employees the draft uses
   `अतिरिक्त पारिश्रमिक`, because a salary bonus is not a dividend. That second term is Claude's choice.
+
+## Release decisions and word rulings (maintainer, 2026-12-23)
+- PR #3 (v1.9.0) stays separate; the maintainer reviews and merges it before v1.10.0 cuts over.
+- v1.10.0: Wave A is `warning` only; existing register rules stay `error`. Wave A may become `error` in v1.11.0.
+- `गुमशुदा` -> `खोया हुआ`; Arabic `ला-` words are on the loanword list.
+- `बंदूक़` -> `आग्नेयास्त्र (Gun)`. `विपणि (Market)` at first mention. `कमीज़` -> `ऊपरी वस्त्र (Shirt)`; `शर्ट` stays.
+- Approved bracket words: Lift, Candle, Station, Idiom, Common Cold, Constipation, Spectacles, Port.
+- `जंग लगना` -> `किट्ट लगना (Rust)`; `कसर पूरी करना` -> `पूर्ति करना`; `तौबा करना` -> `सदैव के लिए त्याग देना`
+  (all still marked for review). `ख़स्ता` fires only on condition and building phrases.

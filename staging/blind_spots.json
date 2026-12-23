@@ -10,6 +10,21 @@
   "note": "other meaning, see counterexample: पहाड़ से चश्मा बहता है।"
  },
  {
+  "batch": "batch_001a_existing_fixes_and_unsure.json",
+  "sense": "चश्मा.1",
+  "side": "before",
+  "words": [
+   "से देखना",
+   "से देखता",
+   "से देखती",
+   "से देखते",
+   "से देखा",
+   "से देखें"
+  ],
+  "postposition": false,
+  "note": "figurative: a way of looking at things, not spectacles"
+ },
+ {
   "batch": "batch_001b_keep_as_is.json",
   "sense": "आवाज़.1",
   "side": "before",
@@ -641,5 +656,28 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: मंत्री सर्किट हाउस में रुके।"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "sense": "दामन.1",
+  "side": "before",
+  "words": [
+   "बचाना",
+   "बचाया",
+   "बचाकर",
+   "बचाएँ"
+  ],
+  "postposition": false,
+  "note": "figurative: reputation, आँचल does not fit"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "sense": "दामन.1",
+  "side": "before",
+  "words": [
+   "पर दाग"
+  ],
+  "postposition": false,
+  "note": "figurative: reputation, आँचल does not fit"
  }
 ]

@@ -647,6 +647,13 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "बचाना",
+      "बचाया",
+      "बचाकर",
+      "बचाएँ",
+      "पर दाग"
      ]
     },
     "pos": "noun",
@@ -667,8 +674,17 @@
     "examples": [
      "माँ के दामन में बच्चा सो गया।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने अपना दामन बचाया।"
+    ],
+    "needs_review": true,
+    "block_notes": {
+     "बचाना": "figurative: reputation, आँचल does not fit",
+     "बचाया": "figurative: reputation, आँचल does not fit",
+     "बचाकर": "figurative: reputation, आँचल does not fit",
+     "बचाएँ": "figurative: reputation, आँचल does not fit",
+     "पर दाग": "figurative: reputation, आँचल does not fit"
+    }
    }
   ],
   "variants": [],

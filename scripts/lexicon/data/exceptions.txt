@@ -1,2 +1,4 @@
 # Maintainer ruling 2026-12-22: left unflagged and allowed in suggestions. See EDITORIAL_POLICY.md.
 ruled: जनवरी हज़ार चाय कॉफ़ी सेब प्याज़ अचार अलमारी शर्ट रडार माउस हज़ारों
+# दोहा (the couplet, from दो) is Indic; Kaikki marks the spelling Arabic for the city Doha.
+homograph: दोहा
