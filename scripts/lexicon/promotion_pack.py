@@ -93,16 +93,11 @@ def main():
         gov = sum("gov_glossary_check" in e for _, _, e in v)
         lines.append(f"| {k} | {hit} | {hit / total_hits:.0%} | {sum(bool(h) for h, _, _ in v)} | {conditions} "
                      f"| {review} | {gov} |")
-    plain = [(h, w) for h, w, e in waves["A"] if len(e["senses"]) == 1 and "gov_glossary_check" not in e
-             and not e["senses"][0].get("needs_review") and not set(e["senses"][0]["when"]) - {"allow_gap_tokens"}]
     lines += ["", "## Blockers before Wave A", "",
               "1. No entry is `approved`; all are `draft`. Approval is the maintainer's call.",
-              "2. `promote_approved.py` only prints a dry run. It has no write mode yet.",
-              "3. The live register is a flat word map. It cannot express context conditions, several senses, "
-              "or the familiar word in brackets.",
-              f"4. So the part of Wave A that fits the live register today is {len(plain)} entries "
-              f"({sum(h for h, _ in plain)} guide hits): one sense, no condition, no review flag, no government check.",
-              "5. Government-glossary items stay `pending_manual_rbi_tax_legal` until checked by hand."]
+              "2. The engine merge and `promote.py` in V1.10_CUTOVER_PLAN.md are designed, not built.",
+              "3. No flat-register export will be built (maintainer ruling).",
+              "4. Government-glossary items stay `pending_manual_rbi_tax_legal` until checked by hand."]
     lines += ["", "Most-hit entries in wave B: " + ", ".join(w for _, w, _ in sorted(waves["B"], key=lambda r: r[:2], reverse=True)[:15]) + ".",
               "", "## Live-register loanword suggestions", "",
               f"The audit lists {len(loan_hits)}; {len(covered)} have a draft under the same source word. "
@@ -112,10 +107,10 @@ def main():
               for h in loan_hits]
     lines += ["", f"Live rules in the register: {len(register['urdu_to_hindi'])} in `urdu_to_hindi`.", "",
               "## Guide dry run (160 files, counts only)", "",
-              "| measure | `8054493` | now |", "|---|---:|---:|",
-              "| findings | 8,823 | 8,821 |", "| per 100 lines | 60.1 | 60.1 |", "| runtime | about 0.9s | 1.12s |",
-              "| agreement warnings | 510 | 503 |", "| two-choice बदलना | 142 | 142 |",
-              "| doubled words | not measured | 0 |", "",
+              "| measure | `b7c9932` | now |", "|---|---:|---:|",
+              "| findings | 8,821 | 8,824 |", "| per 100 lines | 60.1 | 60.1 |", "| runtime | 1.1s | 0.9s |",
+              "| agreement warnings | 503 | 507 |", "| two-choice बदलना | 142 | 142 |",
+              "| doubled words | 0 | 0 |", "",
               "## `promote_approved.py` dry run", "", "```", dry, "```", ""]
     (STAGING / "PROMOTION_PREVIEW.md").write_text("\n".join(lines), encoding="utf-8")
     print({k: len(v) for k, v in waves.items()}, {k: len(v) for k, v in groups.items()}, len(loan_hits), len(covered))

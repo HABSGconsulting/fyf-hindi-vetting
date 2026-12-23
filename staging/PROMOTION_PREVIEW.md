@@ -21,10 +21,9 @@ Deferred, outside all waves: 121 rare or literary entries with no guide hit.
 ## Blockers before Wave A
 
 1. No entry is `approved`; all are `draft`. Approval is the maintainer's call.
-2. `promote_approved.py` only prints a dry run. It has no write mode yet.
-3. The live register is a flat word map. It cannot express context conditions, several senses, or the familiar word in brackets.
-4. So the part of Wave A that fits the live register today is 463 entries (186 guide hits): one sense, no condition, no review flag, no government check.
-5. Government-glossary items stay `pending_manual_rbi_tax_legal` until checked by hand.
+2. The engine merge and `promote.py` in V1.10_CUTOVER_PLAN.md are designed, not built.
+3. No flat-register export will be built (maintainer ruling).
+4. Government-glossary items stay `pending_manual_rbi_tax_legal` until checked by hand.
 
 Most-hit entries in wave B: बदल, फंड, बाज़ार, कंपनी, औसत, बैंक, वापसी, शेयर, बाद, बदलाव, ख़रीदना, तरह, इक्विटी, बनाम, बंद.
 
@@ -57,14 +56,14 @@ Live rules in the register: 535 in `urdu_to_hindi`.
 
 ## Guide dry run (160 files, counts only)
 
-| measure | `8054493` | now |
+| measure | `b7c9932` | now |
 |---|---:|---:|
-| findings | 8,823 | 8,821 |
+| findings | 8,821 | 8,824 |
 | per 100 lines | 60.1 | 60.1 |
-| runtime | about 0.9s | 1.12s |
-| agreement warnings | 510 | 503 |
+| runtime | 1.1s | 0.9s |
+| agreement warnings | 503 | 507 |
 | two-choice बदलना | 142 | 142 |
-| doubled words | not measured | 0 |
+| doubled words | 0 | 0 |
 
 ## `promote_approved.py` dry run
 
