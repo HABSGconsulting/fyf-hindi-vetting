@@ -560,7 +560,8 @@
     ],
     "counterexamples": [
      "अगली फ़सल ने पिछली कसर पूरी कर दी।"
-    ]
+    ],
+    "needs_review": true
    },
    {
     "id": "कसर.2",
@@ -1349,7 +1350,8 @@
      "पुलिस ने चोरी का सामान बरामद किया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

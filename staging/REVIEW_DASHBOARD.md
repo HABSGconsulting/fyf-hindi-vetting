@@ -19,7 +19,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (446 senses)
+## 1. Needs review (455 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
@@ -393,9 +393,12 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_009 | हौसले बुलंद | मनोबल ऊँचा | marked |
 | batch_wave2_009 | मज़ा किरकिरा | आनंद फीका | marked |
 | batch_wave2_009 | ज़िंदा लाश | चलता-फिरता शव | marked |
+| batch_wave2_011 | नस्ल | वंश | marked |
 | batch_wave2_011 | हरकत | गतिविधि | marked |
 | batch_wave2_012 | इंतहा | पराकाष्ठा | marked |
 | batch_wave2_012 | औक़ात | सामर्थ्य | marked |
+| batch_wave2_012 | कसर | न्यूनता | marked |
+| batch_wave2_012 | बरामद | प्राप्त | marked |
 | batch_wave2_013 | जमाल | सौंदर्य | marked |
 | batch_wave2_013 | मीज़ान | योग | marked |
 | batch_wave2_013 | शामत | दुर्दशा | marked |
@@ -419,6 +422,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_014 | क़ौम | समुदाय | marked |
 | batch_wave2_015 | वास्ता | संबंध | marked |
 | batch_wave2_015 | का वास्ता देकर | की शपथ देकर | marked |
+| batch_wave2_015 | साज़ | वाद्य | marked |
 | batch_wave2_015 | शह | प्रोत्साहन | marked |
 | batch_wave2_015 | हदफ़ | लक्ष्य | marked |
 | batch_wave2_015 | हाजत | आवश्यकता | marked |
@@ -435,6 +439,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_016 | ज़मीनदोज़ | भूमिगत | marked |
 | batch_wave2_016 | तस्लीम | स्वीकार | marked |
 | batch_wave2_016 | नज़्म | कविता | marked |
+| batch_wave2_016 | पुरज़ा | यंत्र-भाग | marked |
 | batch_wave2_016 | बला | विपत्ति | marked |
 | batch_wave2_016 | मग़रिब | पश्चिम | marked |
 | batch_wave2_016 | रिआया | प्रजा | unattested forms |
@@ -443,14 +448,17 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_017 | वसीक़ा | विलेख | marked |
 | batch_wave2_017 | इजमाली | साझा | marked |
 | batch_wave2_017 | मजहब | धर्म | marked |
+| batch_wave2_017 | जिगर | यकृत | marked |
 | batch_wave2_018 | आगाही | चेतावनी | marked |
 | batch_wave2_018 | आतिश | अग्नि | marked |
 | batch_wave2_018 | आलम | दशा | marked |
 | batch_wave2_018 | इख़लास | निष्कपटता | marked |
+| batch_wave2_018 | उर्फ़ | उपनाम | marked |
 | batch_wave2_018 | ख़ुराफ़ात | उपद्रव | marked |
 | batch_wave2_018 | गिला | उलाहना | marked |
 | batch_wave2_018 | नक़ाब | मुखावरण | marked |
 | batch_wave2_018 | नख़रा | चोंचला | marked |
+| batch_wave2_018 | प्यादा | पैदल सैनिक | marked |
 | batch_wave2_018 | मशरिक़ | पूर्व दिशा | marked |
 | batch_wave2_018 | मसलहत | औचित्य | marked |
 | batch_wave2_018 | लब | होंठ | marked |
@@ -460,6 +468,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_019 | दायर | प्रस्तुत | marked |
 | batch_wave2_019 | तामील | पालन | marked |
 | batch_wave2_019 | समन की तामील | आह्वान-पत्र की प्राप्ति करवाना | marked |
+| batch_wave2_019 | बतौर | के रूप में | marked |
 | batch_wave2_019 | ख़ालिस | शुद्ध | marked |
 | batch_wave2_020 | गुफ़्तगू | वार्तालाप | unattested forms |
 | batch_wave2_020 | बड़ी तादाद में | बड़ी संख्या में | marked |

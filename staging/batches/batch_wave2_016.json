@@ -895,7 +895,8 @@
      "घड़ी का एक पुरज़ा टूट गया।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
