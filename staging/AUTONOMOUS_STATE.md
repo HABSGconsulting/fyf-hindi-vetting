@@ -8,10 +8,12 @@ Branch `feat/v1.10-lexicon-pipeline`. Resume by reading this file.
 
 - Accuracy pass: one `(English)` gloss rule, government glossary fixes, `CLEARED_REVIEW.md`, cutover plan.
 
+- v1.10 cutover built (`engine.py`, `lexicon/`, `promote.py`, `approvals.tsv`); lexicon ships empty.
+
 ## Waiting for the maintainer
-- Approve or strike lines in `rare_word_glosses.tsv`.
-- Check `GOV_GLOSSARY_CHECKLIST.md` against RBI, SEBI, IRDAI, MCA and tax sources.
-- Read `V1.10_CUTOVER_PLAN.md` and answer its two decisions. Do not execute it without a go-ahead.
+- Review and merge PR #3.
+- Review `approvals.tsv`, then run `promote.py`.
+- Check `GOV_GLOSSARY_CHECKLIST.md`.
 
 ## Not to do without a ruling
 - No flat-register write mode. Keep the word-origins JSON uncommitted. Do not draft the remaining queue words.
