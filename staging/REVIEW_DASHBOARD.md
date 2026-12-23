@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1456, senses: 2049 (1.41 per entry)
-- Senses with a different-sense counterexample: 864
-- Senses marked `counterexample_needed`: 1185
+- Entries: 1456, senses: 2054 (1.41 per entry)
+- Senses with a different-sense counterexample: 868
+- Senses marked `counterexample_needed`: 1186
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (483 senses)
+## 1. Needs review (488 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
@@ -44,6 +44,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_001b_keep_as_is | जमा | निक्षेप | marked |
 | batch_001b_keep_as_is | जमा की गई | डाली गई | marked |
 | batch_001b_keep_as_is | जमा की सीमा | निक्षेप की सीमा | marked |
+| batch_001b_keep_as_is | जमा करना | एकत्र करना | marked |
 | batch_001b_keep_as_is | ज़ब्त | अधिहृत | marked |
 | batch_001b_keep_as_is | नक़द | रोकड़ | marked |
 | batch_001b_keep_as_is | राज्य बनाम | राज्य विरुद्ध | marked |
@@ -64,6 +65,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_001c_keep_as_is_and_mixed | लालफीताशाही | कार्यालयी विलंब | marked |
 | batch_001c_keep_as_is_and_mixed | सट्टेबाज़ | परिकल्पी | marked |
 | batch_001c_keep_as_is_and_mixed | सट्टेबाज़ी | परिकल्पना-व्यापार | marked |
+| batch_002_ambiguous_and_prefixes | कम हो जाता | घट जाता | marked |
 | batch_002_ambiguous_and_prefixes | सामान | गठरी-पेटी | marked |
 | batch_002_ambiguous_and_prefixes | माल और सेवा कर | वस्तु एवं सेवा कर (GST) | marked |
 | batch_002_ambiguous_and_prefixes | दुकान | हट्टी | marked |
@@ -158,6 +160,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | marked |
 | batch_english_bracketed | फ्यूचर्स अनुबंध | अग्रिम अनुबंध (Futures) | marked |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | marked |
+| batch_english_bracketed | परिचालन मार्जिन | परिचालन-अंतर (Margin) | marked |
 | batch_english_bracketed | डीमैट खाता | अभौतिक खाता (Demat Account) | marked |
 | batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | marked |
 | batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) | marked |
@@ -252,6 +255,8 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_001 | बकायेदार | चूककर्ता | marked |
 | batch_wave2_002 | गिरफ़्तार | बंदी | marked |
 | batch_wave2_002 | तैयार करना | रचना | marked |
+| batch_wave2_002 | तैयार होता | बनता | marked |
+| batch_wave2_002 | तैयार होता | उद्यत होता | marked |
 | batch_wave2_002 | बराबर आता रहा | निरंतर आता रहा | marked |
 | batch_wave2_002 | के सिलसिले में | के संबंध में | marked |
 | batch_wave2_002 | क़दम उठाने | उपाय करने | marked |
