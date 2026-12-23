@@ -4653,7 +4653,7 @@
  {
   "lemma": "ड्यूटी",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -4668,8 +4668,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "पर"
+     "not_within": [
+      "ड्यूटी पर"
      ]
     },
     "pos": "noun",
@@ -4697,10 +4697,34 @@
     "counterexamples": [
      "वह ड्यूटी पर है।"
     ],
-    "needs_review": true,
-    "block_notes": {
-     "पर": "other meaning, see counterexample: वह ड्यूटी पर है।"
-    }
+    "needs_review": true
+   },
+   {
+    "id": "ड्यूटी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ड्यूटी पर",
+      "कार्य पर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कर्मचारी रात को ड्यूटी पर था।"
+    ],
+    "counterexamples": [
+     "आयात पर ड्यूटी लगती है।"
+    ],
+    "needs_review": true
    }
   ],
   "variants": [],

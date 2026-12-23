@@ -210,7 +210,7 @@
  {
   "lemma": "आराम",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday"
   ],
@@ -225,8 +225,8 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "से"
+     "not_within": [
+      "आराम से"
      ]
     },
     "pos": "noun",
@@ -250,10 +250,33 @@
     ],
     "counterexamples": [
      "किश्त आराम से भर सकते हैं।"
+    ]
+   },
+   {
+    "id": "आराम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "आराम से",
+      "सरलता से"
+     ]
     ],
-    "block_notes": {
-     "से": "other meaning, see counterexample: किश्त आराम से भर सकते हैं।"
-    }
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह राशि आराम से जमा हो जाती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

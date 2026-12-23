@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1456, senses: 2034 (1.40 per entry)
-- Senses with a different-sense counterexample: 857
-- Senses marked `counterexample_needed`: 1177
+- Entries: 1456, senses: 2038 (1.40 per entry)
+- Senses with a different-sense counterexample: 858
+- Senses marked `counterexample_needed`: 1180
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (468 senses)
+## 1. Needs review (472 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
@@ -29,6 +29,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | marked |
 | batch_001b_keep_as_is | आदत | बान | marked |
 | batch_001b_keep_as_is | आदत डालना | बान डालना | marked |
+| batch_001b_keep_as_is | आराम से | सरलता से | marked |
 | batch_001b_keep_as_is | औसत दर्जे | साधारण स्तर | marked |
 | batch_001b_keep_as_is | किराये का मकान | भाड़े का घर | marked |
 | batch_001b_keep_as_is | किश्त | भाग-भुगतान | marked |
@@ -83,6 +84,8 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_007 | कारोबारी माहौल | व्यावसायिक वातावरण (Business Environment) | marked |
 | batch_007 | वार्ता का दौर | वार्ता का चरण | marked |
 | batch_007 | शक्ल | रूप | unattested forms |
+| batch_008 | दिल से | हृदय से | marked |
+| batch_008 | का इलाज | का उपचार | marked |
 | batch_008 | वसीयत | इच्छापत्र | unattested forms |
 | batch_009 | बर्बादी | विनाश | unattested forms |
 | batch_009 | सबक सिखाना | दंड देना | marked |
@@ -157,6 +160,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_bracketed | वेतन कमीशन | वेतन आयोग | marked |
 | batch_english_bracketed | कस्टम | सीमा-शुल्क (Custom) | marked |
 | batch_english_bracketed | ड्यूटी | शुल्क (Duty) | marked |
+| batch_english_bracketed | ड्यूटी पर | कार्य पर | marked |
 | batch_english_bracketed | बजट बनाना | व्यय-योजना बनाना | marked |
 | batch_english_bracketed | कम बजट | सीमित व्यय | marked |
 | batch_english_bracketed | जर्नल | पंजी (Journal) | marked |

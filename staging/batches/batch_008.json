@@ -18,11 +18,9 @@
       "नहीं",
       "तो"
      ],
-     "not_next_any": [
-      "से"
-     ],
      "not_within": [
-      "दिल का दौरा"
+      "दिल का दौरा",
+      "दिल से"
      ]
     },
     "pos": "noun",
@@ -45,10 +43,7 @@
     ],
     "counterexamples": [
      "दिल से धन्यवाद।"
-    ],
-    "block_notes": {
-     "से": "other meaning, see counterexample: दिल से धन्यवाद।"
-    }
+    ]
    },
    {
     "id": "दिल.2",
@@ -75,6 +70,32 @@
     "counterexamples": [
      "दिल से धन्यवाद।"
     ]
+   },
+   {
+    "id": "दिल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "दिल से",
+      "हृदय से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हम आपका दिल से स्वागत करते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -235,7 +256,7 @@
  {
   "lemma": "इलाज",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -251,8 +272,8 @@
       "नहीं",
       "तो"
      ],
-     "not_prev_any": [
-      "का"
+     "not_within": [
+      "का इलाज"
      ]
     },
     "pos": "noun",
@@ -275,10 +296,33 @@
     ],
     "counterexamples": [
      "इस रोग का इलाज महँगा है।"
+    ]
+   },
+   {
+    "id": "इलाज.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "का इलाज",
+      "का उपचार"
+     ]
     ],
-    "block_notes": {
-     "का": "other meaning, see counterexample: इस रोग का इलाज महँगा है।"
-    }
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दाँत का इलाज बीमा में शामिल नहीं था।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

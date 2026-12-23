@@ -11,16 +11,6 @@
  },
  {
   "batch": "batch_001b_keep_as_is.json",
-  "sense": "आराम.1",
-  "side": "before",
-  "words": [
-   "से"
-  ],
-  "postposition": true,
-  "note": "other meaning, see counterexample: किश्त आराम से भर सकते हैं।"
- },
- {
-  "batch": "batch_001b_keep_as_is.json",
   "sense": "आवाज़.1",
   "side": "before",
   "words": [
@@ -223,16 +213,6 @@
   "note": "other meaning, see counterexample: उन्होंने ख्याल गायन सीखा।"
  },
  {
-  "batch": "batch_005.json",
-  "sense": "हाल.1",
-  "side": "before",
-  "words": [
-   "में"
-  ],
-  "postposition": true,
-  "note": "other meaning, see counterexample: हाल में ब्याज दर घटी।"
- },
- {
   "batch": "batch_006.json",
   "sense": "मगर.1",
   "side": "before",
@@ -301,26 +281,6 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: यह असली घी है।"
- },
- {
-  "batch": "batch_008.json",
-  "sense": "दिल.1",
-  "side": "before",
-  "words": [
-   "से"
-  ],
-  "postposition": true,
-  "note": "other meaning, see counterexample: दिल से धन्यवाद।"
- },
- {
-  "batch": "batch_008.json",
-  "sense": "इलाज.1",
-  "side": "after",
-  "words": [
-   "का"
-  ],
-  "postposition": true,
-  "note": "other meaning, see counterexample: इस रोग का इलाज महँगा है।"
  },
  {
   "batch": "batch_008.json",
@@ -621,16 +581,6 @@
   ],
   "postposition": false,
   "note": "other meaning, see counterexample: अपनी कस्टम रिपोर्ट बनाएँ।"
- },
- {
-  "batch": "batch_english_bracketed.json",
-  "sense": "ड्यूटी.1",
-  "side": "before",
-  "words": [
-   "पर"
-  ],
-  "postposition": true,
-  "note": "other meaning, see counterexample: वह ड्यूटी पर है।"
  },
  {
   "batch": "batch_english_bracketed.json",
