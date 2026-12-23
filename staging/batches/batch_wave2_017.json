@@ -255,15 +255,7 @@
     "replace": [
      [
       "शराकत",
-      "साझेदारी"
-     ],
-     [
-      "शराकतें",
-      "साझेदारियाँ"
-     ],
-     [
-      "शराकतों",
-      "साझेदारियों"
+      "सहभागिता"
      ]
     ],
     "alternatives": [
@@ -274,7 +266,8 @@
      "दोनों भाइयों की शराकत में दुकान चलती है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: सहभागिता"
    }
   ],
   "variants": [],

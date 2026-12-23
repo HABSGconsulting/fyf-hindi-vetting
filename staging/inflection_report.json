@@ -343,6 +343,12 @@
  },
  {
   "batch": "batch_wave2_017.json",
+  "lemma": "शराकत",
+  "sense": "शराकत.1",
+  "reason": "gender unknown: सहभागिता"
+ },
+ {
+  "batch": "batch_wave2_017.json",
   "lemma": "वसीक़ा",
   "sense": "वसीक़ा.1",
   "reason": "gender unknown: विलेख"
