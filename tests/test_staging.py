@@ -116,7 +116,7 @@ def test_statutory_names_are_not_translated():
 def test_ruled_wording():
     def first(text):
         return {f["found"]: f["suggestion"] for f in staging.vet_text(text, real())}
-    assert first("बाज़ार में")["बाज़ार"] == "विपणि"
+    assert first("बाज़ार में")["बाज़ार"] == "विपणि (बाज़ार)"
     assert "शाक का हाट" in first("सब्ज़ी का बाज़ार").values()
     assert first("निवेश पर वापसी")["निवेश पर वापसी"] == "निवेश पर प्रतिफल (Return)"
     assert first("धन वापस नहीं मिलेगा")["वापस नहीं मिलेगा"] == "पुनः मिलेगा"
