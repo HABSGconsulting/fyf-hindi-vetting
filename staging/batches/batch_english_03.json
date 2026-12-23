@@ -350,7 +350,7 @@
  {
   "lemma": "स्ट्राइक",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -367,6 +367,10 @@
      ],
      "not_next_any": [
       "प्राइस"
+     ],
+     "not_within": [
+      "स्ट्राइक मूल्य",
+      "स्ट्राइक भाव"
      ]
     },
     "pos": "noun",
@@ -388,6 +392,36 @@
     "counterexamples": [
      "स्ट्राइक प्राइस चुनें।"
     ]
+   },
+   {
+    "id": "स्ट्राइक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्ट्राइक मूल्य",
+      "निर्धारित प्रयोग-मूल्य (Strike Price)"
+     ],
+     [
+      "स्ट्राइक भाव",
+      "निर्धारित प्रयोग-मूल्य (Strike Price)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विकल्प का स्ट्राइक मूल्य पहले तय होता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

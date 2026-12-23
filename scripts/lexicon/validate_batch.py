@@ -4,8 +4,9 @@ import json
 import sys
 
 from common import BATCHES, GAP_TOKENS, STAGING, folded, loan_hit, origin_indexes, tokens, write_json
+from doubles import doubled, probes
 from leak_guard import guide_dir, leaks
-from hindi_vetting.staging import matched_spans, vet_text, Rules
+from hindi_vetting.staging import matched_spans, vet_text, Rules, load_rules
 
 ENTRY_KEYS = ("lemma", "origin", "homograph", "domain", "status", "senses", "provenance")
 SENSE_KEYS = ("id", "when", "pos", "replace", "alternatives", "agreement_check", "examples", "counterexamples")
@@ -224,6 +225,9 @@ def load(paths):
 def main():
     batches = load(sorted(BATCHES.glob("*.json")))
     errors = validate(batches, *origin_indexes())
+    rules = load_rules(str(BATCHES))
+    for line, new, pair in (hit for text in sorted(set(probes(batches))) for hit in doubled(text, rules)):
+        errors.append(f"doubled word {' '.join(pair)}: {line!r} becomes {new!r}")
     root = guide_dir()
     if root:
         found = leaks(batches, root)

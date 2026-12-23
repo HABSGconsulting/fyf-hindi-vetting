@@ -56,7 +56,7 @@
  {
   "lemma": "आइंदा",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "administration"
@@ -71,6 +71,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "आइंदा से"
      ]
     },
     "pos": "adverb",
@@ -87,8 +90,35 @@
     "examples": [
      "आइंदा ऐसी भूल न हो।"
     ],
+    "counterexamples": [
+     "आइंदा से समय पर आएँ।"
+    ]
+   },
+   {
+    "id": "आइंदा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "आइंदा से",
+      "आगे से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आइंदा से समय पर आएँ।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],

@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1456, senses: 2038 (1.40 per entry)
-- Senses with a different-sense counterexample: 858
-- Senses marked `counterexample_needed`: 1180
+- Entries: 1456, senses: 2049 (1.41 per entry)
+- Senses with a different-sense counterexample: 864
+- Senses marked `counterexample_needed`: 1185
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (472 senses)
+## 1. Needs review (483 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
@@ -43,6 +43,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_001b_keep_as_is | गिरवी रखना | बंधक रखना | marked |
 | batch_001b_keep_as_is | जमा | निक्षेप | marked |
 | batch_001b_keep_as_is | जमा की गई | डाली गई | marked |
+| batch_001b_keep_as_is | जमा की सीमा | निक्षेप की सीमा | marked |
 | batch_001b_keep_as_is | ज़ब्त | अधिहृत | marked |
 | batch_001b_keep_as_is | नक़द | रोकड़ | marked |
 | batch_001b_keep_as_is | राज्य बनाम | राज्य विरुद्ध | marked |
@@ -70,6 +71,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_002_ambiguous_and_prefixes | ज़िम्मेदार | उत्तरदायी | marked |
 | batch_002_ambiguous_and_prefixes | पहली बार ख़रीदार | नया क्रेता | marked |
 | batch_002_ambiguous_and_prefixes | रुख़ करना | ओर जाना | marked |
+| batch_002_ambiguous_and_prefixes | ओर रुख़ करना | ओर बढ़ना | marked |
 | batch_002_ambiguous_and_prefixes | दराज | खिसकन-पेटिका | marked |
 | batch_002_ambiguous_and_prefixes | गैर-बैंकिंग | बैंकेतर | marked |
 | batch_003 | क़ीमत चुकाना | परिणाम भुगतना | marked |
@@ -130,6 +132,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_03 | लार्ज कैप | बृहत् पूँजीकरण (Large-cap) | marked |
 | batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) | marked |
 | batch_english_03 | स्मॉल कैप | लघु पूँजीकरण (Small-cap) | marked |
+| batch_english_03 | स्ट्राइक मूल्य | निर्धारित प्रयोग-मूल्य (Strike Price) | marked |
 | batch_english_03 | हेडलाइन मुद्रास्फीति | समग्र मुद्रास्फीति (Headline Inflation) | marked |
 | batch_english_03 | कैपिटुलेशन | घबराकर बिकवाली (Capitulation) | marked |
 | batch_english_bracketed | बैंक | अधिकोष (Bank) | marked |
@@ -146,11 +149,16 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) | marked |
 | batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Policy) | marked |
 | batch_english_bracketed | मौद्रिक पॉलिसी | मौद्रिक नीति (Monetary Policy) | marked |
+| batch_english_bracketed | बीमा पॉलिसी | सुरक्षा-अनुबंध पत्र (Insurance Policy) | marked |
+| batch_english_bracketed | पोर्टफोलियो निवेश | संग्रह निवेश (Portfolio Investment) | marked |
+| batch_english_bracketed | डेरिवेटिव अनुबंध | व्युत्पन्न अनुबंध (Derivative) | marked |
 | batch_english_bracketed | ऑप्शन अनुबंध | विकल्प अनुबंध (Option) | marked |
+| batch_english_bracketed | कॉल ऑप्शन ख़रीदा | क्रय-विकल्प लिया | marked |
+| batch_english_bracketed | पुट ऑप्शन ख़रीदा | विक्रय-विकल्प लिया | marked |
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | marked |
 | batch_english_bracketed | फ्यूचर्स अनुबंध | अग्रिम अनुबंध (Futures) | marked |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | marked |
-| batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) | marked |
+| batch_english_bracketed | डीमैट खाता | अभौतिक खाता (Demat Account) | marked |
 | batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | marked |
 | batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) | marked |
 | batch_english_bracketed | सेक्टर फंड | क्षेत्रीय निधि (Sector Fund) | marked |
@@ -165,6 +173,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_bracketed | कम बजट | सीमित व्यय | marked |
 | batch_english_bracketed | जर्नल | पंजी (Journal) | marked |
 | batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | marked |
+| batch_english_bracketed | लॉक-इन अवधि | अनिवार्य रोक-अवधि (Lock-in Period) | marked |
 | batch_english_bracketed | कोई गारंटी नहीं | कोई निश्चितता नहीं | marked |
 | batch_english_bracketed | कंपनी | समवाय (Company) | marked |
 | batch_english_bracketed | बीमा कंपनी | सुरक्षा-अनुबंध संस्थान (Insurance Company) | marked |
@@ -200,6 +209,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_general_01 | बुक करना | पहले से आरक्षित करना | marked |
 | batch_english_general_01 | ऑर्डर बुक | आदेश बही (Order Book) | marked |
 | batch_english_general_01 | बुक की गई | आरक्षित की गई | marked |
+| batch_english_general_01 | पहले बुक करना | पहले से आरक्षित करना | marked |
 | batch_english_general_01 | मास्क | मुखावरण (Mask) | marked |
 | batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) | marked |
 | batch_english_general_02 | लाइव | सीधा प्रसारण (Live) | marked |
@@ -243,7 +253,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_002 | गिरफ़्तार | बंदी | marked |
 | batch_wave2_002 | तैयार करना | रचना | marked |
 | batch_wave2_002 | बराबर आता रहा | निरंतर आता रहा | marked |
-| batch_wave2_002 | सिलसिले में | के संबंध में | marked |
+| batch_wave2_002 | के सिलसिले में | के संबंध में | marked |
 | batch_wave2_002 | क़दम उठाने | उपाय करने | marked |
 | batch_wave2_002 | दस्तक | खटखटाहट | marked |
 | batch_wave2_003 | बदला | परिवर्तित हुआ | marked |
@@ -352,6 +362,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_wave2_007 | लॉकआउट | कार्य-स्थगन | marked |
 | batch_wave2_008 | इंतक़ाल | देहांत | marked |
 | batch_wave2_008 | इंतक़ाल दर्ज | नामांतरण अंकित (Mutation) | marked |
+| batch_wave2_009 | आइंदा से | आगे से | marked |
 | batch_wave2_009 | मासूम | निर्दोष | marked |
 | batch_wave2_011 | चालाक | चतुर | marked |
 | batch_wave2_011 | नस्ल | वंश | marked |
@@ -498,7 +509,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 ## 2. Etymology not confirmed by Kaikki (437 entries)
 Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, अक़लमंदी, कदर, कैद, फुर्सत, संज्ञानात्मक, विवेकपूर्ण, पूर्णतः, तिजोरी, मलबा, किस्त, कुर्सी, ख़रीदना, ज़ब्त, नीयत, शर्त, बाज़ार, सफ़ाई, सौदेबाज़ी, कारोबारी दिन, नकदी-प्रवाह, बाजार व्यापकता, मुनाफ़ावसूली, लालफीताशाही, सट्टेबाज़, सट्टेबाज़ी, सरल चलता औसत, हिस्सेदार, हिस्सेदारी, शेयरधारक, आदमी, रोज़, तेज़ी, गैर-सरकारी, गैर-कानूनी, गैर-निष्पादित, गैर-बैंकिंग, गैर-ज़रूरी, बेरोज़गार, बेकार, नासमझ, नाकाम, कम-आय, बदहाल, लापरवाह, लाजवाब, साल, गरीब, सवाल, इलाका, हिसाब, जल्दी, इरादा, वजह, क़िस्मत, किताब, इंसान, काबू, इम्तिहान, ईमानदारी, ऐतबार, कमज़ोरी, ख्याल, दायरा, मर्ज़, वफ़ादारी, दोस्त, आख़िरकार, तकलीफ़, यानी, सहूलियत, हावी, असल, जबरन, बेचैन, बेहद, कारोबारी, असली, पहलु, नफ़ा, होशियारी, दरसअल, बर्बाद, मकान, बर्बादी, अंदरूनी, तयशुदा, ज़हरीला, तस्वीर, इस्तीफ़ा, गोदाम, जवाबदेह, ज़्यादातर, ब्योरा, मजबूरी, अंबार, इनाम, खलल, खौफनाक, फिजूल, बेअसर, बेइज़्ज़ती, बेकाबू, बेवजह, बेशकीमती, लत, लाचारी, हैरत, सही, माफ़ी, परेशानी, मज़बूती, बेतरतीब, लम्हा, आख़िरी, क़यास, अफ़रा-तफ़री, दुश्मन, बीमारी, ख़ुराक, तालीम, रिश्तेदार, दावत, मोहलत, हिसाब-किताब, नामुमकिन, ज़रूरतमंद, बहरहाल, ख़ासकर, फ़ायदेमंद, मुक़ाबले, बारीकी, शुरुआती, बदकिस्मती, बेतुका, सफ़ाया, फ़ौज, बदबू, बदहज़मी, रईस, मसौदा, खत, कार्रवाई, दिमाग, गर्मी, खात्मा, फिराक, सरोकार, जोशीला, बेपरवाह, क़सूरवार, अलामत, ज़हन, इल्ज़ाम, इंसाफ़, हलफ़नामा, कुर्की, तसदीक़, मंज़ूरी, बरख़ास्त, रेहन, बयाना, हर्जाना, OTM, इंसेंटिव, इन्स्ट्रूमेंट, इम्प्लाइड, एलोकेशन, एस्टीमेट, ऑपरेटिंग, कम्पेरिजन, गेंस, गेन, गैप, टर्म, टैक्स-हार्वेस्टिंग, ट्रांसफर, डिस्पोज़िशन, डीकपलिंग, थीमैटिक, पी/ई रेश्यो, फिक्स्ड, फ्लो, बफ़र, बास्केट, बेस, बैरियर, बॉटलनेक, मैक्रो, रेश्यो, लार्ज, वैरिएंस, शॉर्टफॉल, साइज़िंग, सिस्टमैटिक, स्मॉल, स्ट्राइक, होल्डिंग, होल्ड, ट्रेडर्स, यूनिट्स, कमेटियाँ, चार्ट्स, अपडेट, आर्डर, एक्जीक्यूट, सबमिट, इकोनॉमिक्स, ग्रेजुएशन, फीडबैक, लॉक, मैनुअल, हेडलाइन, ट्रिगर, कैपिटुलेशन, रीटेस्ट, रैशनल, मायोपिक, बैंक, रिटर्न, इंटरेस्ट, इक्विटी, शेयर, फंड, म्यूचुअल फंड, म्यूच्यूअल, म्यूचुअल, एसआईपी, ईएमआई, एनएवी, आईपीओ, ज़ीएमपी, इश्यू, लिस्टिंग, प्रीमियम, टर्म इंश्योरेंस, पॉलिसी, पोर्टफोलियो, बॉन्ड, डेरिवेटिव, ऑप्शन, कॉल ऑप्शन, पुट ऑप्शन, फ्यूचर्स, हेज, हेजिंग, आर्बिट्रेज, लीवरेज, मार्जिन, मार्जिन कॉल, स्टॉप-लॉस, स्ट्राइक प्राइस, एक्सपायरी, ओपन इंटरेस्ट, इंट्राडे, ट्रेडर, ब्रोकर, ब्रोकिंग, डीमैट, इंडेक्स, इंडिकेटर, कैंडलस्टिक, चार्ट, सपोर्ट, रेजिस्टेंस, ब्रेकआउट, करेक्शन, क्रैश, रैली, रिकवरी, वॉल्यूम, स्मॉलकैप, लार्जकैप, ब्लू-चिप, पेनी स्टॉक, मल्टीबैगर्स, प्रमोटर, शेयरहोल्डिंग, सेक्टर, ग्रोथ, बोनस, चार्ज, कस्टम, ड्यूटी, ऑडिट, अकाउंटेंट, जर्नल, लेजर, एंट्री, बैलेंस शीट, इलिक्विडिटी, क्रेडिट स्कोर, अनसिक्योर्ड, अनक्लेम्ड, लॉक-इन, गारंटी, गारंटीड, रेगुलेशन, सर्कुलर, फाइलिंग, सर्किट ब्रेकर, शॉर्ट सेलिंग, स्लिपेज, अंडरलाइंग, एक्सचेंज, मैनेजमेंट, मार्केटिंग, मैन्युफैक्चरिंग, टेक्सटाइल, फार्मा, गोल्ड, अलर्ट, पासवर्ड, पासबुक, ऑनलाइन, ऐप, स्क्रीनशॉट, लिंक, पॉज़, रीडिंग, सर्किट, ऑक्सीजन, ग्राफ़िक्स, सर्जरी, एंसिलरी, ऑपरेटर, काउंटर, केस, केस स्टडी, कॉलम, गुड्स, चेकलिस्ट, टाइमिंग, टिकर, डिलीवरी, पोजीशन, फेडरल, फ़्रीक्वेंसी, बाउंड्री, ब्रेक, मर्चेंडाइज, रिजल्टिंग, रियल, रैंडम, शेड्यूल, स्केल, स्प्रेडशीट, सेंटर, ड्राफ्ट, इल्यूजन, इवेंट, कसीनो, कॉकपिट, कॉल, गार्डन, ग्रुप, टिप, टेस्ट, ट्रिप, ट्रैफिक, डायनामिक, डेली, डेस्क, परफेक्ट, पावर, पेपर, प्रेजेंटेशन, फीलिंग, फ्री, मैकेनिक, मैप, मैरिज, मॉडल्स, रेसिपी, लग्ज़री, लाइव, लिवर, शोरूम, हॉल, हैंडल, अनइंस्टॉल, अनसब्सक्राइब, अल्गोरिदम, ऐल्गोरिदम, आर्काइव, इनपुट, इन्स्टॉल, ऑफ़लाइन, कॉन्टैक्ट, क्लिक, टाइमर, टेक्स्ट, टेम्प्लेट, नोटिफिकेशन, प्लेटफॉर्म, फ़िल्टर, बायोमेट्रिक, मैसेज, रीसेट, लैपटॉप, विंडो, सेटअप, स्क्रॉल, स्वाइप, हाइड, सोशल मीडिया, व्हाइटबोर्ड, टी-बिल, टी, कैंडल, तौलिया, बाल्टी, बदलाव, बकायेदार, मुल्ज़िम, पैरवी, महसूल, हक़दार, देनदार, लेनदार, हलक़ा, बंद, खूबसूरती, आइना, चाबी, बेशक, मर्जी, मोहर, सिवा, गर्म, शॉर्टकट, अनफ़िल्टर्ड, शटडाउन, लॉकआउट
 
-## 3. Senses that need an agreement check (463 senses)
+## 3. Senses that need an agreement check (465 senses)
 | Batch | Lemma | Sense | Change |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | बही-खाता.1 | बही-खाता → लेखा-पुस्तिका |
@@ -556,6 +567,7 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_002_ambiguous_and_prefixes | ज़िम्मेदारी | ज़िम्मेदारी.1 | ज़िम्मेदारी → उत्तरदायित्व |
 | batch_002_ambiguous_and_prefixes | ख़रीदार | ख़रीदार.2 | ख़रीदारी → क्रय |
 | batch_002_ambiguous_and_prefixes | रुख़ | रुख़.2 | रुख़ करना → ओर जाना |
+| batch_002_ambiguous_and_prefixes | रुख़ | रुख़.3 | ओर रुख़ करना → ओर बढ़ना |
 | batch_003 | नुकसान | नुकसान.1 | नुकसान → हानि |
 | batch_003 | नुकसान | नुकसान.2 | नुकसान पहुँचाना → क्षति पहुँचाना |
 | batch_003 | नुकसान | नुकसान.3 | नुकसान उठाना → हानि सहना |
@@ -734,6 +746,7 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_english_bracketed | ज़ीएमपी | ज़ीएमपी.1 | ज़ीएमपी → अनौपचारिक विपणि अधिमूल्य (Grey Market Premium) |
 | batch_english_bracketed | लिस्टिंग | लिस्टिंग.1 | लिस्टिंग → सूचीकरण (Listing) |
 | batch_english_bracketed | पॉलिसी | पॉलिसी.1 | पॉलिसी → सुरक्षा-अनुबंध पत्र (Policy) |
+| batch_english_bracketed | पॉलिसी | पॉलिसी.3 | बीमा पॉलिसी → सुरक्षा-अनुबंध पत्र (Insurance Policy) |
 | batch_english_bracketed | हेज | हेज.1 | हेज → जोखिम-रक्षा (Hedge) |
 | batch_english_bracketed | हेज | हेज.2 | हेज करना → जोखिम से रक्षा करना |
 | batch_english_bracketed | मार्जिन कॉल | मार्जिन कॉल.1 | मार्जिन कॉल → अतिरिक्त अग्रिम-धन की माँग (Margin Call) |

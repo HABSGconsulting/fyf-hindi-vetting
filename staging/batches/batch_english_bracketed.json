@@ -1665,7 +1665,9 @@
      ],
      "not_within": [
       "मौद्रिक पॉलिसी",
-      "राजकोषीय पॉलिसी"
+      "राजकोषीय पॉलिसी",
+      "बीमा पॉलिसी",
+      "बीमा पॉलिसियों"
      ]
     },
     "pos": "noun",
@@ -1727,6 +1729,40 @@
     "counterexamples": [],
     "counterexample_needed": true,
     "needs_review": true
+   },
+   {
+    "id": "पॉलिसी.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बीमा पॉलिसी",
+      "सुरक्षा-अनुबंध पत्र (Insurance Policy)"
+     ],
+     [
+      "बीमा पॉलिसियों",
+      "सुरक्षा-अनुबंध पत्रों (Insurance Policy)"
+     ],
+     [
+      "बीमा सुरक्षा",
+      "सुरक्षा-अनुबंध (Insurance Cover)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "हर परिवार के पास बीमा पॉलिसी होनी चाहिए।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1757,7 +1793,8 @@
       "तो"
      ],
      "not_within": [
-      "पोर्टफोलियो मैनेजर"
+      "पोर्टफोलियो मैनेजर",
+      "पोर्टफोलियो निवेश"
      ]
     },
     "pos": "noun",
@@ -1807,6 +1844,32 @@
     "counterexamples": [
      "अपना पोर्टफोलियो जाँचें।"
     ]
+   },
+   {
+    "id": "पोर्टफोलियो.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पोर्टफोलियो निवेश",
+      "संग्रह निवेश (Portfolio Investment)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विदेशी पोर्टफोलियो निवेश घट गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -1927,7 +1990,7 @@
  {
   "lemma": "डेरिवेटिव",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -1941,6 +2004,10 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "डेरिवेटिव अनुबंध",
+      "डेरिवेटिव अनुबंधों"
      ]
     },
     "pos": "noun",
@@ -1959,8 +2026,39 @@
     "examples": [
      "डेरिवेटिव जटिल होते हैं।"
     ],
+    "counterexamples": [
+     "डेरिवेटिव अनुबंध जोखिम से भरा हो सकता है।"
+    ]
+   },
+   {
+    "id": "डेरिवेटिव.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "डेरिवेटिव अनुबंध",
+      "व्युत्पन्न अनुबंध (Derivative)"
+     ],
+     [
+      "डेरिवेटिव अनुबंधों",
+      "व्युत्पन्न अनुबंधों (Derivative)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "डेरिवेटिव अनुबंध जोखिम से भरा हो सकता है।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -2091,7 +2189,7 @@
  {
   "lemma": "कॉल ऑप्शन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -2105,6 +2203,15 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "कॉल ऑप्शन ख़रीदा",
+      "कॉल ऑप्शन ख़रीदे",
+      "कॉल ऑप्शन ख़रीदता",
+      "कॉल ऑप्शन ख़रीदती",
+      "कॉल ऑप्शन ख़रीदते",
+      "कॉल ऑप्शन ख़रीदें",
+      "कॉल ऑप्शन ख़रीदने"
      ]
     },
     "pos": "noun",
@@ -2121,10 +2228,61 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "कॉल ऑप्शन ख़रीदा।"
+     "कॉल ऑप्शन एक अनुबंध है।"
+    ],
+    "counterexamples": [
+     "उसने एक कॉल ऑप्शन ख़रीदा।"
+    ]
+   },
+   {
+    "id": "कॉल ऑप्शन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "कॉल ऑप्शन ख़रीदा",
+      "क्रय-विकल्प लिया"
+     ],
+     [
+      "कॉल ऑप्शन ख़रीदे",
+      "क्रय-विकल्प लिए"
+     ],
+     [
+      "कॉल ऑप्शन ख़रीदता",
+      "क्रय-विकल्प लेता"
+     ],
+     [
+      "कॉल ऑप्शन ख़रीदती",
+      "क्रय-विकल्प लेती"
+     ],
+     [
+      "कॉल ऑप्शन ख़रीदते",
+      "क्रय-विकल्प लेते"
+     ],
+     [
+      "कॉल ऑप्शन ख़रीदें",
+      "क्रय-विकल्प लें"
+     ],
+     [
+      "कॉल ऑप्शन ख़रीदने",
+      "क्रय-विकल्प लेने"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने एक कॉल ऑप्शन ख़रीदा।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -2139,7 +2297,7 @@
  {
   "lemma": "पुट ऑप्शन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -2153,6 +2311,15 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "पुट ऑप्शन ख़रीदा",
+      "पुट ऑप्शन ख़रीदे",
+      "पुट ऑप्शन ख़रीदता",
+      "पुट ऑप्शन ख़रीदती",
+      "पुट ऑप्शन ख़रीदते",
+      "पुट ऑप्शन ख़रीदें",
+      "पुट ऑप्शन ख़रीदने"
      ]
     },
     "pos": "noun",
@@ -2171,8 +2338,59 @@
     "examples": [
      "पुट ऑप्शन बेचा।"
     ],
+    "counterexamples": [
+     "उसने एक पुट ऑप्शन ख़रीदा।"
+    ]
+   },
+   {
+    "id": "पुट ऑप्शन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "पुट ऑप्शन ख़रीदा",
+      "विक्रय-विकल्प लिया"
+     ],
+     [
+      "पुट ऑप्शन ख़रीदे",
+      "विक्रय-विकल्प लिए"
+     ],
+     [
+      "पुट ऑप्शन ख़रीदता",
+      "विक्रय-विकल्प लेता"
+     ],
+     [
+      "पुट ऑप्शन ख़रीदती",
+      "विक्रय-विकल्प लेती"
+     ],
+     [
+      "पुट ऑप्शन ख़रीदते",
+      "विक्रय-विकल्प लेते"
+     ],
+     [
+      "पुट ऑप्शन ख़रीदें",
+      "विक्रय-विकल्प लें"
+     ],
+     [
+      "पुट ऑप्शन ख़रीदने",
+      "विक्रय-विकल्प लेने"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने एक पुट ऑप्शन ख़रीदा।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
@@ -3119,11 +3337,11 @@
     "replace": [
      [
       "डीमैट",
-      "अभौतिक अंश-खाता (Demat)"
+      "अभौतिक (Demat)"
      ],
      [
       "डीमैटों",
-      "अभौतिक अंश-खातों (Demat)"
+      "अभौतिकों (Demat)"
      ]
     ],
     "alternatives": [],
@@ -3149,15 +3367,15 @@
     "replace": [
      [
       "डीमैट खाता",
-      "अभौतिक अंश-खाता (Demat Account)"
+      "अभौतिक खाता (Demat Account)"
      ],
      [
       "डीमैट खाते",
-      "अभौतिक अंश-खाते (Demat Account)"
+      "अभौतिक खाते (Demat Account)"
      ],
      [
       "डीमैट खातों",
-      "अभौतिक अंश-खातों (Demat Account)"
+      "अभौतिक खातों (Demat Account)"
      ]
     ],
     "alternatives": [],
@@ -5397,7 +5615,7 @@
  {
   "lemma": "लॉक-इन",
   "origin": "en",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance"
   ],
@@ -5411,6 +5629,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "लॉक-इन अवधि"
      ]
     },
     "pos": "noun",
@@ -5429,8 +5650,35 @@
     "examples": [
      "तीन वर्ष का लॉक-इन है।"
     ],
+    "counterexamples": [
+     "इस योजना की लॉक-इन अवधि तीन वर्ष है।"
+    ]
+   },
+   {
+    "id": "लॉक-इन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लॉक-इन अवधि",
+      "अनिवार्य रोक-अवधि (Lock-in Period)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस योजना की लॉक-इन अवधि तीन वर्ष है।"
+    ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "needs_review": true
    }
   ],
   "variants": [],
