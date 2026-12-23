@@ -48,7 +48,7 @@ These override rule 3. They are not flagged and may appear in a suggestion. The 
 
 ## Open items for v1.10
 
-- **गैर- compounds.** No preserve rule exists. Settled compounds have their own rules; गैर-बैंकिंग is a warning;
+- **गैर- compounds.** No preserve rule exists. Settled compounds have their own rules; गैर-बैंकिंग stays as written (the live register still warns until cutover);
   any other compound still flags bare गैर with a suggestion (पराए) that does not work as a prefix. Align with official Government of India Hindi terminology, and treat an exact
   statutory Act or regulator title quoted verbatim separately from ordinary prose.
 - **दराज.** The old suggestions were removed (घर्रा was wrong, दराज़ changed nothing). It is not allowed; it needs a

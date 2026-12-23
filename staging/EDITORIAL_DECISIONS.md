@@ -187,5 +187,6 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - Approved bracket words: Lift, Candle, Station, Idiom, Common Cold, Constipation, Spectacles, Port.
 - `जंग लगना` -> `किट्ट लगना (Rust)`; `कसर पूरी करना` -> `पूर्ति करना`; `तौबा करना` -> `सदैव के लिए त्याग देना`
   (all still marked for review). `ख़स्ता` fires only on condition and building phrases.
-- `गैर-बैंकिंग` -> `बैंकेतर` (alternative `अधिकोषेतर`; `बैंक-भिन्न` and `अबैंकिंग` left out because they keep the English word); `बाल्टी` -> `डोल` (`द्रोणी`). From a
-  search assistant's reply the maintainer shared; its claim that `बैंकेतर` is the official term is not confirmed.
+- `बाल्टी` -> `डोल` (`द्रोणी`).
+- Ruling: `गैर-बैंकिंग` stays as written; no replacement. At cutover the register's pending warning must become a
+  `keep_as_is` entry, not just be deleted, or the bare `गैर` rule would flag the word.
