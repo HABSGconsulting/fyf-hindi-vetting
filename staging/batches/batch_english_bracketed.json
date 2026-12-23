@@ -1705,7 +1705,9 @@
       "प्रीमियम सेवा",
       "शेयर प्रीमियम",
       "अंश प्रीमियम",
-      "इश्यू प्रीमियम"
+      "इश्यू प्रीमियम",
+      "बीमा प्रीमियम",
+      "बीमा प्रीमियमों"
      ]
     },
     "pos": "noun",
@@ -1801,7 +1803,8 @@
       "प्रीमियम सेवा",
       "शेयर प्रीमियम",
       "अंश प्रीमियम",
-      "इश्यू प्रीमियम"
+      "इश्यू प्रीमियम",
+      "बीमा प्रीमियम"
      ]
     },
     "pos": "noun",
@@ -1859,6 +1862,36 @@
     "counterexamples": [
      "बीमे का प्रीमियम भरें।"
     ],
+    "needs_review": true
+   },
+   {
+    "id": "प्रीमियम.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बीमा प्रीमियम",
+      "सुरक्षा-अनुबंध शुल्क (Insurance Premium)"
+     ],
+     [
+      "बीमा प्रीमियमों",
+      "सुरक्षा-अनुबंध शुल्कों (Insurance Premium)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वार्षिक बीमा प्रीमियम देय है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
     "needs_review": true
    }
   ],
@@ -3081,7 +3114,8 @@
       "मार्जिन मनी",
       "परिचालन मार्जिन",
       "सकल मार्जिन",
-      "सुरक्षा मार्जिन"
+      "सुरक्षा मार्जिन",
+      "मार्जिन राशि"
      ]
     },
     "pos": "noun",
@@ -3188,6 +3222,32 @@
     "agreement_check": false,
     "examples": [
      "कंपनी का परिचालन मार्जिन बढ़ा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "मार्जिन.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मार्जिन राशि",
+      "सुरक्षा-राशि (Margin)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ब्रोकर के पास मार्जिन राशि रखें।"
     ],
     "counterexamples": [],
     "counterexample_needed": true,

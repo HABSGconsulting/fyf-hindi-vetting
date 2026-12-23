@@ -2,9 +2,9 @@
 
 Every entry is an unreviewed draft. Passing the validator does not show that a suggestion reads well.
 
-- Entries: 1459, senses: 2100 (1.44 per entry)
+- Entries: 1459, senses: 2102 (1.44 per entry)
 - Senses with a different-sense counterexample: 933
-- Senses marked `counterexample_needed`: 1167
+- Senses marked `counterexample_needed`: 1169
 - Loanwords found in any replacement or alternative: **0**
   (checked against the pipeline's own loanword lists, which are incomplete)
 
@@ -19,7 +19,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (455 senses)
+## 1. Needs review (457 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
@@ -156,6 +156,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_bracketed | प्रीमियम | अधिमूल्य (Premium) | marked |
 | batch_english_bracketed | प्रीमियम | सुरक्षा-अनुबंध शुल्क (Insurance Premium) | marked |
 | batch_english_bracketed | शेयर प्रीमियम | अधिमूल्य (Share Premium) | marked |
+| batch_english_bracketed | बीमा प्रीमियम | सुरक्षा-अनुबंध शुल्क (Insurance Premium) | marked |
 | batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) | marked |
 | batch_english_bracketed | पॉलिसी | नीति (Policy) | marked |
 | batch_english_bracketed | मौद्रिक पॉलिसी | मौद्रिक नीति (Monetary Policy) | marked |
@@ -170,6 +171,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_english_bracketed | फ्यूचर्स अनुबंध | भावी अनुबंध (Futures) | marked |
 | batch_english_bracketed | मार्जिन | सुरक्षा-राशि (Margin) | marked |
 | batch_english_bracketed | परिचालन मार्जिन | परिचालन-अंतर (Margin) | marked |
+| batch_english_bracketed | मार्जिन राशि | सुरक्षा-राशि (Margin) | marked |
 | batch_english_bracketed | ब्रोकिंग | आढ़त सेवा (Broking) | marked |
 | batch_english_bracketed | डीमैट खाता | अभौतिक खाता (Demat Account) | marked |
 | batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | marked |
