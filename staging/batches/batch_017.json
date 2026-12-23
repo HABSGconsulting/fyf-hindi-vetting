@@ -269,15 +269,15 @@
     "replace": [
      [
       "दीवार",
-      "भित्ति"
+      "भित्ति (Wall)"
      ],
      [
       "दीवारें",
-      "भित्तियाँ"
+      "भित्तियाँ (Wall)"
      ],
      [
       "दीवारों",
-      "भित्तियों"
+      "भित्तियों (Wall)"
      ]
     ],
     "alternatives": [
@@ -598,6 +598,18 @@
       "नहीं",
       "तो"
      ],
+     "not_prev_any": [
+      "सूर्य का",
+      "सूरज का",
+      "मुख का",
+      "मुख पर",
+      "चेहरे का",
+      "चेहरे पर",
+      "तप का",
+      "ब्रह्मचर्य का",
+      "सूर्य के",
+      "मुख के"
+     ],
      "not_within": [
       "तेज धूप",
       "तेज दिमाग",
@@ -620,8 +632,20 @@
      "गिरावट तेज रही।"
     ],
     "counterexamples": [
-     "तेज धूप में न निकलें।"
-    ]
+     "सूर्य का तेज अपार है।"
+    ],
+    "block_notes": {
+     "सूर्य का": "radiance, the Sanskrit word तेज",
+     "सूरज का": "radiance, the Sanskrit word तेज",
+     "मुख का": "radiance, the Sanskrit word तेज",
+     "मुख पर": "radiance, the Sanskrit word तेज",
+     "चेहरे का": "radiance, the Sanskrit word तेज",
+     "चेहरे पर": "radiance, the Sanskrit word तेज",
+     "तप का": "radiance, the Sanskrit word तेज",
+     "ब्रह्मचर्य का": "radiance, the Sanskrit word तेज",
+     "सूर्य के": "radiance, the Sanskrit word तेज",
+     "मुख के": "radiance, the Sanskrit word तेज"
+    }
    },
    {
     "id": "तेज.2",
@@ -985,7 +1009,7 @@
  {
   "lemma": "फिराक",
   "origin": "unspecified",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1000,6 +1024,49 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_earlier_any": [
+      "लुटेरा",
+      "लुटेरे",
+      "डकैत",
+      "शिकारी",
+      "हमलावर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फिराक",
+      "खोज"
+     ]
+    ],
+    "alternatives": [
+     "प्रतीक्षा",
+     "टोह"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "वह सस्ते सौदे की फिराक में है।"
+    ],
+    "counterexamples": [
+     "लुटेरे यात्री की फिराक में थे।"
+    ]
+   },
+   {
+    "id": "फिराक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "लुटेरा",
+      "लुटेरे",
+      "डकैत",
+      "शिकारी",
+      "हमलावर"
      ]
     },
     "pos": "noun",
@@ -1009,15 +1076,14 @@
       "घात"
      ]
     ],
-    "alternatives": [
-     "ताक"
-    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "ठग मौक़े की फिराक में रहते हैं।"
+     "लुटेरे यात्री की फिराक में थे।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वह सस्ते सौदे की फिराक में है।"
+    ]
    }
   ],
   "variants": [],
@@ -1253,10 +1319,13 @@
     "replace": [
      [
       "बेपरवाह",
-      "निश्चिंत"
+      "असावधान"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "उदासीन",
+     "उपेक्षापूर्ण"
+    ],
     "agreement_check": false,
     "examples": [
      "वह खर्च से बेपरवाह है।"

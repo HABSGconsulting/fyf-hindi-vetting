@@ -23,11 +23,11 @@
     "replace": [
      [
       "नौबत",
-      "स्थिति"
+      "दुर्दशा"
      ]
     ],
     "alternatives": [
-     "अवसर"
+     "ऐसी अवस्था"
     ],
     "agreement_check": false,
     "examples": [
@@ -116,6 +116,10 @@
      [
       "फिजूल",
       "व्यर्थ"
+     ],
+     [
+      "फ़ज़ूल",
+      "व्यर्थ"
      ]
     ],
     "alternatives": [
@@ -129,7 +133,9 @@
     "counterexample_needed": true
    }
   ],
-  "variants": [],
+  "variants": [
+   "फ़ज़ूल"
+  ],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -552,18 +558,15 @@
     "replace": [
      [
       "रवैया",
-      "व्यवहार"
+      "दृष्टिकोण"
      ],
      [
       "रवैये",
-      "व्यवहार"
-     ],
-     [
-      "रवैयों",
-      "व्यवहारों"
+      "दृष्टिकोण"
      ]
     ],
     "alternatives": [
+     "मनोवृत्ति",
      "आचरण"
     ],
     "agreement_check": false,
@@ -1760,9 +1763,14 @@
      [
       "क़ाबिलियत",
       "योग्यता"
+     ],
+     [
+      "क़ाबिलीयत",
+      "योग्यता"
      ]
     ],
     "alternatives": [
+     "क्षमता",
      "सामर्थ्य"
     ],
     "agreement_check": false,

@@ -966,8 +966,8 @@
     "pos": "noun",
     "replace": [
      [
-      "गुज़र",
-      "निर्वाह"
+      "गुज़र-बसर",
+      "जीवन-निर्वाह"
      ]
     ],
     "alternatives": [
@@ -975,10 +975,11 @@
     ],
     "agreement_check": false,
     "examples": [
-     "थोड़ी आय में गुज़र कठिन है।"
+     "थोड़ी आय में गुज़र-बसर कठिन है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "समय गुज़र गया।"
+    ]
    }
   ],
   "variants": [],
@@ -1664,6 +1665,10 @@
      [
       "मुल्ज़िम",
       "अभियुक्त"
+     ],
+     [
+      "मुलज़िम",
+      "अभियुक्त"
      ]
     ],
     "alternatives": [
@@ -1705,7 +1710,9 @@
     ]
    }
   ],
-  "variants": [],
+  "variants": [
+   "मुलज़िम"
+  ],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1979,15 +1986,15 @@
     "replace": [
      [
       "हक़दार",
-      "अधिकारी"
+      "पात्र"
      ],
      [
       "हक़दारों",
-      "अधिकारियों"
+      "पात्रों"
      ]
     ],
     "alternatives": [
-     "पात्र"
+     "अधिकारी"
     ],
     "agreement_check": false,
     "examples": [

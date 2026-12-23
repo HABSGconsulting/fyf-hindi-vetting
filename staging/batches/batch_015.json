@@ -546,10 +546,11 @@
     "replace": [
      [
       "ज़बरदस्त",
-      "प्रबल"
+      "असाधारण"
      ]
     ],
     "alternatives": [
+     "अभूतपूर्व",
      "प्रचंड"
     ],
     "agreement_check": false,
@@ -617,7 +618,7 @@
  {
   "lemma": "ज़मीनी",
   "origin": "fa-cls",
-  "homograph": true,
+  "homograph": false,
   "domain": [
    "finance",
    "everyday"
@@ -632,54 +633,25 @@
       "भी",
       "नहीं",
       "तो"
-     ],
-     "not_within": [
-      "ज़मीनी स्तर"
      ]
     },
     "pos": "adjective",
     "replace": [
      [
       "ज़मीनी",
-      "धरातल की"
+      "धरातलीय"
      ]
     ],
     "alternatives": [
+     "व्यावहारिक",
      "वास्तविक"
     ],
     "agreement_check": false,
     "examples": [
      "ज़मीनी हालात अलग हैं।"
     ],
-    "counterexamples": [
-     "ज़मीनी स्तर पर काम हुआ।"
-    ]
-   },
-   {
-    "id": "ज़मीनी.2",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "ज़मीनी स्तर",
-      "धरातल स्तर"
-     ]
-    ],
-    "alternatives": [],
-    "agreement_check": false,
-    "examples": [
-     "ज़मीनी स्तर पर काम हुआ।"
-    ],
-    "counterexamples": [
-     "ज़मीनी हालात अलग हैं।"
-    ]
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -850,21 +822,22 @@
     "replace": [
      [
       "बेतुका",
-      "अटपटा"
-     ],
-     [
-      "बेतुके",
-      "अटपटे"
+      "असंगत"
      ],
      [
       "बेतुकी",
-      "अटपटी"
+      "असंगत"
+     ],
+     [
+      "बेतुके",
+      "असंगत"
      ]
     ],
     "alternatives": [
-     "असंगत"
+     "निरर्थक",
+     "तर्कहीन"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "यह बेतुका दावा है।"
     ],
@@ -907,7 +880,7 @@
     "replace": [
      [
       "सफ़ाया",
-      "पूरा नाश"
+      "पूर्ण विनाश"
      ]
     ],
     "alternatives": [

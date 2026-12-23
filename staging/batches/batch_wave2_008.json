@@ -760,7 +760,7 @@
  {
   "lemma": "फ़रार",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "law",
    "administration",
@@ -776,24 +776,79 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "फ़रार होना",
+      "फ़रार हो गया",
+      "फ़रार हो गई",
+      "फ़रार हो गए",
+      "फ़रार हुआ",
+      "फ़रार हुए"
      ]
     },
     "pos": "adjective",
     "replace": [
      [
       "फ़रार",
-      "भागा हुआ"
+      "भगोड़ा"
      ]
     ],
     "alternatives": [
      "पलायित"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "आरोपी तीन दिन से फ़रार है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "आरोपी फ़रार हो गया।"
+    ]
+   },
+   {
+    "id": "फ़रार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "फ़रार होना",
+      "पलायन करना"
+     ],
+     [
+      "फ़रार हो गया",
+      "पलायन कर गया"
+     ],
+     [
+      "फ़रार हो गई",
+      "पलायन कर गई"
+     ],
+     [
+      "फ़रार हो गए",
+      "पलायन कर गए"
+     ],
+     [
+      "फ़रार हुआ",
+      "पलायन कर गया"
+     ],
+     [
+      "फ़रार हुए",
+      "पलायन कर गए"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आरोपी फ़रार हो गया।"
+    ],
+    "counterexamples": [
+     "आरोपी तीन दिन से फ़रार है।"
+    ]
    }
   ],
   "variants": [],

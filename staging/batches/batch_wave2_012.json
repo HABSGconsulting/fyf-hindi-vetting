@@ -224,21 +224,13 @@
     "replace": [
      [
       "आज़माइश",
-      "परीक्षा"
-     ],
-     [
-      "आज़माइशें",
-      "परीक्षाएँ"
-     ],
-     [
-      "आज़माइशों",
-      "परीक्षाओं"
+      "परीक्षण"
      ]
     ],
     "alternatives": [
-     "जाँच"
+     "परख"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "नई विधि की आज़माइश जारी है।"
     ],
@@ -733,11 +725,11 @@
     "replace": [
      [
       "ख़ानदानी",
-      "पारिवारिक"
+      "पैतृक"
      ]
     ],
     "alternatives": [
-     "पैतृक"
+     "वंशानुगत"
     ],
     "agreement_check": false,
     "examples": [
@@ -1368,16 +1360,19 @@
     "replace": [
      [
       "समय का पाबंद",
-      "समय का पालक"
+      "समयनिष्ठ"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "नियमित"
+    ],
     "agreement_check": false,
     "examples": [
      "हमारे शिक्षक समय का पाबंद व्यक्ति हैं।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "हर सदस्य नियम मानने को पाबंद है।"
+    ]
    }
   ],
   "variants": [],

@@ -216,12 +216,6 @@
   "reason": "gender unknown: लेनदार"
  },
  {
-  "batch": "batch_wave2_006.json",
-  "lemma": "आइना",
-  "sense": "आइना.1",
-  "reason": "gender unknown: आइना"
- },
- {
   "batch": "batch_wave2_008.json",
   "lemma": "दंगा",
   "sense": "दंगा.1",

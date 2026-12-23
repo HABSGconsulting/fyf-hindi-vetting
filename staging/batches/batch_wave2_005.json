@@ -1678,12 +1678,10 @@
     "replace": [
      [
       "कमतर",
-      "हीन"
+      "न्यूनतर"
      ]
     ],
-    "alternatives": [
-     "निम्नतर"
-    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
      "किसी को कमतर न समझें।"

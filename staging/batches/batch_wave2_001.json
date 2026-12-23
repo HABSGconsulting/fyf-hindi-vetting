@@ -752,52 +752,6 @@
   }
  },
  {
-  "lemma": "बर्ख़ास्त",
-  "origin": "fa-cls",
-  "homograph": false,
-  "domain": [
-   "finance",
-   "everyday"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "बर्ख़ास्त.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "adjective",
-    "replace": [
-     [
-      "बर्ख़ास्त",
-      "पदच्युत"
-     ]
-    ],
-    "alternatives": [
-     "सेवामुक्त"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "कर्मचारी बर्ख़ास्त हुआ।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
   "lemma": "तरक़्क़ी",
   "origin": "fa-cls",
   "homograph": true,
@@ -1180,10 +1134,12 @@
     "replace": [
      [
       "क़बूलनामा",
-      "स्वीकृति-पत्र"
+      "अपराध-स्वीकृति पत्र"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "संस्वीकृति-पत्र"
+    ],
     "agreement_check": false,
     "examples": [
      "आरोपी का क़बूलनामा दर्ज हुआ।"
@@ -1417,52 +1373,6 @@
     "counterexamples": [
      "यह प्रेम का इज़हार था।"
     ]
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
-  "lemma": "ग़ैरक़ानूनी",
-  "origin": "fa-cls",
-  "homograph": false,
-  "domain": [
-   "finance",
-   "everyday"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "ग़ैरक़ानूनी.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "adjective",
-    "replace": [
-     [
-      "ग़ैरक़ानूनी",
-      "अवैध"
-     ]
-    ],
-    "alternatives": [
-     "विधि-विरुद्ध"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "यह ग़ैरक़ानूनी जमा योजना है।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -1851,16 +1761,12 @@
       "नहीं",
       "तो"
      ],
-     "not_prev_any": [
-      "आँकड़े",
-      "आँकड़ा",
-      "आंकड़े",
-      "रिपोर्ट",
-      "विज्ञप्ति",
-      "सूचकांक",
-      "मार्गदर्शन",
-      "अनुमान",
-      "सूची"
+     "earlier_any": [
+      "आदेश",
+      "परिपत्र",
+      "अधिसूचना",
+      "नोटिस",
+      "निर्देश"
      ]
     },
     "pos": "verb",
@@ -1907,10 +1813,10 @@
     ],
     "agreement_check": false,
     "examples": [
-     "बैंक नया कार्ड जारी करता है।"
+     "सरकार ने आदेश जारी करना तय किया।"
     ],
     "counterexamples": [
-     "आदेश जारी हुआ।"
+     "विभाग की रिपोर्ट जारी करना तय है।"
     ]
    },
    {
@@ -2068,7 +1974,7 @@
       "नहीं",
       "तो"
      ],
-     "prev_any": [
+     "earlier_any": [
       "आँकड़े",
       "आँकड़ा",
       "आंकड़े",
@@ -2077,7 +1983,9 @@
       "सूचकांक",
       "मार्गदर्शन",
       "अनुमान",
-      "सूची"
+      "सूची",
+      "पुस्तक",
+      "किताब"
      ]
     },
     "pos": "verb",
@@ -2122,10 +2030,10 @@
     "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "विभाग हर महीने आँकड़े जारी करता है।"
+     "विभाग की रिपोर्ट जारी करना तय है।"
     ],
     "counterexamples": [
-     "आदेश जारी हुआ।"
+     "सरकार ने आदेश जारी करना तय किया।"
     ]
    }
   ],

@@ -124,19 +124,12 @@
     "replace": [
      [
       "गंदगी",
-      "मलिनता"
-     ],
-     [
-      "गंदगियाँ",
-      "मलिनताएँ"
-     ],
-     [
-      "गंदगियों",
-      "मलिनताओं"
+      "अस्वच्छता"
      ]
     ],
     "alternatives": [
-     "कूड़ा"
+     "मैलापन",
+     "कूड़ा-करकट"
     ],
     "agreement_check": false,
     "examples": [
@@ -157,7 +150,7 @@
  {
   "lemma": "नापसंद",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -172,6 +165,14 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "नापसंद करना",
+      "नापसंद करता",
+      "नापसंद करती",
+      "नापसंद करते",
+      "नापसंद किया",
+      "नापसंद करें"
      ]
     },
     "pos": "adjective",
@@ -188,8 +189,57 @@
     "examples": [
      "उसे उधार नापसंद है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "वे ऊँचा शुल्क नापसंद करते हैं।"
+    ]
+   },
+   {
+    "id": "नापसंद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "नापसंद करना",
+      "अस्वीकार करना"
+     ],
+     [
+      "नापसंद करता",
+      "अस्वीकार करता"
+     ],
+     [
+      "नापसंद करती",
+      "अस्वीकार करती"
+     ],
+     [
+      "नापसंद करते",
+      "अस्वीकार करते"
+     ],
+     [
+      "नापसंद किया",
+      "अस्वीकार किया"
+     ],
+     [
+      "नापसंद करें",
+      "अस्वीकार करें"
+     ]
+    ],
+    "alternatives": [
+     "न भाना"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "वे ऊँचा शुल्क नापसंद करते हैं।"
+    ],
+    "counterexamples": [
+     "उसे उधार नापसंद है।"
+    ]
    }
   ],
   "variants": [],
@@ -278,6 +328,10 @@
     "replace": [
      [
       "बेक़सूर",
+      "निर्दोष"
+     ],
+     [
+      "बे क़सूर",
       "निर्दोष"
      ]
     ],
@@ -1127,52 +1181,6 @@
   }
  },
  {
-  "lemma": "बरबाद",
-  "origin": "fa-cls",
-  "homograph": false,
-  "domain": [
-   "finance",
-   "everyday"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "बरबाद.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "adjective",
-    "replace": [
-     [
-      "बरबाद",
-      "नष्ट"
-     ]
-    ],
-    "alternatives": [
-     "ध्वस्त"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "बचत बरबाद हुई।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
   "lemma": "बराबर",
   "origin": "fa-cls",
   "homograph": true,
@@ -1562,7 +1570,9 @@
      ],
      "not_within": [
       "के सिलसिले में",
-      "सिलसिले में"
+      "इस सिलसिले में",
+      "उस सिलसिले में",
+      "किस सिलसिले में"
      ]
     },
     "pos": "noun",
@@ -1608,8 +1618,16 @@
       "के संबंध में"
      ],
      [
-      "सिलसिले में",
-      "के संबंध में"
+      "इस सिलसिले में",
+      "इस संबंध में"
+     ],
+     [
+      "उस सिलसिले में",
+      "उस संबंध में"
+     ],
+     [
+      "किस सिलसिले में",
+      "किस संबंध में"
      ]
     ],
     "alternatives": [],
@@ -1920,7 +1938,7 @@
  {
   "lemma": "गुमान",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -1935,24 +1953,59 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "गुमान भी",
+      "गुमान तक"
      ]
     },
     "pos": "noun",
     "replace": [
      [
       "गुमान",
-      "भ्रम"
+      "अभिमान"
      ]
     ],
     "alternatives": [
-     "अनुमान"
+     "घमंड"
     ],
+    "agreement_check": false,
+    "examples": [
+     "उसे अपने धन पर गुमान है।"
+    ],
+    "counterexamples": [
+     "उसे गुमान भी न था।"
+    ]
+   },
+   {
+    "id": "गुमान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "गुमान भी",
+      "अनुमान भी"
+     ],
+     [
+      "गुमान तक",
+      "अनुमान तक"
+     ]
+    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
      "उसे गुमान भी न था।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसे अपने धन पर गुमान है।"
+    ]
    }
   ],
   "variants": [],
@@ -2068,7 +2121,7 @@
  {
   "lemma": "जादू",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -2083,28 +2136,54 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "कोई जादू"
      ]
     },
     "pos": "noun",
     "replace": [
      [
       "जादू",
-      "चमत्कार"
-     ],
-     [
-      "जादुओं",
-      "चमत्कारों"
+      "इंद्रजाल"
      ]
     ],
     "alternatives": [
-     "इंद्रजाल"
+     "माया"
     ],
+    "agreement_check": false,
+    "examples": [
+     "उसने जादू दिखाया।"
+    ],
+    "counterexamples": [
+     "चक्रवृद्धि कोई जादू नहीं।"
+    ]
+   },
+   {
+    "id": "जादू.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कोई जादू",
+      "कोई चमत्कार"
+     ]
+    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
      "चक्रवृद्धि कोई जादू नहीं।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "उसने जादू दिखाया।"
+    ]
    }
   ],
   "variants": [],

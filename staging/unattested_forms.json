@@ -23,13 +23,6 @@
   ]
  },
  {
-  "batch": "batch_003.json",
-  "sense": "ख़र्च.1",
-  "forms": [
-   "खर्चे"
-  ]
- },
- {
   "batch": "batch_004.json",
   "sense": "आमदनी.1",
   "forms": [
@@ -48,6 +41,13 @@
   "sense": "वसीयत.1",
   "forms": [
    "वसीयतें"
+  ]
+ },
+ {
+  "batch": "batch_008.json",
+  "sense": "आईना.1",
+  "forms": [
+   "आइना"
   ]
  },
  {

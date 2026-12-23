@@ -106,57 +106,6 @@
   }
  },
  {
-  "lemma": "मुलज़िम",
-  "origin": "fa-cls",
-  "homograph": false,
-  "domain": [
-   "law",
-   "administration",
-   "news"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "मुलज़िम.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "मुलज़िम",
-      "अभियुक्त"
-     ],
-     [
-      "मुलज़िमों",
-      "अभियुक्तों"
-     ]
-    ],
-    "alternatives": [
-     "आरोपी"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "मुलज़िम को अदालत में लाया गया।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
   "lemma": "जुर्म",
   "origin": "fa-cls",
   "homograph": false,
@@ -755,57 +704,6 @@
   }
  },
  {
-  "lemma": "सुबूत",
-  "origin": "ar",
-  "homograph": false,
-  "domain": [
-   "law",
-   "administration",
-   "news"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "सुबूत.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "सुबूत",
-      "प्रमाण"
-     ],
-     [
-      "सुबूतों",
-      "प्रमाणों"
-     ]
-    ],
-    "alternatives": [
-     "साक्ष्य"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "दावे का सुबूत साथ लगाएँ।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
   "lemma": "तामील",
   "origin": "ar",
   "homograph": true,
@@ -1164,8 +1062,32 @@
     "pos": "conjunction",
     "replace": [
      [
-      "बतौर",
-      "के रूप में"
+      "बतौर अध्यक्ष",
+      "अध्यक्ष के रूप में"
+     ],
+     [
+      "बतौर निदेशक",
+      "निदेशक के रूप में"
+     ],
+     [
+      "बतौर सदस्य",
+      "सदस्य के रूप में"
+     ],
+     [
+      "बतौर शुल्क",
+      "शुल्क के रूप में"
+     ],
+     [
+      "बतौर ब्याज",
+      "ब्याज के रूप में"
+     ],
+     [
+      "बतौर प्रतिनिधि",
+      "प्रतिनिधि के रूप में"
+     ],
+     [
+      "बतौर उदाहरण",
+      "उदाहरण के रूप में"
      ]
     ],
     "alternatives": [],
@@ -1397,11 +1319,11 @@
     "replace": [
      [
       "कमोबेश",
-      "न्यूनाधिक"
+      "लगभग"
      ]
     ],
     "alternatives": [
-     "लगभग"
+     "थोड़ा-बहुत"
     ],
     "agreement_check": false,
     "examples": [

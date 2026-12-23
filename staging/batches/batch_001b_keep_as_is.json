@@ -22,21 +22,22 @@
     "replace": [
      [
       "अफ़वाह",
-      "उड़ती बात"
+      "अपुष्ट समाचार"
      ],
      [
       "अफ़वाहें",
-      "उड़ती बातें"
+      "अपुष्ट समाचार"
      ],
      [
       "अफ़वाहों",
-      "उड़ती बातों"
+      "अपुष्ट समाचारों"
      ]
     ],
     "alternatives": [
-     "जनश्रुति"
+     "जनश्रुति",
+     "भ्रामक समाचार"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "अफ़वाह पर पैसा न लगाएँ।"
     ],
@@ -750,7 +751,7 @@
   }
  },
  {
-  "lemma": "किश्त",
+  "lemma": "कुर्सी",
   "origin": "ar",
   "homograph": false,
   "domain": [
@@ -760,47 +761,53 @@
   "status": "draft",
   "senses": [
    {
-    "id": "किश्त.1",
+    "id": "कुर्सी.1",
     "when": {
      "allow_gap_tokens": [
       "ही",
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_next_any": [
+      "बचाने"
      ]
     },
     "pos": "noun",
     "replace": [
      [
-      "किश्त",
-      "भाग-भुगतान"
+      "कुर्सी",
+      "आसन"
      ],
      [
-      "किश्तें",
-      "भाग-भुगतान"
+      "कुर्सियाँ",
+      "आसन"
      ],
      [
-      "किश्तों",
-      "भाग-भुगतानों"
+      "कुर्सियों",
+      "आसनों"
      ]
     ],
     "alternatives": [
-     "अंशिका"
+     "पीठिका"
     ],
     "agreement_check": true,
     "examples": [
-     "ऋण की किश्त समय पर भरें।"
+     "वह कुर्सी पर बैठा है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexamples": [
+     "वह कुर्सी बचाने में लगा रहा।"
+    ],
+    "block_notes": {
+     "बचाने": "other meaning, see counterexample: वह कुर्सी बचाने में लगा रहा।"
+    }
    }
   ],
   "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
-   "etymology_verified": true,
+   "etymology_verified": false,
    "date": "2026-12-22"
   }
  },
@@ -841,6 +848,18 @@
      [
       "किस्तों",
       "भाग-भुगतानों"
+     ],
+     [
+      "किश्त",
+      "भाग-भुगतान"
+     ],
+     [
+      "किश्तें",
+      "भाग-भुगतान"
+     ],
+     [
+      "किश्तों",
+      "भाग-भुगतानों"
      ]
     ],
     "alternatives": [
@@ -852,8 +871,7 @@
     ],
     "counterexamples": [
      "किस्त चूकना साख घटाता है।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "किस्त.2",
@@ -909,68 +927,9 @@
     "needs_review": true
    }
   ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": false,
-   "date": "2026-12-22"
-  }
- },
- {
-  "lemma": "कुर्सी",
-  "origin": "ar",
-  "homograph": false,
-  "domain": [
-   "finance",
-   "everyday"
+  "variants": [
+   "किश्त"
   ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "कुर्सी.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ],
-     "not_next_any": [
-      "बचाने"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "कुर्सी",
-      "आसन"
-     ],
-     [
-      "कुर्सियाँ",
-      "आसन"
-     ],
-     [
-      "कुर्सियों",
-      "आसनों"
-     ]
-    ],
-    "alternatives": [
-     "पीठिका"
-    ],
-    "agreement_check": true,
-    "examples": [
-     "वह कुर्सी पर बैठा है।"
-    ],
-    "counterexamples": [
-     "वह कुर्सी बचाने में लगा रहा।"
-    ],
-    "block_notes": {
-     "बचाने": "other meaning, see counterexample: वह कुर्सी बचाने में लगा रहा।"
-    }
-   }
-  ],
-  "variants": [],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -2506,7 +2465,7 @@
  {
   "lemma": "नशा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "finance",
    "everyday"
@@ -2521,30 +2480,68 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "नशे की लत",
+      "नशे की आदत",
+      "नशा मुक्ति"
      ]
     },
     "pos": "noun",
     "replace": [
      [
       "नशा",
-      "उन्माद"
+      "मादकता"
      ],
      [
       "नशे",
-      "उन्माद"
-     ],
-     [
-      "नशों",
-      "उन्मादों"
+      "मादकता"
      ]
     ],
-    "alternatives": [],
-    "agreement_check": false,
+    "alternatives": [
+     "व्यसन"
+    ],
+    "agreement_check": true,
     "examples": [
      "तेज़ लाभ का नशा ख़तरनाक है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "नशे की लत से बचत घटती है।"
+    ]
+   },
+   {
+    "id": "नशा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नशे की लत",
+      "व्यसन"
+     ],
+     [
+      "नशे की आदत",
+      "व्यसन"
+     ],
+     [
+      "नशा मुक्ति",
+      "व्यसन मुक्ति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "नशे की लत से बचत घटती है।"
+    ],
+    "counterexamples": [
+     "तेज़ लाभ का नशा ख़तरनाक है।"
+    ]
    }
   ],
   "variants": [],
@@ -2633,19 +2630,20 @@
     "replace": [
      [
       "नौकरी",
-      "सेवा"
+      "जीविका"
      ],
      [
       "नौकरियाँ",
-      "सेवाएँ"
+      "जीविकाएँ"
      ],
      [
       "नौकरियों",
-      "सेवाओं"
+      "जीविकाओं"
      ]
     ],
     "alternatives": [
-     "आजीविका"
+     "नियोजन (Job)",
+     "वेतनभोगी कार्य"
     ],
     "agreement_check": false,
     "examples": [
@@ -2754,7 +2752,7 @@
  {
   "lemma": "बनाम",
   "origin": "fa",
-  "homograph": true,
+  "homograph": false,
   "domain": [
    "everyday"
   ],
@@ -2768,55 +2766,22 @@
       "भी",
       "नहीं",
       "तो"
-     ],
-     "not_within": [
-      "राज्य बनाम"
      ]
     },
     "pos": "postposition",
     "replace": [
      [
       "बनाम",
-      "की तुलना में"
-     ]
-    ],
-    "alternatives": [
-     "के विरुद्ध"
-    ],
-    "agreement_check": true,
-    "examples": [
-     "सावधि निक्षेप बनाम सोना"
-    ],
-    "counterexamples": [
-     "राज्य बनाम रमेश का वाद चला।"
-    ]
-   },
-   {
-    "id": "बनाम.2",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "राज्य बनाम",
-      "राज्य विरुद्ध"
+      "विरुद्ध"
      ]
     ],
     "alternatives": [],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "राज्य बनाम रमेश का वाद चला।"
     ],
-    "counterexamples": [
-     "सावधि निक्षेप बनाम सोना"
-    ],
-    "needs_review": true
+    "counterexamples": [],
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -3404,11 +3369,11 @@
     "replace": [
      [
       "शेयर बाज़ार",
-      "अंश विपणि (Market)"
+      "अंश विपणि (Stock Market)"
      ],
      [
       "शेयर बाज़ारों",
-      "अंश विपणियों (Market)"
+      "अंश विपणियों (Stock Market)"
      ]
     ],
     "alternatives": [
@@ -3435,17 +3400,17 @@
     "replace": [
      [
       "बाज़ार भाव",
-      "विपणि (Market) मूल्य"
+      "विपणि मूल्य (Market Price)"
      ],
      [
       "बाज़ार भावों",
-      "विपणि (Market) मूल्यों"
+      "विपणि मूल्यों (Market Price)"
      ]
     ],
     "alternatives": [
      "प्रचलित भाव"
     ],
-    "agreement_check": true,
+    "agreement_check": false,
     "examples": [
      "बाज़ार भाव गिरा।"
     ],
@@ -3466,11 +3431,11 @@
     "replace": [
      [
       "काला बाज़ार",
-      "अवैध विपणि (Market)"
+      "अवैध विपणि (Black Market)"
      ],
      [
       "काले बाज़ार",
-      "अवैध विपणि (Market)"
+      "अवैध विपणि (Black Market)"
      ]
     ],
     "alternatives": [

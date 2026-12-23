@@ -191,3 +191,14 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - Ruling: `गैर-बैंकिंग` stays as written; no replacement. At cutover the register's pending warning must become a
   `keep_as_is` entry, not just be deleted, or the bare `गैर` rule would flag the word.
 - `बाज़ार` reviewed by the maintainer: review marks cleared on all its senses (`विपणि (Market)` and its phrases).
+
+## Maintainer review of `approvals.tsv` (2026-12-23)
+- Indic exclusions, removed from the drafts: `प्रवृत्ति`, `पूर्णतः` (pure Sanskrit; `सफ़ाया करना -> पूर्णतः हटाना` keeps it).
+- Sanskrit `तेज` (radiance) is guarded by `सूर्य का`, `मुख का`, `चेहरे पर` and similar.
+- Wording changes from the maintainer's list are applied in `authoring/`. `लत` left out of `नशा` (the loanword check
+  cannot confirm it). `मुक़दमों -> वाद-प्रकरणों`, because plain `वादों` is also the plural of `वादा`.
+- `गुज़र` is flagged only as `गुज़र-बसर`; `बतौर` only in listed phrases, so the word order comes out right.
+- Merged spellings: the 11 listed pairs, plus `कदर/क़द्र`, `किस्त/किश्त`, `ख़र्च/ख़र्चा`, `ख़याल/ख्याल`, `आईना/आइना`,
+  `लम्हा/लमहा`, `अल्गोरिदम/ऐल्गोरिदम`, `मोहर/मुहर`, `मुल्ज़िम/मुलज़िम`, `रोशनी/रौशनी`. `नक़द/नक़दी` and `जल्दी/जल्द`
+  are different words.
+- New validator checks: postposition added by a replacement, duplicate source in one entry, near-duplicate lemmas.

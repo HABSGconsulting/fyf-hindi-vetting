@@ -787,11 +787,11 @@
     "replace": [
      [
       "दौरान",
-      "के समय"
+      "अवधि में"
      ]
     ],
     "alternatives": [
-     "की अवधि में"
+     "समय"
     ],
     "agreement_check": false,
     "examples": [
@@ -957,6 +957,53 @@
       "नहीं",
       "तो"
      ],
+     "not_earlier_any": [
+      "बिक्री",
+      "बाज़ार",
+      "विपणि",
+      "अर्थव्यवस्था",
+      "माँग",
+      "कारोबार"
+     ],
+     "not_within": [
+      "सुस्ती दूर करना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सुस्ती",
+      "आलस्य"
+     ]
+    ],
+    "alternatives": [
+     "शिथिलता"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "दोपहर में सुस्ती आती है।"
+    ],
+    "counterexamples": [
+     "बिक्री में सुस्ती रही।"
+    ]
+   },
+   {
+    "id": "सुस्ती.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "बिक्री",
+      "बाज़ार",
+      "विपणि",
+      "अर्थव्यवस्था",
+      "माँग",
+      "कारोबार"
+     ],
      "not_within": [
       "सुस्ती दूर करना"
      ]
@@ -966,29 +1013,19 @@
      [
       "सुस्ती",
       "मंदी"
-     ],
-     [
-      "सुस्तियाँ",
-      "मंदियाँ"
-     ],
-     [
-      "सुस्तियों",
-      "मंदियों"
      ]
     ],
-    "alternatives": [
-     "शिथिलता"
-    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
      "बिक्री में सुस्ती रही।"
     ],
     "counterexamples": [
-     "चाय से सुस्ती दूर करना चाहा।"
+     "दोपहर में सुस्ती आती है।"
     ]
    },
    {
-    "id": "सुस्ती.2",
+    "id": "सुस्ती.3",
     "when": {
      "allow_gap_tokens": [
       "ही",
@@ -1317,6 +1354,10 @@
       "पक्ष"
      ],
      [
+      "पहलु",
+      "पक्ष"
+     ],
+     [
       "पहलुओं",
       "पक्षों"
      ]
@@ -1332,7 +1373,9 @@
     "counterexample_needed": true
    }
   ],
-  "variants": [],
+  "variants": [
+   "पहलु"
+  ],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1969,11 +2012,16 @@
     "replace": [
      [
       "मद",
-      "शीर्षक"
+      "शीर्ष"
+     ],
+     [
+      "मदों",
+      "शीर्षों"
      ]
     ],
     "alternatives": [
-     "विषय"
+     "लेखा-शीर्ष",
+     "अंश"
     ],
     "agreement_check": false,
     "examples": [
@@ -2029,91 +2077,6 @@
     ],
     "counterexamples": [],
     "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
-  "lemma": "मुहर",
-  "origin": "fa-cls",
-  "homograph": true,
-  "domain": [
-   "finance",
-   "everyday"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "मुहर.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ],
-     "not_within": [
-      "मुहर लगाना"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "मुहर",
-      "मुद्रा"
-     ],
-     [
-      "मुहरें",
-      "मुद्राएँ"
-     ],
-     [
-      "मुहरों",
-      "मुद्राओं"
-     ]
-    ],
-    "alternatives": [
-     "छाप"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "दस्तावेज़ पर मुहर लगी है।"
-    ],
-    "counterexamples": [
-     "बोर्ड ने सौदे पर मुहर लगाना टाला।"
-    ]
-   },
-   {
-    "id": "मुहर.2",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "verb",
-    "replace": [
-     [
-      "मुहर लगाना",
-      "स्वीकृति देना"
-     ]
-    ],
-    "alternatives": [],
-    "agreement_check": false,
-    "examples": [
-     "बोर्ड ने सौदे पर मुहर लगाना टाला।"
-    ],
-    "counterexamples": [
-     "दस्तावेज़ पर मुहर लगी है।"
-    ],
-    "needs_review": true
    }
   ],
   "variants": [],

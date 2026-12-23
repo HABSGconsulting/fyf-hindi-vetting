@@ -412,7 +412,7 @@
  {
   "lemma": "मुबारक",
   "origin": "fa-cls",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "news",
@@ -428,6 +428,9 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "not_within": [
+      "मुबारक हो"
      ]
     },
     "pos": "adjective",
@@ -442,10 +445,39 @@
     ],
     "agreement_check": false,
     "examples": [
+     "यह मुबारक घड़ी है।"
+    ],
+    "counterexamples": [
+     "आपको नया वर्ष मुबारक हो।"
+    ]
+   },
+   {
+    "id": "मुबारक.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मुबारक हो",
+      "बधाई हो"
+     ]
+    ],
+    "alternatives": [
+     "शुभकामनाएँ"
+    ],
+    "agreement_check": false,
+    "examples": [
      "आपको नया वर्ष मुबारक हो।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "यह मुबारक घड़ी है।"
+    ]
    }
   ],
   "variants": [],

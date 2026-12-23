@@ -357,11 +357,12 @@
     "replace": [
      [
       "कंगाल",
-      "निर्धन"
+      "दरिद्र"
      ]
     ],
     "alternatives": [
-     "दरिद्र"
+     "धनहीन",
+     "अकिंचन"
     ],
     "agreement_check": false,
     "examples": [
@@ -503,19 +504,16 @@
     "replace": [
      [
       "तमाशा",
-      "नाटक"
+      "कौतुक"
      ],
      [
       "तमाशे",
-      "नाटक"
-     ],
-     [
-      "तमाशों",
-      "नाटकों"
+      "कौतुक"
      ]
     ],
     "alternatives": [
-     "कौतुक"
+     "प्रहसन",
+     "स्वांग"
     ],
     "agreement_check": false,
     "examples": [
@@ -530,52 +528,6 @@
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
    "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
-  "lemma": "पहलु",
-  "origin": "fa",
-  "homograph": false,
-  "domain": [
-   "everyday",
-   "finance"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "पहलु.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "noun",
-    "replace": [
-     [
-      "पहलु",
-      "पक्ष"
-     ]
-    ],
-    "alternatives": [
-     "आयाम"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "हर पहलु पर विचार करें।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": false,
    "date": "2026-12-22"
   }
  },
@@ -969,7 +921,7 @@
  {
   "lemma": "कमाल",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -987,6 +939,10 @@
      ],
      "not_next_any": [
       "अमरोही"
+     ],
+     "not_within": [
+      "का कमाल",
+      "कमाल कर"
      ]
     },
     "pos": "adjective",
@@ -1009,6 +965,38 @@
     "block_notes": {
      "अमरोही": "other meaning, see counterexample: कमाल अमरोही निर्देशक थे।"
     }
+   },
+   {
+    "id": "कमाल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "का कमाल",
+      "का चमत्कार"
+     ],
+     [
+      "कमाल कर",
+      "चमत्कार कर"
+     ]
+    ],
+    "alternatives": [
+     "कौशल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यह चक्रवृद्धि का कमाल है।"
+    ],
+    "counterexamples": [
+     "चक्रवृद्धि का असर कमाल है।"
+    ]
    }
   ],
   "variants": [],
@@ -1204,21 +1192,18 @@
     "replace": [
      [
       "सलीका",
-      "ढंग"
+      "शिष्टता"
      ],
      [
       "सलीके",
-      "ढंग"
-     ],
-     [
-      "सलीकों",
-      "ढंगों"
+      "शिष्टता"
      ]
     ],
     "alternatives": [
-     "शिष्ट रीति"
+     "शालीनता",
+     "सुव्यवस्था"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "पैसे सँभालने का सलीका सीखें।"
     ],
@@ -1474,50 +1459,6 @@
   }
  },
  {
-  "lemma": "दरसअल",
-  "origin": "fa",
-  "homograph": false,
-  "domain": [
-   "everyday",
-   "finance"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "दरसअल.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "adverb",
-    "replace": [
-     [
-      "दरसअल",
-      "वास्तव में"
-     ]
-    ],
-    "alternatives": [],
-    "agreement_check": false,
-    "examples": [
-     "दरसअल शुल्क अधिक है।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": false,
-   "date": "2026-12-22"
-  }
- },
- {
   "lemma": "शानदार",
   "origin": "fa",
   "homograph": false,
@@ -1688,9 +1629,15 @@
      [
       "बर्बाद",
       "नष्ट"
+     ],
+     [
+      "बरबाद",
+      "नष्ट"
      ]
     ],
-    "alternatives": [],
+    "alternatives": [
+     "ध्वस्त"
+    ],
     "agreement_check": false,
     "examples": [
      "सट्टे ने बचत बर्बाद कर दी।"
@@ -1699,7 +1646,9 @@
     "counterexample_needed": true
    }
   ],
-  "variants": [],
+  "variants": [
+   "बरबाद"
+  ],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",
@@ -1953,6 +1902,10 @@
       "दर्पण"
      ],
      [
+      "आइना",
+      "दर्पण"
+     ],
+     [
       "आईने",
       "दर्पण"
      ],
@@ -1969,10 +1922,16 @@
      "बजट आपका आईना है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true
+    "counterexample_needed": true,
+    "unattested_forms": [
+     "आइना"
+    ],
+    "needs_review": true
    }
   ],
-  "variants": [],
+  "variants": [
+   "आइना"
+  ],
   "provenance": {
    "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
    "license": "MIT; internally written text",

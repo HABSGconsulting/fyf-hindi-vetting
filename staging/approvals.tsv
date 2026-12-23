@@ -7,37 +7,33 @@ candidate	A	तब्दील	batch_001a_existing_fixes_and_unsure.json	11bae7d
 candidate	A	अक़लमंदी	batch_001a_existing_fixes_and_unsure.json	071e43efdd7f	अक़लमंदी → बुद्धिमानी
 candidate	A	ख़ामी	batch_001a_existing_fixes_and_unsure.json	c999822289fc	ख़ामी → त्रुटि
 candidate	A	बावजूद	batch_001a_existing_fixes_and_unsure.json	9b303960076e	के बावजूद → के होते हुए भी
-candidate	A	प्रवृत्ति	batch_001a_existing_fixes_and_unsure.json	4ae96f8ddb2a	प्रवृत्ति → झुकाव
-candidate	A	पूर्णतः	batch_001a_existing_fixes_and_unsure.json	9ed52ef7c04b	पूर्णतः → पूर्ण रूप से
-candidate	A	अफ़वाह	batch_001b_keep_as_is.json	44cdba12b735	अफ़वाह → उड़ती बात
 candidate	A	दस्तावेज़	batch_001b_keep_as_is.json	febf5a93c360	दस्तावेज़ → प्रलेख; दस्तावेज़ लेखक → प्रलेख लेखक
-candidate	A	नशा	batch_001b_keep_as_is.json	51c6d22b2798	नशा → उन्माद
-candidate	A	नौकरी	batch_001b_keep_as_is.json	4c5ae4af7431	नौकरी → सेवा
+candidate	A	नौकरी	batch_001b_keep_as_is.json	b7f071bd67a2	नौकरी → जीविका
 candidate	A	पेशेवर	batch_001b_keep_as_is.json	afed0ec14877	पेशेवर → व्यावसायिक
 candidate	A	बजाय	batch_001b_keep_as_is.json	0197008676c9	के बजाय → के स्थान पर
 candidate	A	शतरंज	batch_001b_keep_as_is.json	6a1bb9c81a27	शतरंज → चतुरंग
 candidate	A	शहर	batch_001c_keep_as_is_and_mixed.json	82252a8b09c6	शहर → नगर
 candidate	A	शामिल	batch_001c_keep_as_is_and_mixed.json	9251dedf4573	शामिल → सम्मिलित; शामिल करना → सम्मिलित करना; शामिल होना → भाग लेना
 candidate	A	शिकार	batch_001c_keep_as_is_and_mixed.json	22129fcc09ce	शिकार → आखेट; का शिकार → से पीड़ित
-candidate	A	शोर	batch_001c_keep_as_is_and_mixed.json	1835d4342da3	शोर → कोलाहल; शोर मचाना → हल्ला करना
+candidate	A	शोर	batch_001c_keep_as_is_and_mixed.json	21e1799369ea	शोर → कोलाहल; शोर मचाना → कोलाहल करना
 candidate	A	कारोबारी दिन	batch_001c_keep_as_is_and_mixed.json	42b2a8edfaff	कारोबारी दिन → कार्य-दिवस
 candidate	A	नकदी-प्रवाह	batch_001c_keep_as_is_and_mixed.json	3702d3bbc69c	नकदी-प्रवाह → रोकड़-प्रवाह
-candidate	A	हिस्सेदार	batch_001c_keep_as_is_and_mixed.json	e89ef06c00db	हिस्सेदार → सहभागी
+candidate	A	हिस्सेदार	batch_001c_keep_as_is_and_mixed.json	5904b6bb8cb9	हिस्सेदार → अंशधारक
 candidate	A	आदमी	batch_002_ambiguous_and_prefixes.json	a938705b7f72	आदमी → व्यक्ति; आम आदमी → साधारण जन
 candidate	A	नाज़ुक	batch_002_ambiguous_and_prefixes.json	1fa3063189bf	नाज़ुक → संवेदनशील; नाज़ुक सी → कोमल सी
 candidate	A	क़लम	batch_002_ambiguous_and_prefixes.json	a5fbdbaa8844	क़लम → लेखनी
 candidate	A	फौरन	batch_002_ambiguous_and_prefixes.json	0f26594632a9	फौरन → तुरंत
 candidate	A	गैर-सरकारी	batch_002_ambiguous_and_prefixes.json	c92ff9fab97a	गैर-सरकारी → अशासकीय
-candidate	A	गैर-कानूनी	batch_002_ambiguous_and_prefixes.json	0056ea535c85	गैर-कानूनी → अवैध
+candidate	A	गैर-कानूनी	batch_002_ambiguous_and_prefixes.json	efbb6593cf12	गैर-कानूनी → अवैध
 candidate	A	गैर-निष्पादित	batch_002_ambiguous_and_prefixes.json	5ff28f670693	गैर-निष्पादित → अनर्जक
 candidate	A	गैर-ज़रूरी	batch_002_ambiguous_and_prefixes.json	3dd96b42d7aa	गैर-ज़रूरी → अनावश्यक
 candidate	A	बेरोज़गार	batch_002_ambiguous_and_prefixes.json	000911984f43	बेरोज़गार → आजीविकाहीन; बेरोज़गारी → आजीविकाहीनता
 candidate	A	बेकार	batch_002_ambiguous_and_prefixes.json	fcd0f0a31a38	बेकार → व्यर्थ
 candidate	A	बेईमान	batch_002_ambiguous_and_prefixes.json	49d842d1bb86	बेईमान → कपटी
-candidate	A	नासमझ	batch_002_ambiguous_and_prefixes.json	e096eeb952a0	नासमझ → अबोध
+candidate	A	नासमझ	batch_002_ambiguous_and_prefixes.json	d176a9077cb7	नासमझ → अविवेकी; नासमझ बच्चा → अबोध बच्चा
 candidate	A	नाकाम	batch_002_ambiguous_and_prefixes.json	51f812d359bf	नाकाम → विफल
-candidate	A	नाजायज़	batch_002_ambiguous_and_prefixes.json	12bd83e219ae	नाजायज़ → अनुचित
-candidate	A	कमज़ोर	batch_002_ambiguous_and_prefixes.json	3a7d350e9a96	कमज़ोर → दुर्बल; कमज़ोर पड़ना → ढीला पड़ना; कमज़ोर वर्ग → निर्बल वर्ग
+candidate	A	नाजायज़	batch_002_ambiguous_and_prefixes.json	5aa6570d13e8	नाजायज़ → अवैध
+candidate	A	कमज़ोर	batch_002_ambiguous_and_prefixes.json	5dfa4e99f31e	कमज़ोर → दुर्बल; कमज़ोर पड़ना → दुर्बल पड़ना; कमज़ोर वर्ग → निर्बल वर्ग
 candidate	A	कम-आय	batch_002_ambiguous_and_prefixes.json	ad3dff42eb09	कम-आय → अल्प-आय
 candidate	A	बदनाम	batch_002_ambiguous_and_prefixes.json	52f298d81b54	बदनाम → कुख्यात
 candidate	A	बदहाल	batch_002_ambiguous_and_prefixes.json	f1b57675ccf8	बदहाल → दुर्दशाग्रस्त
@@ -55,21 +51,22 @@ candidate	A	तजुर्बा	batch_003.json	0c9ff4b05f04	तजुर्ब
 candidate	A	ज़मीन	batch_003.json	ee87e02b99ed	ज़मीन → भूमि
 candidate	A	जवाब	batch_003.json	766abe3ce94c	जवाब → उत्तर; जवाब देना → उत्तर देना
 candidate	A	सवाल	batch_003.json	09257a870409	सवाल → प्रश्न; सवाल करना → प्रश्न करना; सवालिया निशान → प्रश्न-चिह्न
-candidate	A	फैसला	batch_003.json	1c23afc290da	फैसला → निर्णय; फैसला करना → निश्चय करना
+candidate	A	फैसला	batch_003.json	526880f12434	फैसला → निर्णय; फैसला करना → निर्णय लेना
 candidate	A	मुश्किल	batch_003.json	32fd1c3fd6fb	मुश्किल → कठिन; मुश्किल में → संकट में
 candidate	A	इलाका	batch_003.json	37a7b3491f51	इलाका → क्षेत्र
 candidate	A	मुनाफ़ा	batch_003.json	447983040f91	मुनाफ़ा → लाभ; मुनाफ़ा कमाना → लाभ कमाना
 candidate	A	रक़म	batch_003.json	9cd43c4bf4b2	रक़म → राशि; रक़म दोगुनी → राशि दोगुनी
+candidate	A	ख़र्च	batch_003.json	e944ca7d6309	ख़र्च → व्यय; ख़र्च करना → व्यय करना; ख़र्च उठाना → व्यय वहन करना
 candidate	A	मदद	batch_003.json	b2987949c49f	मदद → सहायता; मदद करना → सहायता करना
-candidate	A	सबूत	batch_004.json	7d71f7d8bfc6	सबूत → प्रमाण; सबूत पेश करना → प्रमाण प्रस्तुत करना
+candidate	A	सबूत	batch_004.json	f4217b0ef610	सबूत → प्रमाण; सबूत पेश करना → प्रमाण प्रस्तुत करना
 candidate	A	फ़िक्र	batch_004.json	d869c4ec4611	फ़िक्र → चिंता; फ़िक्र करना → चिंता करना
 candidate	A	मजबूर	batch_004.json	cbe89c726d82	मजबूर → विवश
-candidate	A	लेकिन	batch_004.json	365e0a6db250	लेकिन → पर
+candidate	A	लेकिन	batch_004.json	6ec1d3a9d3c5	लेकिन → किंतु
 candidate	A	अगर	batch_004.json	cf9e1e3cd85c	अगर → यदि
 candidate	A	हमेशा	batch_004.json	fe3c4607b5d9	हमेशा → सदा
 candidate	A	जल्दी	batch_004.json	bd3781fc6233	जल्दी → शीघ्र; जल्दबाज़ी → हड़बड़ी
 candidate	A	वादा	batch_004.json	8bb83e4e2ae3	वादा → वचन; वादा कर → वचन दे
-candidate	A	इरादा	batch_004.json	49c357c60d56	इरादा → संकल्प; इरादा रखना → विचार रखना
+candidate	A	इरादा	batch_004.json	c6c8f3b03484	इरादा → आशय; इरादा रखना → विचार रखना
 candidate	A	क़र्ज़	batch_004.json	d874b2e5fa2e	क़र्ज़ → ऋण; क़र्ज़ लेना → ऋण लेना; क़र्ज़दार → ऋणी
 candidate	A	दफ़्तर	batch_004.json	edaa135d6e3e	दफ़्तर → कार्यालय
 candidate	A	सिर्फ़	batch_004.json	a96337db19ea	सिर्फ़ → केवल
@@ -81,13 +78,12 @@ candidate	A	इंसान	batch_004.json	0c0dc31e4c0c	इंसान → म�
 candidate	A	काबू	batch_004.json	69d3f8a63081	काबू → नियंत्रण; काबू पाना → नियंत्रण पाना
 candidate	A	फर्क	batch_004.json	301f2395d03a	फर्क → अंतर
 candidate	A	नतीजा	batch_004.json	ae060d32404d	नतीजा → परिणाम
-candidate	A	ईमानदारी	batch_005.json	d9d23849c2fa	ईमानदारी → सच्चाई
+candidate	A	ईमानदारी	batch_005.json	86ed6a612b2a	ईमानदारी → सत्यनिष्ठा
 candidate	A	ऐतबार	batch_005.json	55b4469def8b	ऐतबार → विश्वास; ऐतबार करना → विश्वास करना
 candidate	A	कमज़ोरी	batch_005.json	f47a207ef946	कमज़ोरी → दुर्बलता
-candidate	A	ख़याल	batch_005.json	502e5c9ce52b	ख़याल रखना → ध्यान रखना
 candidate	A	ताकतवर	batch_005.json	0b4b09a1d5bb	ताकतवर → बलवान
 candidate	A	तारीफ	batch_005.json	12b5c4f6de48	तारीफ → प्रशंसा; तारीफ करना → प्रशंसा करना
-candidate	A	बीमार	batch_005.json	b5f02a3a2636	बीमार → रोगी; बीमार पड़ → रोगग्रस्त हो
+candidate	A	बीमार	batch_005.json	092c2b798a80	बीमार → अस्वस्थ; बीमारों → रोगियों; बीमार पड़ → अस्वस्थ हो
 candidate	A	वफ़ादारी	batch_005.json	dc5b7467705a	वफ़ादारी → निष्ठा
 candidate	A	शातिर	batch_005.json	1a86d83e1d3b	शातिर → धूर्त
 candidate	A	बेहतरीन	batch_005.json	0ebe370385ca	बेहतरीन → उत्कृष्ट
@@ -96,21 +92,21 @@ candidate	A	शायद	batch_005.json	5df4024b97a2	शायद → संभ�
 candidate	A	आसान	batch_005.json	52867a47a860	आसान → सरल
 candidate	A	ख़ास	batch_005.json	0674f3d30ace	ख़ास → विशेष; ख़ास तौर पर → विशेष रूप से
 candidate	A	इस्तेमाल	batch_005.json	6403987474e2	इस्तेमाल → उपयोग; इस्तेमाल करना → उपयोग करना
-candidate	A	मौक़ा	batch_005.json	e6cc7e1a0297	मौक़ा → अवसर; मौक़े पर → घटनास्थल पर; मौक़ा देना → अवसर देना; मौक़ा मिलना → अवसर मिलना
+candidate	A	मौक़ा	batch_005.json	46105374a63c	मौक़ा → अवसर; मौक़ा देना → अवसर देना; मौक़ा मिलना → अवसर मिलना; मौक़े पर → अवसर पर; मौक़े पर → घटनास्थल पर
 candidate	A	तरीक़ा	batch_005.json	86fede685752	तरीक़ा → ढंग; तरीक़े से → ढंग से
 candidate	A	आख़िर	batch_005.json	255461a4d36d	आख़िर → अंततः; आख़िर में → अंत में
 candidate	A	आख़िरकार	batch_005.json	9266369ef3cc	आख़िरकार → अंततः
-candidate	A	मगर	batch_006.json	7265fbf9edc6	मगर → पर
+candidate	A	मगर	batch_006.json	7c35d7c2659a	मगर → किंतु
 candidate	A	बल्कि	batch_006.json	fee0ee11efc3	बल्कि → वरन
 candidate	A	अक्सर	batch_006.json	4c92376491a5	अक्सर → प्रायः
 candidate	A	मतलब	batch_006.json	15b8ae38b3ae	मतलब → अर्थ; मतलबी → स्वार्थी
 candidate	A	यानी	batch_006.json	3204078fa2b0	यानी → अर्थात
-candidate	A	ज़रा	batch_006.json	b3e75ba617e3	ज़रा → थोड़ा
+candidate	A	ज़रा	batch_006.json	aa42c0cb0739	ज़रा → तनिक; ज़रा → थोड़ा; ज़रा सा → थोड़ा सा
 candidate	A	ज़माना	batch_006.json	754ea3971711	ज़माना → युग
 candidate	A	मालूम	batch_006.json	79b213890f4f	मालूम → ज्ञात
 candidate	A	सहूलियत	batch_006.json	c78b78eec2ed	सहूलियत → सुविधा
 candidate	A	हावी	batch_006.json	12690f6725d8	हावी → प्रबल
-candidate	A	असल	batch_006.json	32e293f28859	असल → मूलधन; असल → वास्तविक
+candidate	A	असल	batch_006.json	fd21bf843ecc	असल → मूलधन; असल → वास्तविक; असल में → वास्तव में
 candidate	A	असलियत	batch_006.json	ee10bc275b11	असलियत → वास्तविकता
 candidate	A	जबरन	batch_006.json	368584f558e8	जबरन → बलपूर्वक
 candidate	A	हफ़्ता	batch_006.json	69f946c2909c	हफ़्ता → सप्ताह
@@ -120,7 +116,6 @@ candidate	A	इशारा	batch_006.json	0b740dbe74d5	इशारा → स�
 candidate	A	माहिर	batch_006.json	75ecc0d93b5f	माहिर → निपुण
 candidate	A	मौजूद	batch_006.json	092b2b9d0058	मौजूद → उपस्थित
 candidate	A	साबित	batch_006.json	3cb6901d3252	साबित → सिद्ध; साबित करना → सिद्ध करना
-candidate	A	ताज़ा	batch_006.json	1971b21ccc54	ताज़ा → नया
 candidate	A	अव्वल	batch_006.json	e68a61fdd156	अव्वल → प्रथम
 candidate	A	बुनियादी	batch_007.json	5208c3948f1f	बुनियादी → मूलभूत
 candidate	A	हिस्सा	batch_007.json	c25a80dc7db0	हिस्सा → भाग; हिस्सा लेना → भाग लेना; हिस्सा पूँजी → अंश-पूँजी
@@ -130,13 +125,13 @@ candidate	A	याददाश्त	batch_007.json	8eea8ec8021c	याददा
 candidate	A	सख्त	batch_007.json	1397058615e9	सख्त → कठोर
 candidate	A	गुमनाम	batch_007.json	2b048672052a	गुमनाम → अनाम
 candidate	A	महसूस	batch_007.json	cca6e26b5470	महसूस → अनुभव
-candidate	A	बदौलत	batch_007.json	28494c4c6b89	की बदौलत → के कारण
+candidate	A	बदौलत	batch_007.json	c929e138b27a	की बदौलत → के बल पर
 candidate	A	मुगालता	batch_007.json	cbbf1f1af731	मुगालता → भ्रम
 candidate	A	ज़िक्र	batch_007.json	8652e129d51e	ज़िक्र → उल्लेख
 candidate	A	अजीब	batch_007.json	90fe1b52e7ee	अजीब → विचित्र
 candidate	A	तहत	batch_007.json	f089000491a7	के तहत → के अंतर्गत
 candidate	A	ज़रूर	batch_007.json	b238f512b128	ज़रूर → अवश्य
-candidate	A	नौसिखिया	batch_007.json	ce96e0f54430	नौसिखिया → नवागत
+candidate	A	नौसिखिया	batch_007.json	4448b6669fbc	नौसिखिया → नवसिखुआ
 candidate	A	असली	batch_007.json	ed5583825624	असली → वास्तविक
 candidate	A	बाकी	batch_007.json	5bc1b7ef88eb	बाकी → शेष
 candidate	A	गायब	batch_007.json	b97fa544fcc5	गायब → लुप्त
@@ -147,29 +142,25 @@ candidate	A	खिलाफ	batch_007.json	c1ffa2602c3a	के खिलाफ �
 candidate	A	मेहमान	batch_008.json	120b2065378b	मेहमान → अतिथि
 candidate	A	गवाह	batch_008.json	e9eabc1edde8	गवाह → साक्षी
 candidate	A	जायज़	batch_008.json	0999ac1422f5	जायज़ → उचित
-candidate	A	कंगाल	batch_008.json	0efefb347071	कंगाल → निर्धन
+candidate	A	कंगाल	batch_008.json	0cd0f235c098	कंगाल → दरिद्र
 candidate	A	कारोबार	batch_008.json	13a7019a3331	कारोबार → व्यापार
 candidate	A	ज़हर	batch_008.json	f186e3a24777	ज़हर → विष
-candidate	A	तमाशा	batch_008.json	1914f678b766	तमाशा → नाटक
-candidate	A	पहलु	batch_008.json	dc12b8769b42	पहलु → पक्ष
+candidate	A	तमाशा	batch_008.json	9953922af647	तमाशा → कौतुक
 candidate	A	मामला	batch_008.json	5a9e5bc6647d	मामला → विषय; के मामले में → के विषय में
 candidate	A	नफ़ा	batch_008.json	b4de9fa8cbbb	नफ़ा → लाभ
 candidate	A	हुनर	batch_008.json	7bc2d874a4d4	हुनर → कौशल
 candidate	A	अंदाज़	batch_008.json	01ced7e06992	अंदाज़ → ढंग; अंदाज़ लगाएँ → अनुमान लगाएँ; अंदाज़न → अनुमानतः
-candidate	A	कमाल	batch_008.json	2370144854e5	कमाल → अद्भुत
+candidate	A	कमाल	batch_008.json	91a30d181dd2	कमाल → अद्भुत; का कमाल → का चमत्कार
 candidate	A	करिश्मा	batch_008.json	1bb0d26beace	करिश्मा → चमत्कार
 candidate	A	लायक	batch_008.json	a425fc0b5c83	के लायक → के योग्य
 candidate	A	सदमा	batch_008.json	d0045901d19c	सदमा → आघात
-candidate	A	सलीका	batch_008.json	4e5bedd9d162	सलीका → ढंग
 candidate	A	होशियार	batch_008.json	68b4c82e726e	होशियार → चतुर; होशियार रहें → सावधान रहें
 candidate	A	होशियारी	batch_008.json	63ac4f80d183	होशियारी → चतुराई
-candidate	A	दरसअल	batch_008.json	8888fc73042b	दरसअल → वास्तव में
 candidate	A	शानदार	batch_008.json	22fad8e437cc	शानदार → उत्कृष्ट
 candidate	A	तारीख	batch_008.json	1137733b30f4	तारीख → दिनांक
-candidate	A	बर्बाद	batch_008.json	45b6a6a583d4	बर्बाद → नष्ट
+candidate	A	बर्बाद	batch_008.json	f12286ce3e15	बर्बाद → नष्ट
 candidate	A	मामूली	batch_008.json	032e636ea629	मामूली → साधारण
 candidate	A	वाजिब	batch_008.json	02141d6a692a	वाजिब → उचित
-candidate	A	आईना	batch_008.json	7e318dbb6ee4	आईना → दर्पण
 candidate	A	अख़बार	batch_009.json	241031be3e20	अख़बार → समाचार-पत्र
 candidate	A	मकान	batch_009.json	ad2c9014f225	मकान → घर
 candidate	A	वाकई	batch_009.json	46b7ba32eded	वाकई → सचमुच
@@ -177,16 +168,15 @@ candidate	A	हकीकत	batch_009.json	fdede51e69fd	हकीकत → स�
 candidate	A	खूबसूरत	batch_009.json	25768080a3a5	खूबसूरत → सुंदर
 candidate	A	ज़ोर	batch_009.json	1c7861da6fe4	ज़ोर → बल; ज़ोर लगाना → पूरा बल लगाना
 candidate	A	रफ़्तार	batch_009.json	eecd750d95b1	रफ़्तार → गति; रफ़्तार पकड़ना → गति पकड़ना
-candidate	A	पसंद	batch_009.json	f0d4d8796fe2	पसंद → रुचि
+candidate	A	पसंद	batch_009.json	f8cc854f73c9	पसंद → रुचि; पसंद आना → अच्छा लगना; पसंद करना → चुनना
 candidate	A	अंदरूनी	batch_009.json	5b880928d7c5	अंदरूनी → भीतरी
-candidate	A	एहसास	batch_009.json	bea91638bb70	एहसास → आभास
 candidate	A	किस्म	batch_009.json	047449a1d093	किस्म → प्रकार
 candidate	A	परवाह	batch_009.json	2c6c96ff7b49	परवाह → चिंता
 candidate	A	आज़ादी	batch_009.json	4d1c1728840a	आज़ादी → स्वतंत्रता
 candidate	A	ज़हरीला	batch_009.json	7f3358762420	ज़हरीला → विषैला
 candidate	A	मक़सद	batch_009.json	dc16248d52b2	मक़सद → उद्देश्य
 candidate	A	अंदाज़ा	batch_009.json	c7d63db23672	अंदाज़ा → अनुमान
-candidate	A	अफ़सोस	batch_009.json	9c6855e0d3d9	अफ़सोस → खेद; अफ़सोस करना → खेद करना
+candidate	A	अफ़सोस	batch_009.json	af4a8db08db3	अफ़सोस → खेद; अफ़सोस करना → खेद प्रकट करना
 candidate	A	इस्तीफ़ा	batch_009.json	d600ab3403d2	इस्तीफ़ा → त्यागपत्र; इस्तीफ़ा देना → पद त्यागना
 candidate	A	खामोशी	batch_009.json	e52047d09906	खामोशी → चुप्पी
 candidate	A	गोदाम	batch_010.json	c5243e6a709b	गोदाम → भंडार-गृह
@@ -214,14 +204,14 @@ candidate	A	जोश	batch_010.json	464ddc541073	जोश → उत्सा�
 candidate	A	तोहफा	batch_010.json	c93df5e3b4f8	तोहफा → उपहार
 candidate	A	दस्तखत	batch_010.json	7bbd7954c15f	दस्तखत → हस्ताक्षर
 candidate	A	दुरुस्त	batch_010.json	35d63fa4c552	दुरुस्त → ठीक
-candidate	A	नौबत	batch_011.json	9a73ca9dec7a	नौबत → स्थिति
-candidate	A	फिजूल	batch_011.json	499216ec17d1	फिजूल → व्यर्थ
+candidate	A	नौबत	batch_011.json	d9441a4442e2	नौबत → दुर्दशा
+candidate	A	फिजूल	batch_011.json	e2809267a462	फिजूल → व्यर्थ
 candidate	A	बाकायदा	batch_011.json	c66eddd3582f	बाकायदा → विधिवत
 candidate	A	बेअसर	batch_011.json	89049745d994	बेअसर → प्रभावहीन
 candidate	A	बेकाबू	batch_011.json	dc855b37ddfc	बेकाबू → अनियंत्रित
 candidate	A	बेवजह	batch_011.json	d9da59eb801e	बेवजह → अकारण
 candidate	A	बेशकीमती	batch_011.json	de604c380d1b	बेशकीमती → बहुमूल्य
-candidate	A	रवैया	batch_011.json	6150d9cb18ed	रवैया → व्यवहार
+candidate	A	रवैया	batch_011.json	6e5585c39b61	रवैया → दृष्टिकोण
 candidate	A	लाचारी	batch_011.json	ec5e78d9edba	लाचारी → विवशता
 candidate	A	हामी	batch_011.json	c18d5032e6a4	हामी → सहमति
 candidate	A	हिफ़ाज़त	batch_011.json	c3321943f2a5	हिफ़ाज़त → सुरक्षा; हिफ़ाज़त करना → रक्षा करना
@@ -230,15 +220,14 @@ candidate	A	शुक्रिया	batch_011.json	662f37e5c212	शुक्र
 candidate	A	मुल्क	batch_011.json	73c9e975d9de	मुल्क → देश
 candidate	A	ख़ज़ाना	batch_011.json	cb89e27a00e6	ख़ज़ाना → कोष
 candidate	A	सूद	batch_011.json	8dbbdb524839	सूद → ब्याज; सूद समेत → ब्याज सहित
-candidate	A	क़ाबिल	batch_011.json	fc0757b64106	क़ाबिल → योग्य; क़ाबिलियत → योग्यता
-candidate	A	ख़र्चा	batch_012.json	f458953e362e	ख़र्चा → व्यय; ख़र्चा उठाना → व्यय वहन करना
-candidate	A	परेशान	batch_012.json	518bea2435da	परेशान → चिंतित; परेशान करना → उत्पीड़ित करना
+candidate	A	क़ाबिल	batch_011.json	264b014527d9	क़ाबिल → योग्य; क़ाबिलियत → योग्यता
+candidate	A	परेशान	batch_012.json	0e706caa2c3a	परेशान → चिंतित; परेशान करना → सताना
 candidate	A	परेशानी	batch_012.json	e19108a0306e	परेशानी → कठिनाई
 candidate	A	ख़ुश	batch_012.json	fa79eeba3572	ख़ुश → प्रसन्न; ख़ुश करना → प्रसन्न करना
 candidate	A	ख़ौफ़	batch_012.json	e5612633845f	ख़ौफ़ → भय
 candidate	A	फ़रेब	batch_012.json	174ae0b3ddf8	फ़रेब → छल
 candidate	A	बेवक़ूफ़	batch_012.json	2dabdf18a3b9	बेवक़ूफ़ → मूर्ख
-candidate	A	नादान	batch_012.json	5bee7d6c16ef	नादान → अबोध
+candidate	A	नादान	batch_012.json	e3d15741896f	नादान → अविवेकी; नादान बच्चा → अबोध बच्चा
 candidate	A	ताक़त	batch_012.json	bf5b6d6cf425	ताक़त → शक्ति; ख़रीद की ताक़त → क्रय-शक्ति
 candidate	A	हौसला	batch_012.json	72c2d16668d7	हौसला → उत्साह; हौसला बढ़ाना → उत्साह बढ़ाना
 candidate	A	ख़्वाहिश	batch_012.json	a186d8fb896d	ख़्वाहिश → इच्छा
@@ -249,7 +238,7 @@ candidate	A	उसूल	batch_012.json	71c9433924d9	उसूल → सिद�
 candidate	A	बेसब्र	batch_012.json	5c36aad70e57	बेसब्र → अधीर
 candidate	A	सदी	batch_012.json	3a20ea87d2c1	सदी → शताब्दी
 candidate	A	आख़िरी	batch_012.json	515c312dbc4c	आख़िरी → अंतिम
-candidate	A	काफ़ी	batch_012.json	9b441ce8d2df	काफ़ी → पर्याप्त; काफ़ी हद तक → बहुत सीमा तक; काफ़ी अधिक → बहुत अधिक
+candidate	A	काफ़ी	batch_012.json	f6a203fe7de9	काफ़ी → पर्याप्त; काफ़ी अधिक → बहुत अधिक; काफ़ी हद तक → बड़ी सीमा तक
 candidate	A	मुलाज़िम	batch_013.json	485265e051c7	मुलाज़िम → कर्मचारी
 candidate	A	मालिक	batch_013.json	f13678fb4761	मालिक → स्वामी; मकान मालिक → गृहस्वामी
 candidate	A	नौकर	batch_013.json	b210b1125017	नौकर → सेवक
@@ -257,8 +246,7 @@ candidate	A	मज़दूर	batch_013.json	cf58c2783ace	मज़दूर �
 candidate	A	पेशा	batch_013.json	b61bab979714	पेशा → व्यवसाय; पेशे से → व्यवसाय से
 candidate	A	मुनीम	batch_013.json	2a121d0f516d	मुनीम → लेखाकार
 candidate	A	सौदागर	batch_013.json	ea6f69765cbf	सौदागर → व्यापारी
-candidate	A	हवस	batch_013.json	336220727247	हवस → लालसा
-candidate	A	अफ़रा-तफ़री	batch_013.json	98425a80679b	अफ़रा-तफ़री → भगदड़
+candidate	A	अफ़रा-तफ़री	batch_013.json	caa3dbf3928d	अफ़रा-तफ़री → अव्यवस्था
 candidate	A	आसानी	batch_013.json	13167f098f93	आसानी → सरलता; आसानी से → सरलता से
 candidate	A	हमदर्दी	batch_013.json	7c2b228cdc93	हमदर्दी → सहानुभूति
 candidate	A	दोस्ती	batch_013.json	65dba128c3d4	दोस्ती → मित्रता
@@ -269,37 +257,35 @@ candidate	A	अंजाम	batch_013.json	d29fb3a7cd27	अंजाम → प�
 candidate	A	वजूद	batch_013.json	f3da76d4cfa1	वजूद → अस्तित्व
 candidate	A	ज़िम्मा	batch_013.json	ea316f8340b0	ज़िम्मा → उत्तरदायित्व; ज़िम्मा लेना → उत्तरदायित्व लेना; ज़िम्मा सौंपना → कार्यभार देना
 candidate	A	ताल्लुक़	batch_013.json	72080a850fc4	ताल्लुक़ → संबंध
-candidate	A	तहज़ीब	batch_014.json	4fab2592bb74	तहज़ीब → संस्कृति
+candidate	A	तहज़ीब	batch_014.json	bf7a2b6b5990	तहज़ीब → सभ्यता
 candidate	A	मज़ाक	batch_014.json	c7e404ac094b	मज़ाक → परिहास; मज़ाक उड़ाना → उपहास करना
 candidate	A	मज़ेदार	batch_014.json	5777f7a0595c	मज़ेदार → रोचक
 candidate	A	मशग़ूल	batch_014.json	38799f6392f0	मशग़ूल → व्यस्त
 candidate	A	क़ीमती	batch_014.json	75a5c1dcaa34	क़ीमती → मूल्यवान
-candidate	A	पोशीदा	batch_014.json	4b15f2e3c78a	पोशीदा → छिपा
 candidate	A	मुमकिन	batch_014.json	bf36f676a504	मुमकिन → संभव
 candidate	A	नामुमकिन	batch_014.json	548b6fc3d212	नामुमकिन → असंभव
-candidate	A	ज़रूरतमंद	batch_014.json	6f074ab368e8	ज़रूरतमंद → अभावग्रस्त
-candidate	A	दरअसल	batch_014.json	9b87185e9053	दरअसल → वास्तव में
-candidate	A	बहरहाल	batch_014.json	57b401ae42c2	बहरहाल → फिर भी
+candidate	A	ज़रूरतमंद	batch_014.json	5aa4dec50c75	ज़रूरतमंद → आवश्यकतावान
+candidate	A	दरअसल	batch_014.json	c75aa0123ee8	दरअसल → वास्तव में
+candidate	A	बहरहाल	batch_014.json	41ad65a1d652	बहरहाल → जो भी हो
 candidate	A	ख़ासकर	batch_014.json	5d46d17bb027	ख़ासकर → विशेषकर
 candidate	A	हालाँकि	batch_014.json	676e515f6268	हालाँकि → यद्यपि
-candidate	A	चूँकि	batch_014.json	d50416a848b1	चूँकि → क्योंकि
+candidate	A	चूँकि	batch_014.json	45a81195c882	चूँकि → यतः
 candidate	A	फ़ायदेमंद	batch_014.json	b1a0fc5cacf5	फ़ायदेमंद → लाभदायक
 candidate	A	माहौल	batch_014.json	31efe853812c	माहौल → वातावरण
 candidate	A	तलाश	batch_014.json	6b525675547e	तलाश → खोज; की तलाश में → की खोज में
 candidate	A	हालात	batch_014.json	efe9c3f22c54	हालात → परिस्थितियाँ
-candidate	A	मुक़ाबले	batch_014.json	62598ebc29ca	मुक़ाबले → की तुलना में
+candidate	A	मुक़ाबले	batch_014.json	c9723b819654	के मुक़ाबले → की तुलना में
 candidate	A	जल्द	batch_014.json	da35b18abcab	जल्द → शीघ्र
 candidate	A	बारीकी	batch_014.json	09de6cb8a3f5	बारीकी → सूक्ष्मता
 candidate	A	ताकि	batch_014.json	253681ef95c4	ताकि → जिससे
 candidate	A	शुरुआती	batch_014.json	f4b4727a68b5	शुरुआती → आरंभिक
-candidate	A	ज़बरदस्त	batch_015.json	59ef68f3f284	ज़बरदस्त → प्रबल
+candidate	A	ज़बरदस्त	batch_015.json	e01734f48c04	ज़बरदस्त → असाधारण
 candidate	A	ज़बरदस्ती	batch_015.json	2c2698b7179b	ज़बरदस्ती → बलपूर्वक
-candidate	A	ज़मीनी	batch_015.json	6eb793750a9e	ज़मीनी → धरातल की; ज़मीनी स्तर → धरातल स्तर
+candidate	A	ज़मीनी	batch_015.json	e68b91b064de	ज़मीनी → धरातलीय
 candidate	A	ज़ोरदार	batch_015.json	d2b761e31ccb	ज़ोरदार → प्रबल
 candidate	A	तल्खी	batch_015.json	0a508cd2acb7	तल्खी → कड़वाहट
 candidate	A	बदकिस्मती	batch_015.json	dfee80389ce4	बदकिस्मती → दुर्भाग्य
-candidate	A	बेतुका	batch_015.json	b7b1cec8b7d2	बेतुका → अटपटा
-candidate	A	सफ़ाया	batch_015.json	03d3e9967241	सफ़ाया → पूरा नाश; सफ़ाया करना → पूर्णतः हटाना
+candidate	A	सफ़ाया	batch_015.json	bd4d989457de	सफ़ाया → पूर्ण विनाश; सफ़ाया करना → पूर्णतः हटाना
 candidate	A	ख़ामोश	batch_015.json	d35e4e3feee4	ख़ामोश → शांत; ख़ामोश रहना → चुप रहना
 candidate	A	ख़ूबी	batch_015.json	30c0ec118508	ख़ूबी → विशेषता
 candidate	A	दरकार	batch_015.json	903d1ee2dd80	दरकार → आवश्यकता; की दरकार है → की आवश्यकता है
@@ -318,8 +304,8 @@ candidate	A	मसला	batch_016.json	3972dc323a08	मसला → विष�
 candidate	A	जिला	batch_016.json	105939e4a222	जिला → जनपद
 candidate	A	खत	batch_016.json	70ae23709633	खत → पत्र
 candidate	A	रसीद	batch_016.json	0835542b7511	रसीद → पावती; रसीद काटना → पावती बनाना
-candidate	A	कार्रवाई	batch_016.json	8148dcf07e64	कार्रवाई → कार्यवाही; कानूनी कार्रवाई → विधिक कार्यवाही
-candidate	A	अलावा	batch_016.json	96264019f27a	अलावा → के अतिरिक्त
+candidate	A	कार्रवाई	batch_016.json	a584e50a3fb0	कार्रवाई → कार्यवाही; कार्रवाई → प्रवर्तन क्रिया; कानूनी कार्रवाई → विधिक प्रक्रिया
+candidate	A	अलावा	batch_016.json	3171432babec	के अलावा → के अतिरिक्त
 candidate	A	बिना	batch_016.json	2831c038c50a	इस बिना पर → इस आधार पर
 candidate	A	हकीम	batch_016.json	755a090b5f82	हकीम → वैद्य
 candidate	A	बुखार	batch_016.json	bb70bdd7c21f	बुखार → ज्वर
@@ -327,25 +313,23 @@ candidate	A	दिमाग	batch_016.json	e0863614868a	दिमाग → म�
 candidate	A	चेहरा	batch_016.json	8b1640a5b68d	चेहरा → मुख
 candidate	A	नाश्ता	batch_017.json	fa500cdd7d87	नाश्ता → जलपान
 candidate	A	दरवाजा	batch_017.json	86da6b8a2f27	दरवाजा → द्वार
-candidate	A	दीवार	batch_017.json	6b01500274b6	दीवार → भित्ति
 candidate	A	कारीगर	batch_017.json	2372c129b4d7	कारीगर → शिल्पी
 candidate	A	जानवर	batch_017.json	6e5f03d66e5c	जानवर → पशु
-candidate	A	तेज	batch_017.json	f0dcd82514ca	तेज → तीव्र; तेज धूप → प्रखर धूप; तेज दिमाग → कुशाग्र बुद्धि; तेज करना → बढ़ाना; तेज रफ़्तार → तीव्र गति
+candidate	A	तेज	batch_017.json	72422925015b	तेज → तीव्र; तेज धूप → प्रखर धूप; तेज दिमाग → कुशाग्र बुद्धि; तेज करना → बढ़ाना; तेज रफ़्तार → तीव्र गति
 candidate	A	हराम	batch_017.json	9baf15117f11	हराम → निषिद्ध
 candidate	A	रद्द	batch_017.json	bcb0df37d4c8	रद्द → निरस्त; रद्द करना → निरस्त करना
 candidate	A	बेहिसाब	batch_017.json	45b1f429793b	बेहिसाब → असीमित
-candidate	A	फिराक	batch_017.json	6e9e47a38fae	फिराक → घात
 candidate	A	आलीशान	batch_017.json	41626d4e9b32	आलीशान → भव्य
-candidate	A	बेपरवाह	batch_017.json	e3bafdcffd6a	बेपरवाह → निश्चिंत
+candidate	A	बेपरवाह	batch_017.json	6c39e8b9c23a	बेपरवाह → असावधान
 candidate	A	नाख़ुश	batch_017.json	5f4bb28deaca	नाख़ुश → अप्रसन्न
 candidate	A	क़सूरवार	batch_017.json	79b2df0ddf65	क़सूरवार → दोषी
 candidate	A	ख़ुदग़र्ज़	batch_017.json	c00461101e2c	ख़ुदग़र्ज़ → स्वार्थी
 candidate	A	मसरूफ़	batch_017.json	016709c3993a	मसरूफ़ → व्यस्त
 candidate	A	जुर्माना	batch_compounds_and_legal_admin.json	98e37c833ad6	जुर्माना → अर्थदंड; जुर्माना भरना → अर्थदंड चुकाना; जुर्माना लगाना → अर्थदंड लगाना
-candidate	A	मुक़दमा	batch_compounds_and_legal_admin.json	f6a7d71207fc	मुक़दमा → अभियोग; मुक़दमा दायर करना → वाद प्रस्तुत करना; मुक़दमा लड़ना → वाद लड़ना
-candidate	A	क़ब्ज़ा	batch_compounds_and_legal_admin.json	96365fc14852	क़ब्ज़ा → अधिकार; क़ब्ज़ा करना → अधिकार करना
-candidate	A	इल्ज़ाम	batch_compounds_and_legal_admin.json	f2b5ff6c3cdb	इल्ज़ाम → आरोप; इल्ज़ाम लगाना → आरोप लगाना; इल्ज़ाम लगा → आरोप लगा
-candidate	A	क़सूर	batch_compounds_and_legal_admin.json	cb771147846a	क़सूर → दोष; बे क़सूर → निर्दोष
+candidate	A	मुक़दमा	batch_compounds_and_legal_admin.json	dd46b2b1224f	मुक़दमा → वाद; मुक़दमा → अभियोग; मुक़दमा दायर करना → वाद प्रस्तुत करना; मुक़दमा लड़ना → वाद लड़ना
+candidate	A	क़ब्ज़ा	batch_compounds_and_legal_admin.json	ea67eb7f3e17	क़ब्ज़ा → आधिपत्य; अवैध क़ब्ज़ा → अवैध आधिपत्य; क़ब्ज़ा करना → आधिपत्य करना
+candidate	A	इल्ज़ाम	batch_compounds_and_legal_admin.json	042b08da04af	इल्ज़ाम → आरोप; इल्ज़ाम लगाना → आरोप लगाना; इल्ज़ाम लगा → आरोप लगा
+candidate	A	क़सूर	batch_compounds_and_legal_admin.json	1359d626cff4	क़सूर → दोष
 candidate	A	गुनाह	batch_compounds_and_legal_admin.json	231bd8eb7b04	गुनाह → अपराध; गुनाह करना → अपराध करना
 candidate	A	इंसाफ़	batch_compounds_and_legal_admin.json	d3cab93c0d82	इंसाफ़ → न्याय; इंसाफ़ करना → न्याय करना
 candidate	A	क़ायदा	batch_compounds_and_legal_admin.json	49c7bf094ab1	क़ायदा → नियम; क़ायदे से → नियमानुसार
@@ -355,49 +339,43 @@ candidate	A	हुक्म	batch_compounds_and_legal_admin.json	4acd5a153168	�
 candidate	A	हलफ़नामा	batch_compounds_and_legal_admin.json	c34acc0647b8	हलफ़नामा → शपथ-पत्र; हलफ़नामा देना → शपथ-पत्र देना
 candidate	A	तसदीक़	batch_compounds_and_legal_admin.json	159729975f80	तसदीक़ → पुष्टि; तसदीक़ करना → पुष्टि करना
 candidate	A	मंज़ूरी	batch_compounds_and_legal_admin.json	4603d04fca84	मंज़ूरी → स्वीकृति; मंज़ूरी देना → स्वीकृति देना
-candidate	A	बरख़ास्त	batch_compounds_and_legal_admin.json	a716ad2bb2a9	बरख़ास्त → पदच्युत
+candidate	A	बरख़ास्त	batch_compounds_and_legal_admin.json	5b95b31a6c9c	बरख़ास्त → पदच्युत; बरख़ास्त → निरस्त
 candidate	A	रेहन	batch_compounds_and_legal_admin.json	33f4f134cb09	रेहन → बंधक; रेहन रखना → बंधक रखना
 candidate	A	रियायत	batch_compounds_and_legal_admin.json	5a44b43d55a7	रियायत → छूट; रियायत देना → छूट देना
 candidate	A	कैंची	batch_rulings_01.json	bfafcabd7bba	कैंची → कतरनी
 candidate	A	हवाला	batch_wave2_001.json	397cf9b933f0	हवाला → संदर्भ; हवाला कारोबार → अवैध धन-अंतरण
 candidate	A	वकालतनामा	batch_wave2_001.json	8f27ae4e12c5	वकालतनामा → अधिवक्ता-पत्र
 candidate	A	किफ़ायती	batch_wave2_001.json	4d8594692ce7	किफ़ायती → मितव्ययी
-candidate	A	बर्ख़ास्त	batch_wave2_001.json	a176b2567643	बर्ख़ास्त → पदच्युत
 candidate	A	तरक़्क़ी	batch_wave2_001.json	71a304015f75	तरक़्क़ी → उन्नति; तरक़्क़ी करना → उन्नति करना
 candidate	A	नफ़रत	batch_wave2_001.json	1bf1cedfbc42	नफ़रत → घृणा; नफ़रत करना → घृणा करना
 candidate	A	अर्ज़	batch_wave2_001.json	80968e6797a3	अर्ज़ → निवेदन
-candidate	A	क़बूल	batch_wave2_001.json	48ab1443ebe4	क़बूल → स्वीकार; क़बूल करना → स्वीकार करना; क़बूलनामा → स्वीकृति-पत्र
+candidate	A	क़बूल	batch_wave2_001.json	0b985b2bc2bf	क़बूल → स्वीकार; क़बूल करना → स्वीकार करना; क़बूलनामा → अपराध-स्वीकृति पत्र
 candidate	A	ताल्लुक़ा	batch_wave2_001.json	5204cf61bdec	ताल्लुक़ा → उपखंड
 candidate	A	रक़बा	batch_wave2_001.json	0b8403b06d13	रक़बा → क्षेत्रफल
-candidate	A	ग़ैरक़ानूनी	batch_wave2_001.json	f6ee0b9ac8d0	ग़ैरक़ानूनी → अवैध
 candidate	A	ख़ासियत	batch_wave2_001.json	586f4bda596e	ख़ासियत → विशेषता
 candidate	A	तबादला	batch_wave2_001.json	adbee4938e9f	तबादला → स्थानांतरण
 candidate	A	गुमराह	batch_wave2_001.json	36c4db698660	गुमराह → भ्रमित
 candidate	A	इश्तहार	batch_wave2_001.json	3e24c5373e7b	इश्तहार → विज्ञापन
-candidate	A	जारी	batch_wave2_001.json	8c30e6e01450	जारी → निर्गत; जारी करना → निर्गत करना; जारी रखना → चालू रखना; जारी है → चालू है; जारी करना → प्रकाशित करना
-candidate	A	गंदगी	batch_wave2_002.json	1a261c44380f	गंदगी → मलिनता
-candidate	A	नापसंद	batch_wave2_002.json	539cff1d1a8f	नापसंद → अप्रिय
+candidate	A	गंदगी	batch_wave2_002.json	ef1288638d3f	गंदगी → अस्वच्छता
 candidate	A	बेकारी	batch_wave2_002.json	7bad6b2552e9	बेकारी → आजीविकाहीनता
-candidate	A	बेक़सूर	batch_wave2_002.json	2d528e925d79	बेक़सूर → निर्दोष
+candidate	A	बेक़सूर	batch_wave2_002.json	123ae0c0c965	बेक़सूर → निर्दोष
 candidate	A	हमदर्द	batch_wave2_002.json	de8698bf672c	हमदर्द → हितैषी
 candidate	A	तरफ़दार	batch_wave2_002.json	1d13e9179078	तरफ़दार → पक्षधर
 candidate	A	दग़ाबाज़	batch_wave2_002.json	a05f2d1463a3	दग़ाबाज़ → विश्वासघाती
 candidate	A	ख़बरदार	batch_wave2_002.json	218242f936a3	ख़बरदार → सावधान
 candidate	A	ज़िद	batch_wave2_002.json	6a3fb7d4c807	ज़िद → हठ; ज़िद करना → हठ करना
-candidate	A	बरबाद	batch_wave2_002.json	bda5694e1586	बरबाद → नष्ट
 candidate	A	ज़ात	batch_wave2_002.json	180dcb19094a	ज़ात → जाति
 candidate	A	निशान	batch_wave2_002.json	0ba6e8860d4a	निशान → चिह्न; चुनाव निशान → चुनाव चिह्न; निशान लगाना → चिह्न लगाना
 candidate	A	क़ायम	batch_wave2_002.json	6daf1be8f985	क़ायम → स्थापित; क़ायम रखना → बनाए रखना
 candidate	A	क़ातिल	batch_wave2_002.json	af878f77d2d3	क़ातिल → हत्यारा
-candidate	A	गुमान	batch_wave2_002.json	c4b34949eab7	गुमान → भ्रम
+candidate	A	गुमान	batch_wave2_002.json	08c97c7b018d	गुमान → अभिमान; गुमान भी → अनुमान भी
 candidate	A	ख़ता	batch_wave2_002.json	dd22b1d02988	ख़ता → भूल
-candidate	A	जादू	batch_wave2_002.json	55d36932200d	जादू → चमत्कार
+candidate	A	जादू	batch_wave2_002.json	e66f17ebc619	जादू → इंद्रजाल; कोई जादू → कोई चमत्कार
 candidate	A	सुस्त	batch_wave2_003.json	3a4d5495fe3a	सुस्त → मंद; सुस्त पड़ना → धीमा पड़ना
-candidate	A	सुस्ती	batch_wave2_003.json	3d170c5dea76	सुस्ती → मंदी; सुस्ती दूर करना → आलस्य हटाना
 candidate	A	पेशकश	batch_wave2_003.json	1e53eca10a76	पेशकश → प्रस्ताव; पेशकश ठुकराना → प्रस्ताव अस्वीकार करना
-candidate	A	पहलू	batch_wave2_003.json	427bcfd12379	पहलू → पक्ष
+candidate	A	पहलू	batch_wave2_003.json	8fe1dfa3ac20	पहलू → पक्ष
 candidate	A	रास्ता	batch_wave2_003.json	df2ac206c175	रास्ता → मार्ग; रास्ता निकालना → उपाय खोजना
-candidate	A	मद	batch_wave2_003.json	8ee9b164dc63	मद → शीर्षक
+candidate	A	मद	batch_wave2_003.json	d33cb6f4da71	मद → शीर्ष
 candidate	A	रसद	batch_wave2_003.json	f48cbc101bf1	रसद → खाद्य आपूर्ति
 candidate	A	नज़रिया	batch_wave2_003.json	7bb0101c0c55	नज़रिया → दृष्टिकोण; नज़रिया रखना → दृष्टिकोण रखना
 candidate	A	सुराग़	batch_wave2_003.json	35c54c6fddd2	सुराग़ → संकेत; सुराग़ लगाना → पता लगाना
@@ -405,13 +383,13 @@ candidate	A	दर्ज	batch_wave2_004.json	584be5c1820f	दर्ज → अ�
 candidate	A	आबादी	batch_wave2_004.json	1a26dbd73009	आबादी → जनसंख्या; आबादी भूमि → बस्ती की भूमि
 candidate	A	क़तार	batch_wave2_004.json	adc1e36c4dfa	क़तार → पंक्ति; क़तार में → पंक्ति में
 candidate	A	दबदबा	batch_wave2_004.json	71497d9ba346	दबदबा → प्रभुत्व; दबदबा बनाना → प्रभुत्व स्थापित करना
-candidate	A	गुज़र	batch_wave2_004.json	0050c3af1e87	गुज़र → निर्वाह
+candidate	A	गुज़र	batch_wave2_004.json	f1ca7399ab49	गुज़र-बसर → जीवन-निर्वाह
 candidate	A	बरी	batch_wave2_004.json	d5d6eb76cba6	बरी → दोषमुक्त; बरी होना → दोषमुक्त होना
 candidate	A	फ़रमान	batch_wave2_004.json	6a1273ba2f54	फ़रमान → आदेश; फ़रमान सुनाना → आदेश सुनाना
 candidate	A	मुजरिम	batch_wave2_004.json	d1f36dcac14a	मुजरिम → अपराधी; मुजरिम ठहराना → दोषी ठहराना
-candidate	A	हक़दार	batch_wave2_004.json	18b9c1d20929	हक़दार → अधिकारी; असली हक़दार → वास्तविक पात्र
+candidate	A	हक़दार	batch_wave2_004.json	6fa9cea800fb	हक़दार → पात्र; असली हक़दार → वास्तविक पात्र
 candidate	A	मायने	batch_wave2_005.json	afa1771de9c0	के मायने → का अर्थ; मायने रखना → महत्त्व रखना
-candidate	A	कमतर	batch_wave2_005.json	8e5fca6c0377	कमतर → हीन; कमतर प्रतिफल → न्यूनतर प्रतिफल
+candidate	A	कमतर	batch_wave2_005.json	f15848ce3a45	कमतर → न्यूनतर; कमतर प्रतिफल → न्यूनतर प्रतिफल
 candidate	A	दोबारा	batch_wave2_005.json	26bfe1750ecd	दोबारा → पुनः
 candidate	A	फ़िलहाल	batch_wave2_005.json	927735974f52	फ़िलहाल → अभी
 candidate	A	बारिश	batch_wave2_005.json	90b99d0d4d01	बारिश → वर्षा; पैसों की बारिश → धन-वर्षा
@@ -427,8 +405,7 @@ candidate	A	चाबी	batch_wave2_006.json	8b47345bf6d6	चाबी → क�
 candidate	A	जिस्म	batch_wave2_006.json	575a5eb78e0b	जिस्म → शरीर
 candidate	A	फर्ज	batch_wave2_006.json	4704d36a12e2	फर्ज → कर्तव्य
 candidate	A	बेशक	batch_wave2_006.json	8ed42cf4f01f	बेशक → निस्संदेह
-candidate	A	मर्जी	batch_wave2_006.json	4c4d20894629	मर्जी → इच्छा
-candidate	A	मोहर	batch_wave2_006.json	1d407cbdf039	मोहर → छाप
+candidate	A	मर्जी	batch_wave2_006.json	982705506b58	मर्जी → इच्छा
 candidate	A	यतीम	batch_wave2_006.json	a3a9a66e1d97	यतीम → अनाथ
 candidate	A	शराब	batch_wave2_006.json	6c639a20d01d	शराब → मदिरा
 candidate	A	क़तई	batch_wave2_007.json	2f10d706b3cd	क़तई → कदापि
@@ -439,7 +416,6 @@ candidate	A	रिहाई	batch_wave2_008.json	1884f387d5c4	रिहाई �
 candidate	A	सरहद	batch_wave2_008.json	93ee97e79f94	सरहद → सीमा
 candidate	A	पैदावार	batch_wave2_008.json	f5ec8d42a932	पैदावार → उपज
 candidate	A	अग़वा	batch_wave2_008.json	77c60b349223	अग़वा → अपहरण
-candidate	A	फ़रार	batch_wave2_008.json	02bf9b51cab1	फ़रार → भागा हुआ
 candidate	A	बालिग़	batch_wave2_008.json	baaa49e0bac7	बालिग़ → वयस्क
 candidate	A	मुलाक़ात	batch_wave2_008.json	16c022f80ff2	मुलाक़ात → भेंट
 candidate	A	जायज़ा	batch_wave2_008.json	109a22d7cad2	जायज़ा → आकलन; जायज़ा लेना → आकलन करना
@@ -452,7 +428,7 @@ candidate	A	मुद्दा	batch_wave2_008.json	a7f2b7caab17	मुद्द
 candidate	A	दिक्कत	batch_wave2_008.json	e15725d2c92f	दिक्कत → कठिनाई
 candidate	A	आफ़त	batch_wave2_009.json	7c9aa87e6aaa	आफ़त → विपत्ति; आफ़त मोल लेना → संकट मोल लेना
 candidate	A	आइंदा	batch_wave2_009.json	2b8ea2da98cb	आइंदा → आगे से; आइंदा से → आगे से
-candidate	A	इत्मीनान	batch_wave2_009.json	cbb6c1e1f3ea	इत्मीनान → संतोष
+candidate	A	इत्मीनान	batch_wave2_009.json	4b5553bbfd62	इत्मीनान → धैर्य; इत्मीनान से → धैर्यपूर्वक
 candidate	A	एहसान	batch_wave2_009.json	78357b239818	एहसान → उपकार; एहसान जताना → उपकार गिनाना
 candidate	A	ऐब	batch_wave2_009.json	a62089eba091	ऐब → दोष
 candidate	A	गंदा	batch_wave2_009.json	b4ed56e8dbef	गंदा → मैला
@@ -460,17 +436,16 @@ candidate	A	ग़लतफ़हमी	batch_wave2_009.json	6930a45d1582	ग़
 candidate	A	तरकीब	batch_wave2_009.json	c015d37667b4	तरकीब → युक्ति
 candidate	A	बुज़ुर्ग	batch_wave2_009.json	5c280debe13b	बुज़ुर्ग → वृद्ध
 candidate	A	मददगार	batch_wave2_009.json	baa056c39104	मददगार → सहायक
-candidate	A	मासूम	batch_wave2_009.json	4fb1592cc35f	मासूम → निर्दोष
+candidate	A	मासूम	batch_wave2_009.json	2cf465631fd0	मासूम → निर्दोष; मासूम बच्चा → अबोध बच्चा
 candidate	A	मज़हबी	batch_wave2_009.json	245fd066a68e	मज़हबी → धार्मिक
 candidate	A	मनहूस	batch_wave2_009.json	c2d56ce6c245	मनहूस → अशुभ
-candidate	A	महफ़िल	batch_wave2_009.json	b45968b90ab7	महफ़िल → सभा
+candidate	A	महफ़िल	batch_wave2_009.json	a6d9be9f9a42	महफ़िल → गोष्ठी
 candidate	A	शख़्स	batch_wave2_009.json	bc38e0b8ff02	शख़्स → व्यक्ति
 candidate	A	सलूक	batch_wave2_009.json	26e024647ba0	सलूक → व्यवहार
 candidate	A	दख़ल	batch_wave2_010.json	cd52c220bfe7	दख़ल → हस्तक्षेप; दख़ल देना → हस्तक्षेप करना
 candidate	A	ग़ुरबत	batch_wave2_010.json	27d06f62eb04	ग़ुरबत → निर्धनता
 candidate	A	इमदाद	batch_wave2_010.json	880517a6a030	इमदाद → सहायता
 candidate	A	नज़दीक	batch_wave2_011.json	8da0f31228d7	नज़दीक → निकट
-candidate	A	परदा	batch_wave2_011.json	ecefc193dc0e	परदा → आवरण; परदा फ़ाश करना → भंडाफोड़ करना
 candidate	A	चालाक	batch_wave2_011.json	ce6b09730dec	चालाक → चतुर
 candidate	A	नक्शा	batch_wave2_011.json	d03904fb8625	नक्शा → मानचित्र; मकान का नक्शा → भवन का रेखाचित्र
 candidate	A	जश्न	batch_wave2_011.json	e42f392a03dd	जश्न → उत्सव; जश्न मनाना → उत्सव मनाना
@@ -482,21 +457,20 @@ candidate	A	महज़	batch_wave2_011.json	3bf3b16b4359	महज़ → क�
 candidate	A	यक़ीनन	batch_wave2_011.json	6541ad6953f8	यक़ीनन → निश्चय ही
 candidate	A	मुख़्तसर	batch_wave2_011.json	e37b42688e76	मुख़्तसर → संक्षिप्त
 candidate	A	आगाह	batch_wave2_012.json	13b6b0a0072d	आगाह → सचेत
-candidate	A	आज़माइश	batch_wave2_012.json	08a6f3083194	आज़माइश → परीक्षा
 candidate	A	इंसानी	batch_wave2_012.json	b5311ffb9193	इंसानी → मानवीय
 candidate	A	इब्तिदाई	batch_wave2_012.json	1cba0f789805	इब्तिदाई → आरंभिक
 candidate	A	कश्ती	batch_wave2_012.json	48e93f1e46e5	कश्ती → नौका
-candidate	A	ख़ानदानी	batch_wave2_012.json	b3844eb56a24	ख़ानदानी → पारिवारिक
+candidate	A	ख़ानदानी	batch_wave2_012.json	5a884899fcd3	ख़ानदानी → पैतृक
 candidate	A	ख़ुदकुशी	batch_wave2_012.json	611b8795d179	ख़ुदकुशी → आत्महत्या
 candidate	A	जलसा	batch_wave2_012.json	f55088466012	जलसा → समारोह
 candidate	A	दुश्मनी	batch_wave2_012.json	99bd91a05944	दुश्मनी → शत्रुता
 candidate	A	देहात	batch_wave2_012.json	ffe4ac1fc3d3	देहात → ग्रामीण क्षेत्र
 candidate	A	नुमाइश	batch_wave2_012.json	890f72f93b52	नुमाइश → प्रदर्शनी
 candidate	A	तनहा	batch_wave2_012.json	df12884bd2b3	तनहा → अकेला
-candidate	A	पाबंद	batch_wave2_012.json	6159df83c4af	पाबंद → बाध्य; समय का पाबंद → समय का पालक
+candidate	A	पाबंद	batch_wave2_012.json	c53c7e24d6f3	पाबंद → बाध्य; समय का पाबंद → समयनिष्ठ
 candidate	A	मुनासिब	batch_wave2_012.json	58aa4b6f0999	मुनासिब → उपयुक्त
 candidate	A	गफलत	batch_wave2_013.json	0a01da2c6185	गफलत → असावधानी
-candidate	A	मुबारक	batch_wave2_013.json	1e670e0af3c7	मुबारक → शुभ
+candidate	A	मुबारक	batch_wave2_013.json	97bd3986df8e	मुबारक → शुभ; मुबारक हो → बधाई हो
 candidate	A	यादगार	batch_wave2_013.json	d8b0619f7e55	यादगार → स्मरणीय
 candidate	A	लुत्फ़	batch_wave2_013.json	792a5ef7e031	लुत्फ़ → आनंद; लुत्फ़ उठाना → आनंद लेना
 candidate	A	आसमानी	batch_wave2_013.json	f2dc6c523cfb	आसमानी → आकाशीय; आसमानी रंग → नीला रंग
@@ -508,22 +482,19 @@ candidate	A	नज़ारा	batch_wave2_015.json	20e9e1a00f54	नज़ार
 candidate	A	आहिस्ता	batch_wave2_015.json	8343de9c6d57	आहिस्ता → धीरे
 candidate	A	अजनबी	batch_wave2_015.json	bf28c9ccd147	अजनबी → अपरिचित
 candidate	A	यार	batch_wave2_015.json	2eadc386e09a	यार → मित्र
-candidate	A	सरग़ना	batch_wave2_015.json	5f3cf2923c41	सरग़ना → मुखिया
-candidate	A	बरकत	batch_wave2_015.json	3427476d1101	बरकत → वृद्धि
+candidate	A	सरग़ना	batch_wave2_015.json	3fa716104816	सरग़ना → सूत्रधार
+candidate	A	बरकत	batch_wave2_015.json	43bd7932aad8	बरकत → समृद्धि
 candidate	A	फरिश्ता	batch_wave2_016.json	c12d40d72907	फरिश्ता → देवदूत
 candidate	A	वहशी	batch_wave2_016.json	db473bc3b0ea	वहशी → बर्बर
 candidate	A	हुज़ूर	batch_wave2_016.json	cc1c72ddf69a	हुज़ूर → श्रीमान
 candidate	A	दोग़ला	batch_wave2_016.json	467b7c4ef4ff	दोग़ला → दोमुँहा
-candidate	A	मरज़ी	batch_wave2_017.json	6965b1b264bc	मरज़ी → इच्छा
 candidate	A	मद्देनज़र	batch_wave2_017.json	7025a9c369ed	के मद्देनज़र → को देखते हुए
-candidate	A	क़ाबिलीयत	batch_wave2_017.json	56d56bc45dc3	क़ाबिलीयत → योग्यता
 candidate	A	रोज़ी	batch_wave2_017.json	896bcd2b194f	रोज़ी → जीविका
 candidate	A	हज़्म	batch_wave2_017.json	2afb19f3a823	हज़्म करना → पचाना
 candidate	A	तपेदिक़	batch_wave2_017.json	8d7b459a4549	तपेदिक़ → क्षय रोग
 candidate	A	नब्ज़	batch_wave2_017.json	2842c4bda894	नब्ज़ → नाड़ी; की नब्ज़ पकड़ → की दशा भाँप
 candidate	A	बलग़म	batch_wave2_017.json	6e71f84585b1	बलग़म → कफ
 candidate	A	क़िला	batch_wave2_017.json	4c5f3083e2bd	क़िला → दुर्ग
-candidate	A	क़ब्र	batch_wave2_017.json	6be985d5925b	क़ब्र → समाधि
 candidate	A	ज़र्रा	batch_wave2_017.json	a577ecf89fdc	ज़र्रा → कण
 candidate	A	अजब	batch_wave2_018.json	47de59857957	अजब → विचित्र
 candidate	A	ख़राश	batch_wave2_018.json	1c80cb22aa9d	ख़राश → खरोंच
@@ -531,7 +502,6 @@ candidate	A	गर्द	batch_wave2_018.json	7dc5d481df26	गर्द → ध�
 candidate	A	गिरफ़्त	batch_wave2_018.json	cd8153503ed3	गिरफ़्त → पकड़
 candidate	A	गिरह	batch_wave2_018.json	5657d3d342e9	गिरह → गाँठ
 candidate	A	हिरासत	batch_wave2_019.json	46db55f55d5c	हिरासत → अभिरक्षा
-candidate	A	मुलज़िम	batch_wave2_019.json	8a6740b98c0e	मुलज़िम → अभियुक्त
 candidate	A	जुर्म	batch_wave2_019.json	96da527af580	जुर्म → अपराध
 candidate	A	मुआहिदा	batch_wave2_019.json	89edcdd9f122	मुआहिदा → अनुबंध
 candidate	A	मुलतवी	batch_wave2_019.json	1e7abb2963cf	मुलतवी → स्थगित
@@ -539,7 +509,6 @@ candidate	A	मुक़र्रर	batch_wave2_019.json	8536ce374fb0	मुक
 candidate	A	मुआयना	batch_wave2_019.json	d0843bf35d8e	मुआयना → निरीक्षण
 candidate	A	काश्तकार	batch_wave2_019.json	110c8e5d71bd	काश्तकार → कृषक
 candidate	A	महकमा	batch_wave2_019.json	d5c56060ccd2	महकमा → विभाग
-candidate	A	सुबूत	batch_wave2_019.json	71f204be29fb	सुबूत → प्रमाण
 candidate	A	बरक़रार	batch_wave2_019.json	e1a78400ae2b	बरक़रार → यथावत
 candidate	A	इरादतन	batch_wave2_019.json	fa913191c2f3	इरादतन → जान-बूझकर
 candidate	A	फ़ीसद	batch_wave2_019.json	36f79e3613c1	फ़ीसद → प्रतिशत
@@ -547,23 +516,21 @@ candidate	A	लिहाज़ा	batch_wave2_019.json	8af5ee5a1006	लिहा
 candidate	A	मसलन	batch_wave2_019.json	ad5ba4b9b1f7	मसलन → उदाहरण के लिए
 candidate	A	उमूमन	batch_wave2_019.json	e1037cb7169d	उमूमन → सामान्यतः
 candidate	A	तक़रीबन	batch_wave2_019.json	d2c3126baf56	तक़रीबन → लगभग
-candidate	A	कमोबेश	batch_wave2_019.json	70db06f44e17	कमोबेश → न्यूनाधिक
+candidate	A	कमोबेश	batch_wave2_019.json	c564e60628a4	कमोबेश → लगभग
 candidate	A	मुकम्मल	batch_wave2_019.json	d30b2dd4bc95	मुकम्मल → पूर्ण
 candidate	A	महफ़ूज़	batch_wave2_020.json	88e1fdeb4fa6	महफ़ूज़ → सुरक्षित
 candidate	A	इंतक़ाम	batch_wave2_020.json	f005f97a154b	इंतक़ाम → प्रतिशोध
 candidate	A	इत्तिफ़ाक़	batch_wave2_020.json	58a56780ad06	इत्तिफ़ाक़ → संयोग
-candidate	A	इलज़ाम	batch_wave2_020.json	ff68f26667a1	इलज़ाम → आरोप; इलज़ाम लगाना → आरोप लगाना
 candidate	A	ईजाद	batch_wave2_020.json	29e036a6bc89	ईजाद → आविष्कार
 candidate	A	क़ुदरत	batch_wave2_020.json	dff6d2ae1b0e	क़ुदरत → प्रकृति
 candidate	A	कामयाबी	batch_wave2_020.json	48bc8d9bd9ac	कामयाबी → सफलता
 candidate	A	ख़िदमत	batch_wave2_020.json	ec078acba79e	ख़िदमत → सेवा
 candidate	A	ख़ैरात	batch_wave2_020.json	1fc27bf88dbc	ख़ैरात → भिक्षा
-candidate	A	गिरोह	batch_wave2_020.json	5a8b499ad6e4	गिरोह → दल
 candidate	A	ताज्जुब	batch_wave2_020.json	533513408452	ताज्जुब → आश्चर्य
 candidate	A	दास्तान	batch_wave2_020.json	42b32948137b	दास्तान → कथा
 candidate	A	दुश्वार	batch_wave2_020.json	7f11f00eba30	दुश्वार → कठिन
 candidate	A	नसीहत	batch_wave2_020.json	6a6e9375f6a8	नसीहत → सीख
-candidate	A	पनाह	batch_wave2_020.json	21caab7e895a	पनाह → शरण; पनाह माँगना → त्राहि करना
+candidate	A	पनाह	batch_wave2_020.json	45d26a500973	पनाह → शरण; पनाह माँगना → शरण माँगना; पनाह माँगना → त्राहि-त्राहि करना
 candidate	A	पैग़ाम	batch_wave2_020.json	4cbe0272766c	पैग़ाम → संदेश
 candidate	A	फ़ेहरिस्त	batch_wave2_020.json	ddedab6e1a98	फ़ेहरिस्त → सूची
 candidate	A	बाशिंदा	batch_wave2_020.json	54b4056062d6	बाशिंदा → निवासी
@@ -580,13 +547,11 @@ candidate	A	गुनहगार	batch_wave2_021.json	b8878e2b980b	गुनह
 candidate	A	मायूसी	batch_wave2_021.json	bf3076b049f8	मायूसी → निराशा
 candidate	A	मातम	batch_wave2_021.json	a588c5df90fd	मातम → शोक
 candidate	A	रूबरू	batch_wave2_021.json	9f30c116f50e	के रूबरू → के सम्मुख
-candidate	A	लमहा	batch_wave2_021.json	0da91fd73ca7	लमहा → क्षण
 candidate	A	इस्तक़बाल	batch_wave2_022.json	a6be19470c15	इस्तक़बाल → स्वागत
-candidate	A	कारिंदा	batch_wave2_022.json	49aeb7ecd27e	कारिंदा → कर्मचारी
+candidate	A	कारिंदा	batch_wave2_022.json	c9f8361868bd	कारिंदा → प्रतिनिधि
 candidate	A	ताउम्र	batch_wave2_022.json	1df118dcb37f	ताउम्र → जीवन भर
 candidate	A	परिंदा	batch_wave2_022.json	6bec2d2edb95	परिंदा → पक्षी
 candidate	A	पैदाइशी	batch_wave2_022.json	915548c05ad0	पैदाइशी → जन्मजात
-candidate	A	फ़ज़ूल	batch_wave2_022.json	7a76d33c76e8	फ़ज़ूल → व्यर्थ
 candidate	A	बख़ूबी	batch_wave2_022.json	5daac498ba0f	बख़ूबी → भली-भाँति
 candidate	A	मल्लाह	batch_wave2_022.json	ea4925b5c78d	मल्लाह → नाविक
-candidate	B	बाज़ार	batch_001b_keep_as_is.json	2902da89d46d	बाज़ार → विपणि (Market); सब्ज़ी का बाज़ार → शाक का हाट; शेयर बाज़ार → अंश विपणि (Market); बाज़ार भाव → विपणि (Market) मूल्य; काला बाज़ार → अवैध विपणि (Market)
+candidate	B	बाज़ार	batch_001b_keep_as_is.json	790e703494a6	बाज़ार → विपणि (Market); सब्ज़ी का बाज़ार → शाक का हाट; शेयर बाज़ार → अंश विपणि (Stock Market); बाज़ार भाव → विपणि मूल्य (Market Price); काला बाज़ार → अवैध विपणि (Black Market)

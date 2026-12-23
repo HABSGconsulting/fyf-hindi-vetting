@@ -455,19 +455,20 @@
     "replace": [
      [
       "कारिंदा",
-      "कर्मचारी"
+      "प्रतिनिधि"
      ],
      [
       "कारिंदे",
-      "कर्मचारी"
+      "प्रतिनिधि"
      ],
      [
       "कारिंदों",
-      "कर्मचारियों"
+      "प्रतिनिधियों"
      ]
     ],
     "alternatives": [
-     "सेवक"
+     "अभिकर्ता",
+     "दूत"
     ],
     "agreement_check": false,
     "examples": [
@@ -985,53 +986,6 @@
     "agreement_check": false,
     "examples": [
      "यह उसका पैदाइशी गुण है।"
-    ],
-    "counterexamples": [],
-    "counterexample_needed": true
-   }
-  ],
-  "variants": [],
-  "provenance": {
-   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
-   "license": "MIT; internally written text",
-   "etymology_verified": true,
-   "date": "2026-12-22"
-  }
- },
- {
-  "lemma": "फ़ज़ूल",
-  "origin": "fa-cls",
-  "homograph": false,
-  "domain": [
-   "everyday",
-   "news",
-   "literature"
-  ],
-  "status": "draft",
-  "senses": [
-   {
-    "id": "फ़ज़ूल.1",
-    "when": {
-     "allow_gap_tokens": [
-      "ही",
-      "भी",
-      "नहीं",
-      "तो"
-     ]
-    },
-    "pos": "adjective",
-    "replace": [
-     [
-      "फ़ज़ूल",
-      "व्यर्थ"
-     ]
-    ],
-    "alternatives": [
-     "निरर्थक"
-    ],
-    "agreement_check": false,
-    "examples": [
-     "फ़ज़ूल बातों में समय न गँवाएँ।"
     ],
     "counterexamples": [],
     "counterexample_needed": true

@@ -26,11 +26,11 @@
     "replace": [
      [
       "मगर",
-      "पर"
+      "किंतु"
      ]
     ],
     "alternatives": [
-     "किंतु"
+     "परंतु"
     ],
     "agreement_check": false,
     "examples": [
@@ -322,7 +322,7 @@
  {
   "lemma": "ज़रा",
   "origin": "ar",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -337,6 +337,68 @@
       "भी",
       "नहीं",
       "तो"
+     ],
+     "next_any": [
+      "सोचिए",
+      "सोचें",
+      "सोचो",
+      "देखिए",
+      "देखें",
+      "बताइए",
+      "रुकिए",
+      "रुकें",
+      "ठहरिए",
+      "ठहरें"
+     ],
+     "not_within": [
+      "ज़रा सा",
+      "ज़रा सी",
+      "ज़रा से"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "ज़रा",
+      "तनिक"
+     ]
+    ],
+    "alternatives": [
+     "कृपया"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "ज़रा सोचिए।"
+    ],
+    "counterexamples": [
+     "ज़रा सी चूक भारी पड़ती है।"
+    ]
+   },
+   {
+    "id": "ज़रा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "सोचिए",
+      "सोचें",
+      "सोचो",
+      "देखिए",
+      "देखें",
+      "बताइए",
+      "रुकिए",
+      "रुकें",
+      "ठहरिए",
+      "ठहरें"
+     ],
+     "not_within": [
+      "ज़रा सा",
+      "ज़रा सी",
+      "ज़रा से"
      ]
     },
     "pos": "adverb",
@@ -346,15 +408,48 @@
       "थोड़ा"
      ]
     ],
-    "alternatives": [
-     "तनिक"
-    ],
+    "alternatives": [],
     "agreement_check": false,
     "examples": [
-     "फ़ैसले से पहले ज़रा रुकें।"
+     "इसमें ज़रा जोखिम है।"
     ],
-    "counterexamples": [],
-    "counterexample_needed": true
+    "counterexamples": [
+     "ज़रा सोचिए।"
+    ]
+   },
+   {
+    "id": "ज़रा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ज़रा सा",
+      "थोड़ा सा"
+     ],
+     [
+      "ज़रा सी",
+      "थोड़ी सी"
+     ],
+     [
+      "ज़रा से",
+      "थोड़े से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ज़रा सी चूक भारी पड़ती है।"
+    ],
+    "counterexamples": [
+     "ज़रा सोचिए।"
+    ]
    }
   ],
   "variants": [],
@@ -588,7 +683,11 @@
      "next_any": [
       "और",
       "व",
-      "राशि"
+      "राशि",
+      "रकम"
+     ],
+     "not_within": [
+      "असल में"
      ]
     },
     "pos": "noun",
@@ -596,10 +695,6 @@
      [
       "असल",
       "मूलधन"
-     ],
-     [
-      "असलों",
-      "मूलधनों"
      ]
     ],
     "alternatives": [
@@ -625,7 +720,11 @@
      "not_next_any": [
       "और",
       "व",
-      "राशि"
+      "राशि",
+      "रकम"
+     ],
+     "not_within": [
+      "असल में"
      ]
     },
     "pos": "adjective",
@@ -644,6 +743,32 @@
     ],
     "counterexamples": [
      "असल और ब्याज दोनों चुकाए।"
+    ]
+   },
+   {
+    "id": "असल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "असल में",
+      "वास्तव में"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "असल में शुल्क अधिक है।"
+    ],
+    "counterexamples": [
+     "असल बात कुछ और है।"
     ]
    }
   ],
@@ -1698,7 +1823,7 @@
  {
   "lemma": "ताज़ा",
   "origin": "fa",
-  "homograph": false,
+  "homograph": true,
   "domain": [
    "everyday",
    "finance"
@@ -1715,37 +1840,85 @@
       "तो"
      ],
      "not_next_any": [
-      "सब्ज़ी"
+      "सब्ज़ी",
+      "सब्ज़ियाँ",
+      "फल",
+      "हवा",
+      "दूध",
+      "भोजन",
+      "पानी"
      ]
     },
     "pos": "adjective",
     "replace": [
      [
       "ताज़ा",
-      "नया"
-     ],
-     [
-      "ताज़े",
-      "नये"
+      "नवीन"
      ],
      [
       "ताज़ी",
-      "नयी"
+      "नवीन"
+     ],
+     [
+      "ताज़े",
+      "नवीन"
      ]
     ],
     "alternatives": [
-     "नवीन"
+     "नवीनतम"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "ताज़ा आँकड़े देखें।"
     ],
     "counterexamples": [
      "ताज़ा सब्ज़ी लाओ।"
+    ]
+   },
+   {
+    "id": "ताज़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "सब्ज़ी",
+      "सब्ज़ियाँ",
+      "फल",
+      "हवा",
+      "दूध",
+      "भोजन",
+      "पानी"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ताज़ा",
+      "स्वच्छ"
+     ],
+     [
+      "ताज़ी",
+      "स्वच्छ"
+     ],
+     [
+      "ताज़े",
+      "स्वच्छ"
+     ]
     ],
-    "block_notes": {
-     "सब्ज़ी": "other meaning, see counterexample: ताज़ा सब्ज़ी लाओ।"
-    }
+    "alternatives": [
+     "सद्यः"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "ताज़ा सब्ज़ी लाओ।"
+    ],
+    "counterexamples": [
+     "ताज़ा आँकड़े देखें।"
+    ]
    }
   ],
   "variants": [],

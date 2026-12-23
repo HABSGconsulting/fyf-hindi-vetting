@@ -151,6 +151,59 @@ def cross_overlaps(batches):
     return found
 
 
+LEADING = {folded(w) for w in "के की का को से में".split()}
+
+
+def edit_distance(a, b):
+    """Edits between two words; swapping two neighbouring letters counts as one."""
+    rows = [list(range(len(b) + 1))]
+    for i in range(1, len(a) + 1):
+        row = [i]
+        for j in range(1, len(b) + 1):
+            best = min(rows[i - 1][j] + 1, row[j - 1] + 1, rows[i - 1][j - 1] + (a[i - 1] != b[j - 1]))
+            if i > 1 and j > 1 and a[i - 1] == b[j - 2] and a[i - 2] == b[j - 1]:
+                best = min(best, rows[i - 2][j - 2] + 1)
+            row.append(best)
+        rows.append(row)
+    return rows[-1][-1]
+
+
+def skeleton(word):
+    """A lemma without spacing, hyphen, virama or vowel length."""
+    return folded(word).translate(str.maketrans("ीूईऊ", "िुइउ", " -\u094d"))
+
+
+# One letter apart with one replacement, yet two different words.
+DISTINCT = {frozenset(folded(w) for w in pair.split()) for pair in ("नक़द नक़दी", "जल्दी जल्द")}
+
+
+def near_duplicates(entries):
+    """Pairs of lemmas that look like one word spelled two ways: the same skeleton, or one edit apart and
+    replaced by the same word."""
+    seen = [(e["lemma"], skeleton(e["lemma"]), folded(e["senses"][0]["replace"][0][1])) for e in entries if e["senses"]]
+    return [(a, b) for i, (a, ka, ta) in enumerate(seen) for b, kb, tb in seen[i + 1:]
+            if frozenset((folded(a), folded(b))) not in DISTINCT and (ka == kb or (ta == tb and min(len(a), len(b)) > 3 and edit_distance(folded(a), folded(b)) == 1))]
+
+
+def duplicate_triggers(entry):
+    """Sources that two senses share when one has no condition or both have the same ones."""
+    seen, found = {}, []
+    for sense in entry["senses"]:
+        when = {k: sorted(v) for k, v in sense.get("when", {}).items() if k != "allow_gap_tokens"}
+        for source in {folded(s) for s, _ in sense.get("replace", [])}:
+            if any(not when or not other or when == other for other in seen.get(source, [])):
+                found.append(source)
+            seen.setdefault(source, []).append(when)
+    return found
+
+
+def stray_postposition(source, target):
+    """A replacement that opens with a postposition the source lacks would double it in the sentence."""
+    first = tokens(target)[:1]
+    opening = tokens(source)[:1]
+    return bool(first) and first[0] in LEADING and not (opening and opening[0] in LEADING)
+
+
 def validate(batches, loan, indic):
     """batches: {name: [entries]}. Returns a list of error strings."""
     errors, lemmas, ids, edges, sources = [], {}, {}, {}, {}
@@ -168,6 +221,7 @@ def validate(batches, loan, indic):
             lemmas[key] = name
             if not entry.get("senses"):
                 errors.append(f"{where}: no senses")
+            errors += [f"{where}: duplicate source trigger {t}" for t in duplicate_triggers(entry)]
             errors += [f"{where}: overlap: {a} also fires on {b}: {t}" for a, b, t in overlaps(entry)]
             for sense in entry.get("senses", []):
                 sid = sense.get("id", "?")
@@ -185,6 +239,8 @@ def validate(batches, loan, indic):
                     owner = sources.setdefault(folded(source).replace("-", " "), key)
                     if owner != key:
                         errors.append(f"{here}: source {source} already belongs to another entry")
+                    if stray_postposition(source, target):
+                        errors.append(f"{here}: '{target}' adds a postposition that '{source}' does not have")
                     if folded(source) == folded(target):
                         errors.append(f"{here}: source equals target: {source}")
                     edges.setdefault(folded(source), set()).add(folded(target))
@@ -206,6 +262,8 @@ def validate(batches, loan, indic):
                             errors.append(f"{here}: {key_name[:-1]} {problem}: {text}")
                         if not expected and trivial_counterexample(sense, text):
                             errors.append(f"{here}: trivial counterexample: {text}")
+    every = [e for entries in batches.values() for e in entries]
+    errors += [f"near-duplicate lemmas: {a} / {b}" for a, b in near_duplicates(every)]
     errors += [f"cross-entry overlap: {a} and {b}: {t}" for a, b, t in cross_overlaps(batches)]
     rules = Rules([e for entries in batches.values() for e in entries])
     for entries in batches.values():
