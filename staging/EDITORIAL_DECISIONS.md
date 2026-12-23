@@ -158,3 +158,11 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - Audit 11-20: `पैमाना` means a chart or measuring scale in this text, so `मापक्रम` (`मापनी`) replaces `मापदंड`, which means a criterion. `इसके बाद` and its kin were not flagged at all; now `इसके पश्चात`.
 - Parked for your ruling: `बंदूक़` (no everyday pure-Hindi word; `तुपक` is Turkish) and `मुहावरा` (the school grammar term itself). `कमीज़` stays parked.
 - Wave 2 batches 008-013 are drafted from queue words that the guides do not use; wording there is unreviewed.
+
+## Rulings (maintainer, 2026-12-23)
+- `Fixed Deposit` → `सावधि निक्षेप (Fixed Deposit)`; `Recurring Deposit` → `आवर्ती निक्षेप (Recurring Deposit)`. RBI and banks also use `सावधि जमा`; manual check pending.
+- `कमीज़` joins `शर्ट` as a clothing exception. The live `कमीज़ → शर्ट` rule is deleted on promotion.
+- `मुहावरा` → `वाग्धारा` (`रूढ़ वाक्यांश`); it is not `लोकोक्ति`.
+- `बंदूक़` → `आग्नेयास्त्र` (`नालास्त्र`, `शस्त्र`), the standard Sanskrit form, confirmed after your follow-up, domain `general`, low priority.
+- Familiar-word gloss: hard pure words carry the everyday Persian or Arabic word once, from `familiar_words.tsv`. The list of words is my choice; strike any you disagree with.
+- Ten suggestions that were themselves Persian or Arabic had passed validation (`सुपुर्दगी`, `तख़्तपोश`, `तगादा`, `मोरचा`, `राय`, `निखालिस`, `भागीदार`, `पट्टेदार`, `भाटकदार`). Replaced and added to `loan_words.txt`.

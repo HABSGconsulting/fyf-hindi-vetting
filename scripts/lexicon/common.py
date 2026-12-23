@@ -1,4 +1,5 @@
 """Shared helpers for the v1.10 lexicon pipeline. Standard library only."""
+import functools
 import json
 import re
 import sys
@@ -56,12 +57,19 @@ def policy_groups():
     return groups
 
 
+@functools.lru_cache(maxsize=None)  # a 170 MB file; callers must not change the result
 def kaikki_origins(path=None):
     """(loan, indic) from a Kaikki/wiktextract Hindi JSONL file. Glosses and examples are never read."""
     path = Path(path or CACHE / "kaikki-hi.jsonl")
     loan, indic = {}, {}
     if not path.is_file():
         return loan, indic
+    # The extraction is saved beside the source (never committed: Wiktionary data is CC BY-SA).
+    saved, stamp = path.with_suffix(".origins.json"), [path.stat().st_size, path.stat().st_mtime_ns]
+    if saved.is_file():
+        data = json.loads(saved.read_text(encoding="utf-8"))
+        if data.get("source") == stamp:
+            return data["loan"], data["indic"]
     with open(path, encoding="utf-8") as handle:
         for line in handle:
             entry = json.loads(line)
@@ -74,6 +82,7 @@ def kaikki_origins(path=None):
                     loan.setdefault(word, code)
                 elif code.startswith(("sa", "pra", "inc", "pi")):
                     indic.setdefault(word, code)
+    saved.write_text(json.dumps({"source": stamp, "loan": loan, "indic": indic}, ensure_ascii=False), encoding="utf-8")
     return loan, indic
 
 

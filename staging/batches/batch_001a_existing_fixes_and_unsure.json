@@ -27,6 +27,10 @@
      [
       "फिक्स्ड डिपॉजिटों",
       "सावधि निक्षेपों (Fixed Deposit)"
+     ],
+     [
+      "फिक्स्ड डिपॉज़िट",
+      "सावधि निक्षेप (Fixed Deposit)"
      ]
     ],
     "alternatives": [],
@@ -35,8 +39,7 @@
      "बैंक में फिक्स्ड डिपॉजिट पर ब्याज मिलता है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -45,7 +48,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": false,
    "date": "2026-12-22"
-  }
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
  },
  {
   "lemma": "Recurring Deposit",
@@ -75,6 +79,10 @@
      [
       "रेकरिंग डिपॉजिटों",
       "आवर्ती निक्षेपों (Recurring Deposit)"
+     ],
+     [
+      "रिकरिंग डिपॉज़िट",
+      "आवर्ती निक्षेप (Recurring Deposit)"
      ]
     ],
     "alternatives": [],
@@ -83,8 +91,7 @@
      "हर महीने रेकरिंग डिपॉजिट में ₹500 डालें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],
@@ -93,7 +100,8 @@
    "license": "MIT; internally written text",
    "etymology_verified": false,
    "date": "2026-12-22"
-  }
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
  },
  {
   "lemma": "तब्दील",

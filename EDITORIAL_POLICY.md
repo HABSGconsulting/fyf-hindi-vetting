@@ -20,6 +20,18 @@ This policy is settled. Audience: Hindi-medium readers and students in Uttar Pra
 6. **Staged rollout.** `keep_as_is` stays intact during the v1.9.0 regression fix only. It is not a permanent
    exemption; the audit below is the migration list. Newly flagged words may ship as `warn` first.
 
+## Familiar word in brackets (maintainer ruling, 2026-12-23)
+
+Pure Hindi is still the goal, but some pure words are too hard or too old-fashioned for ordinary readers.
+Such a word carries the everyday Persian or Arabic word used in India, in brackets, at its first mention on a
+page: `आग्नेयास्त्र (बंदूक़)`, `वाग्धारा (मुहावरा)`. After that the pure word stands alone.
+
+- Only the words listed in `staging/familiar_words.tsv` carry a gloss. Prefer a simpler pure word over adding one.
+- The gloss is never part of `preferred` or `alternatives`, which stay free of loanwords.
+- A suggestion that already shows an English term in brackets gets no second bracket.
+- The checker does not flag a listed everyday word when it stands in brackets right after its pure word.
+- The drafts apply this today. The live register cannot express it yet.
+
 ## Documented exceptions (maintainer ruling, 2026-12-22)
 
 These override rule 3. They are not flagged and may appear in a suggestion. The list the tools read is
@@ -30,10 +42,10 @@ These override rule 3. They are not flagged and may appear in a suggestion. The 
 | जनवरी | Gregorian month name used by GoI and NCERT | none set |
 | हज़ार | standard GoI and RBI number word | सहस्र (formal) |
 | चाय, कॉफ़ी, सेब, प्याज़, अचार | everyday food words | none set |
-| अलमारी, शर्ट | everyday household words; अंगरखा is not a shirt | none set |
+| अलमारी, शर्ट, कमीज़ | everyday household and clothing words; अंगरखा is not a shirt | none set |
 | रडार, माउस | technical names, written रडार (Radar), माउस (Mouse) where the English term is meant | none set |
 
-Parked, not exceptions: कमीज़ (Persian) is awaiting a ruling. The drafts neither flag it nor suggest it.
+कमीज़ is neither flagged nor replaced. The live register's कमीज़ → शर्ट rule is to be deleted on promotion.
 
 ## Open items for v1.10
 

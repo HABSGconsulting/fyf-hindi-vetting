@@ -1,7 +1,7 @@
 # Part A: existing register suggestions that contain loanwords
 @finance
-Fixed Deposit|en|noun|फिक्स्ड डिपॉजिट>सावधि निक्षेप (Fixed Deposit)||R||बैंक में फिक्स्ड डिपॉजिट पर ब्याज मिलता है।|
-Recurring Deposit|en|noun|रेकरिंग डिपॉजिट>आवर्ती निक्षेप (Recurring Deposit)||R||हर महीने रेकरिंग डिपॉजिट में ₹500 डालें।|
+Fixed Deposit|en|noun|फिक्स्ड डिपॉजिट>सावधि निक्षेप (Fixed Deposit);फिक्स्ड डिपॉजिटों>सावधि निक्षेपों (Fixed Deposit);फिक्स्ड डिपॉज़िट>सावधि निक्षेप (Fixed Deposit)||N||बैंक में फिक्स्ड डिपॉजिट पर ब्याज मिलता है।|
+Recurring Deposit|en|noun|रेकरिंग डिपॉजिट>आवर्ती निक्षेप (Recurring Deposit);रेकरिंग डिपॉजिटों>आवर्ती निक्षेपों (Recurring Deposit);रिकरिंग डिपॉज़िट>आवर्ती निक्षेप (Recurring Deposit)||N||हर महीने रेकरिंग डिपॉजिट में ₹500 डालें।|
 तब्दील|ar|adjective|तब्दील>परिवर्तित||N||अंश नकदी में तब्दील हो गए।|
 बही-खाता~बहीखाता|unverified|noun|बही-खाता>लेखा-पुस्तिका;बहीखाता>लेखा-पुस्तिका|खाता-बही|R||दुकान का बही-खाता देखें।|
 @everyday

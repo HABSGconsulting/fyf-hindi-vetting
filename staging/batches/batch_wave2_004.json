@@ -1100,11 +1100,11 @@
     "replace": [
      [
       "किरायेदार",
-      "भाटकदार"
+      "भाटकधारी"
      ]
     ],
     "alternatives": [
-     "पट्टेदार"
+     "पट्टाधारी"
     ],
     "agreement_check": false,
     "examples": [
@@ -1113,7 +1113,7 @@
     "counterexamples": [
      "मकान देने से पहले किरायेदार सत्यापन कराएँ।"
     ],
-    "inflection_gap": "gender unknown: भाटकदार"
+    "inflection_gap": "gender unknown: भाटकधारी"
    },
    {
     "id": "किरायेदार.2",
@@ -1129,7 +1129,7 @@
     "replace": [
      [
       "किरायेदार सत्यापन",
-      "भाटकदार की जाँच (Tenant Verification)"
+      "भाटकधारी की जाँच (Tenant Verification)"
      ]
     ],
     "alternatives": [],

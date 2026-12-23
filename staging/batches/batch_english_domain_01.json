@@ -533,15 +533,7 @@
     "replace": [
      [
       "डिलीवरी",
-      "सुपुर्दगी (Delivery)"
-     ],
-     [
-      "डिलीवरियाँ",
-      "सुपुर्दगियाँ (Delivery)"
-     ],
-     [
-      "डिलीवरियों",
-      "सुपुर्दगियों (Delivery)"
+      "परिदान (Delivery)"
      ]
     ],
     "alternatives": [],
@@ -552,6 +544,7 @@
     "counterexamples": [
      "अस्पताल में सामान्य डिलीवरी हुई।"
     ],
+    "inflection_gap": "gender unknown: परिदान (Delivery)",
     "needs_review": true
    },
    {

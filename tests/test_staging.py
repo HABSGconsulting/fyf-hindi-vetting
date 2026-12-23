@@ -183,3 +183,25 @@ def test_leak_guard_catches_copied_text(tmp_path):
     batch = {"b": [{"senses": [{"id": "x.1", "examples": ["एक बनाई हुई परीक्षण", "दूसरा वाक्य"],
                                 "counterexamples": ["बिल्कुल नया वाक्य यहाँ लिखा", "वाक्य है"]}]}]}
     assert sorted(t for _, _, t in leaks(batch, tmp_path)) == ["एक बनाई हुई परीक्षण", "दूसरा वाक्य"]
+
+
+def test_promotion_cleanup_removes_and_updates_live_rules():
+    sys.path.insert(0, str(ROOT / "scripts/lexicon"))
+    from promote_approved import apply_cleanup
+    register = {"urdu_to_hindi": {"कमीज़": "शर्ट", "**Fixed Deposit**": "फिक्स्ड डिपॉजिट", "कैद": "बंद"}}
+    assert apply_cleanup(register)["urdu_to_hindi"] == {"**Fixed Deposit**": "सावधि निक्षेप (Fixed Deposit)", "कैद": "बंद"}
+    assert "कमीज़" in register["urdu_to_hindi"]
+
+
+def test_hard_word_carries_the_familiar_word_once():
+    found = staging.vet_text("नया मुहावरा और दूसरा मुहावरा", real())
+    assert [f["suggestion"] for f in found] == ["वाग्धारा (मुहावरा)", "वाग्धारा"]
+    assert found[0]["familiar"] == "मुहावरा"
+    assert staging.vet_text("आग्नेयास्त्र (बंदूक़)", real()) == []
+    assert staging.vet_text("बंदूक़", real())
+    assert staging.vet_text("मेरी (बंदूक़)", real())
+
+
+def test_english_gloss_gets_no_second_bracket():
+    found = staging.vet_text("फिक्स्ड डिपॉजिट", real())
+    assert found[0]["suggestion"].count("(") == 1

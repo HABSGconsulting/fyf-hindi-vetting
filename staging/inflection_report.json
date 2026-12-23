@@ -1,5 +1,11 @@
 [
  {
+  "batch": "batch_001c_keep_as_is_and_mixed.json",
+  "lemma": "हिस्सेदारी",
+  "sense": "हिस्सेदारी.1",
+  "reason": "gender unknown: सहभागिता"
+ },
+ {
   "batch": "batch_012.json",
   "lemma": "मज़बूती",
   "sense": "मज़बूती.1",
@@ -102,6 +108,18 @@
   "reason": "gender unknown: सर्जरी"
  },
  {
+  "batch": "batch_english_domain_01.json",
+  "lemma": "डिलीवरी",
+  "sense": "डिलीवरी.1",
+  "reason": "gender unknown: परिदान (Delivery)"
+ },
+ {
+  "batch": "batch_rulings_03.json",
+  "lemma": "बंदूक़",
+  "sense": "बंदूक़.1",
+  "reason": "gender unknown: बंदूक़"
+ },
+ {
   "batch": "batch_wave2_001.json",
   "lemma": "ज़मींदार",
   "sense": "ज़मींदार.1",
@@ -159,7 +177,7 @@
   "batch": "batch_wave2_004.json",
   "lemma": "किरायेदार",
   "sense": "किरायेदार.1",
-  "reason": "gender unknown: भाटकदार"
+  "reason": "gender unknown: भाटकधारी"
  },
  {
   "batch": "batch_wave2_004.json",
@@ -298,12 +316,6 @@
   "lemma": "वाक़िया",
   "sense": "वाक़िया.1",
   "reason": "gender unknown: वाक़िया"
- },
- {
-  "batch": "batch_wave2_014.json",
-  "lemma": "तक़ाज़ा",
-  "sense": "तक़ाज़ा.1",
-  "reason": "gender unknown: तगादा"
  },
  {
   "batch": "batch_wave2_015.json",

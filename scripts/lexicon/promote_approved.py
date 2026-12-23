@@ -5,7 +5,21 @@ import json
 from common import BATCHES, ROOT, folded, read_json
 
 
-CLEANUP = {"कमीज़": "replaces a Persian loanword with bare English; remove or replace before promoting"}
+# Live rules that any promotion must delete (maintainer ruling).
+DELETIONS = {"कमीज़": "documented clothing exception; a Persian word must not become a bare English one"}
+
+
+# Live rules keyed on an English term, which the draft engine cannot express: only the value changes.
+UPDATES = {"Fixed Deposit": "सावधि निक्षेप (Fixed Deposit)", "Recurring Deposit": "आवर्ती निक्षेप (Recurring Deposit)"}
+
+
+def apply_cleanup(register):
+    """Return a copy of the register without the deleted urdu_to_hindi rules."""
+    gone = {folded(w) for w in DELETIONS}
+    new = {folded(k): v for k, v in UPDATES.items()}
+    kept = {k: new.get(folded(k.strip("* ")), v) for k, v in register["urdu_to_hindi"].items()
+            if folded(k.strip("* ")) not in gone}
+    return {**register, "urdu_to_hindi": kept}
 
 
 def main():
@@ -16,10 +30,12 @@ def main():
              for form in [rule.get("source", ""), *rule.get("forms", [])] if form}
     approved = [e for p in sorted(BATCHES.glob("*.json")) for e in read_json(p) if e["status"] == "approved"]
     conflicts = 0
-    # Maintainer cleanup that must travel with any promotion.
-    for source, reason in CLEANUP.items():
+    for source, reason in DELETIONS.items():
         if folded(source) in flat:
-            print(f"  ! live register {source} -> {flat[folded(source)]}: {reason}")
+            print(f"- delete urdu_to_hindi {source} -> {flat[folded(source)]}: {reason}")
+    for source, value in UPDATES.items():
+        if folded(source) in flat:
+            print(f"~ update urdu_to_hindi {source}: {flat[folded(source)]} -> {value}")
     for entry in approved:
         for sense in entry["senses"]:
             forms = [source for source, _ in sense["replace"]]

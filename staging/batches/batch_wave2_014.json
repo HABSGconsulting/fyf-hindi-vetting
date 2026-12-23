@@ -281,7 +281,7 @@
     "replace": [
      [
       "दीवान पर",
-      "तख़्तपोश पर"
+      "चौकी पर"
      ]
     ],
     "alternatives": [],
@@ -1421,20 +1421,27 @@
     "replace": [
      [
       "तक़ाज़ा",
-      "तगादा"
+      "बार-बार माँग"
+     ],
+     [
+      "तक़ाज़े",
+      "बार-बार माँगें"
+     ],
+     [
+      "तक़ाज़ों",
+      "बार-बार माँगों"
      ]
     ],
     "alternatives": [
      "माँग-पत्र"
     ],
-    "agreement_check": false,
+    "agreement_check": true,
     "examples": [
      "महाजन रोज़ तक़ाज़ा भेजता था।"
     ],
     "counterexamples": [
      "समय का तक़ाज़ा है कि हम बचत करें।"
     ],
-    "inflection_gap": "gender unknown: तगादा",
     "needs_review": true
    },
    {
