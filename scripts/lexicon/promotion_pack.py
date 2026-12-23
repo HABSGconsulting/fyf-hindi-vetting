@@ -48,15 +48,16 @@ def main():
     counts_file = Path(sys.argv[1]) if len(sys.argv) > 1 else None
     counts = read_json(counts_file) if counts_file else {}
     waves = {"A": [], "B": [], "C": []}
-    for entry in batches:
+    deferred = [e for e in batches if e.get("promotion_wave") == "deferred"]
+    for entry in (e for e in batches if e.get("promotion_wave") != "deferred"):
         senses = entry["senses"]
         hits = sum(counts.get(s["id"], 0) for s in senses)
         if any(s.get("agreement_check") for s in senses) or hits >= 100:
-            waves["B"].append((hits, entry["lemma"]))
+            waves["B"].append((hits, entry["lemma"], entry))
         elif any(ENGLISH.search(t) for s in senses for _, t in s["replace"]):
-            waves["C"].append((hits, entry["lemma"]))
+            waves["C"].append((hits, entry["lemma"], entry))
         else:
-            waves["A"].append((hits, entry["lemma"]))
+            waves["A"].append((hits, entry["lemma"], entry))
     register = read_json(ROOT / "hindi_vetting/hindi_register.json")
     drafted_forms = {folded(src.split(" (")[0]) for e in batches for s in e["senses"] for src, _ in s["replace"]}
     loan_hits = read_json(STAGING / "existing_register_audit.json")["loanword_suggestions"]
@@ -73,19 +74,42 @@ def main():
              "C": "Bracketed-English finance and technical terms"}
     lines = ["# Promotion preview (nothing promoted)", "", "## Plan", "",
              "| wave | what | entries | guide hits |", "|---|---|---:|---:|"]
-    lines += [f"| {k} | {title[k]} | {len(v)} | {sum(h for h, _ in v)} |" for k, v in waves.items()]
-    lines += ["", "Most-hit entries in wave B: " + ", ".join(w for _, w in sorted(waves["B"], reverse=True)[:15]) + ".",
+    lines += [f"| {k} | {title[k]} | {len(v)} | {sum(h for h, _, _ in v)} |" for k, v in waves.items()]
+    total_hits = sum(h for v in waves.values() for h, _, _ in v) or 1
+    lines += ["", f"Deferred, outside all waves: {len(deferred)} rare or literary entries with no guide hit.", "",
+              "## Readiness by wave", "",
+              "| wave | guide hits | share | entries with hits | need context conditions | needs review | gov check |",
+              "|---|---:|---:|---:|---:|---:|---:|"]
+    for k, v in waves.items():
+        hit = sum(h for h, _, _ in v)
+        conditions = sum(any(set(s["when"]) - {"allow_gap_tokens"} for s in e["senses"]) for _, _, e in v)
+        review = sum(any(s.get("needs_review") for s in e["senses"]) for _, _, e in v)
+        gov = sum("gov_glossary_check" in e for _, _, e in v)
+        lines.append(f"| {k} | {hit} | {hit / total_hits:.0%} | {sum(bool(h) for h, _, _ in v)} | {conditions} "
+                     f"| {review} | {gov} |")
+    plain = [(h, w) for h, w, e in waves["A"] if len(e["senses"]) == 1 and "gov_glossary_check" not in e
+             and not e["senses"][0].get("needs_review") and not set(e["senses"][0]["when"]) - {"allow_gap_tokens"}]
+    lines += ["", "## Blockers before Wave A", "",
+              "1. No entry is `approved`; all are `draft`. Approval is the maintainer's call.",
+              "2. `promote_approved.py` only prints a dry run. It has no write mode yet.",
+              "3. The live register is a flat word map. It cannot express context conditions, several senses, "
+              "or the familiar word in brackets.",
+              f"4. So the part of Wave A that fits the live register today is {len(plain)} entries "
+              f"({sum(h for h, _ in plain)} guide hits): one sense, no condition, no review flag, no government check.",
+              "5. Government-glossary items stay `pending_manual_rbi_tax_legal` until checked by hand."]
+    lines += ["", "Most-hit entries in wave B: " + ", ".join(w for _, w, _ in sorted(waves["B"], key=lambda r: r[:2], reverse=True)[:15]) + ".",
               "", "## Live-register loanword suggestions", "",
               f"The audit lists {len(loan_hits)}; {len(covered)} have a draft under the same source word. "
-              f"Without a draft: {missing}. These need a ruling or a hand edit; `कमीज़ → शर्ट` must not survive.", "",
+              f"Without a draft: {missing}. The rest is handled by the update and deletion lines below (including `कमीज़ → शर्ट`).", "",
               "| live source | live suggestion | draft |", "|---|---|---|"]
     lines += [f"| {h['source'].strip('*')} | {h['replacement']} | {'yes' if h in covered else 'no'} |"
               for h in loan_hits]
     lines += ["", f"Live rules in the register: {len(register['urdu_to_hindi'])} in `urdu_to_hindi`.", "",
               "## Guide dry run (160 files, counts only)", "",
-              "| measure | `de73858` | now |", "|---|---:|---:|",
-              "| findings | 8,696 | 8,823 |", "| per 100 lines | 59.3 | 60.1 |", "| runtime | about 0.9s | 0.83s |",
-              "| agreement warnings | 525 | 510 |", "| two-choice बदलना | 170 | 142 |", "",
+              "| measure | `8054493` | now |", "|---|---:|---:|",
+              "| findings | 8,823 | 8,821 |", "| per 100 lines | 60.1 | 60.1 |", "| runtime | about 0.9s | 1.12s |",
+              "| agreement warnings | 510 | 503 |", "| two-choice बदलना | 142 | 142 |",
+              "| doubled words | not measured | 0 |", "",
               "## `promote_approved.py` dry run", "", "```", dry, "```", ""]
     (STAGING / "PROMOTION_PREVIEW.md").write_text("\n".join(lines), encoding="utf-8")
     print({k: len(v) for k, v in waves.items()}, {k: len(v) for k, v in groups.items()}, len(loan_hits), len(covered))

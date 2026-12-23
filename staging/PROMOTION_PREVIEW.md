@@ -4,15 +4,33 @@
 
 | wave | what | entries | guide hits |
 |---|---|---:|---:|
-| A | Safe pure-Hindi rules, with the live-register loanword fixes | 814 | 1168 |
-| B | Warning first: gender or form changes, or 100+ guide hits | 407 | 7636 |
-| C | Bracketed-English finance and technical terms | 233 | 857 |
+| A | Safe pure-Hindi rules, with the live-register loanword fixes | 723 | 1168 |
+| B | Warning first: gender or form changes, or 100+ guide hits | 379 | 7636 |
+| C | Bracketed-English finance and technical terms | 233 | 855 |
+
+Deferred, outside all waves: 121 rare or literary entries with no guide hit.
+
+## Readiness by wave
+
+| wave | guide hits | share | entries with hits | need context conditions | needs review | gov check |
+|---|---:|---:|---:|---:|---:|---:|
+| A | 1168 | 12% | 119 | 212 | 82 | 0 |
+| B | 7636 | 79% | 124 | 180 | 121 | 25 |
+| C | 855 | 9% | 82 | 71 | 73 | 43 |
+
+## Blockers before Wave A
+
+1. No entry is `approved`; all are `draft`. Approval is the maintainer's call.
+2. `promote_approved.py` only prints a dry run. It has no write mode yet.
+3. The live register is a flat word map. It cannot express context conditions, several senses, or the familiar word in brackets.
+4. So the part of Wave A that fits the live register today is 471 entries (186 guide hits): one sense, no condition, no review flag, no government check.
+5. Government-glossary items stay `pending_manual_rbi_tax_legal` until checked by hand.
 
 Most-hit entries in wave B: बदल, फंड, बाज़ार, कंपनी, औसत, बैंक, वापसी, शेयर, बाद, बदलाव, ख़रीदना, तरह, इक्विटी, बनाम, बंद.
 
 ## Live-register loanword suggestions
 
-The audit lists 18; 15 have a draft under the same source word. Without a draft: Fixed Deposit, Recurring Deposit, कमीज़. These need a ruling or a hand edit; `कमीज़ → शर्ट` must not survive.
+The audit lists 18; 15 have a draft under the same source word. Without a draft: Fixed Deposit, Recurring Deposit, कमीज़. The rest is handled by the update and deletion lines below (including `कमीज़ → शर्ट`).
 
 | live source | live suggestion | draft |
 |---|---|---|
@@ -39,17 +57,20 @@ Live rules in the register: 535 in `urdu_to_hindi`.
 
 ## Guide dry run (160 files, counts only)
 
-| measure | `de73858` | now |
+| measure | `8054493` | now |
 |---|---:|---:|
-| findings | 8,696 | 8,823 |
-| per 100 lines | 59.3 | 60.1 |
-| runtime | about 0.9s | 0.83s |
-| agreement warnings | 525 | 510 |
-| two-choice बदलना | 170 | 142 |
+| findings | 8,823 | 8,821 |
+| per 100 lines | 60.1 | 60.1 |
+| runtime | about 0.9s | 1.12s |
+| agreement warnings | 510 | 503 |
+| two-choice बदलना | 142 | 142 |
+| doubled words | not measured | 0 |
 
 ## `promote_approved.py` dry run
 
 ```
-! live register कमीज़ -> शर्ट: replaces a Persian loanword with bare English; remove or replace before promoting
+- delete urdu_to_hindi कमीज़ -> शर्ट: documented clothing exception; a Persian word must not become a bare English one
+~ update urdu_to_hindi Fixed Deposit: फिक्स्ड डिपॉजिट -> सावधि निक्षेप (Fixed Deposit)
+~ update urdu_to_hindi Recurring Deposit: रेकरिंग डिपॉजिट -> आवर्ती निक्षेप (Recurring Deposit)
 0 approved entrie(s), 0 conflict(s). Dry run: nothing was written.
 ```

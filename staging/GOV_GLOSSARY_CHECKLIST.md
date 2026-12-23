@@ -1,6 +1,6 @@
 # Government glossary checklist
 
-66 entries await a manual check. Grouping is by keyword, so an entry may sit under a neighbouring authority.
+68 entries await a manual check. Grouping is by keyword, so an entry may sit under a neighbouring authority.
 
 ## IRDAI / Insurance (8)
 
@@ -39,10 +39,10 @@
 | एनएवी | प्रति इकाई शुद्ध संपत्ति-मूल्य (NAV) | - | - |
 | एसआईपी | व्यवस्थित निवेश योजना (SIP) | क्रमबद्ध निवेश योजना | - |
 | ऑप्शन | विकल्प अनुबंध (Option) | - | needs review |
-| कॉल ऑप्शन | क्रय-विकल्प (Call Option) | - | - |
-| डीमैट | अभौतिक अंश-खाता (Demat) | - | needs review |
-| डेरिवेटिव | व्युत्पन्न अनुबंध (Derivative) | - | - |
-| पुट ऑप्शन | विक्रय-विकल्प (Put Option) | - | - |
+| कॉल ऑप्शन | क्रय-विकल्प (Call Option) | - | needs review |
+| डीमैट | अभौतिक (Demat) | - | needs review |
+| डेरिवेटिव | व्युत्पन्न अनुबंध (Derivative) | - | needs review |
+| पुट ऑप्शन | विक्रय-विकल्प (Put Option) | - | needs review |
 | फंड | निधि (Fund) | निधि; कोष; वित्तपोषण करना | needs review |
 | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध | needs review |
 | बॉन्ड | ऋणपत्र (Bond) | बंधपत्र | - |
@@ -55,10 +55,12 @@
 | शेयरहोल्डिंग | अंशधारिता (Shareholding) | - | - |
 | शॉर्ट सेलिंग | उधार अंश बेचना (Short Selling) | मंदड़िया बिक्री | - |
 
-## RBI / Banking (6)
+## RBI / Banking (8)
 
 | lemma | drafted | alternatives | note |
 |---|---|---|---|
+| Fixed Deposit | सावधि निक्षेप (Fixed Deposit) | - | - |
+| Recurring Deposit | आवर्ती निक्षेप (Recurring Deposit) | - | - |
 | ईएमआई | मासिक भाग-भुगतान (EMI) | समान मासिक अंशिका | needs review |
 | क्रेडिट स्कोर | ऋण-साख अंक (Credit Score) | - | - |
 | टी-बिल | राजकोष विपत्र (T-Bill) | - | needs review |
@@ -93,7 +95,7 @@
 | लाइसेंस | अनुज्ञापत्र (Licence) | अनुज्ञप्ति | - |
 | लिस्टिंग | सूचीकरण (Listing) | - | - |
 | लेजर | खाता-बही (Ledger) | - | - |
-| लॉक-इन | अनिवार्य रोक-अवधि (Lock-in) | - | - |
+| लॉक-इन | अनिवार्य रोक-अवधि (Lock-in) | - | needs review |
 | सर्किट ब्रेकर | व्यापार-विराम सीमा (Circuit Breaker) | - | - |
 | सर्कुलर | परिपत्र (Circular) | - | - |
 | स्टेशन | स्थानक (Station) | विराम-स्थल | needs review |

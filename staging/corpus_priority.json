@@ -131,6 +131,11 @@
    "files": 103,
    "batch": "batch_017"
   },
+  "कम": {
+   "hits": 105,
+   "files": 15,
+   "batch": "batch_002_ambiguous_and_prefixes"
+  },
   "वापस": {
    "hits": 105,
    "files": 33,
@@ -150,11 +155,6 @@
    "hits": 98,
    "files": 33,
    "batch": "batch_wave2_003"
-  },
-  "कम": {
-   "hits": 97,
-   "files": 15,
-   "batch": "batch_002_ambiguous_and_prefixes"
   },
   "पैमाना": {
    "hits": 97,
@@ -205,6 +205,11 @@
    "hits": 75,
    "files": 9,
    "batch": "batch_english_03"
+  },
+  "तैयार": {
+   "hits": 73,
+   "files": 28,
+   "batch": "batch_wave2_002"
   },
   "फ्यूचर्स": {
    "hits": 66,
@@ -311,11 +316,6 @@
    "files": 9,
    "batch": "batch_english_general_01"
   },
-  "तैयार": {
-   "hits": 33,
-   "files": 28,
-   "batch": "batch_wave2_002"
-  },
   "प्रीमियम": {
    "hits": 33,
    "files": 6,
@@ -351,6 +351,11 @@
    "files": 9,
    "batch": "batch_016"
   },
+  "पोर्टफोलियो": {
+   "hits": 28,
+   "files": 13,
+   "batch": "batch_english_bracketed"
+  },
   "क़ीमत": {
    "hits": 27,
    "files": 9,
@@ -359,11 +364,6 @@
   "डेटा": {
    "hits": 27,
    "files": 8,
-   "batch": "batch_english_bracketed"
-  },
-  "पोर्टफोलियो": {
-   "hits": 27,
-   "files": 13,
    "batch": "batch_english_bracketed"
   },
   "माल": {
@@ -486,6 +486,11 @@
    "files": 3,
    "batch": "batch_english_bracketed"
   },
+  "स्ट्राइक": {
+   "hits": 19,
+   "files": 1,
+   "batch": "batch_english_03"
+  },
   "अल्फ़ा": {
    "hits": 18,
    "files": 3,
@@ -581,6 +586,11 @@
    "files": 9,
    "batch": "batch_012"
   },
+  "डेरिवेटिव": {
+   "hits": 11,
+   "files": 8,
+   "batch": "batch_english_bracketed"
+  },
   "तय": {
    "hits": 11,
    "files": 6,
@@ -596,20 +606,10 @@
    "files": 5,
    "batch": "batch_wave2_003"
   },
-  "डेरिवेटिव": {
-   "hits": 10,
-   "files": 8,
-   "batch": "batch_english_bracketed"
-  },
   "मजबूत": {
    "hits": 10,
    "files": 4,
    "batch": "batch_007"
-  },
-  "स्ट्राइक": {
-   "hits": 10,
-   "files": 1,
-   "batch": "batch_english_03"
   },
   "ग़लत": {
    "hits": 9,
@@ -625,6 +625,11 @@
    "hits": 9,
    "files": 6,
    "batch": "batch_006"
+  },
+  "पुट ऑप्शन": {
+   "hits": 9,
+   "files": 3,
+   "batch": "batch_english_bracketed"
   },
   "पेपर": {
    "hits": 9,
@@ -666,6 +671,11 @@
    "files": 1,
    "batch": "batch_011"
   },
+  "लॉक-इन": {
+   "hits": 8,
+   "files": 3,
+   "batch": "batch_english_bracketed"
+  },
   "सट्टेबाज़": {
    "hits": 8,
    "files": 5,
@@ -695,16 +705,6 @@
    "hits": 7,
    "files": 7,
    "batch": "batch_wave2_005"
-  },
-  "पुट ऑप्शन": {
-   "hits": 7,
-   "files": 3,
-   "batch": "batch_english_bracketed"
-  },
-  "लॉक-इन": {
-   "hits": 7,
-   "files": 3,
-   "batch": "batch_english_bracketed"
   },
   "शॉर्ट सेलिंग": {
    "hits": 7,
@@ -859,6 +859,11 @@
   "पासबुक": {
    "hits": 4,
    "files": 3,
+   "batch": "batch_english_bracketed"
+  },
+  "पॉलिसी": {
+   "hits": 4,
+   "files": 2,
    "batch": "batch_english_bracketed"
   },
   "प्रवृत्ति": {
@@ -1140,11 +1145,6 @@
    "hits": 2,
    "files": 2,
    "batch": "batch_001b_keep_as_is"
-  },
-  "पॉलिसी": {
-   "hits": 2,
-   "files": 2,
-   "batch": "batch_english_bracketed"
   },
   "पोजीशन": {
    "hits": 2,

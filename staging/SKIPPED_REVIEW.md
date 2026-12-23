@@ -84,7 +84,7 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | रीडिंग | 0 | पठन; माप | depends on sense |
 | कैंडल | 0 | दीपिका; मोमबत्ती (मोम is borrowed) | chart sense: दीप |
 
-## No proposal yet, mostly app or English words (158)
+## No proposal yet, mostly app or English words (156)
 
 | Word | Hits |
 |---|---:|
@@ -244,8 +244,6 @@ Proposals are unreviewed. Hits are counts in the Hindi guides.
 | बूज़ा | 0 |
 | मुझ़्दा | 0 |
 | सगसार | 0 |
-| बंदूक़ | 0 |
-| मुहावरा | 0 |
 
 ## Rare, poetic or archaic: safely skipped (29)
 

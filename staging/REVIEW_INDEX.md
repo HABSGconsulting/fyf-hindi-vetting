@@ -2,12 +2,10 @@
 
 Every entry is an unreviewed draft. Start at the top.
 
-## Needs review (469)
+## Needs review (428)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
-| batch_001a_existing_fixes_and_unsure | फिक्स्ड डिपॉजिट | सावधि निक्षेप (Fixed Deposit) |  |
-| batch_001a_existing_fixes_and_unsure | रेकरिंग डिपॉजिट | आवर्ती निक्षेप (Recurring Deposit) |  |
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | खाता-बही |
 | batch_001a_existing_fixes_and_unsure | बिल्कुल नहीं | कदापि नहीं |  |
 | batch_001a_existing_fixes_and_unsure | चश्मा | उपनेत्र |  |
@@ -15,6 +13,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001a_existing_fixes_and_unsure | मलबा | भग्नावशेष | टूट-फूट का ढेर |
 | batch_001b_keep_as_is | आदत | बान | स्वभाव; अभ्यास |
 | batch_001b_keep_as_is | आदत डालना | बान डालना | अभ्यास करना |
+| batch_001b_keep_as_is | आराम से | सरलता से |  |
 | batch_001b_keep_as_is | औसत दर्जे | साधारण स्तर |  |
 | batch_001b_keep_as_is | किराये का मकान | भाड़े का घर | भाटक का घर |
 | batch_001b_keep_as_is | किश्त | भाग-भुगतान | अंशिका |
@@ -28,6 +27,8 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001b_keep_as_is | गिरवी रखना | बंधक रखना |  |
 | batch_001b_keep_as_is | जमा | निक्षेप |  |
 | batch_001b_keep_as_is | जमा की गई | डाली गई |  |
+| batch_001b_keep_as_is | जमा की सीमा | निक्षेप की सीमा |  |
+| batch_001b_keep_as_is | जमा करना | एकत्र करना |  |
 | batch_001b_keep_as_is | ज़ब्त | अधिहृत | राज्यसात |
 | batch_001b_keep_as_is | नक़द | रोकड़ |  |
 | batch_001b_keep_as_is | राज्य बनाम | राज्य विरुद्ध |  |
@@ -48,6 +49,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_001c_keep_as_is_and_mixed | लालफीताशाही | कार्यालयी विलंब | लालफीता-तंत्र |
 | batch_001c_keep_as_is_and_mixed | सट्टेबाज़ | परिकल्पी | दाँव लगाने वाला |
 | batch_001c_keep_as_is_and_mixed | सट्टेबाज़ी | परिकल्पना-व्यापार | दाँव लगाना |
+| batch_002_ambiguous_and_prefixes | कम हो जाता | घट जाता |  |
 | batch_002_ambiguous_and_prefixes | सामान | गठरी-पेटी | यात्रा-सामग्री |
 | batch_002_ambiguous_and_prefixes | माल और सेवा कर | वस्तु एवं सेवा कर (GST) |  |
 | batch_002_ambiguous_and_prefixes | दुकान | हट्टी | विक्रय-केंद्र; पण्यशाला |
@@ -55,6 +57,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_002_ambiguous_and_prefixes | ज़िम्मेदार | उत्तरदायी |  |
 | batch_002_ambiguous_and_prefixes | पहली बार ख़रीदार | नया क्रेता |  |
 | batch_002_ambiguous_and_prefixes | रुख़ करना | ओर जाना |  |
+| batch_002_ambiguous_and_prefixes | ओर रुख़ करना | ओर बढ़ना |  |
 | batch_002_ambiguous_and_prefixes | दराज | खिसकन-पेटिका |  |
 | batch_002_ambiguous_and_prefixes | गैर-बैंकिंग | बैंकेतर |  |
 | batch_003 | क़ीमत चुकाना | परिणाम भुगतना | दंड भुगतना |
@@ -69,9 +72,11 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_007 | कारोबारी माहौल | व्यावसायिक वातावरण (Business Environment) |  |
 | batch_007 | वार्ता का दौर | वार्ता का चरण |  |
 | batch_007 | शक्ल | रूप | आकृति |
+| batch_008 | दिल से | हृदय से |  |
+| batch_008 | का इलाज | का उपचार |  |
 | batch_008 | वसीयत | इच्छापत्र | रिक्थ-पत्र |
 | batch_009 | बर्बादी | विनाश | क्षय |
-| batch_009 | सबक सिखाना | दंड देना |  |
+| batch_009 | पाठ पढ़ाना | दंड देना |  |
 | batch_010 | सफ़र बीमा | यात्रा सुरक्षा-अनुबंध (Travel Insurance) |  |
 | batch_011 | सही करना | हस्ताक्षर करना |  |
 | batch_011 | कर्ज़ माफ़ी | ऋण-मोचन |  |
@@ -113,6 +118,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_03 | लार्ज कैप | बृहत् पूँजीकरण (Large-cap) |  |
 | batch_english_03 | शॉर्टफॉल | न्यूनता (Shortfall) |  |
 | batch_english_03 | स्मॉल कैप | लघु पूँजीकरण (Small-cap) |  |
+| batch_english_03 | स्ट्राइक मूल्य | निर्धारित प्रयोग-मूल्य (Strike Price) |  |
 | batch_english_03 | हेडलाइन मुद्रास्फीति | समग्र मुद्रास्फीति (Headline Inflation) |  |
 | batch_english_03 | कैपिटुलेशन | घबराकर बिकवाली (Capitulation) | आत्मसमर्पण |
 | batch_english_bracketed | बैंक | अधिकोष (Bank) |  |
@@ -129,11 +135,17 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | टर्म इंश्योरेंस | सावधि जीवन सुरक्षा-अनुबंध (Term Insurance) |  |
 | batch_english_bracketed | पॉलिसी | सुरक्षा-अनुबंध पत्र (Policy) | नीति |
 | batch_english_bracketed | मौद्रिक पॉलिसी | मौद्रिक नीति (Monetary Policy) |  |
+| batch_english_bracketed | बीमा पॉलिसी | सुरक्षा-अनुबंध पत्र (Insurance Policy) |  |
+| batch_english_bracketed | पोर्टफोलियो निवेश | संग्रह निवेश (Portfolio Investment) |  |
+| batch_english_bracketed | डेरिवेटिव अनुबंध | व्युत्पन्न अनुबंध (Derivative) |  |
 | batch_english_bracketed | ऑप्शन अनुबंध | विकल्प अनुबंध (Option) |  |
+| batch_english_bracketed | कॉल ऑप्शन ख़रीदा | क्रय-विकल्प लिया |  |
+| batch_english_bracketed | पुट ऑप्शन ख़रीदा | विक्रय-विकल्प लिया |  |
 | batch_english_bracketed | फ्यूचर्स | अग्रिम अनुबंध (Futures) | भावी अनुबंध |
 | batch_english_bracketed | फ्यूचर्स अनुबंध | अग्रिम अनुबंध (Futures) |  |
 | batch_english_bracketed | मार्जिन | अग्रिम-धन (Margin) | अंतर |
-| batch_english_bracketed | डीमैट खाता | अभौतिक अंश-खाता (Demat Account) |  |
+| batch_english_bracketed | परिचालन मार्जिन | परिचालन-अंतर (Margin) |  |
+| batch_english_bracketed | डीमैट खाता | अभौतिक खाता (Demat Account) |  |
 | batch_english_bracketed | कैंडलस्टिक | दीपक आरेख (Candlestick) | दीपवर्तिका-आरेख |
 | batch_english_bracketed | कैंडलस्टिक चार्ट | दीप-आरेख (Candlestick Chart) |  |
 | batch_english_bracketed | सेक्टर फंड | क्षेत्रीय निधि (Sector Fund) |  |
@@ -143,10 +155,12 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | वेतन कमीशन | वेतन आयोग |  |
 | batch_english_bracketed | कस्टम | सीमा-शुल्क (Custom) |  |
 | batch_english_bracketed | ड्यूटी | शुल्क (Duty) | कर्तव्य |
+| batch_english_bracketed | ड्यूटी पर | कार्य पर |  |
 | batch_english_bracketed | बजट बनाना | व्यय-योजना बनाना |  |
 | batch_english_bracketed | कम बजट | सीमित व्यय |  |
 | batch_english_bracketed | जर्नल | पंजी (Journal) | दैनिकी |
 | batch_english_bracketed | अनक्लेम्ड | अयाचित (Unclaimed) | न माँगी गई राशि |
+| batch_english_bracketed | लॉक-इन अवधि | अनिवार्य रोक-अवधि (Lock-in Period) |  |
 | batch_english_bracketed | कोई गारंटी नहीं | कोई निश्चितता नहीं |  |
 | batch_english_bracketed | कंपनी | समवाय (Company) | प्रमंडल |
 | batch_english_bracketed | बीमा कंपनी | सुरक्षा-अनुबंध संस्थान (Insurance Company) |  |
@@ -165,7 +179,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed_02 | टेलीविज़न | दूरदर्शन (Television) |  |
 | batch_english_domain_01 | ओवर द काउंटर | सीधे लेन-देन का (Over the Counter) |  |
 | batch_english_domain_01 | टिकर | अंश-संकेत (Ticker) |  |
-| batch_english_domain_01 | डिलीवरी | सुपुर्दगी (Delivery) |  |
+| batch_english_domain_01 | डिलीवरी | परिदान (Delivery) |  |
 | batch_english_domain_01 | डिलीवरी के बाद माँ | प्रसव के पश्चात माँ |  |
 | batch_english_domain_01 | पोजीशन | खुली स्थिति (Position) |  |
 | batch_english_domain_01 | फेडरल रिज़र्व | संघीय आरक्षित अधिकोष (Federal Reserve) |  |
@@ -182,6 +196,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_general_01 | बुक करना | पहले से आरक्षित करना |  |
 | batch_english_general_01 | ऑर्डर बुक | आदेश बही (Order Book) | क्रय-विक्रय बही |
 | batch_english_general_01 | बुक की गई | आरक्षित की गई |  |
+| batch_english_general_01 | पहले बुक करना | पहले से आरक्षित करना |  |
 | batch_english_general_01 | मास्क | मुखावरण (Mask) |  |
 | batch_english_general_02 | मैकेनिक | मिस्त्री (Mechanic) |  |
 | batch_english_general_02 | लाइव | सीधा प्रसारण (Live) |  |
@@ -218,13 +233,16 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_rulings_01 | बाल्टी | डोल |  |
 | batch_rulings_01 | स्टेशन | स्थानक (Station) | विराम-स्थल |
 | batch_rulings_01 | गिलास | पात्र (Glass) |  |
+| batch_rulings_03 | बंदूक़ | आग्नेयास्त्र | नालास्त्र; शस्त्र |
 | batch_wave2_001 | वकालत | अधिवक्ता-कर्म | पक्षधरता |
 | batch_wave2_001 | निशानदार | चिह्नित |  |
 | batch_wave2_001 | बकायेदार | चूककर्ता | अदाता |
 | batch_wave2_002 | गिरफ़्तार | बंदी |  |
 | batch_wave2_002 | तैयार करना | रचना | बनाना |
+| batch_wave2_002 | तैयार होता | बनता |  |
+| batch_wave2_002 | तैयार होता | उद्यत होता |  |
 | batch_wave2_002 | बराबर आता रहा | निरंतर आता रहा |  |
-| batch_wave2_002 | सिलसिले में | के संबंध में |  |
+| batch_wave2_002 | के सिलसिले में | के संबंध में |  |
 | batch_wave2_002 | क़दम उठाने | उपाय करने |  |
 | batch_wave2_002 | दस्तक | खटखटाहट | आहट |
 | batch_wave2_003 | बदला | परिवर्तित हुआ |  |
@@ -331,76 +349,47 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_007 | अनफ़िल्टर्ड | अछँटा |  |
 | batch_wave2_007 | शटडाउन | कार्य-ठहराव | कार्य-स्थगन |
 | batch_wave2_007 | लॉकआउट | कार्य-स्थगन | कार्य-ठहराव |
+| batch_wave2_008 | मिसाल क़ायम | आदर्श स्थापित |  |
+| batch_wave2_008 | मिसाल के तौर पर | उदाहरण के लिए |  |
 | batch_wave2_008 | इंतक़ाल | देहांत | निधन |
 | batch_wave2_008 | इंतक़ाल दर्ज | नामांतरण अंकित (Mutation) |  |
-| batch_wave2_009 | मासूम | निर्दोष | भोला |
-| batch_wave2_011 | चालाक | चतुर | धूर्त |
-| batch_wave2_011 | नस्ल | वंश | प्रजाति |
+| batch_wave2_009 | ख़्वाब में भी | कल्पना में भी |  |
+| batch_wave2_009 | तबीयत ख़ुश | मन प्रसन्न |  |
+| batch_wave2_009 | अच्छे-बुरे की तमीज़ | भले-बुरे का विवेक |  |
+| batch_wave2_009 | हौसले बुलंद | मनोबल ऊँचा |  |
+| batch_wave2_009 | मज़ा किरकिरा | आनंद फीका |  |
+| batch_wave2_009 | ज़िंदा लाश | चलता-फिरता शव |  |
 | batch_wave2_011 | हरकत | गतिविधि | चाल |
-| batch_wave2_011 | शरीफ़ | भला | सज्जन |
-| batch_wave2_011 | सर्द | ठंडा | शीतल |
-| batch_wave2_012 | अलविदा | विदाई |  |
 | batch_wave2_012 | इंतहा | पराकाष्ठा | सीमा |
 | batch_wave2_012 | औक़ात | सामर्थ्य |  |
-| batch_wave2_012 | कसर | न्यूनता | त्रुटि |
-| batch_wave2_012 | ख़स्ता | जर्जर |  |
-| batch_wave2_012 | ज़्यादती | अन्याय | अति |
-| batch_wave2_012 | पाबंद | बाध्य |  |
-| batch_wave2_012 | समय का पाबंद | समय का पालक |  |
-| batch_wave2_012 | बरामद | प्राप्त | मिला हुआ |
-| batch_wave2_013 | गवारा | स्वीकार्य | सह्य |
 | batch_wave2_013 | जमाल | सौंदर्य | शोभा |
-| batch_wave2_013 | पहरा | चौकसी | रखवाली |
 | batch_wave2_013 | मीज़ान | योग | कुल जोड़ |
-| batch_wave2_013 | मुंशी | लिपिक | लेखक |
 | batch_wave2_013 | शामत | दुर्दशा | विपत्ति |
-| batch_wave2_013 | आतिशबाजी | पटाखों का प्रदर्शन |  |
-| batch_wave2_013 | आसमानी | आकाशीय |  |
 | batch_wave2_014 | कूच | प्रस्थान | प्रयाण |
 | batch_wave2_014 | गर्दिश | दुर्दिन | कठिन समय |
 | batch_wave2_014 | की गर्दिश | का चक्कर |  |
-| batch_wave2_014 | दस्ता | टुकड़ी | दल |
-| batch_wave2_014 | कुल्हाड़ी का दस्ता | कुल्हाड़ी का हत्था |  |
 | batch_wave2_014 | दीवान | प्रधान मंत्री | महामंत्री |
-| batch_wave2_014 | दीवान पर | तख़्तपोश पर |  |
+| batch_wave2_014 | दीवान पर | चौकी पर |  |
 | batch_wave2_014 | शहादत | बलिदान |  |
 | batch_wave2_014 | शहादत दर्ज | साक्ष्य अंकित |  |
-| batch_wave2_014 | तौबा | पश्चाताप |  |
-| batch_wave2_014 | तौबा करना | भविष्य के लिए त्यागना |  |
-| batch_wave2_014 | ज़लील | अपमानित | तिरस्कृत |
-| batch_wave2_014 | बेचारा | असहाय | दीन |
-| batch_wave2_014 | ताज़गी | स्फूर्ति | नयापन |
-| batch_wave2_014 | संगीन | गंभीर | घोर |
-| batch_wave2_014 | शेर | सिंह | केसरी |
-| batch_wave2_014 | शेर सुनाया | द्विपदी सुनाई |  |
 | batch_wave2_014 | इक़बाल-ए-जुर्म | अपराध-स्वीकृति |  |
-| batch_wave2_014 | मौज | आनंद |  |
-| batch_wave2_014 | नदी की मौज | नदी की लहर |  |
 | batch_wave2_014 | हिकमत | युक्ति | चतुराई |
 | batch_wave2_014 | कमान | धनुष |  |
 | batch_wave2_014 | कमान सँभाली | नेतृत्व सँभाला |  |
-| batch_wave2_014 | दस्त | अतिसार |  |
 | batch_wave2_014 | दुआ | प्रार्थना | शुभकामना |
 | batch_wave2_014 | बंदिश | प्रतिबंध | रोक |
 | batch_wave2_014 | राग की बंदिश | राग की रचना |  |
 | batch_wave2_014 | क़रार | अनुबंध | समझौता |
-| batch_wave2_014 | तक़ाज़ा | तगादा | माँग-पत्र |
+| batch_wave2_014 | तक़ाज़ा | बार-बार माँग | माँग-पत्र |
 | batch_wave2_014 | का तक़ाज़ा | की अपेक्षा |  |
 | batch_wave2_014 | क़ौम | समुदाय | जाति |
-| batch_wave2_015 | जंग | युद्ध | संग्राम |
-| batch_wave2_015 | जंग लग | मोरचा लग |  |
 | batch_wave2_015 | वास्ता | संबंध |  |
 | batch_wave2_015 | का वास्ता देकर | की शपथ देकर |  |
-| batch_wave2_015 | साज़ | वाद्य | बाजा |
 | batch_wave2_015 | शह | प्रोत्साहन | बढ़ावा |
 | batch_wave2_015 | हदफ़ | लक्ष्य |  |
 | batch_wave2_015 | हाजत | आवश्यकता |  |
 | batch_wave2_015 | साबिक़ | पूर्व | भूतपूर्व |
-| batch_wave2_015 | आवारा | घुमक्कड़ | निराश्रित |
 | batch_wave2_015 | इबारत | लेख | वाक्य-रचना |
-| batch_wave2_015 | यार | मित्र | सखा |
-| batch_wave2_015 | सरग़ना | मुखिया | अगुआ |
-| batch_wave2_015 | बरकत | वृद्धि | समृद्धि |
 | batch_wave2_015 | रोज़नामचा | दैनिक पंजी | दैनिक विवरण |
 | batch_wave2_015 | कलाम | वाणी | काव्य |
 | batch_wave2_016 | अख़लाक़ | आचरण | शिष्टाचार |
@@ -408,75 +397,45 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_016 | क़रीना | ढंग |  |
 | batch_wave2_016 | कारवाँ | दल | जत्था |
 | batch_wave2_016 | ख़िज़ाँ | पतझड़ |  |
-| batch_wave2_016 | गंद | कूड़ा-करकट | मैल |
 | batch_wave2_016 | जलाल | तेज | प्रताप |
 | batch_wave2_016 | ज़मीनदोज़ | भूमिगत | ध्वस्त |
 | batch_wave2_016 | तस्लीम | स्वीकार |  |
 | batch_wave2_016 | नज़्म | कविता | पद्य |
-| batch_wave2_016 | पुरज़ा | यंत्र-भाग | टुकड़ा |
 | batch_wave2_016 | बला | विपत्ति | आपदा |
 | batch_wave2_016 | मग़रिब | पश्चिम |  |
 | batch_wave2_016 | रिआया | प्रजा | जनता |
-| batch_wave2_016 | हुज़ूर | श्रीमान | महोदय |
-| batch_wave2_016 | दोग़ला | दोमुँहा | कपटी |
-| batch_wave2_017 | अदा | भंगिमा | हाव-भाव |
-| batch_wave2_017 | अदा करना | चुकाना |  |
 | batch_wave2_017 | उम्र | आयु | अवस्था |
 | batch_wave2_017 | के एवज़ में | के स्थान पर |  |
 | batch_wave2_017 | वसीक़ा | विलेख | लिखित अनुबंध |
 | batch_wave2_017 | इजमाली | साझा | अविभाजित |
 | batch_wave2_017 | मजहब | धर्म | पंथ |
-| batch_wave2_017 | रोज़ी | जीविका | आजीविका |
-| batch_wave2_017 | हज़्म करना | पचाना |  |
-| batch_wave2_017 | ज़ुकाम | प्रतिश्याय |  |
-| batch_wave2_017 | क़ब्ज़ | मलावरोध |  |
-| batch_wave2_017 | क़ब्र | समाधि |  |
-| batch_wave2_017 | जिगर | यकृत | कलेजा |
-| batch_wave2_017 | बड़े जिगर | बड़े साहस |  |
-| batch_wave2_017 | तपिश | ताप | गर्माहट |
 | batch_wave2_018 | आगाही | चेतावनी | पूर्व-सूचना |
 | batch_wave2_018 | आतिश | अग्नि | ज्वाला |
 | batch_wave2_018 | आलम | दशा | स्थिति |
 | batch_wave2_018 | इख़लास | निष्कपटता | सच्ची निष्ठा |
-| batch_wave2_018 | उर्फ़ | उपनाम |  |
 | batch_wave2_018 | ख़ुराफ़ात | उपद्रव |  |
 | batch_wave2_018 | गिला | उलाहना |  |
-| batch_wave2_018 | दामन | आँचल | पल्लू |
 | batch_wave2_018 | नक़ाब | मुखावरण | घूँघट |
 | batch_wave2_018 | नख़रा | चोंचला |  |
-| batch_wave2_018 | प्यादा | पैदल सैनिक |  |
 | batch_wave2_018 | मशरिक़ | पूर्व दिशा |  |
-| batch_wave2_018 | मसख़रा | विदूषक | भाँड |
 | batch_wave2_018 | मसलहत | औचित्य | हित-विचार |
 | batch_wave2_018 | लब | होंठ | अधर |
-| batch_wave2_019 | हवालात | बंदीगृह |  |
 | batch_wave2_019 | राज़ीनामा | सहमति-पत्र | समझौता-पत्र |
-| batch_wave2_019 | मुक़र्रर | निर्धारित | नियत |
 | batch_wave2_019 | बंदोबस्त | व्यवस्था | प्रबंध |
 | batch_wave2_019 | भूमि बंदोबस्त | भूमि व्यवस्थापन |  |
 | batch_wave2_019 | दायर | प्रस्तुत |  |
 | batch_wave2_019 | तामील | पालन | क्रियान्वयन |
 | batch_wave2_019 | समन की तामील | आह्वान-पत्र की प्राप्ति करवाना |  |
-| batch_wave2_019 | बरक़रार | यथावत | स्थिर |
-| batch_wave2_019 | वारदात | घटना | अपराध |
-| batch_wave2_019 | बतौर | के रूप में |  |
-| batch_wave2_019 | ख़ालिस | शुद्ध | निखालिस |
-| batch_wave2_020 | इत्तिफ़ाक़ | संयोग |  |
-| batch_wave2_020 | ख़ैरात | भिक्षा |  |
+| batch_wave2_019 | ख़ालिस | शुद्ध |  |
 | batch_wave2_020 | गुफ़्तगू | वार्तालाप | बातचीत |
-| batch_wave2_020 | गुमशुदा | लापता | खोया हुआ |
-| batch_wave2_021 | तकल्लुफ़ | औपचारिकता | संकोच |
-| batch_wave2_021 | ज़बानी | मौखिक | कंठस्थ |
-| batch_wave2_021 | जुर्रत | साहस | धृष्टता |
-| batch_wave2_021 | गुनहगार | अपराधी | दोषी |
-| batch_wave2_021 | के रूबरू | के सम्मुख |  |
+| batch_wave2_020 | बड़ी तादाद में | बड़ी संख्या में |  |
+| batch_wave2_021 | ज़ख़्म पर नमक | पीड़ा पर और चोट |  |
 | batch_wave2_022 | आरज़ू | अभिलाषा | कामना |
-| batch_wave2_022 | कारिंदा | कर्मचारी | सेवक |
 | batch_wave2_022 | जुस्तजू | खोज |  |
 | batch_wave2_022 | तासीर | गुण | प्रभाव |
 | batch_wave2_022 | तालिब | जिज्ञासु | विद्यार्थी |
 
-## Context-dependent senses (746)
+## Context-dependent senses (815)
 
 | Batch | Source | Suggestion | Alternatives |
 |---|---|---|---|
@@ -975,7 +934,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_03 | अपडेट | अद्यतन जानकारी (Update) | नवीनीकरण |
 | batch_english_03 | आर्डर | आदेश (Order) | क्रयादेश |
 | batch_english_03 | स्टेटस | स्थिति (Status) | दशा |
-| batch_english_03 | फीडबैक | प्रतिपुष्टि (Feedback) | राय |
+| batch_english_03 | फीडबैक | प्रतिपुष्टि (Feedback) |  |
 | batch_english_03 | लिस्ट | सूची (List) |  |
 | batch_english_03 | लिस्ट होना | सूचीबद्ध होना (List) |  |
 | batch_english_03 | मैनुअल | हाथ से किया जाने वाला (Manual) | हस्तचालित |
@@ -1007,8 +966,11 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | बॉन्ड | ऋणपत्र (Bond) | बंधपत्र |
 | batch_english_bracketed | बॉन्ड भरना | बंधपत्र भरना |  |
 | batch_english_bracketed | सरकारी बॉन्ड | राजकीय ऋणपत्र (Government Bond) |  |
+| batch_english_bracketed | डेरिवेटिव | व्युत्पन्न अनुबंध (Derivative) |  |
 | batch_english_bracketed | ऑप्शन | विकल्प अनुबंध (Option) |  |
 | batch_english_bracketed | कॉल ऑप्शन ख़रीदना | क्रय-विकल्प लेना |  |
+| batch_english_bracketed | कॉल ऑप्शन | क्रय-विकल्प (Call Option) |  |
+| batch_english_bracketed | पुट ऑप्शन | विक्रय-विकल्प (Put Option) |  |
 | batch_english_bracketed | इंडेक्स फ्यूचर्स | सूचकांक अग्रिम अनुबंध (Index Futures) |  |
 | batch_english_bracketed | हेज | जोखिम-रक्षा (Hedge) | बचाव |
 | batch_english_bracketed | हेज करना | जोखिम से रक्षा करना |  |
@@ -1016,7 +978,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | मार्जिन मनी | अग्रिम निजी धन (Margin Money) |  |
 | batch_english_bracketed | ब्रोकर | मध्यस्थ (Broker) |  |
 | batch_english_bracketed | रियल एस्टेट ब्रोकर | भू-संपदा मध्यस्थ (Real Estate Broker) |  |
-| batch_english_bracketed | डीमैट | अभौतिक अंश-खाता (Demat) |  |
+| batch_english_bracketed | डीमैट | अभौतिक (Demat) |  |
 | batch_english_bracketed | इंडेक्स | सूचकांक (Index) |  |
 | batch_english_bracketed | इंडेक्स फंड | सूचकांक निधि (Index Fund) |  |
 | batch_english_bracketed | चार्ट | आरेख (Chart) | तालिका |
@@ -1033,6 +995,7 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_english_bracketed | ऑडिट | लेखा-परीक्षा (Audit) |  |
 | batch_english_bracketed | ऑडिट रिपोर्ट | लेखा-परीक्षा प्रतिवेदन (Audit Report) |  |
 | batch_english_bracketed | एंट्री | प्रविष्टि (Entry) |  |
+| batch_english_bracketed | लॉक-इन | अनिवार्य रोक-अवधि (Lock-in) |  |
 | batch_english_bracketed | गारंटी | प्रत्याभूति (Guarantee) | पक्का आश्वासन |
 | batch_english_bracketed | सर्कुलर | परिपत्र (Circular) |  |
 | batch_english_bracketed | सर्कुलर जारी करना | परिपत्र निर्गत करना |  |
@@ -1163,8 +1126,8 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_004 | दबदबा बनाना | प्रभुत्व स्थापित करना |  |
 | batch_wave2_004 | गुज़ारा | निर्वाह | भरण-पोषण |
 | batch_wave2_004 | गुज़ारा भत्ता | भरण-पोषण भत्ता (Alimony) |  |
-| batch_wave2_004 | किरायेदार | भाटकदार | पट्टेदार |
-| batch_wave2_004 | किरायेदार सत्यापन | भाटकदार की जाँच (Tenant Verification) |  |
+| batch_wave2_004 | किरायेदार | भाटकधारी | पट्टाधारी |
+| batch_wave2_004 | किरायेदार सत्यापन | भाटकधारी की जाँच (Tenant Verification) |  |
 | batch_wave2_004 | बरी | दोषमुक्त | निर्दोष घोषित |
 | batch_wave2_004 | बरी होना | दोषमुक्त होना |  |
 | batch_wave2_004 | वज़ीर | मंत्री | अमात्य |
@@ -1218,11 +1181,76 @@ Every entry is an unreviewed draft. Start at the top.
 | batch_wave2_006 | तमाम | समस्त | सब |
 | batch_wave2_007 | लकीर का फकीर | रूढ़िवादी |  |
 | batch_wave2_007 | गर्म कपड़े | ऊनी कपड़े |  |
+| batch_wave2_008 | तैनात | नियुक्त |  |
+| batch_wave2_008 | तैनात करना | नियुक्त करना |  |
 | batch_wave2_008 | मुक़ाबला | स्पर्धा | प्रतियोगिता |
 | batch_wave2_008 | मुक़ाबला करना | सामना करना |  |
+| batch_wave2_008 | मिसाल | उदाहरण |  |
+| batch_wave2_008 | जायज़ा | आकलन | निरीक्षण |
+| batch_wave2_008 | जायज़ा लेना | आकलन करना |  |
+| batch_wave2_008 | शिकस्त | पराजय | हार |
+| batch_wave2_008 | शिकस्त देना | पराजित करना |  |
+| batch_wave2_009 | आफ़त | विपत्ति | संकट |
+| batch_wave2_009 | आफ़त मोल लेना | संकट मोल लेना |  |
+| batch_wave2_009 | आइंदा | आगे से | भविष्य में |
+| batch_wave2_009 | आइंदा से | आगे से |  |
+| batch_wave2_009 | एहसान | उपकार |  |
+| batch_wave2_009 | एहसान जताना | उपकार गिनाना |  |
+| batch_wave2_009 | ख़्वाब | स्वप्न | सपना |
 | batch_wave2_009 | तबीयत | स्वास्थ्य |  |
 | batch_wave2_009 | तबीयत ख़राब | अस्वस्थ |  |
+| batch_wave2_009 | तमीज़ | शिष्टाचार |  |
+| batch_wave2_009 | बुलंद | ऊँचा |  |
+| batch_wave2_009 | मज़ा | आनंद | रस |
+| batch_wave2_009 | मज़ा चखाना | पाठ पढ़ाना |  |
+| batch_wave2_009 | लाश | शव |  |
+| batch_wave2_009 | सतह | तल |  |
+| batch_wave2_009 | सतह पर आना | उजागर होना |  |
+| batch_wave2_010 | दख़ल | हस्तक्षेप |  |
+| batch_wave2_010 | दख़ल देना | हस्तक्षेप करना |  |
+| batch_wave2_011 | निगाह | दृष्टि |  |
+| batch_wave2_011 | निगाह रखना | ध्यान रखना |  |
+| batch_wave2_011 | परदा | आवरण |  |
+| batch_wave2_011 | परदा फ़ाश करना | भंडाफोड़ करना |  |
+| batch_wave2_011 | रोशनी | प्रकाश | उजाला |
+| batch_wave2_011 | पर रोशनी डालना | पर प्रकाश डालना |  |
 | batch_wave2_011 | नक्शा | मानचित्र |  |
 | batch_wave2_011 | मकान का नक्शा | भवन का रेखाचित्र |  |
+| batch_wave2_011 | जश्न | उत्सव |  |
+| batch_wave2_011 | जश्न मनाना | उत्सव मनाना |  |
+| batch_wave2_011 | हरकत में आना | सक्रिय होना |  |
+| batch_wave2_012 | कसर | न्यूनता | त्रुटि |
+| batch_wave2_012 | कसर पूरी | भरपाई पूरी |  |
+| batch_wave2_012 | पाबंद | बाध्य |  |
+| batch_wave2_012 | समय का पाबंद | समय का पालक |  |
+| batch_wave2_013 | लुत्फ़ | आनंद | रस |
+| batch_wave2_013 | लुत्फ़ उठाना | आनंद लेना |  |
+| batch_wave2_013 | आसमानी | आकाशीय |  |
 | batch_wave2_013 | आसमानी रंग | नीला रंग |  |
+| batch_wave2_014 | दस्ता | टुकड़ी | दल |
+| batch_wave2_014 | कुल्हाड़ी का दस्ता | कुल्हाड़ी का हत्था |  |
+| batch_wave2_014 | तौबा | पश्चाताप |  |
+| batch_wave2_014 | तौबा करना | भविष्य के लिए त्यागना |  |
+| batch_wave2_014 | शेर | सिंह | केसरी |
+| batch_wave2_014 | शेर सुनाया | द्विपदी सुनाई |  |
+| batch_wave2_014 | मौज | आनंद |  |
+| batch_wave2_014 | नदी की मौज | नदी की लहर |  |
+| batch_wave2_015 | जंग | युद्ध | संग्राम |
+| batch_wave2_015 | जंग लग | मंडूर लग |  |
+| batch_wave2_017 | अदा | भंगिमा | हाव-भाव |
+| batch_wave2_017 | अदा करना | चुकाना |  |
 | batch_wave2_017 | उम्र क़ैद | आजीवन कारावास |  |
+| batch_wave2_017 | नब्ज़ | नाड़ी |  |
+| batch_wave2_017 | की नब्ज़ पकड़ | की दशा भाँप |  |
+| batch_wave2_017 | जिगर | यकृत | कलेजा |
+| batch_wave2_017 | बड़े जिगर | बड़े साहस |  |
+| batch_wave2_020 | इलज़ाम | आरोप | दोष |
+| batch_wave2_020 | इलज़ाम लगाना | आरोप लगाना |  |
+| batch_wave2_020 | एलान | घोषणा |  |
+| batch_wave2_020 | एलान करना | घोषणा करना |  |
+| batch_wave2_020 | तादाद | संख्या | गिनती |
+| batch_wave2_020 | पनाह | शरण | आश्रय |
+| batch_wave2_020 | पनाह माँगना | त्राहि करना |  |
+| batch_wave2_021 | ज़ख़्म | घाव | चोट |
+| batch_wave2_021 | ज़बानी | मौखिक | कंठस्थ |
+| batch_wave2_021 | ज़बानी याद | कंठस्थ |  |

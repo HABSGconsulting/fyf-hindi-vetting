@@ -276,3 +276,9 @@ different-sense counterexample. Base senses now skip those phrases. See `staging
 
 ### batch_wave2_022: 30 entries, 30 senses, 5 need review
 आरज़ू, आलिम, इबादत, इब्तिदा, इस्तक़बाल, उम्दा, उरूज, कायनात, कारिंदा, क़दीम, जदीद, जुस्तजू, ताउम्र, तासीर, तालिब, परचम, परिंदा, पैरोकार, पैदाइशी, फ़ज़ूल, फ़रमाइश, फ़लसफ़ा, बख़ूबी, बुग़्ज़, मज़लूम, मरकज़, मल्लाह, यलग़ार, रुसवा, वाज़ेह
+
+## Hardening pass (2026-12-23)
+- Rulings recorded (FD/RD, कमीज़, मुहावरा, बंदूक़) and a familiar-word-in-brackets rule added.
+- Validation now fails on doubled words; hidden postposition phrases covered; ranks 51-100 audited.
+- Batches 008-022: second senses and counterexamples added; rare words tagged `promotion_wave: "deferred"`.
+- 1,456 entries. No new queue words drafted.
