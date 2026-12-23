@@ -190,3 +190,4 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - `बाल्टी` -> `डोल` (`द्रोणी`).
 - Ruling: `गैर-बैंकिंग` stays as written; no replacement. At cutover the register's pending warning must become a
   `keep_as_is` entry, not just be deleted, or the bare `गैर` rule would flag the word.
+- `बाज़ार` reviewed by the maintainer: review marks cleared on all its senses (`विपणि (Market)` and its phrases).

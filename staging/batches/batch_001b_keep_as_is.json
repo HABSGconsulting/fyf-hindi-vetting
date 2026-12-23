@@ -3346,8 +3346,7 @@
     ],
     "counterexamples": [
      "सब्ज़ी का बाज़ार पास है।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "बाज़ार.2",
@@ -3389,8 +3388,7 @@
     ],
     "counterexamples": [
      "बाज़ार में मंदी आई।"
-    ],
-    "needs_review": true
+    ]
    },
    {
     "id": "बाज़ार.3",
@@ -3421,8 +3419,7 @@
      "शेयर बाज़ार में जोखिम है।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    },
    {
     "id": "बाज़ार.4",
@@ -3484,8 +3481,7 @@
      "काला बाज़ार रोकें।"
     ],
     "counterexamples": [],
-    "counterexample_needed": true,
-    "needs_review": true
+    "counterexample_needed": true
    }
   ],
   "variants": [],

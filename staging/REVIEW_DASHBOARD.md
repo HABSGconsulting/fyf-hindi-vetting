@@ -19,7 +19,7 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 
 ## CSTT hits from a relevant subject: 61 drafted terms (listed in section 5)
 
-## 1. Needs review (465 senses)
+## 1. Needs review (461 senses)
 | Batch | Source | Suggestion | Why |
 |---|---|---|---|
 | batch_001a_existing_fixes_and_unsure | बही-खाता | लेखा-पुस्तिका | marked |
@@ -54,10 +54,6 @@ Fixed Deposit, Recurring Deposit, बीमा, सफ़र, दलाल, ट�
 | batch_001b_keep_as_is | जीवन बीमा | जीवन सुरक्षा-अनुबंध (Life Insurance) | marked |
 | batch_001b_keep_as_is | स्वास्थ्य बीमा | स्वास्थ्य सुरक्षा-अनुबंध (Health Insurance) | marked |
 | batch_001b_keep_as_is | लिफाफा | पत्र-कोष | marked |
-| batch_001b_keep_as_is | बाज़ार | विपणि (Market) | marked |
-| batch_001b_keep_as_is | सब्ज़ी का बाज़ार | शाक का हाट | marked |
-| batch_001b_keep_as_is | शेयर बाज़ार | अंश विपणि (Market) | marked |
-| batch_001b_keep_as_is | काला बाज़ार | अवैध विपणि (Market) | marked |
 | batch_001c_keep_as_is_and_mixed | संगमरमर | स्फटिक-शिला | marked |
 | batch_001c_keep_as_is_and_mixed | सलाहकार | परामर्शदाता | unattested forms |
 | batch_001c_keep_as_is_and_mixed | घाटे का सौदा | हानिकारक व्यवहार | marked |
