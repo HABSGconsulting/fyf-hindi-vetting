@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.9.1
+- Add 39 English-to-Hindi terms from recent Hindi writing to `finance_terms_hi`. No matching rule changed.
+- Add `word_lists/2026-12-24-words.md`: the terms, the words swapped, and suggested register fixes for review.
+
 ## 1.9.0
 - Add context-aware tiered replacement and preserve rules, selective nukta matching, and register integrity validation.
 - Keep learner-generated pending words in their existing warning-only format while supporting structured draft rules.

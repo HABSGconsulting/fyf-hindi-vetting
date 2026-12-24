@@ -8,7 +8,7 @@ from pathlib import Path
 
 from .schema import folded, rule_forms, validate_register
 
-__version__ = "1.9.0"
+__version__ = "1.9.1"
 
 MODULE_DIR = Path(__file__).resolve().parent
 DEFAULT_REGISTER_PATH = MODULE_DIR / "hindi_register.json"
