@@ -101,23 +101,25 @@ class Cutover(unittest.TestCase):
         path.write_text("\n".join(["\t".join(promote.COLUMNS), *["\t".join(r) for r in rows]]) + "\n", encoding="utf-8")
         return path
 
-    def candidates(self):
+    def rows(self, decision):
         lines = (ROOT / "staging/approvals.tsv").read_text(encoding="utf-8").splitlines()
-        return [line.split("\t") for line in lines if line.startswith("candidate\t")]
+        return [line.split("\t") for line in lines if line.startswith(decision + "\t")]
 
     def test_packaged_names_match_the_staging_list(self):
         self.assertEqual((engine.LEXICON / engine.NAMES).read_text(encoding="utf-8"),
                          (ROOT / "staging" / engine.NAMES).read_text(encoding="utf-8"))
 
-    def test_committed_candidates_are_clean_and_unapproved(self):
-        rows = self.candidates()
-        self.assertTrue(rows)
-        waves, errors = promote.build([dict(zip(promote.COLUMNS, ["approve", *row[1:]])) for row in rows])
+    def test_shipped_lexicon_is_exactly_the_approved_rows(self):
+        waves, errors = promote.build(promote.approved(ROOT / "staging/approvals.tsv"))
         self.assertEqual(errors, [])
-        self.assertEqual(promote.approved(ROOT / "staging/approvals.tsv"), [])
+        for wave, entries in waves.items():
+            shipped = json.loads((engine.LEXICON / f"wave_{wave.lower()}.json").read_text(encoding="utf-8"))
+            self.assertEqual(shipped, entries, f"wave {wave}: run scripts/lexicon/promote.py")
+        self.assertTrue(waves["A"])
+        self.assertEqual(waves["B"] + waves["C"], [])
 
     def test_promotion_round_trip(self):
-        row = self.candidates()[0]
+        row = self.rows("approve")[0]
         out = self.tmp / "out"
         self.assertEqual(promote.main(["--approvals", str(self.approvals(["approve", *row[1:]])), "--out", str(out)]), 0)
         promoted = json.loads((out / "wave_a.json").read_text(encoding="utf-8"))
@@ -130,7 +132,7 @@ class Cutover(unittest.TestCase):
         self.assertEqual((code, errors), (0, 0))
 
     def test_promotion_refuses_stale_and_unreviewed(self):
-        row = self.candidates()[0]
+        row = self.rows("approve")[0]
         out = self.tmp / "out"
         stale = ["approve", *row[1:4], "000000000000", row[5]]
         self.assertEqual(promote.main(["--approvals", str(self.approvals(stale)), "--out", str(out)]), 1)

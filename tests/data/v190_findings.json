@@ -59,15 +59,5 @@
   "tier": 1,
   "severity": "error",
   "status": "approved"
- },
- {
-  "line": 9,
-  "term": "कमीज़",
-  "found": "कमीज",
-  "suggestion": "शर्ट",
-  "category": "urdu_to_hindi",
-  "tier": 1,
-  "severity": "error",
-  "status": "approved"
  }
 ]

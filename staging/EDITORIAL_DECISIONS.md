@@ -202,3 +202,9 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
   `लम्हा/लमहा`, `अल्गोरिदम/ऐल्गोरिदम`, `मोहर/मुहर`, `मुल्ज़िम/मुलज़िम`, `रोशनी/रौशनी`. `नक़द/नक़दी` and `जल्दी/जल्द`
   are different words.
 - New validator checks: postposition added by a replacement, duplicate source in one entry, near-duplicate lemmas.
+
+## Maintainer rulings before the 1.10.0 pull request (2026-12-24)
+- `पसंद करना -> अच्छा मानना` (`सराहना`, `प्रिय मानना`); `वरीयता देना`/`चुनना` only after `बजाय`, `अपेक्षा`, `तुलना`.
+- `नौबत -> ऐसी अवस्था` (`दुर्दशा`).
+- `इत्मीनान -> आश्वस्ति` (`निश्चिंतता`), with `इत्मीनान हुआ -> आश्वस्ति हुई`; `इत्मीनान से -> धैर्यपूर्वक`.
+- `जारी करना` keeps offering both choices when there is no clue.

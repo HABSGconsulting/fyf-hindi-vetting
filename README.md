@@ -35,7 +35,7 @@ Exit code is 1 for error-severity findings and 2 for a missing path. Use `--repo
 structured draft rules are excluded unless `--include-drafts` is supplied.
 
 ## Lexicon warnings (1.10)
-The context lexicon picks a suggestion from the words around a term. Its findings are warnings and never fail a
+The context lexicon (550 approved words in 1.10) picks a suggestion from the words around a term. Its findings are warnings and never fail a
 run. A word the register already reports is left to the register. Use `--no-lexicon` to turn the lexicon off.
 
 ## Repo-specific exceptions
