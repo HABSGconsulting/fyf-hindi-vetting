@@ -24,7 +24,8 @@
               "review": { "type": "array", "minItems": 1, "items": { "enum": ["approved", "rejected", "unreviewed"] } },
               "gov_glossary_note": { "type": "array", "minItems": 1, "items": { "enum": ["differs", "matches", "pending_manual_check"] } },
               "homograph": { "type": "boolean" },
-              "multi_sense": { "type": "boolean" }
+              "multi_sense": { "type": "boolean" },
+              "stiff": { "type": "boolean" }
             }
           },
           "level": { "$ref": "#/$defs/level" },

@@ -198,7 +198,8 @@ class Matching(unittest.TestCase):
 class Policy(unittest.TestCase):
     def test_no_seed_entry_is_approved_or_an_error(self):
         for entry in DATA.entries.values():
-            self.assertEqual(entry["review"], {"status": "unreviewed"}, entry["id"])
+            self.assertEqual(entry["review"]["status"], "unreviewed", entry["id"])
+            self.assertNotIn("by", entry["review"], entry["id"])
             self.assertNotEqual(level_of(entry, PURE).level, "error", entry["id"])
 
     def test_ceiling_holds_against_any_profile(self):
@@ -232,7 +233,7 @@ class Validator(unittest.TestCase):
         return "\n".join(validate(self.root / "data", self.root / "profiles"))
 
     def edit(self, name, change, folder="data/entries"):
-        path = self.root / folder / f"{name}.json"
+        path = self.root / folder / (f"{name[0]}/{name}.json" if folder == "data/entries" else f"{name}.json")
         value = read_json(path)
         change(value)
         path.write_text(canonical(value), encoding="utf-8")
@@ -306,7 +307,7 @@ class Validator(unittest.TestCase):
         self.refuses("galti", lambda e: e.update(gender="m"), "needs gender f")
 
     def test_layout_and_file_name(self):
-        path = self.root / "data/entries/kitab.json"
+        path = self.root / "data/entries/k/kitab.json"
         path.write_text(json.dumps(read_json(path)), encoding="utf-8")
         self.assertRegex(self.problems(), "canonical layout")
         path.rename(path.with_name("book.json"))
@@ -359,9 +360,9 @@ class CommandLine(unittest.TestCase):
 
     def test_explain(self):
         _, out, _ = run("--explain", "सालों")
-        self.assertIn("rule 3 of profile pure: warning", out)
+        self.assertIn("rule 4 of profile pure: warning", out)
         self.assertIn("level: warning", out)
-        self.assertIn("no entry", run("--explain", "मेज़")[1])
+        self.assertIn("no entry", run("--explain", "नदी")[1])
         self.assertIn("only with its nukta", run("--explain", "तेज")[1])
         self.assertIn("protected institution", run("--explain", "भारतीय रिजर्व बैंक")[1])
         self.assertIn("local configuration: info", run("--explain", "साल", local={"levels": {"saal": "info"}})[1])

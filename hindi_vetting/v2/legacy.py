@@ -13,17 +13,21 @@ from ..schema import folded
 
 
 def _suggestion(entry, sense, cell, targets):
+    if not sense["to"]:
+        return sense.get("advice", "")
     form, _ = target_form(sense["to"][0], targets, [cell])
     gloss = sense.get("english_gloss") or entry.get("english_gloss")
     return f"{form} ({gloss['text']})" if gloss else form
 
 
-def _why_not(entry):
+def _why_not(entry, elsewhere):
+    """`elsewhere` holds the words of every form in the data: 1.x lets such a phrase win by itself."""
     if entry.get("strict_nukta"):
         return "1.x ignores the nukta and would flag another word"
-    if all(sense.get("before") or sense.get("after") for sense in entry["senses"]):
+    if all(sense.get("before") or sense.get("after") or sense.get("earlier") for sense in entry["senses"]):
         return "it is flagged only in context"
-    if any(sense.get(k) for sense in entry["senses"] for k in ("not_before", "not_after", "not_within")):
+    if any(sense.get(k) for sense in entry["senses"] for k in ("not_before", "not_after", "not_earlier")) or any(
+            words(phrase) not in elsewhere for sense in entry["senses"] for phrase in sense.get("not_within", ())):
         return "it has exceptions by context"
     return None
 
@@ -40,22 +44,28 @@ def _protected(entry):
 def compile_register(data, profile):
     """(register, {entry id: why it is missing}). The same data always gives the same bytes."""
     flat, exact, rules, keep, skipped = {}, [], [], [name["name"] for name in data.names], {}
+    elsewhere = {words(form) for entry in data.entries.values() for form, _ in source_forms(entry)}
     for entry in sorted(data.entries.values(), key=lambda e: e["id"]):
         level = level_of(entry, profile).level
         if level == "off":
             continue
-        why = _why_not(entry)
+        why = _why_not(entry, elsewhere)
         if why:
             skipped[entry["id"]] = why
             continue
         keep += _protected(entry)
         # The sense without a condition comes first in 1.x, which cannot choose.
-        senses = sorted(entry["senses"], key=lambda s: bool(s.get("before") or s.get("after")))
+        senses = sorted(entry["senses"], key=lambda s: bool(s.get("before") or s.get("after") or s.get("earlier")))
         forms, seen = {}, set()
         for form, cell in source_forms(entry):
             if folded(form) not in seen:
                 seen.add(folded(form))
                 forms[form] = _suggestion(entry, senses[0], cell, data.targets)
+        # 1.x reads a hyphen as part of a phrase's spelling, so a spelling that an example hyphenates is listed too.
+        for form in [f for f in forms if " " in f]:
+            joined = form.replace(" ", "-", 1)
+            if any(joined in example["text"] for example in entry["examples"]):
+                forms.setdefault(joined, forms[form])
         if level == "error":
             flat.update(forms)
             exact += forms
@@ -77,7 +87,7 @@ def compile_register(data, profile):
             },
             "pos": first["pos"], "sense": first["meaning"], "preferred": forms[entry["lemma"]],
             "alternatives": list(dict.fromkeys(lemma for s in senses for lemma in s["to"]
-                                               if lemma != senses[0]["to"][0])),
+                                               if lemma not in first["to"][:1])),
         })
     register = {
         "version": "generated", "description": f"Generated from data/entries with profile {profile['id']}. Do not edit.",

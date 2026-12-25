@@ -21,7 +21,7 @@ CHOOSE = "no context word decides the sense; choose by meaning"
 HOMOGRAPH = "an Indic word is spelled the same; if that is meant, add <!-- hindi-ok: {} -->"
 
 Form = namedtuple("Form", "parts key cells entry gaps")
-Sense = namedtuple("Sense", "facts before after not_before not_after not_within")
+Sense = namedtuple("Sense", "facts before after not_before not_after not_within earlier not_earlier")
 Candidate = namedtuple("Candidate", "start end form senses chosen")
 
 
@@ -80,11 +80,18 @@ def _within(keys, start, end, phrases, gaps):
     return False
 
 
+def _earlier(keys, start, phrases):
+    """Does one of `phrases` stand anywhere before position `start`?"""
+    return any(tuple(keys[i:i + len(p)]) == p for p in phrases for i in range(start - len(p) + 1))
+
+
 def _state(sense, keys, start, end, gaps):
     """'fires', 'untriggered' (a required neighbour is missing) or 'blocked'."""
     if (_beside(keys, start, -1, sense.not_before, gaps) or _beside(keys, end, 1, sense.not_after, gaps)
-            or _within(keys, start, end, sense.not_within, gaps)):
+            or _within(keys, start, end, sense.not_within, gaps) or _earlier(keys, start, sense.not_earlier)):
         return "blocked"
+    if sense.earlier and not _earlier(keys, start, sense.earlier):
+        return "untriggered"
     if sense.before and not _beside(keys, start, -1, sense.before, gaps):
         return "untriggered"
     if sense.after and not _beside(keys, end, 1, sense.after, gaps):
@@ -145,7 +152,7 @@ class Checker:
             return [], True
         states = [(_state(s, keys, start, end, form.gaps), s) for s in senses]
         fires = [s for state, s in states if state == "fires"]
-        cued = [s for s in fires if s.before or s.after]
+        cued = [s for s in fires if s.before or s.after or s.earlier]
         if fires:
             return cued or fires, True
         if is_homograph(self.data.entries[form.entry]):
@@ -216,8 +223,10 @@ class Checker:
         end_line, end_column = position(document, end)
         nearby = next((k for k in keys[candidate.end + 1:] if k not in GAP_TOKENS), None)
         oblique = nearby in agreement.POSTPOSITIONS
-        options, alternatives, other_forms, gloss_rules, clash = [], [], [], [], False
+        options, alternatives, other_forms, gloss_rules, clash, advice = [], [], [], [], False, []
         for sense in candidate.senses:
+            if sense.facts.get("advice"):
+                advice.append(sense.facts["advice"])
             for rank, lemma in enumerate(sense.facts["to"]):
                 form, others = target_form(lemma, self.data.targets, candidate.form.cells, oblique)
                 form = _with_gaps(form, run, keys, candidate)
@@ -236,7 +245,7 @@ class Checker:
                         form += " " + shown
                     introduced.add((lemma, shown))
                 options.append(form)
-        advisories = []
+        advisories = list(dict.fromkeys(advice))
         if not candidate.chosen:
             advisories.append(CHOOSE)
         if clash and agreement.at_risk(keys, candidate.start, candidate.end):

@@ -35,7 +35,8 @@ Data = namedtuple("Data", "entries targets names")
 def load_data(directory=None):
     directory = Path(directory) if directory else _root("data")
     entries = {}
-    for path in sorted((directory / "entries").glob("*.json")):
+    # One file an entry, in a folder named after the first letter of its id.
+    for path in sorted((directory / "entries").rglob("*.json"), key=lambda p: p.name):
         entry = read_json(path)
         entries[entry["id"]] = entry
     return Data(entries, read_json(directory / "targets.json"), read_json(directory / "protected_names.json")["names"])
@@ -82,7 +83,7 @@ def ceiling(entry):
 def _holds(when, entry):
     facts = {"origin": entry["origin"], "kind": entry["kind"], "review": entry["review"]["status"],
              "gov_glossary_note": entry.get("gov_glossary_note")}
-    flags = {"homograph": is_homograph(entry), "multi_sense": len(entry["senses"]) > 1}
+    flags = {"homograph": is_homograph(entry), "multi_sense": len(entry["senses"]) > 1, "stiff": entry.get("stiff", False)}
     return all(flags[key] == wanted if key in flags else facts[key] in wanted for key, wanted in when.items())
 
 

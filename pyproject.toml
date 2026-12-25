@@ -30,7 +30,7 @@ packages = [
 [tool.setuptools.package-data]
 hindi_vetting = ["hindi_register.json", "hindi_register.pending.json", "lexicon/*"]
 "hindi_vetting.v2._data" = ["*.json"]
-"hindi_vetting.v2._data.entries" = ["*.json"]
+"hindi_vetting.v2._data.entries" = ["*/*.json"]
 "hindi_vetting.v2._profiles" = ["*.json"]
 "hindi_vetting.v2._schema" = ["*.json"]
 

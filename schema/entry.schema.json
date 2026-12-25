@@ -16,6 +16,10 @@
     "origin": { "enum": ["arabic", "english", "indic", "mixed", "persian", "portuguese", "turkic"] },
     "paradigm": { "$ref": "#/$defs/paradigm" },
     "gender": { "$ref": "#/$defs/gender" },
+    "stiff": {
+      "description": "An Indic word too stiff for plain writing. The profile decides what to do with it.",
+      "const": true
+    },
     "singular_only": { "const": true },
     "forms_override": { "$ref": "#/$defs/forms" },
     "strict_nukta": {
@@ -40,8 +44,9 @@
           "id": { "$ref": "#/$defs/id" },
           "pos": { "enum": ["adjective", "adverb", "conjunction", "noun", "postposition", "verb"] },
           "meaning": { "$ref": "#/$defs/meaning" },
+          "advice": { "description": "Guidance in Hindi, shown when there is nothing to put in its place.", "$ref": "#/$defs/sentence" },
           "to": {
-            "description": "Replacements from data/targets.json, the preferred one first. Empty only for an Indic word.",
+            "description": "Replacements from data/targets.json, the preferred one first. Empty only for an Indic word, or where advice says what to do.",
             "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" }
           },
           "english_gloss": { "$ref": "#/$defs/gloss" },
@@ -49,7 +54,9 @@
           "after": { "$ref": "#/$defs/context" },
           "not_before": { "$ref": "#/$defs/context" },
           "not_after": { "$ref": "#/$defs/context" },
-          "not_within": { "$ref": "#/$defs/context" }
+          "not_within": { "$ref": "#/$defs/context" },
+          "earlier": { "description": "Needed anywhere earlier in the same run of words.", "$ref": "#/$defs/context" },
+          "not_earlier": { "$ref": "#/$defs/context" }
         }
       }
     },
@@ -90,6 +97,13 @@
       "required": ["status"],
       "properties": {
         "status": { "enum": ["approved", "rejected", "unreviewed"] },
+        "flags": {
+          "description": "What a reviewer still has to check. Not part of the fingerprint.",
+          "type": "array", "minItems": 1, "uniqueItems": true,
+          "items": { "enum": ["awaiting_ruling", "converted", "from_finance_glossary", "from_register", "gender_change", "gender_guessed",
+            "gender_unverified", "gov_check", "inflection_gap", "keep_as_is_lifted", "meaning_placeholder", "multi_sense",
+            "needs_review", "origin_unverified", "slash_list", "v1_conflict"] }
+        },
         "by": { "type": "string", "minLength": 1, "maxLength": 40 },
         "on": { "type": "string", "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$" },
         "gender_checked": { "type": "boolean" },

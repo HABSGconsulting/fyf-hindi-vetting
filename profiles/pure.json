@@ -4,6 +4,13 @@
   "rules": [
     {
       "when": {
+        "stiff": true
+      },
+      "level": "warning",
+      "because": "it is stiff; a plainer word reads better"
+    },
+    {
+      "when": {
         "origin": [
           "indic"
         ]

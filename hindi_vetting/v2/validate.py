@@ -64,7 +64,7 @@ def _entry(entry, data):
         yield f"{label}: repeated sense id"
     for sense in senses:
         name = f"{label}.{sense['id']}"
-        if not sense["to"] and entry["origin"] != "indic":
+        if not sense["to"] and entry["origin"] != "indic" and not sense.get("advice"):
             yield f"{name}: no replacement"
         if sense["pos"] == "noun" and not entry.get("gender"):
             yield f"{name}: a noun needs a gender"
@@ -85,7 +85,7 @@ def _entry(entry, data):
             yield f"{label}: an approval needs by, on, gender_checked and senses_checked"
         if review.get("fingerprint") != fingerprint(entry, data.targets):
             yield f"{label}: the facts changed since the approval, or its fingerprint is missing; review it again"
-    elif review["status"] == "unreviewed" and len(review) > 1:
+    elif review["status"] == "unreviewed" and set(review) - {"status", "flags"}:
         yield f"{label}: an unreviewed entry carries no review details"
     for other in entry.get("homographs", ()):
         if other not in data.entries or label not in data.entries[other].get("homographs", ()):
@@ -120,6 +120,9 @@ def _doubled(keys):
     return {(a, b) for a, b in zip(keys, keys[1:]) if a == b}
 
 
+SELF_CONTAINED = ("adverb", "conjunction")
+
+
 def _purity(data):
     """No replacement may set off another entry, repeat a word or bring a stray postposition."""
     checker = Checker(Data(data.entries, data.targets, []), BORROWED)
@@ -135,7 +138,9 @@ def _purity(data):
     for entry in data.entries.values():
         first = {words(form)[0] for form, _ in source_forms(entry)} & POSTPOSITIONS
         last = {words(form)[-1] for form, _ in source_forms(entry)} & POSTPOSITIONS
-        for lemma in (lemma for sense in entry["senses"] for lemma in sense["to"]):
+        # An adverbial or joining phrase carries its own postposition: आख़िर -> अंत में.
+        checked = [s for s in entry["senses"] if s["pos"] not in SELF_CONTAINED]
+        for lemma in (lemma for sense in checked for lemma in sense["to"]):
             key = words(lemma)
             if (key[0] in POSTPOSITIONS and not first) or (key[-1] in POSTPOSITIONS and not last):
                 yield f"{entry['id']}: replacement {lemma!r} adds a postposition"
@@ -183,12 +188,20 @@ def _profile(profile, data):
 
 def _files(directory):
     """Schema and layout of every file. The later checks need these to hold."""
+    entries = directory / "entries"
     for path in sorted(directory.rglob("*")):
-        if path.is_file() and path.parent != directory / "entries" and path.name not in ("targets.json", "protected_names.json"):
+        if path.is_file() and entries not in path.parents and path.name not in ("targets.json", "protected_names.json"):
             yield f"{path.name}: unexpected file"
-    if not any((directory / "entries").glob("*.json")):
+    if not any(entries.rglob("*.json")):
         yield "entries: no entry found"
-    kinds = [(p, "entry") for p in sorted((directory / "entries").glob("*"))]
+    files = sorted(p for p in entries.rglob("*") if p.is_file())
+    for path in files:
+        if path.parent.parent != entries or path.parent.name != path.name[0]:
+            yield f"{path.name}: an entry lives in entries/<first letter of its id>/"
+    ids = [p.name for p in files]
+    for name in sorted({n for n in ids if ids.count(n) > 1}):
+        yield f"{name}: the id is used twice"
+    kinds = [(p, "entry") for p in files]
     kinds += [(directory / "targets.json", "target"), (directory / "protected_names.json", "protected_names")]
     for path, kind in kinds:
         yield from check_file(path, kind)
