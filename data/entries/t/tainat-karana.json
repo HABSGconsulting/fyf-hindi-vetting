@@ -1,0 +1,39 @@
+{
+  "id": "tainat-karana",
+  "kind": "phrase",
+  "lemma": "तैनात करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "तैनात करना",
+    "past_m": "तैनात किया",
+    "past_pl": "तैनात किए",
+    "x_ldmrxe": "तैनात करने"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as नियुक्त करना",
+      "to": [
+        "नियुक्त करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विभाग ने अतिरिक्त कर्मचारी तैनात किए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "चौक पर सिपाही तैनात हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

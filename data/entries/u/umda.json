@@ -1,0 +1,32 @@
+{
+  "id": "umda",
+  "kind": "word",
+  "lemma": "उम्दा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उत्तम",
+      "to": [
+        "उत्तम",
+        "श्रेष्ठ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस साल गेहूँ उम्दा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

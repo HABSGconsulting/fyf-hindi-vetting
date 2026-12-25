@@ -1,0 +1,42 @@
+{
+  "id": "napasnd-karana",
+  "kind": "phrase",
+  "lemma": "नापसंद करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "नापसंद करना",
+    "hab_m": "नापसंद करता",
+    "hab_f": "नापसंद करती",
+    "hab_pl": "नापसंद करते",
+    "past_m": "नापसंद किया",
+    "sub": "नापसंद करें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अस्वीकार करना",
+      "to": [
+        "अस्वीकार करना",
+        "न भाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वे ऊँचा शुल्क नापसंद करते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे उधार नापसंद है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

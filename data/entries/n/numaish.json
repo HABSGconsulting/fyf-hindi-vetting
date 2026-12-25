@@ -1,0 +1,33 @@
+{
+  "id": "numaish",
+  "kind": "word",
+  "lemma": "नुमाइश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रदर्शनी",
+      "to": [
+        "प्रदर्शनी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नगर में हस्तकला की नुमाइश लगी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

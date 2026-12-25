@@ -1,0 +1,33 @@
+{
+  "id": "sust-parana",
+  "kind": "phrase",
+  "lemma": "सुस्त पड़ना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as धीमा पड़ना",
+      "to": [
+        "धीमा पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "त्योहार के पश्चात माँग का सुस्त पड़ना स्वाभाविक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "माँग सुस्त रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

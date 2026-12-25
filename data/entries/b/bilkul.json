@@ -1,0 +1,38 @@
+{
+  "id": "bilkul",
+  "kind": "word",
+  "lemma": "बिल्कुल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as पूर्ण रूप से",
+      "to": [
+        "पूर्ण रूप से",
+        "पूर्णतया"
+      ],
+      "not_within": [
+        "बिल्कुल नहीं"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह बात बिल्कुल ठीक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुझे बिल्कुल नहीं पता।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

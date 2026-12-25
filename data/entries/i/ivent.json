@@ -1,0 +1,38 @@
+{
+  "id": "ivent",
+  "kind": "word",
+  "lemma": "इवेंट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आयोजन",
+      "to": [
+        "आयोजन"
+      ],
+      "english_gloss": {
+        "text": "Event",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "बड़े इवेंट से भाव हिले।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

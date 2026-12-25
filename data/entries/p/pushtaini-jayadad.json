@@ -1,0 +1,37 @@
+{
+  "id": "pushtaini-jayadad",
+  "kind": "phrase",
+  "lemma": "पुश्तैनी जायदाद",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पैतृक संपत्ति",
+      "to": [
+        "पैतृक संपत्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुश्तैनी जायदाद में सबका भाग है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जायदाद का बँटवारा हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

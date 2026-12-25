@@ -1,0 +1,46 @@
+{
+  "id": "filtar",
+  "kind": "word",
+  "lemma": "फ़िल्टर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as छननी",
+      "to": [
+        "छननी"
+      ],
+      "english_gloss": {
+        "text": "Filter",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "फ़िल्टर करना",
+        "फ़िल्टर करें",
+        "फ़िल्टर किया"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सूची पर फ़िल्टर लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सूची को नाम से फ़िल्टर करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

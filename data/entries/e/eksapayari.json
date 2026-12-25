@@ -1,0 +1,38 @@
+{
+  "id": "eksapayari",
+  "kind": "word",
+  "lemma": "एक्सपायरी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समाप्ति-तिथि",
+      "to": [
+        "समाप्ति-तिथि"
+      ],
+      "english_gloss": {
+        "text": "Expiry",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "गुरुवार को एक्सपायरी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "itminan-huaa",
+  "kind": "phrase",
+  "lemma": "इत्मीनान हुआ",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "इत्मीनान था"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आश्वस्ति हुई",
+      "to": [
+        "आश्वस्ति हुई",
+        "निश्चिंतता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उत्तर सुनकर उसे इत्मीनान हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इत्मीनान से पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

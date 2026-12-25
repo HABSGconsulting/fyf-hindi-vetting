@@ -1,0 +1,34 @@
+{
+  "id": "barabar-aata-raha",
+  "kind": "phrase",
+  "lemma": "बराबर आता रहा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as निरंतर आता रहा",
+      "to": [
+        "निरंतर आता रहा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसका संदेश बराबर आता रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दोनों दरें बराबर हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "gumanam",
+  "kind": "word",
+  "lemma": "गुमनाम",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अनाम",
+      "to": [
+        "अनाम",
+        "अज्ञात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गुमनाम संदेश पर भरोसा न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

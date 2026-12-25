@@ -1,0 +1,36 @@
+{
+  "id": "sabji-mndi",
+  "kind": "phrase",
+  "lemma": "सब्जी मंडी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शाक मंडी",
+      "to": [
+        "शाक मंडी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सब्जी मंडी में भाव गिरे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सब्जी महँगी हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

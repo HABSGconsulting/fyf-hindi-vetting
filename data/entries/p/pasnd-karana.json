@@ -1,0 +1,66 @@
+{
+  "id": "pasnd-karana",
+  "kind": "phrase",
+  "lemma": "पसंद करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "पसंद करना",
+    "hab_m": "पसंद करता",
+    "hab_f": "पसंद करती",
+    "hab_pl": "पसंद करते",
+    "past_m": "पसंद किया",
+    "sub": "पसंद करें",
+    "imp_fam": "पसंद करो",
+    "x_cwnpmk": "पसंद कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अच्छा मानना",
+      "to": [
+        "अच्छा मानना",
+        "प्रिय मानना"
+      ],
+      "not_earlier": [
+        "बजाय",
+        "अपेक्षा",
+        "तुलना"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "verb",
+      "meaning": "verb, as वरीयता देना",
+      "to": [
+        "वरीयता देना",
+        "चुनना"
+      ],
+      "earlier": [
+        "बजाय",
+        "अपेक्षा",
+        "तुलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लोग सरल योजना पसंद करते हैं।",
+      "sense": "s1"
+    },
+    {
+      "text": "वे ऋण के बजाय बचत पसंद करते हैं।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

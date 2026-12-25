@@ -1,0 +1,45 @@
+{
+  "id": "kamazor",
+  "kind": "word",
+  "lemma": "कमज़ोर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as दुर्बल",
+      "to": [
+        "दुर्बल",
+        "निर्बल"
+      ],
+      "not_within": [
+        "कमज़ोर पड़ना",
+        "कमज़ोर पड़ता",
+        "कमज़ोर पड़ती",
+        "कमज़ोर पड़ते",
+        "कमज़ोर पड़ा",
+        "कमज़ोर पड़ी",
+        "कमज़ोर पड़े",
+        "कमज़ोर पड़ें",
+        "कमज़ोर वर्ग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रुपया कमज़ोर हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "तेजी का ज़ोर कमज़ोर पड़ना संकेत है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

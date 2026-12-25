@@ -1,0 +1,40 @@
+{
+  "id": "garib",
+  "kind": "word",
+  "lemma": "गरीब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "variants": [
+    "गरीबों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निर्धन",
+      "to": [
+        "निर्धन",
+        "दीन"
+      ],
+      "not_after": [
+        "रथ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गरीब परिवारों के लिए योजना है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गरीब रथ रेलगाड़ी समय पर आई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

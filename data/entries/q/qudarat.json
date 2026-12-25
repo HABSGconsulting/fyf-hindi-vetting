@@ -1,0 +1,33 @@
+{
+  "id": "qudarat",
+  "kind": "word",
+  "lemma": "क़ुदरत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रकृति",
+      "to": [
+        "प्रकृति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "क़ुदरत के नियम सबके लिए एक हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "evarejing-daun",
+  "kind": "phrase",
+  "lemma": "एवरेजिंग डाउन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as गिरते भाव पर और ख़रीदना",
+      "to": [],
+      "english_gloss": {
+        "text": "Averaging down",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: गिरते भाव पर और ख़रीदना"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ एवरेजिंग डाउन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

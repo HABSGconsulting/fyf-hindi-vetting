@@ -1,0 +1,35 @@
+{
+  "id": "rozagar",
+  "kind": "word",
+  "lemma": "रोज़गार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आजीविका",
+      "to": [
+        "आजीविका",
+        "काम-धंधा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव में रोज़गार घटा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "dost",
+  "kind": "word",
+  "lemma": "दोस्त",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मित्र",
+      "to": [
+        "मित्र",
+        "सखा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोस्त की सलाह पर पैसा न लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

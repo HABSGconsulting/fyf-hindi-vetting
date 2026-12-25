@@ -1,0 +1,43 @@
+{
+  "id": "brek",
+  "kind": "word",
+  "lemma": "ब्रेक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विराम",
+      "to": [
+        "विराम"
+      ],
+      "english_gloss": {
+        "text": "Break",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "ब्रेक लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश में ब्रेक न लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बढ़ती दर पर ब्रेक लगाना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

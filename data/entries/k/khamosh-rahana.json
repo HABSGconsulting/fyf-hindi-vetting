@@ -1,0 +1,33 @@
+{
+  "id": "khamosh-rahana",
+  "kind": "phrase",
+  "lemma": "ख़ामोश रहना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as चुप रहना",
+      "to": [
+        "चुप रहना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेबी ख़ामोश रहना नहीं चाहता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी इस पर ख़ामोश है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

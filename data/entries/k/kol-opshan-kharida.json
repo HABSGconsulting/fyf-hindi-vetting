@@ -1,0 +1,43 @@
+{
+  "id": "kol-opshan-kharida",
+  "kind": "phrase",
+  "lemma": "कॉल ऑप्शन ख़रीदा",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_sqwvaj": "कॉल ऑप्शन ख़रीदा",
+    "x_lfcjkq": "कॉल ऑप्शन ख़रीदे",
+    "x_hoqyfi": "कॉल ऑप्शन ख़रीदता",
+    "x_hjghiu": "कॉल ऑप्शन ख़रीदती",
+    "x_sswwue": "कॉल ऑप्शन ख़रीदते",
+    "x_cfkgho": "कॉल ऑप्शन ख़रीदें",
+    "x_ckvqim": null
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as क्रय-विकल्प लिया",
+      "to": [
+        "क्रय-विकल्प लिया"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "उसने एक कॉल ऑप्शन ख़रीदा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

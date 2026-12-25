@@ -1,0 +1,43 @@
+{
+  "id": "jayaza",
+  "kind": "word",
+  "lemma": "जायज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आकलन",
+      "to": [
+        "आकलन",
+        "निरीक्षण"
+      ],
+      "not_within": [
+        "जायज़ा लेना",
+        "जायज़ा लेने",
+        "जायज़ा लें",
+        "जायज़ा लिया"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हालात का जायज़ा ज़रूरी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "टीम ने नुकसान का जायज़ा लिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

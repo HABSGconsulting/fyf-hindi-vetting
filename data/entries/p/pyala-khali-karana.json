@@ -1,0 +1,52 @@
+{
+  "id": "pyala-khali-karana",
+  "kind": "phrase",
+  "lemma": "प्याला ख़ाली करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "प्याला ख़ाली करना",
+    "x_prfvjz": "प्याला ख़ाली करने",
+    "hab_m": "प्याला ख़ाली करता",
+    "hab_f": "प्याला ख़ाली करती",
+    "hab_pl": "प्याला ख़ाली करते",
+    "past_m": "प्याला ख़ाली किया",
+    "past_f": "प्याला ख़ाली की",
+    "past_pl": "प्याला ख़ाली किए",
+    "x_uehnmk": "प्याला ख़ाली कीं",
+    "sub": "प्याला ख़ाली करें",
+    "imp_fam": "प्याला ख़ाली करो",
+    "x_pbvuvc": "प्याला ख़ाली करेगा",
+    "x_ufwaqs": "प्याला ख़ाली करेगी",
+    "x_mogkot": "प्याला ख़ाली करेंगे",
+    "x_vzjazv": "प्याला ख़ाली करेंगी",
+    "x_cbprfc": "प्याला ख़ाली करके",
+    "x_ifywbi": "प्याला ख़ाली कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्याला रिक्त करना",
+      "to": [
+        "प्याला रिक्त करना",
+        "पी लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने प्याला खाली किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

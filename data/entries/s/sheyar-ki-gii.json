@@ -1,0 +1,50 @@
+{
+  "id": "sheyar-ki-gii",
+  "kind": "phrase",
+  "lemma": "शेयर की गई",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_vvmptw": "शेयर की गई",
+    "x_navfiw": "शेयर की गईं",
+    "x_elunor": "शेयर की जाती",
+    "x_pbgbxv": "शेयर की जा",
+    "x_bmchvr": "शेयर की थी",
+    "x_qbtjsu": "शेयर की जाने",
+    "x_fgmayk": "शेयर करें",
+    "x_advscu": "शेयर करते",
+    "x_nojtud": "शेयर करता",
+    "x_ldlzko": "शेयर करती",
+    "x_bzbesg": "शेयर किया",
+    "x_xkwiqm": "शेयर किए",
+    "x_zyprsw": "शेयर करने",
+    "x_wepzot": "शेयर करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as साझा की गई",
+      "to": [
+        "साझा की गई"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "रिपोर्ट सबके साथ शेयर की गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

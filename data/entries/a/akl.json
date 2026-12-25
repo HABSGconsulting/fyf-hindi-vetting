@@ -1,0 +1,40 @@
+{
+  "id": "akl",
+  "kind": "word",
+  "lemma": "अक्ल",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बुद्धि",
+      "to": [
+        "बुद्धि",
+        "समझ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अक्ल से काम लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

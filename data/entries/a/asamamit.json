@@ -1,0 +1,35 @@
+{
+  "id": "asamamit",
+  "kind": "word",
+  "lemma": "असममित",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as एकतरफ़ा",
+      "to": [
+        "एकतरफ़ा",
+        "असमान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ असममित देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder",
+      "slash_list"
+    ]
+  }
+}

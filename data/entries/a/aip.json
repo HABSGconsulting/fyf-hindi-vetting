@@ -1,0 +1,38 @@
+{
+  "id": "aip",
+  "kind": "word",
+  "lemma": "ऐप",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुप्रयोग",
+      "to": [
+        "अनुप्रयोग"
+      ],
+      "english_gloss": {
+        "text": "App",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऐप से निवेश करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

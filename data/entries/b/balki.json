@@ -1,0 +1,32 @@
+{
+  "id": "balki",
+  "kind": "word",
+  "lemma": "बल्कि",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as वरन",
+      "to": [
+        "वरन",
+        "अपितु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह खर्च नहीं बल्कि निवेश है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "parti-dena",
+  "kind": "phrase",
+  "lemma": "पार्टी देना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "पार्टी देना",
+    "past_f": "पार्टी दी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as भोज देना",
+      "to": [
+        "भोज देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नौकरी लगने पर उसने पार्टी दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

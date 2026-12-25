@@ -1,0 +1,38 @@
+{
+  "id": "vhaitabord",
+  "kind": "word",
+  "lemma": "व्हाइटबोर्ड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as श्वेत-पट",
+      "to": [
+        "श्वेत-पट"
+      ],
+      "english_gloss": {
+        "text": "Whiteboard",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "व्हाइटबोर्ड पर समझाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

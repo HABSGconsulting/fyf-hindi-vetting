@@ -1,0 +1,45 @@
+{
+  "id": "nazar-aana",
+  "kind": "phrase",
+  "lemma": "नज़र आना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "नज़र आना",
+    "hab_m": "नज़र आता",
+    "hab_f": "नज़र आती",
+    "hab_pl": "नज़र आते",
+    "past_m": "नज़र आया",
+    "past_f": "नज़र आई",
+    "past_pl": "नज़र आए",
+    "sub": "नज़र आएँ",
+    "imp_fam": "नज़र आओ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दिखाई देना",
+      "to": [
+        "दिखाई देना",
+        "दिख पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विवरण में नया शुल्क नज़र आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपने खर्च पर नज़र रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

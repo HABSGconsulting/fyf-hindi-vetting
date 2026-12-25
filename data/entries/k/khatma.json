@@ -1,0 +1,43 @@
+{
+  "id": "khatma",
+  "kind": "word",
+  "lemma": "खात्मा",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंत",
+      "to": [
+        "अंत",
+        "समापन"
+      ],
+      "not_within": [
+        "खात्मा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुरानी योजना का खात्मा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऋण का खात्मा करना लक्ष्य है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

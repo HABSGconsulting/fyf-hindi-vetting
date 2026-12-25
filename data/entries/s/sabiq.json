@@ -1,0 +1,33 @@
+{
+  "id": "sabiq",
+  "kind": "word",
+  "lemma": "साबिक़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पूर्व",
+      "to": [
+        "पूर्व",
+        "भूतपूर्व"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "साबिक़ अध्यक्ष भी सभा में आए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

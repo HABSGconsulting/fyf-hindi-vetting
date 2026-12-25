@@ -1,0 +1,40 @@
+{
+  "id": "subah",
+  "kind": "word",
+  "lemma": "सुबह",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रातः",
+      "to": [
+        "प्रातः",
+        "सवेरा"
+      ],
+      "not_within": [
+        "सुबह सवेरे"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सुबह भाव देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह सुबह सवेरे निकल गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

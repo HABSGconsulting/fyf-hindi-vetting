@@ -1,0 +1,32 @@
+{
+  "id": "jnyanamimansiy",
+  "kind": "word",
+  "lemma": "ज्ञानमीमांसीय",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as leave out",
+      "to": [],
+      "advice": "हटाएँ"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ ज्ञानमीमांसीय देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

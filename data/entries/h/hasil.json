@@ -1,0 +1,37 @@
+{
+  "id": "hasil",
+  "kind": "word",
+  "lemma": "हासिल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्राप्त",
+      "to": [
+        "प्राप्त",
+        "अर्जित"
+      ],
+      "not_after": [
+        "लिखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लक्ष्य हासिल करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जोड़ में हासिल लिखना न भूलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

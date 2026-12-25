@@ -1,0 +1,41 @@
+{
+  "id": "mnzuri",
+  "kind": "word",
+  "lemma": "मंज़ूरी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वीकृति",
+      "to": [
+        "स्वीकृति",
+        "अनुमोदन"
+      ],
+      "not_within": [
+        "मंज़ूरी देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण की मंज़ूरी मिली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बोर्ड ने योजना को मंज़ूरी देना टाल दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

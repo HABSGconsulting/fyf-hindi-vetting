@@ -1,0 +1,40 @@
+{
+  "id": "svaip-karen",
+  "kind": "phrase",
+  "lemma": "स्वाइप करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_qkdwqx": "स्वाइप करें",
+    "x_walfsb": "स्वाइप करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सरकाएँ",
+      "to": [
+        "सरकाएँ"
+      ],
+      "english_gloss": {
+        "text": "Swipe",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "कार्ड स्वाइप करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

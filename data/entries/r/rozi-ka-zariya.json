@@ -1,0 +1,37 @@
+{
+  "id": "rozi-ka-zariya",
+  "kind": "phrase",
+  "lemma": "रोज़ी का ज़रिया",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आजीविका का साधन",
+      "to": [
+        "आजीविका का साधन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खेती ही रोज़ी का ज़रिया है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आय का दूसरा ज़रिया रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

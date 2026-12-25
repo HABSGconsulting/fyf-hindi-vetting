@@ -1,0 +1,39 @@
+{
+  "id": "iqabal-e-jurm",
+  "kind": "phrase",
+  "lemma": "इक़बाल-ए-जुर्म",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "इक़बालिया बयान"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अपराध-स्वीकृति",
+      "to": [
+        "अपराध-स्वीकृति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आरोपी का इक़बालिया बयान अदालत में पढ़ा गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

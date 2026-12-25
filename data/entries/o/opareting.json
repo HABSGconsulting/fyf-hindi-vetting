@@ -1,0 +1,42 @@
+{
+  "id": "opareting",
+  "kind": "word",
+  "lemma": "ऑपरेटिंग",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as परिचालन",
+      "to": [
+        "परिचालन",
+        "प्रचालन"
+      ],
+      "english_gloss": {
+        "text": "Operating",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "सिस्टम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऑपरेटिंग लाभ घटा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फ़ोन का ऑपरेटिंग सिस्टम बदलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

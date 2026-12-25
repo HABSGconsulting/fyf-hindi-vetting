@@ -1,0 +1,37 @@
+{
+  "id": "naram",
+  "kind": "word",
+  "lemma": "नरम",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कोमल",
+      "to": [
+        "कोमल",
+        "मृदु"
+      ],
+      "not_within": [
+        "नरम रुख"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कपड़ा नरम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "केंद्रीय बैंक ने नरम रुख अपनाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "vapas-milana",
+  "kind": "phrase",
+  "lemma": "वापस मिलना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस मिलना",
+    "x_bgzebw": "वापस मिलने",
+    "hab_m": "वापस मिलता",
+    "hab_f": "वापस मिलती",
+    "hab_pl": "वापस मिलते",
+    "past_m": "वापस मिला",
+    "past_f": "वापस मिली",
+    "past_pl": "वापस मिले",
+    "x_aslpjn": "वापस मिलीं",
+    "sub": "वापस मिलें",
+    "imp_fam": "वापस मिलो",
+    "x_crgffk": "वापस मिलेगा",
+    "x_vmzhtl": "वापस मिलेगी",
+    "x_mhxahw": "वापस मिलेंगे",
+    "x_lbkwdl": "वापस मिलेंगी",
+    "x_buclma": "वापस मिलकर",
+    "x_fvsayc": "वापस मिल"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः मिलना",
+      "to": [
+        "पुनः मिलना",
+        "प्रतिदान मिलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पूरी राशि वापस मिलेगी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

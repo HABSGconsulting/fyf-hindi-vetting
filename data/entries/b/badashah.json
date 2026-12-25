@@ -1,0 +1,35 @@
+{
+  "id": "badashah",
+  "kind": "word",
+  "lemma": "बादशाह",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सम्राट",
+      "to": [
+        "सम्राट",
+        "राजा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बादशाह ने नया कर लगाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

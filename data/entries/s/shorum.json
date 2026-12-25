@@ -1,0 +1,38 @@
+{
+  "id": "shorum",
+  "kind": "word",
+  "lemma": "शोरूम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विक्रय-कक्ष",
+      "to": [
+        "विक्रय-कक्ष"
+      ],
+      "english_gloss": {
+        "text": "Showroom",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "शोरूम से गाड़ी ली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

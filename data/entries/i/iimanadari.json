@@ -1,0 +1,37 @@
+{
+  "id": "iimanadari",
+  "kind": "word",
+  "lemma": "ईमानदारी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सत्यनिष्ठा",
+      "to": [
+        "सत्यनिष्ठा",
+        "निष्कपटता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हिसाब में ईमानदारी रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

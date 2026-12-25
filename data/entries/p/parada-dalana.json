@@ -1,0 +1,39 @@
+{
+  "id": "parada-dalana",
+  "kind": "phrase",
+  "lemma": "परदा डालना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "परदा डालना",
+    "x_bhqgko": "परदा डालने",
+    "past_m": "परदा डाला",
+    "sub": "परदा डालें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आवरण डालना",
+      "to": [
+        "आवरण डालना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोष पर परदा डालना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खिड़की पर मोटा परदा लगा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

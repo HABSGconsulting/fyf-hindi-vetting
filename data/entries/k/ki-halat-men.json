@@ -1,0 +1,37 @@
+{
+  "id": "ki-halat-men",
+  "kind": "phrase",
+  "lemma": "की हालत में",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as होने पर",
+      "to": [
+        "होने पर",
+        "की दशा में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मृत्यु की हालत में नामित को राशि मिलती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बाज़ार की हालत सुधरी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

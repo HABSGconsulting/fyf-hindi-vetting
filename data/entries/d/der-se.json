@@ -1,0 +1,31 @@
+{
+  "id": "der-se",
+  "kind": "phrase",
+  "lemma": "देर से",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as विलंब से",
+      "to": [
+        "विलंब से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किश्त देर से भरी गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

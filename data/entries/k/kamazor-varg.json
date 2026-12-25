@@ -1,0 +1,33 @@
+{
+  "id": "kamazor-varg",
+  "kind": "phrase",
+  "lemma": "कमज़ोर वर्ग",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निर्बल वर्ग",
+      "to": [
+        "निर्बल वर्ग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कमज़ोर वर्ग को सहायता मिलती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रुपया कमज़ोर हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "raili",
+  "kind": "word",
+  "lemma": "रैली",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तीव्र चढ़ाव",
+      "to": [
+        "तीव्र चढ़ाव"
+      ],
+      "english_gloss": {
+        "text": "Rally",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "चुनावी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंशों में रैली आई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शहर में चुनावी रैली हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

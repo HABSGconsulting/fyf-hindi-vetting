@@ -1,0 +1,41 @@
+{
+  "id": "khun",
+  "kind": "word",
+  "lemma": "खून",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रक्त",
+      "to": [
+        "रक्त",
+        "लहू"
+      ],
+      "not_within": [
+        "खून करना",
+        "खून पसीने की कमाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घाव से खून बहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लालच में खून करना तक हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

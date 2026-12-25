@@ -1,0 +1,40 @@
+{
+  "id": "peshagi",
+  "kind": "word",
+  "lemma": "पेशगी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अग्रिम राशि",
+      "to": [
+        "अग्रिम राशि",
+        "अग्रधन"
+      ],
+      "not_within": [
+        "पेशगी कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पेशगी देकर रसीद लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पेशगी कर समय पर भरें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "chnd",
+  "kind": "word",
+  "lemma": "चंद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कुछ",
+      "to": [
+        "कुछ",
+        "थोड़े"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चंद रुपये बचे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "inphleshan",
+  "kind": "word",
+  "lemma": "इन्फ्लेशन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as महँगाई",
+      "to": [
+        "महँगाई",
+        "मुद्रास्फीति"
+      ],
+      "english_gloss": {
+        "text": "Inflation",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ इन्फ्लेशन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "slash_list"
+    ]
+  }
+}

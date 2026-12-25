@@ -1,0 +1,43 @@
+{
+  "id": "isake-bad",
+  "kind": "phrase",
+  "lemma": "इसके बाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "उसके बाद",
+    "जिसके बाद",
+    "इनके बाद",
+    "उनके बाद",
+    "किसके बाद",
+    "तुम्हारे बाद",
+    "आपके बाद",
+    "हमारे बाद",
+    "मेरे बाद"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as इसके पश्चात",
+      "to": [
+        "इसके पश्चात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इसके बाद अगला चरण आता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

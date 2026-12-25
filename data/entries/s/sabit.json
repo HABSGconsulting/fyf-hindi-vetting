@@ -1,0 +1,37 @@
+{
+  "id": "sabit",
+  "kind": "word",
+  "lemma": "साबित",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सिद्ध",
+      "to": [
+        "सिद्ध",
+        "प्रमाणित"
+      ],
+      "not_within": [
+        "साबित करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह दावा झूठा साबित हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दावा साबित करना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

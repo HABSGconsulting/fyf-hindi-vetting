@@ -1,0 +1,33 @@
+{
+  "id": "bevajah",
+  "kind": "word",
+  "lemma": "बेवजह",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अकारण",
+      "to": [
+        "अकारण",
+        "व्यर्थ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेवजह शुल्क न दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

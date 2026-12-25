@@ -1,0 +1,48 @@
+{
+  "id": "nakal",
+  "kind": "word",
+  "lemma": "नकल",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिलिपि",
+      "to": [
+        "प्रतिलिपि",
+        "अनुकरण"
+      ],
+      "not_within": [
+        "नकल करना",
+        "नकल करता",
+        "नकल करती",
+        "नकल करते",
+        "नकल किया",
+        "नकल की",
+        "नकल किए",
+        "नकल करें",
+        "नकल करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "काग़ज़ की नकल रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दूसरों के निवेश की नकल करना भूल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

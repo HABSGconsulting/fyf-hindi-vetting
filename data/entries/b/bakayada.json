@@ -1,0 +1,32 @@
+{
+  "id": "bakayada",
+  "kind": "word",
+  "lemma": "बाकायदा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as विधिवत",
+      "to": [
+        "विधिवत",
+        "नियमानुसार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाकायदा रसीद लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "andaz-lagaen",
+  "kind": "phrase",
+  "lemma": "अंदाज़ लगाएँ",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुमान लगाएँ",
+      "to": [
+        "अनुमान लगाएँ",
+        "आकलन करें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च का अंदाज़ लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

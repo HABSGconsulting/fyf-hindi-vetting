@@ -1,0 +1,41 @@
+{
+  "id": "konphlikt-oph-intarest",
+  "kind": "phrase",
+  "lemma": "कॉन्फ्लिक्ट ऑफ इंटरेस्ट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हित-टकराव",
+      "to": [
+        "हित-टकराव"
+      ],
+      "english_gloss": {
+        "text": "Conflict of Interest",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ कॉन्फ्लिक्ट ऑफ इंटरेस्ट है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

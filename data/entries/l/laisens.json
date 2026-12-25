@@ -1,0 +1,42 @@
+{
+  "id": "laisens",
+  "kind": "word",
+  "lemma": "लाइसेंस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुज्ञापत्र",
+      "to": [
+        "अनुज्ञापत्र",
+        "अनुज्ञप्ति"
+      ],
+      "english_gloss": {
+        "text": "Licence",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "सलाहकार का लाइसेंस देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

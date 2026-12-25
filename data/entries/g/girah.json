@@ -1,0 +1,35 @@
+{
+  "id": "girah",
+  "kind": "word",
+  "lemma": "गिरह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as गाँठ",
+      "to": [
+        "गाँठ",
+        "ग्रंथि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रस्सी में एक गिरह लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

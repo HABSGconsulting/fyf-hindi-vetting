@@ -1,0 +1,31 @@
+{
+  "id": "faqat",
+  "kind": "word",
+  "lemma": "फ़क़त",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as केवल",
+      "to": [
+        "केवल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उनके पास फ़क़त एक खेत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

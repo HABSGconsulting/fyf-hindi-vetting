@@ -1,0 +1,36 @@
+{
+  "id": "qaum",
+  "kind": "word",
+  "lemma": "क़ौम",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समुदाय",
+      "to": [
+        "समुदाय",
+        "जाति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पूरी क़ौम ने एकता दिखाई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

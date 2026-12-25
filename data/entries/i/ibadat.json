@@ -1,0 +1,35 @@
+{
+  "id": "ibadat",
+  "kind": "word",
+  "lemma": "इबादत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपासना",
+      "to": [
+        "उपासना",
+        "आराधना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह चुपचाप इबादत में लगा था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

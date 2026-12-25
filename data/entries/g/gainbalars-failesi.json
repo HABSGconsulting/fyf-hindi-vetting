@@ -1,0 +1,38 @@
+{
+  "id": "gainbalars-failesi",
+  "kind": "phrase",
+  "lemma": "गैम्बलर्स फ़ैलेसी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as 'अब तो पलटेगा ही' की भूल",
+      "to": [
+        "'अब तो पलटेगा ही' की भूल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ गैम्बलर्स फ़ैलेसी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

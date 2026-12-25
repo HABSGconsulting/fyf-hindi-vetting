@@ -1,0 +1,35 @@
+{
+  "id": "naukar",
+  "kind": "word",
+  "lemma": "नौकर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सेवक",
+      "to": [
+        "सेवक",
+        "कर्मी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर के नौकर का बीमा कराएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

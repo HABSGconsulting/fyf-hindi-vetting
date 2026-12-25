@@ -1,0 +1,37 @@
+{
+  "id": "bajat-banana",
+  "kind": "phrase",
+  "lemma": "बजट बनाना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "बजट बनाना",
+    "x_qbhjbc": "बजट बनाने",
+    "sub": "बजट बनाएँ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as व्यय-योजना बनाना",
+      "to": [
+        "व्यय-योजना बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर महीने घर का बजट बनाना अच्छी आदत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

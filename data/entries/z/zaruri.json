@@ -1,0 +1,32 @@
+{
+  "id": "zaruri",
+  "kind": "word",
+  "lemma": "ज़रूरी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आवश्यक",
+      "to": [
+        "आवश्यक",
+        "अनिवार्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपात निधि ज़रूरी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

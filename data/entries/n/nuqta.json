@@ -1,0 +1,35 @@
+{
+  "id": "nuqta",
+  "kind": "word",
+  "lemma": "नुक़्ता",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बिंदु",
+      "to": [
+        "बिंदु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ नुक़्ता देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

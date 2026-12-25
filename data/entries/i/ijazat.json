@@ -1,0 +1,48 @@
+{
+  "id": "ijazat",
+  "kind": "word",
+  "lemma": "इजाज़त",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुमति",
+      "to": [
+        "अनुमति",
+        "सहमति"
+      ],
+      "not_within": [
+        "इजाज़त देना",
+        "इजाज़त देता",
+        "इजाज़त देती",
+        "इजाज़त देते",
+        "इजाज़त दिया",
+        "इजाज़त दी",
+        "इजाज़त दिए",
+        "इजाज़त दें",
+        "इजाज़त दो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिना इजाज़त खाते से पैसा नहीं कटता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक को स्वतः कटौती की इजाज़त दें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

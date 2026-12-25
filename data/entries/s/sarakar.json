@@ -1,0 +1,40 @@
+{
+  "id": "sarakar",
+  "kind": "word",
+  "lemma": "सरकार",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शासन",
+      "to": [
+        "शासन"
+      ],
+      "not_before": [
+        "जी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सरकार ने कर नियम बदले।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जी सरकार, अभी आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

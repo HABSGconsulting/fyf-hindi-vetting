@@ -1,0 +1,32 @@
+{
+  "id": "khalis",
+  "kind": "word",
+  "lemma": "ख़ालिस",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as शुद्ध",
+      "to": [
+        "शुद्ध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह ख़ालिस शहद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

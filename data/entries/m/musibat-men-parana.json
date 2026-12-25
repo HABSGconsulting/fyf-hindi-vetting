@@ -1,0 +1,33 @@
+{
+  "id": "musibat-men-parana",
+  "kind": "phrase",
+  "lemma": "मुसीबत में पड़ना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as संकट में पड़ना",
+      "to": [
+        "संकट में पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उधार लेकर मुसीबत में पड़ना आसान है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुसीबत आने पर निधि काम आती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

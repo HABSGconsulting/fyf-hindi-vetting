@@ -1,0 +1,43 @@
+{
+  "id": "lutf",
+  "kind": "word",
+  "lemma": "लुत्फ़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आनंद",
+      "to": [
+        "आनंद",
+        "रस"
+      ],
+      "not_within": [
+        "लुत्फ़ उठाना",
+        "लुत्फ़ उठाया",
+        "लुत्फ़ उठाएँ",
+        "लुत्फ़ उठाते"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यात्रा का लुत्फ़ ही अलग था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यात्रियों ने मौसम का लुत्फ़ उठाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

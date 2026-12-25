@@ -1,0 +1,32 @@
+{
+  "id": "alahada",
+  "kind": "word",
+  "lemma": "अलहदा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अलग",
+      "to": [
+        "अलग",
+        "पृथक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों हिसाब अलहदा रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

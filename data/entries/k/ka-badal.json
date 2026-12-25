@@ -1,0 +1,36 @@
+{
+  "id": "ka-badal",
+  "kind": "phrase",
+  "lemma": "का बदल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as का विकल्प",
+      "to": [
+        "का विकल्प",
+        "प्रतिस्थापन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस दवा का बदल उपलब्ध है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

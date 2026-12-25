@@ -1,0 +1,42 @@
+{
+  "id": "lnpasam",
+  "kind": "word",
+  "lemma": "लम्पसम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as एकमुश्त राशि",
+      "to": [
+        "एकमुश्त राशि"
+      ],
+      "english_gloss": {
+        "text": "Lump sum",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ लम्पसम देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

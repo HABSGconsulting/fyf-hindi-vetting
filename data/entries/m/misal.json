@@ -1,0 +1,40 @@
+{
+  "id": "misal",
+  "kind": "word",
+  "lemma": "मिसाल",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उदाहरण",
+      "to": [
+        "उदाहरण"
+      ],
+      "not_within": [
+        "मिसाल क़ायम",
+        "मिसाल के तौर पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक मिसाल से बात समझिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने ईमानदारी की मिसाल क़ायम की।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

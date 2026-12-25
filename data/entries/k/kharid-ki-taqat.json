@@ -1,0 +1,37 @@
+{
+  "id": "kharid-ki-taqat",
+  "kind": "phrase",
+  "lemma": "ख़रीद की ताक़त",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रय-शक्ति",
+      "to": [
+        "क्रय-शक्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई ख़रीद की ताक़त घटाती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसमें बहुत ताक़त है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

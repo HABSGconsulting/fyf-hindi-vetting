@@ -1,0 +1,33 @@
+{
+  "id": "zabani-yad",
+  "kind": "phrase",
+  "lemma": "ज़बानी याद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as कंठस्थ",
+      "to": [
+        "कंठस्थ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे पूरी कविता ज़बानी याद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "केवल ज़बानी वादे पर धन न दें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "nukasan-uthana",
+  "kind": "phrase",
+  "lemma": "नुकसान उठाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "नुकसान उठाना",
+    "hab_m": "नुकसान उठाता",
+    "hab_f": "नुकसान उठाती",
+    "hab_pl": "नुकसान उठाते",
+    "past_m": "नुकसान उठाया"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as हानि सहना",
+      "to": [
+        "हानि सहना",
+        "घाटा सहना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लालच में लोग नुकसान उठाते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जल्दी बेचने से नुकसान हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

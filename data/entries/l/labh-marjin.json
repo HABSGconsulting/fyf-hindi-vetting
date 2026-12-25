@@ -1,0 +1,42 @@
+{
+  "id": "labh-marjin",
+  "kind": "phrase",
+  "lemma": "लाभ मार्जिन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लाभ-अंतर",
+      "to": [
+        "लाभ-अंतर"
+      ],
+      "english_gloss": {
+        "text": "Profit Margin",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "कंपनी का लाभ मार्जिन घटा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मार्जिन जमा करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

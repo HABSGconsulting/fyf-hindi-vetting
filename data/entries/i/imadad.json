@@ -1,0 +1,33 @@
+{
+  "id": "imadad",
+  "kind": "word",
+  "lemma": "इमदाद",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सहायता",
+      "to": [
+        "सहायता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाढ़ पीड़ितों को इमदाद पहुँची।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

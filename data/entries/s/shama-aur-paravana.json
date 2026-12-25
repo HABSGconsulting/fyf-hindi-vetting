@@ -1,0 +1,37 @@
+{
+  "id": "shama-aur-paravana",
+  "kind": "phrase",
+  "lemma": "शमा और परवाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दीप और पतंगा",
+      "to": [
+        "दीप और पतंगा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कविता में शमा और परवाना आते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे परवाना मिला।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

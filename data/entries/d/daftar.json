@@ -1,0 +1,33 @@
+{
+  "id": "daftar",
+  "kind": "word",
+  "lemma": "दफ़्तर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कार्यालय",
+      "to": [
+        "कार्यालय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर कार्यालय या दफ़्तर में पूछें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "barabar",
+  "kind": "word",
+  "lemma": "बराबर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as समान",
+      "to": [
+        "समान",
+        "तुल्य"
+      ],
+      "not_within": [
+        "बराबर करना",
+        "बराबर आता रहा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों दरें बराबर हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने पुराना हिसाब बराबर करना चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

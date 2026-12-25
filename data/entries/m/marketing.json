@@ -1,0 +1,39 @@
+{
+  "id": "marketing",
+  "kind": "word",
+  "lemma": "मार्केटिंग",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विपणन",
+      "to": [
+        "विपणन"
+      ],
+      "english_gloss": {
+        "text": "Marketing",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मार्केटिंग से भ्रमित न हों।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

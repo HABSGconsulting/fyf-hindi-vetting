@@ -1,0 +1,32 @@
+{
+  "id": "mez-par-paisa-chhor",
+  "kind": "phrase",
+  "lemma": "मेज़ पर पैसा छोड़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लाभ का अवसर छोड़",
+      "to": [
+        "लाभ का अवसर छोड़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छूट न लेना मेज़ पर पैसा छोड़ देना है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "transaphar",
+  "kind": "word",
+  "lemma": "ट्रांसफर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंतरण",
+      "to": [
+        "अंतरण",
+        "स्थानांतरण"
+      ],
+      "english_gloss": {
+        "text": "Transfer",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "ऑर्डर"
+      ],
+      "not_within": [
+        "तबादला ट्रांसफर",
+        "ट्रांसफर पर"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "खाते से ट्रांसफर हो गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उनका ट्रांसफर ऑर्डर आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

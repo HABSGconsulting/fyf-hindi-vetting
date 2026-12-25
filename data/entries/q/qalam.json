@@ -1,0 +1,38 @@
+{
+  "id": "qalam",
+  "kind": "word",
+  "lemma": "क़लम",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लेखनी",
+      "to": [
+        "लेखनी"
+      ],
+      "not_after": [
+        "लगाएँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "क़लम से हिसाब लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गुलाब की क़लम लगाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

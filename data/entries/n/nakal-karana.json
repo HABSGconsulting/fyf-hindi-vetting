@@ -1,0 +1,45 @@
+{
+  "id": "nakal-karana",
+  "kind": "phrase",
+  "lemma": "नकल करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "नकल करना",
+    "hab_m": "नकल करता",
+    "hab_f": "नकल करती",
+    "hab_pl": "नकल करते",
+    "past_m": "नकल किया",
+    "past_f": "नकल की",
+    "past_pl": "नकल किए",
+    "sub": "नकल करें",
+    "imp_fam": "नकल करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अनुकरण करना",
+      "to": [
+        "अनुकरण करना",
+        "देखादेखी करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दूसरों के निवेश की नकल करना भूल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "काग़ज़ की नकल रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

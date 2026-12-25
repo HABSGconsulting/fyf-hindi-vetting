@@ -1,0 +1,48 @@
+{
+  "id": "jng-lag",
+  "kind": "phrase",
+  "lemma": "जंग लग",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "जंग लगा",
+    "जंग लगी",
+    "जंग लगना",
+    "जंग लगने"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as किट्ट लग",
+      "to": [
+        "किट्ट लग",
+        "संक्षारण होना"
+      ],
+      "english_gloss": {
+        "text": "Rust",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "लोहे पर जंग लग गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दोनों राज्यों में जंग छिड़ गई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "khulasa",
+  "kind": "word",
+  "lemma": "ख़ुलासा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रकटीकरण",
+      "to": [
+        "प्रकटीकरण",
+        "भेद खुलना"
+      ],
+      "not_within": [
+        "ख़ुलासा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घोटाले का ख़ुलासा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी को जोखिम का ख़ुलासा करना होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

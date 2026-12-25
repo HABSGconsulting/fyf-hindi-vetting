@@ -1,0 +1,33 @@
+{
+  "id": "darj-karana-2",
+  "kind": "phrase",
+  "lemma": "दर्ज कराना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पंजीकृत कराना",
+      "to": [
+        "पंजीकृत कराना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठगी की शिकायत दर्ज कराना ज़रूरी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नाम पंजी में दर्ज है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

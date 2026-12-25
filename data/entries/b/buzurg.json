@@ -1,0 +1,32 @@
+{
+  "id": "buzurg",
+  "kind": "word",
+  "lemma": "बुज़ुर्ग",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as वृद्ध",
+      "to": [
+        "वृद्ध",
+        "बड़े-बूढ़े"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बुज़ुर्ग नागरिकों को अधिक ब्याज मिलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

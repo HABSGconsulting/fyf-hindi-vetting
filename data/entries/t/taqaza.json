@@ -1,0 +1,40 @@
+{
+  "id": "taqaza",
+  "kind": "word",
+  "lemma": "तक़ाज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बार-बार माँग",
+      "to": [
+        "माँग-पत्र"
+      ],
+      "not_within": [
+        "का तक़ाज़ा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महाजन रोज़ तक़ाज़ा भेजता था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "समय का तक़ाज़ा है कि हम बचत करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

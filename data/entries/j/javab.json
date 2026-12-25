@@ -1,0 +1,51 @@
+{
+  "id": "javab",
+  "kind": "word",
+  "lemma": "जवाब",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्तर",
+      "to": [
+        "उत्तर",
+        "प्रत्युत्तर"
+      ],
+      "not_after": [
+        "दे"
+      ],
+      "not_within": [
+        "जवाब देना",
+        "जवाब देता",
+        "जवाब देती",
+        "जवाब देते",
+        "जवाब दिया",
+        "जवाब दी",
+        "जवाब दिए",
+        "जवाब दें",
+        "जवाब दो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक से लिखित जवाब लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसके धैर्य ने जवाब दे दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

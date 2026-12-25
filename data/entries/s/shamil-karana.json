@@ -1,0 +1,33 @@
+{
+  "id": "shamil-karana",
+  "kind": "phrase",
+  "lemma": "शामिल करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सम्मिलित करना",
+      "to": [
+        "सम्मिलित करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इसे अपने बजट में शामिल करना चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कुल व्यय में कर शामिल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

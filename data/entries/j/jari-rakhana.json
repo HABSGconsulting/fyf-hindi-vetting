@@ -1,0 +1,45 @@
+{
+  "id": "jari-rakhana",
+  "kind": "phrase",
+  "lemma": "जारी रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "जारी रखना",
+    "hab_m": "जारी रखता",
+    "hab_f": "जारी रखती",
+    "hab_pl": "जारी रखते",
+    "past_m": "जारी रखा",
+    "past_f": "जारी रखी",
+    "past_pl": "जारी रखे",
+    "sub": "जारी रखें",
+    "imp_fam": "जारी रखो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as चालू रखना",
+      "to": [
+        "चालू रखना",
+        "बनाए रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश जारी रखना समझदारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आदेश जारी हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

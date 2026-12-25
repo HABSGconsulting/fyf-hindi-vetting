@@ -1,0 +1,33 @@
+{
+  "id": "saf-suthara",
+  "kind": "phrase",
+  "lemma": "साफ़ सुथरा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वच्छ",
+      "to": [
+        "स्वच्छ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर साफ़ सुथरा रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शर्तें साफ़ लिखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

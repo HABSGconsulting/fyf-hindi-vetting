@@ -1,0 +1,35 @@
+{
+  "id": "aqalamndi",
+  "kind": "word",
+  "lemma": "अक़लमंदी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बुद्धिमानी",
+      "to": [
+        "बुद्धिमानी",
+        "विवेक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपात निधि रखना अक़लमंदी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

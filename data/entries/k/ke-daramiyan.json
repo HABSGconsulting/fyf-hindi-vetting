@@ -1,0 +1,34 @@
+{
+  "id": "ke-daramiyan",
+  "kind": "phrase",
+  "lemma": "के दरमियान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as के बीच",
+      "to": [
+        "के बीच"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों पक्षों के दरमियान बात हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

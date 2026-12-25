@@ -1,0 +1,60 @@
+{
+  "id": "saman",
+  "kind": "word",
+  "lemma": "सामान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वस्तुएँ",
+      "to": [
+        "वस्तुएँ",
+        "सामग्री"
+      ],
+      "before": [
+        "का",
+        "रसोई",
+        "किराना"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as गठरी-पेटी",
+      "to": [
+        "गठरी-पेटी",
+        "यात्रा-सामग्री"
+      ],
+      "before": [
+        "यात्रा",
+        "में",
+        "अपना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर का सामान सस्ता हुआ।",
+      "sense": "s1"
+    },
+    {
+      "text": "यात्रा में अपना सामान सँभालें।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

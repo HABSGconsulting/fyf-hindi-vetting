@@ -1,0 +1,32 @@
+{
+  "id": "jald",
+  "kind": "word",
+  "lemma": "जल्द",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as शीघ्र",
+      "to": [
+        "शीघ्र",
+        "तुरंत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जल्द भुगतान करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

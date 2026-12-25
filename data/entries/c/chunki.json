@@ -1,0 +1,32 @@
+{
+  "id": "chunki",
+  "kind": "word",
+  "lemma": "चूँकि",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as यतः",
+      "to": [
+        "यतः"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चूँकि आय घटी, खर्च घटाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

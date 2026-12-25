@@ -1,0 +1,35 @@
+{
+  "id": "tajjub",
+  "kind": "word",
+  "lemma": "ताज्जुब",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आश्चर्य",
+      "to": [
+        "आश्चर्य",
+        "अचरज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुझे यह सुनकर ताज्जुब हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

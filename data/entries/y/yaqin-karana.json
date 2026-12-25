@@ -1,0 +1,33 @@
+{
+  "id": "yaqin-karana",
+  "kind": "phrase",
+  "lemma": "यक़ीन करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विश्वास करना",
+      "to": [
+        "विश्वास करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर संदेश पर यक़ीन करना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुझे यक़ीन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

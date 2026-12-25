@@ -1,0 +1,38 @@
+{
+  "id": "ikonomiks",
+  "kind": "word",
+  "lemma": "इकोनॉमिक्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अर्थशास्त्र",
+      "to": [
+        "अर्थशास्त्र"
+      ],
+      "english_gloss": {
+        "text": "Economics",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश में इकोनॉमिक्स समझें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

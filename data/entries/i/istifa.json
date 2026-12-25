@@ -1,0 +1,39 @@
+{
+  "id": "istifa",
+  "kind": "word",
+  "lemma": "इस्तीफ़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as त्यागपत्र",
+      "to": [
+        "त्यागपत्र"
+      ],
+      "not_within": [
+        "इस्तीफ़ा देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने इस्तीफ़ा दे दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निदेशक को इस्तीफ़ा देना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

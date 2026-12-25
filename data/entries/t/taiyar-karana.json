@@ -1,0 +1,35 @@
+{
+  "id": "taiyar-karana",
+  "kind": "phrase",
+  "lemma": "तैयार करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as रचना",
+      "to": [
+        "रचना",
+        "बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ तैयार करना देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह जोखिम को तैयार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

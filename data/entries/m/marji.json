@@ -1,0 +1,39 @@
+{
+  "id": "marji",
+  "kind": "word",
+  "lemma": "मर्जी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "variants": [
+    "मरज़ी"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as इच्छा",
+      "to": [
+        "इच्छा",
+        "मन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश आपकी मर्जी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

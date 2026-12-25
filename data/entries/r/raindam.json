@@ -1,0 +1,36 @@
+{
+  "id": "raindam",
+  "kind": "word",
+  "lemma": "रैंडम",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as यादृच्छिक",
+      "to": [
+        "यादृच्छिक"
+      ],
+      "english_gloss": {
+        "text": "Random",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव रैंडम चाल चलते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

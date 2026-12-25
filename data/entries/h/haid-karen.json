@@ -1,0 +1,39 @@
+{
+  "id": "haid-karen",
+  "kind": "phrase",
+  "lemma": "हाइड करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_xqcmig": "हाइड करें",
+    "x_uqpxlp": "हाइड करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as छिपाएँ",
+      "to": [
+        "छिपाएँ"
+      ],
+      "english_gloss": {
+        "text": "Hide",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "शेष राशि हाइड करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "aagahi",
+  "kind": "word",
+  "lemma": "आगाही",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चेतावनी",
+      "to": [
+        "चेतावनी",
+        "पूर्व-सूचना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मौसम विभाग ने आगाही दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

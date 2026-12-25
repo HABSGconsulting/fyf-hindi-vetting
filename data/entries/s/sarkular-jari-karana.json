@@ -1,0 +1,38 @@
+{
+  "id": "sarkular-jari-karana",
+  "kind": "phrase",
+  "lemma": "सर्कुलर जारी करना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिपत्र निर्गत करना",
+      "to": [
+        "परिपत्र निर्गत करना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "सेबी ने सर्कुलर जारी करना उचित समझा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सेबी का सर्कुलर पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

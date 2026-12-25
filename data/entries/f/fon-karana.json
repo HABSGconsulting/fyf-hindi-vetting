@@ -1,0 +1,53 @@
+{
+  "id": "fon-karana",
+  "kind": "phrase",
+  "lemma": "फ़ोन करना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "फ़ोन करना",
+    "x_tryggo": "फ़ोन करने",
+    "hab_m": "फ़ोन करता",
+    "hab_f": "फ़ोन करती",
+    "hab_pl": "फ़ोन करते",
+    "past_m": "फ़ोन किया",
+    "past_f": "फ़ोन की",
+    "past_pl": "फ़ोन किए",
+    "x_lfjaqe": "फ़ोन कीं",
+    "sub": "फ़ोन करें",
+    "imp_fam": "फ़ोन करो",
+    "x_lpbstd": "फ़ोन करेगा",
+    "x_gvvcht": "फ़ोन करेगी",
+    "x_ffmlnj": "फ़ोन करेंगे",
+    "x_xvgbpz": "फ़ोन करेंगी",
+    "x_xvmcpd": "फ़ोन करके",
+    "x_colorw": "फ़ोन कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दूरभाष पर बात करना",
+      "to": [
+        "दूरभाष पर बात करना",
+        "संपर्क करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठग बैंक बनकर फ़ोन करना जानते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फ़ोन पर पिन न बताएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

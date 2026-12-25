@@ -1,0 +1,33 @@
+{
+  "id": "aakhiri",
+  "kind": "word",
+  "lemma": "आख़िरी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अंतिम",
+      "to": [
+        "अंतिम",
+        "अंत्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान की आख़िरी तिथि।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

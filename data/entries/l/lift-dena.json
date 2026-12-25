@@ -1,0 +1,36 @@
+{
+  "id": "lift-dena",
+  "kind": "phrase",
+  "lemma": "लिफ़्ट देना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "लिफ़्ट देना",
+    "past_f": "लिफ़्ट दी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अपने वाहन में बैठाना",
+      "to": [
+        "अपने वाहन में बैठाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पड़ोसी ने मुझे लिफ़्ट दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "nadan",
+  "kind": "word",
+  "lemma": "नादान",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अविवेकी",
+      "to": [
+        "अविवेकी",
+        "अज्ञानी"
+      ],
+      "not_within": [
+        "नादान बच्चा",
+        "नादान बच्चे",
+        "नादान बच्चों",
+        "नादान बच्ची",
+        "नादान बालक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नादान निवेशक फँसता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नादान बच्चा रोने लगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

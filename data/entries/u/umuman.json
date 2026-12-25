@@ -1,0 +1,32 @@
+{
+  "id": "umuman",
+  "kind": "word",
+  "lemma": "उमूमन",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as सामान्यतः",
+      "to": [
+        "सामान्यतः",
+        "प्रायः"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दुकानें उमूमन नौ बजे खुलती हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

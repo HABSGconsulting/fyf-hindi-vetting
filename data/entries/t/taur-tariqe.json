@@ -1,0 +1,38 @@
+{
+  "id": "taur-tariqe",
+  "kind": "phrase",
+  "lemma": "तौर तरीक़े",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रीति-नीति",
+      "to": [
+        "रीति-नीति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कामकाज के तौर तरीक़े बदले।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अग्रिम के तौर पर राशि दी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

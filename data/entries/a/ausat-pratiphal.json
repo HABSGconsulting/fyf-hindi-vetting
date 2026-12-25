@@ -1,0 +1,33 @@
+{
+  "id": "ausat-pratiphal",
+  "kind": "phrase",
+  "lemma": "औसत प्रतिफल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as माध्य प्रतिफल",
+      "to": [
+        "माध्य प्रतिफल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "औसत प्रतिफल देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च का औसत निकालें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

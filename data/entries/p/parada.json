@@ -1,0 +1,46 @@
+{
+  "id": "parada",
+  "kind": "word",
+  "lemma": "परदा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as यवनिका",
+      "to": [
+        "यवनिका",
+        "पट"
+      ],
+      "not_within": [
+        "परदा डालना",
+        "परदा डालने",
+        "परदा डाला",
+        "परदा डालें",
+        "परदा फ़ाश करना",
+        "परदा फ़ाश किया",
+        "परदा फ़ाश हुआ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खिड़की पर मोटा परदा लगा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पत्रकार ने घोटाले का परदा फ़ाश किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "talluq",
+  "kind": "word",
+  "lemma": "ताल्लुक़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संबंध",
+      "to": [
+        "संबंध",
+        "नाता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इसका कर से ताल्लुक़ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

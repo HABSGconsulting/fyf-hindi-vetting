@@ -1,0 +1,38 @@
+{
+  "id": "paida-karana",
+  "kind": "phrase",
+  "lemma": "पैदा करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उत्पन्न करना",
+      "to": [
+        "उत्पन्न करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अफ़वाह घबराहट पैदा करना जानती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इससे भ्रम पैदा होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

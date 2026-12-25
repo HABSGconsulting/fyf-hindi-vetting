@@ -1,0 +1,40 @@
+{
+  "id": "havala",
+  "kind": "word",
+  "lemma": "हवाला",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संदर्भ",
+      "to": [
+        "संदर्भ",
+        "उल्लेख"
+      ],
+      "not_within": [
+        "हवाला कारोबार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नियम का हवाला दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हवाला कारोबार अपराध है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "shamil-hona",
+  "kind": "phrase",
+  "lemma": "शामिल होना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as भाग लेना",
+      "to": [
+        "भाग लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैठक में शामिल होना अनिवार्य है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कुल व्यय में कर शामिल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

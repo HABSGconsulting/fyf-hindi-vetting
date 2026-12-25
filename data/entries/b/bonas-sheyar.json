@@ -1,0 +1,42 @@
+{
+  "id": "bonas-sheyar",
+  "kind": "phrase",
+  "lemma": "बोनस शेयर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निःशुल्क अतिरिक्त अंश",
+      "to": [
+        "निःशुल्क अतिरिक्त अंश"
+      ],
+      "english_gloss": {
+        "text": "Bonus Shares",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "कंपनी ने बोनस शेयर दिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी ने बोनस दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "afavah",
+  "kind": "word",
+  "lemma": "अफ़वाह",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अपुष्ट समाचार",
+      "to": [
+        "अपुष्ट समाचार",
+        "जनश्रुति",
+        "भ्रामक समाचार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अफ़वाह पर पैसा न लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

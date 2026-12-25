@@ -1,0 +1,45 @@
+{
+  "id": "kaish-buk",
+  "kind": "phrase",
+  "lemma": "कैश बुक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "बुक वैल्यू"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रोकड़ बही",
+      "to": [
+        "रोकड़ बही"
+      ],
+      "english_gloss": {
+        "text": "Cash Book",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "हर दिन कैश बुक भरें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

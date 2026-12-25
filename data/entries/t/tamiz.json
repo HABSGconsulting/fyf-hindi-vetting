@@ -1,0 +1,40 @@
+{
+  "id": "tamiz",
+  "kind": "word",
+  "lemma": "तमीज़",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शिष्टाचार",
+      "to": [
+        "शिष्टाचार"
+      ],
+      "not_within": [
+        "अच्छे-बुरे की तमीज़",
+        "अच्छे बुरे की तमीज़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चों को बोलने की तमीज़ सिखाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बच्चे को अच्छे-बुरे की तमीज़ सिखाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

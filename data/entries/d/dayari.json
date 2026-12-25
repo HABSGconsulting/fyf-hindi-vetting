@@ -1,0 +1,39 @@
+{
+  "id": "dayari",
+  "kind": "word",
+  "lemma": "डायरी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दैनंदिनी",
+      "to": [
+        "दैनंदिनी"
+      ],
+      "english_gloss": {
+        "text": "Diary",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश की डायरी रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

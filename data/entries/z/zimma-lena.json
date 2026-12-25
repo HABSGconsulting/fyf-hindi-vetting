@@ -1,0 +1,44 @@
+{
+  "id": "zimma-lena",
+  "kind": "phrase",
+  "lemma": "ज़िम्मा लेना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "ज़िम्मा लेना",
+    "hab_m": "ज़िम्मा लेता",
+    "hab_f": "ज़िम्मा लेती",
+    "hab_pl": "ज़िम्मा लेते",
+    "past_m": "ज़िम्मा लिया",
+    "past_f": "ज़िम्मा ली",
+    "past_pl": "ज़िम्मा लिए",
+    "sub": "ज़िम्मा लें",
+    "imp_fam": "ज़िम्मा लो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उत्तरदायित्व लेना",
+      "to": [
+        "उत्तरदायित्व लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण का ज़िम्मा लेना सोचकर।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भुगतान का ज़िम्मा किसका?"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

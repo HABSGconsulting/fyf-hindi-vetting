@@ -1,0 +1,52 @@
+{
+  "id": "badalane",
+  "kind": "word",
+  "lemma": "बदलने",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_rsookg": "बदलने",
+    "x_wmfrjc": null,
+    "x_xfjbxp": null,
+    "x_soyiws": null
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित करने",
+      "to": [
+        "परिवर्तित करने"
+      ],
+      "before": [
+        "नाम",
+        "ऐप",
+        "नौकरी"
+      ],
+      "not_within": [
+        "बदलने लगा",
+        "बदलने लगी",
+        "बदलने लगे",
+        "बदलती परिस्थितियाँ",
+        "बदलती परिस्थितियों"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "केवल नाम बदलने से गुण नहीं बढ़ते।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नीति में बदल आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

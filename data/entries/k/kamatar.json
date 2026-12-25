@@ -1,0 +1,36 @@
+{
+  "id": "kamatar",
+  "kind": "word",
+  "lemma": "कमतर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as न्यूनतर",
+      "to": [
+        "न्यूनतर"
+      ],
+      "not_within": [
+        "कमतर प्रतिफल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी को कमतर न समझें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस निधि ने कमतर प्रतिफल दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

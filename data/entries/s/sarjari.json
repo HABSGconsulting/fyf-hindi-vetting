@@ -1,0 +1,41 @@
+{
+  "id": "sarjari",
+  "kind": "word",
+  "lemma": "सर्जरी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शल्य-चिकित्सा",
+      "to": [
+        "शल्य-चिकित्सा"
+      ],
+      "english_gloss": {
+        "text": "Surgery",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "बीमा में सर्जरी का खर्च शामिल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

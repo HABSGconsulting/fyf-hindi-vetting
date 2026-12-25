@@ -1,0 +1,38 @@
+{
+  "id": "giravi-rakhana",
+  "kind": "phrase",
+  "lemma": "गिरवी रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "गिरवी रखना",
+    "past_m": "गिरवी रखा",
+    "past_pl": "गिरवी रखे",
+    "past_f": "गिरवी रखी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बंधक रखना",
+      "to": [
+        "बंधक रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसान को खेत गिरवी रखना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

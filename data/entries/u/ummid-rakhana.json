@@ -1,0 +1,33 @@
+{
+  "id": "ummid-rakhana",
+  "kind": "phrase",
+  "lemma": "उम्मीद रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आशा रखना",
+      "to": [
+        "आशा रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पक्के लाभ की उम्मीद रखना भूल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अधिक प्रतिफल की उम्मीद न करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

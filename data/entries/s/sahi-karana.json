@@ -1,0 +1,37 @@
+{
+  "id": "sahi-karana",
+  "kind": "phrase",
+  "lemma": "सही करना",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हस्ताक्षर करना",
+      "to": [
+        "हस्ताक्षर करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "काग़ज़ पर सही करना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सही योजना चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

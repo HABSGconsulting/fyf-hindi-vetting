@@ -1,0 +1,35 @@
+{
+  "id": "khaima",
+  "kind": "word",
+  "lemma": "ख़ैमा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शिविर",
+      "to": [
+        "शिविर",
+        "डेरा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मैदान में ख़ैमा लगाया गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

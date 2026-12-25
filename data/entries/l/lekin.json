@@ -1,0 +1,32 @@
+{
+  "id": "lekin",
+  "kind": "word",
+  "lemma": "लेकिन",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as किंतु",
+      "to": [
+        "किंतु",
+        "परंतु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आय बढ़ी, लेकिन बचत नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

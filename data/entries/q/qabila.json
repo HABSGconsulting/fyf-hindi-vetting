@@ -1,0 +1,36 @@
+{
+  "id": "qabila",
+  "kind": "word",
+  "lemma": "क़बीला",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जनजाति",
+      "to": [
+        "जनजाति",
+        "कुल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पहाड़ का एक क़बीला अपनी भाषा बोलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

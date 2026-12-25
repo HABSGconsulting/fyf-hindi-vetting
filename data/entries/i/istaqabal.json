@@ -1,0 +1,35 @@
+{
+  "id": "istaqabal",
+  "kind": "word",
+  "lemma": "इस्तक़बाल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वागत",
+      "to": [
+        "स्वागत",
+        "अभिनंदन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अतिथि का इस्तक़बाल किया गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

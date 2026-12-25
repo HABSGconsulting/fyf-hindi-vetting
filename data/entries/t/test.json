@@ -1,0 +1,38 @@
+{
+  "id": "test",
+  "kind": "word",
+  "lemma": "टेस्ट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परीक्षा",
+      "to": [
+        "परीक्षा"
+      ],
+      "english_gloss": {
+        "text": "Test",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह धैर्य का टेस्ट है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

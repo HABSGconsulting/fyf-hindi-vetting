@@ -1,0 +1,40 @@
+{
+  "id": "kaipital-gen",
+  "kind": "phrase",
+  "lemma": "कैपिटल गेन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पूँजीगत लाभ",
+      "to": [
+        "पूँजीगत लाभ"
+      ],
+      "english_gloss": {
+        "text": "Capital gain",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ कैपिटल गेन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

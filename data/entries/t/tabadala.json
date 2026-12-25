@@ -1,0 +1,33 @@
+{
+  "id": "tabadala",
+  "kind": "word",
+  "lemma": "तबादला",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्थानांतरण",
+      "to": [
+        "स्थानांतरण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसका तबादला हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

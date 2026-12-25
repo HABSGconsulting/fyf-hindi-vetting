@@ -1,0 +1,36 @@
+{
+  "id": "buniyad",
+  "kind": "word",
+  "lemma": "बुनियाद",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आधार",
+      "to": [
+        "आधार",
+        "नींव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत योजना की बुनियाद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

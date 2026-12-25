@@ -1,0 +1,34 @@
+{
+  "id": "tabiyat-kharab",
+  "kind": "phrase",
+  "lemma": "तबीयत ख़राब",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अस्वस्थ",
+      "to": [
+        "अस्वस्थ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आज मेरी तबीयत ख़राब है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

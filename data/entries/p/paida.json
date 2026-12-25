@@ -1,0 +1,51 @@
+{
+  "id": "paida",
+  "kind": "word",
+  "lemma": "पैदा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उत्पन्न",
+      "to": [
+        "उत्पन्न",
+        "जनित"
+      ],
+      "not_within": [
+        "पैदा करना",
+        "पैदा होना",
+        "पैदा हुआ",
+        "पैदा हुई",
+        "पैदा होता",
+        "पैदा होती",
+        "पैदा होते",
+        "पैदा हुए",
+        "पैदा हों",
+        "पैदा हो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पैदा आय पर कर लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अफ़वाह घबराहट पैदा करना जानती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

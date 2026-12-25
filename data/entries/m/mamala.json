@@ -1,0 +1,39 @@
+{
+  "id": "mamala",
+  "kind": "word",
+  "lemma": "मामला",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विषय",
+      "to": [
+        "विषय",
+        "प्रकरण"
+      ],
+      "not_within": [
+        "के मामले में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह पैसे का मामला है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कर के मामले में जानकार से पूछें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

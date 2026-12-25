@@ -1,0 +1,41 @@
+{
+  "id": "dijital",
+  "kind": "word",
+  "lemma": "डिजिटल",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अंकीय",
+      "to": [
+        "अंकीय"
+      ],
+      "english_gloss": {
+        "text": "Digital",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "डिजिटल गिरफ़्तारी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "डिजिटल लेन-देन बढ़े।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "डिजिटल गिरफ़्तारी एक ठगी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

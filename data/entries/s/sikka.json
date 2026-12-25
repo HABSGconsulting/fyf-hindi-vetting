@@ -1,0 +1,41 @@
+{
+  "id": "sikka",
+  "kind": "word",
+  "lemma": "सिक्का",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मुद्रा",
+      "to": [
+        "मुद्रा",
+        "टंक"
+      ],
+      "not_within": [
+        "सिक्का जमाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुराना सिक्का मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी ने विपणि में सिक्का जमाना चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

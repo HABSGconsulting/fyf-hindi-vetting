@@ -1,0 +1,35 @@
+{
+  "id": "shakhs",
+  "kind": "word",
+  "lemma": "शख़्स",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यक्ति",
+      "to": [
+        "व्यक्ति",
+        "जन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह शख़्स कौन था?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

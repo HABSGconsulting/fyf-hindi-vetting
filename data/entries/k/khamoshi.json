@@ -1,0 +1,35 @@
+{
+  "id": "khamoshi",
+  "kind": "word",
+  "lemma": "खामोशी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चुप्पी",
+      "to": [
+        "चुप्पी",
+        "मौन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नियमों पर खामोशी ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

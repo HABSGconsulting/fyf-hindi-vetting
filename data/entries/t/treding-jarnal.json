@@ -1,0 +1,41 @@
+{
+  "id": "treding-jarnal",
+  "kind": "phrase",
+  "lemma": "ट्रेडिंग जर्नल",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सौदों की डायरी",
+      "to": [],
+      "english_gloss": {
+        "text": "Trading journal",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: सौदों की डायरी"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ ट्रेडिंग जर्नल देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

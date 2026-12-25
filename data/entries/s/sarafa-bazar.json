@@ -1,0 +1,41 @@
+{
+  "id": "sarafa-bazar",
+  "kind": "phrase",
+  "lemma": "सराफ़ा बाज़ार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आभूषण विपणि",
+      "to": [
+        "आभूषण विपणि"
+      ],
+      "english_gloss": {
+        "text": "Market",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "सराफ़ा बाज़ार में भीड़ रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सराफ़ा में भाव चढ़े।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

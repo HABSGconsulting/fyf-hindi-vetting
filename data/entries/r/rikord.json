@@ -1,0 +1,62 @@
+{
+  "id": "rikord",
+  "kind": "word",
+  "lemma": "रिकॉर्ड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "रिकॉर्ड्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभिलेख",
+      "to": [
+        "अभिलेख",
+        "कीर्तिमान"
+      ],
+      "english_gloss": {
+        "text": "Record",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "ऊँचाई"
+      ],
+      "not_within": [
+        "रिकॉर्ड तोड़ना",
+        "रिकॉर्ड रखना",
+        "रिकॉर्ड करना",
+        "रिकॉर्ड की गई",
+        "रिकॉर्ड की गईं",
+        "रिकॉर्ड की जाती",
+        "रिकॉर्ड की जा",
+        "रिकॉर्ड की थी",
+        "रिकॉर्ड किया",
+        "रिकॉर्ड किए",
+        "रिकॉर्ड करता",
+        "रिकॉर्ड करते"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लेन-देन का रिकॉर्ड रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अंश रिकॉर्ड ऊँचाई पर पहुँचे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

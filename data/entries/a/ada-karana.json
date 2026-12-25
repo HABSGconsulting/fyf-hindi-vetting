@@ -1,0 +1,37 @@
+{
+  "id": "ada-karana",
+  "kind": "phrase",
+  "lemma": "अदा करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "अदा करना",
+    "sub": "अदा करें",
+    "past_m": "अदा किया",
+    "x_xjbiak": "अदा करने"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as चुकाना",
+      "to": [
+        "चुकाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक ने पूरा भुगतान अदा किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

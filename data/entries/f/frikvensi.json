@@ -1,0 +1,38 @@
+{
+  "id": "frikvensi",
+  "kind": "word",
+  "lemma": "फ़्रीक्वेंसी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आवृत्ति",
+      "to": [
+        "आवृत्ति"
+      ],
+      "english_gloss": {
+        "text": "Frequency",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "लेन-देन की फ़्रीक्वेंसी घटाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

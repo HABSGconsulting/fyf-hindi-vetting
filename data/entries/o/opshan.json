@@ -1,0 +1,53 @@
+{
+  "id": "opshan",
+  "kind": "word",
+  "lemma": "ऑप्शन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "ऑप्शन्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विकल्प अनुबंध",
+      "to": [
+        "विकल्प अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Option",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "दूसरा"
+      ],
+      "not_within": [
+        "कॉल ऑप्शन ख़रीदना",
+        "ऑप्शन अनुबंध",
+        "ऑप्शन अनुबंधों"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "ऑप्शन में हानि तेज़ होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कोई दूसरा ऑप्शन चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

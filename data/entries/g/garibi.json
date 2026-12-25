@@ -1,0 +1,35 @@
+{
+  "id": "garibi",
+  "kind": "word",
+  "lemma": "गरीबी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निर्धनता",
+      "to": [
+        "निर्धनता",
+        "दरिद्रता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गरीबी घटाने की नीति बनी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

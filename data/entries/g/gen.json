@@ -1,0 +1,44 @@
+{
+  "id": "gen",
+  "kind": "word",
+  "lemma": "गेन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लाभ",
+      "to": [
+        "लाभ",
+        "प्राप्ति"
+      ],
+      "english_gloss": {
+        "text": "Gain",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "कैपिटल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक दिन का गेन बड़ा था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कैपिटल गेन पर कर लगता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

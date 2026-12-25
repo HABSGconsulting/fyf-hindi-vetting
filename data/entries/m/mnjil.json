@@ -1,0 +1,41 @@
+{
+  "id": "mnjil",
+  "kind": "word",
+  "lemma": "मंजिल",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लक्ष्य",
+      "to": [
+        "लक्ष्य",
+        "गंतव्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत से मंजिल पास आती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "aatishabaji-ka-pradarshan",
+  "kind": "phrase",
+  "lemma": "आतिशबाजी का प्रदर्शन",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "आतिशबाजी हुई",
+    "आतिशबाजी होगी",
+    "आतिशबाजी देखी",
+    "आतिशबाजी देखने"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पटाखों का प्रदर्शन",
+      "to": [
+        "पटाखों का प्रदर्शन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उत्सव पर आतिशबाजी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

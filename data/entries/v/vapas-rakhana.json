@@ -1,0 +1,51 @@
+{
+  "id": "vapas-rakhana",
+  "kind": "phrase",
+  "lemma": "वापस रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस रखना",
+    "x_khmlxc": "वापस रखने",
+    "hab_m": "वापस रखता",
+    "hab_f": "वापस रखती",
+    "hab_pl": "वापस रखते",
+    "past_m": "वापस रखा",
+    "past_f": "वापस रखी",
+    "past_pl": "वापस रखे",
+    "x_byditm": "वापस रखीं",
+    "sub": "वापस रखें",
+    "imp_fam": "वापस रखो",
+    "x_svrtit": "वापस रखेगा",
+    "x_ptliwe": "वापस रखेगी",
+    "x_lvsrgg": "वापस रखेंगे",
+    "x_lmbmva": "वापस रखेंगी",
+    "x_zzfhsf": "वापस रखकर",
+    "x_ujmdfm": "वापस रख"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः रखना",
+      "to": [
+        "पुनः रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुस्तक वापस रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

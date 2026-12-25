@@ -1,0 +1,48 @@
+{
+  "id": "istemal",
+  "kind": "word",
+  "lemma": "इस्तेमाल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपयोग",
+      "to": [
+        "उपयोग",
+        "प्रयोग"
+      ],
+      "not_within": [
+        "इस्तेमाल करना",
+        "इस्तेमाल करता",
+        "इस्तेमाल करती",
+        "इस्तेमाल करते",
+        "इस्तेमाल किया",
+        "इस्तेमाल की",
+        "इस्तेमाल किए",
+        "इस्तेमाल करें",
+        "इस्तेमाल करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "क्रेडिट का इस्तेमाल सोचकर करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपात निधि का इस्तेमाल करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

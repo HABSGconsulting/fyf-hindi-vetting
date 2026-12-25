@@ -1,0 +1,44 @@
+{
+  "id": "harakat",
+  "kind": "word",
+  "lemma": "हरकत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as गतिविधि",
+      "to": [
+        "गतिविधि",
+        "चाल"
+      ],
+      "not_within": [
+        "हरकत में आना",
+        "हरकत में आया",
+        "हरकत में आई",
+        "हरकत में आ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सीमा पर संदिग्ध हरकत दिखी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शिकायत के बाद विभाग हरकत में आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

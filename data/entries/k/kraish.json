@@ -1,0 +1,45 @@
+{
+  "id": "kraish",
+  "kind": "word",
+  "lemma": "क्रैश",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भारी गिरावट",
+      "to": [
+        "भारी गिरावट",
+        "धराशायी होना"
+      ],
+      "english_gloss": {
+        "text": "Crash",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "ऐप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि क्रैश हो गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कल ऐप क्रैश हो गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

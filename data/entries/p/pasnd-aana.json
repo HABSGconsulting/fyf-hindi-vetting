@@ -1,0 +1,45 @@
+{
+  "id": "pasnd-aana",
+  "kind": "phrase",
+  "lemma": "पसंद आना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "पसंद आना",
+    "hab_m": "पसंद आता",
+    "hab_f": "पसंद आती",
+    "hab_pl": "पसंद आते",
+    "past_m": "पसंद आया",
+    "past_f": "पसंद आई",
+    "past_pl": "पसंद आए",
+    "x_lxczit": "पसंद आएगा",
+    "x_gwtxaf": "पसंद आएगी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अच्छा लगना",
+      "to": [
+        "अच्छा लगना",
+        "भाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुझे यह योजना पसंद आई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह मेरी पसंद है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

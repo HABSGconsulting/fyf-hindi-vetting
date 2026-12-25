@@ -1,0 +1,32 @@
+{
+  "id": "roz",
+  "kind": "word",
+  "lemma": "रोज़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as प्रतिदिन",
+      "to": [
+        "प्रतिदिन",
+        "नित्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह रोज़ हिसाब लिखता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

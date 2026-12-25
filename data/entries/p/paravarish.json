@@ -1,0 +1,34 @@
+{
+  "id": "paravarish",
+  "kind": "word",
+  "lemma": "परवरिश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पालन-पोषण",
+      "to": [
+        "पालन-पोषण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चे की परवरिश में धैर्य लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

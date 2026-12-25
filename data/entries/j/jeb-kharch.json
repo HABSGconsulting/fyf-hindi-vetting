@@ -1,0 +1,40 @@
+{
+  "id": "jeb-kharch",
+  "kind": "phrase",
+  "lemma": "जेब खर्च",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निजी व्यय",
+      "to": [
+        "निजी व्यय"
+      ],
+      "english_gloss": {
+        "text": "Pocket Money",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चे को जेब खर्च दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च का भार जेब पर पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

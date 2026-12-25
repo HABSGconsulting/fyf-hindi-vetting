@@ -1,0 +1,67 @@
+{
+  "id": "kharidana",
+  "kind": "word",
+  "lemma": "ख़रीदना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "ख़रीदना",
+    "x_epsegh": "ख़रीदने",
+    "hab_m": "ख़रीदता",
+    "hab_f": "ख़रीदती",
+    "hab_pl": "ख़रीदते",
+    "past_m": "ख़रीदा",
+    "past_f": "ख़रीदी",
+    "past_pl": "ख़रीदे",
+    "x_ccvzsy": "ख़रीदीं",
+    "sub": "ख़रीदें",
+    "imp_fam": "ख़रीदो",
+    "x_ajzpmr": "ख़रीदेगा",
+    "x_pevorx": "ख़रीदेगी",
+    "x_nsibdi": "ख़रीदेंगे",
+    "x_skrdbd": "ख़रीदेंगी",
+    "x_djdalk": "ख़रीदकर",
+    "x_jlsthy": "ख़रीद कर",
+    "x_qarjqk": "ख़रीद सकता",
+    "x_wmwbhz": "ख़रीद सकती",
+    "x_wmuowr": "ख़रीद सकते",
+    "x_lifcmy": "ख़रीद रहा",
+    "x_neijwt": "ख़रीद रही",
+    "x_lmspuo": "ख़रीद रहे",
+    "x_wjbyso": "ख़रीद चुका",
+    "x_cjzotj": "ख़रीद चुकी",
+    "x_oiqwwm": "ख़रीद चुके"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as क्रय करना",
+      "to": [
+        "क्रय करना"
+      ],
+      "not_within": [
+        "ख़रीदने की ताक़त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोना ख़रीदना महँगा पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घबराकर कुछ भी ख़रीद लेना ठीक नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "inflection_gap",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

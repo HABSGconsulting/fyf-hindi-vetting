@@ -1,0 +1,47 @@
+{
+  "id": "straik",
+  "kind": "word",
+  "lemma": "स्ट्राइक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निर्धारित प्रयोग-मूल्य",
+      "to": [
+        "निर्धारित प्रयोग-मूल्य"
+      ],
+      "english_gloss": {
+        "text": "Strike",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "प्राइस"
+      ],
+      "not_within": [
+        "स्ट्राइक मूल्य",
+        "स्ट्राइक भाव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस विकल्प का स्ट्राइक 100 है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "स्ट्राइक प्राइस चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

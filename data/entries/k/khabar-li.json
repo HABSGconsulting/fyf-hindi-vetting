@@ -1,0 +1,40 @@
+{
+  "id": "khabar-li",
+  "kind": "phrase",
+  "lemma": "ख़बर ली",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_qatftp": "ख़बर ली",
+    "x_drswmh": "ख़बर लेना",
+    "x_dfsutb": "ख़बर ले"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सुध ली",
+      "to": [
+        "सुध ली",
+        "डाँटना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पिता ने बेटे की ख़बर ली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर ख़बर पर सौदा न करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

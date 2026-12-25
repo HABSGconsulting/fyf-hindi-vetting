@@ -1,0 +1,45 @@
+{
+  "id": "holding",
+  "kind": "word",
+  "lemma": "होल्डिंग",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as धारित निवेश",
+      "to": [
+        "धारित निवेश",
+        "धारण"
+      ],
+      "english_gloss": {
+        "text": "Holding",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "होल्डिंग कंपनी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपनी होल्डिंग जाँचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "होल्डिंग कंपनी के अधीन कई इकाइयाँ हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

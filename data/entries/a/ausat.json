@@ -1,0 +1,77 @@
+{
+  "id": "ausat",
+  "kind": "word",
+  "lemma": "औसत",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as माध्य",
+      "to": [
+        "माध्य",
+        "मध्यमान"
+      ],
+      "not_after": [
+        "निवेशक",
+        "परिवार",
+        "प्रदर्शन"
+      ],
+      "not_within": [
+        "औसत दर्जे",
+        "औसत प्रतिफल",
+        "औसत व्यय",
+        "औसत लागत",
+        "औसत व्यक्ति"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "adjective",
+      "meaning": "adjective, as सामान्य",
+      "to": [
+        "सामान्य",
+        "साधारण"
+      ],
+      "after": [
+        "व्यक्ति",
+        "निवेशक",
+        "परिवार",
+        "प्रदर्शन"
+      ],
+      "not_within": [
+        "औसत दर्जे",
+        "औसत प्रतिफल",
+        "औसत व्यय",
+        "औसत लागत",
+        "औसत व्यक्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च का औसत निकालें।",
+      "sense": "s1"
+    },
+    {
+      "text": "औसत निवेशक जल्दी घबरा जाता है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [
+    "औसत व्यक्ति इतना जोखिम नहीं उठाता।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

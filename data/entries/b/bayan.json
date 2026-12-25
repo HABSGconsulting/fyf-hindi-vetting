@@ -1,0 +1,48 @@
+{
+  "id": "bayan",
+  "kind": "word",
+  "lemma": "बयान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वक्तव्य",
+      "to": [
+        "वक्तव्य",
+        "कथन"
+      ],
+      "not_within": [
+        "बयान करना",
+        "बयान करता",
+        "बयान करती",
+        "बयान करते",
+        "बयान किया",
+        "बयान की",
+        "बयान किए",
+        "बयान करें",
+        "बयान करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी ने बयान जारी किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपनी समस्या बयान करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

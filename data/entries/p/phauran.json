@@ -1,0 +1,32 @@
+{
+  "id": "phauran",
+  "kind": "word",
+  "lemma": "फौरन",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as तुरंत",
+      "to": [
+        "तुरंत",
+        "शीघ्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठगी होने पर फौरन सूचना दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

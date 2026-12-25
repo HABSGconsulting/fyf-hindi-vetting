@@ -1,0 +1,34 @@
+{
+  "id": "safar-tay-karana",
+  "kind": "phrase",
+  "lemma": "सफ़र तय करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as यात्रा पूरी करना",
+      "to": [
+        "यात्रा पूरी करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे लंबा सफ़र तय करना था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ब्याज दर पहले से तय है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

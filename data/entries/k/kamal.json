@@ -1,0 +1,41 @@
+{
+  "id": "kamal",
+  "kind": "word",
+  "lemma": "कमाल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अद्भुत",
+      "to": [
+        "अद्भुत",
+        "विलक्षण"
+      ],
+      "not_after": [
+        "अमरोही"
+      ],
+      "not_within": [
+        "का कमाल",
+        "कमाल कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चक्रवृद्धि का असर कमाल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कमाल अमरोही निर्देशक थे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

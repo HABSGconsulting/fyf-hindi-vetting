@@ -1,0 +1,51 @@
+{
+  "id": "vapas-pana",
+  "kind": "phrase",
+  "lemma": "वापस पाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस पाना",
+    "x_txwxmc": "वापस पाने",
+    "hab_m": "वापस पाता",
+    "hab_f": "वापस पाती",
+    "hab_pl": "वापस पाते",
+    "past_m": "वापस पाया",
+    "past_f": "वापस पाई",
+    "past_pl": "वापस पाए",
+    "x_tybgqt": "वापस पाईं",
+    "sub": "वापस पाएँ",
+    "imp_fam": "वापस पाओ",
+    "x_qqjixo": "वापस पाएगा",
+    "x_xepwfl": "वापस पाएगी",
+    "x_jrcpii": "वापस पाएँगे",
+    "x_dtxssn": "वापस पाएँगी",
+    "x_erebzc": "वापस पाकर",
+    "x_euutft": "वापस पा"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः पाना",
+      "to": [
+        "पुनः पाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुराना स्तर वापस पाने में समय लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

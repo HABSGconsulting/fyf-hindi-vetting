@@ -1,0 +1,33 @@
+{
+  "id": "talaq",
+  "kind": "word",
+  "lemma": "तलाक़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विवाह-विच्छेद",
+      "to": [
+        "विवाह-विच्छेद"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अदालत ने तलाक़ को मंज़ूरी दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

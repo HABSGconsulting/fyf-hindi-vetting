@@ -1,0 +1,37 @@
+{
+  "id": "bakaya-rashi",
+  "kind": "phrase",
+  "lemma": "बकाया राशि",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as देय शेष",
+      "to": [
+        "देय शेष"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बकाया राशि पर ब्याज लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बकाया कर चुकाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

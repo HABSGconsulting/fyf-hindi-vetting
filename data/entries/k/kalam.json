@@ -1,0 +1,37 @@
+{
+  "id": "kalam",
+  "kind": "word",
+  "lemma": "कलाम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वाणी",
+      "to": [
+        "वाणी",
+        "काव्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कबीर का कलाम आज भी गाया जाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "rishta",
+  "kind": "word",
+  "lemma": "रिश्ता",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संबंध",
+      "to": [
+        "संबंध",
+        "नाता"
+      ],
+      "not_within": [
+        "रिश्ता आया",
+        "रिश्ता तोड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पैसे से रिश्ता समझें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बेटी के लिए रिश्ता आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

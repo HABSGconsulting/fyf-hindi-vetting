@@ -1,0 +1,34 @@
+{
+  "id": "paidaish",
+  "kind": "word",
+  "lemma": "पैदाइश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जन्म",
+      "to": [
+        "जन्म"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी पैदाइश एक छोटे गाँव में हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

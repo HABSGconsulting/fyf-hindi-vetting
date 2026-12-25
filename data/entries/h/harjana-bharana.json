@@ -1,0 +1,34 @@
+{
+  "id": "harjana-bharana",
+  "kind": "phrase",
+  "lemma": "हर्जाना भरना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as क्षतिपूर्ति चुकाना",
+      "to": [
+        "क्षतिपूर्ति चुकाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठेकेदार को हर्जाना भरना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बिल्डर ने हर्जाना दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

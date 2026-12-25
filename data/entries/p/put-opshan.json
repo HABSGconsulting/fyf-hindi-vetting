@@ -1,0 +1,51 @@
+{
+  "id": "put-opshan",
+  "kind": "phrase",
+  "lemma": "पुट ऑप्शन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विक्रय-विकल्प",
+      "to": [
+        "विक्रय-विकल्प"
+      ],
+      "english_gloss": {
+        "text": "Put Option",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "पुट ऑप्शन ख़रीदा",
+        "पुट ऑप्शन ख़रीदे",
+        "पुट ऑप्शन ख़रीदता",
+        "पुट ऑप्शन ख़रीदती",
+        "पुट ऑप्शन ख़रीदते",
+        "पुट ऑप्शन ख़रीदें",
+        "पुट ऑप्शन ख़रीदने"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "पुट ऑप्शन बेचा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने एक पुट ऑप्शन ख़रीदा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

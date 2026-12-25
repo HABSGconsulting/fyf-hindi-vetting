@@ -1,0 +1,41 @@
+{
+  "id": "chiz",
+  "kind": "word",
+  "lemma": "चीज़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वस्तु",
+      "to": [
+        "वस्तु",
+        "पदार्थ"
+      ],
+      "not_within": [
+        "खाने की चीज़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर चीज़ महँगी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खाने की चीज़ महँगी हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

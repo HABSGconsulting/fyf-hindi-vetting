@@ -1,0 +1,39 @@
+{
+  "id": "fis",
+  "kind": "word",
+  "lemma": "फ़ीस",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शुल्क",
+      "to": [
+        "शुल्क"
+      ],
+      "not_within": [
+        "स्कूल फ़ीस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सालाना फ़ीस देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "स्कूल फ़ीस के लिए बचत करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "vapas-kharid-li",
+  "kind": "phrase",
+  "lemma": "वापस ख़रीद ली",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_tnnugk": "वापस ख़रीद ली",
+    "x_bdnwuy": "वापस ख़रीद लिया",
+    "x_mazkrm": "वापस ख़रीद लिए",
+    "x_gooywp": "वापस ख़रीद लें",
+    "x_lupysw": "वापस ख़रीद लेते",
+    "x_orfjan": "वापस ख़रीद लेता",
+    "x_bstqwj": "वापस ख़रीद लेती",
+    "x_qlisco": "वापस ख़रीद लेना",
+    "x_fswkya": "वापस ख़रीद लेने"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः क्रय कर ली",
+      "to": [
+        "पुनः क्रय कर ली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शाम तक वही इकाई वापस ख़रीद ली जाए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

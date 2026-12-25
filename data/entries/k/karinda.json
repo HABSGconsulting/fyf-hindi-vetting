@@ -1,0 +1,36 @@
+{
+  "id": "karinda",
+  "kind": "word",
+  "lemma": "कारिंदा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिनिधि",
+      "to": [
+        "प्रतिनिधि",
+        "अभिकर्ता",
+        "दूत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेठ का कारिंदा वसूली को आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

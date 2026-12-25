@@ -1,0 +1,56 @@
+{
+  "id": "buk-ki-gii",
+  "kind": "phrase",
+  "lemma": "बुक की गई",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_dxcehb": "बुक की गई",
+    "x_kslrhv": "बुक की गईं",
+    "x_uimhpy": "बुक की जाती",
+    "x_zdoref": "बुक की जा",
+    "x_twuavl": "बुक की थी",
+    "x_cxqqof": "बुक किया",
+    "x_dwsaih": "बुक करें",
+    "x_sgavur": "बुक करने",
+    "x_dkaqcz": "बुक कराया",
+    "x_lvdqgb": "बुक कराई"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आरक्षित की गई",
+      "to": [
+        "आरक्षित की गई"
+      ],
+      "not_within": [
+        "पहले बुक करें",
+        "पहले बुक करने",
+        "पहले बुक किया",
+        "पहले से बुक करें",
+        "पहले से बुक करने",
+        "पहले से बुक किया"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "हमारी सीट पहले ही बुक की गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह बुक पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

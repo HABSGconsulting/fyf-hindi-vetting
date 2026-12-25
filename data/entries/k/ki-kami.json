@@ -1,0 +1,36 @@
+{
+  "id": "ki-kami",
+  "kind": "phrase",
+  "lemma": "की कमी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as का अभाव",
+      "to": [
+        "का अभाव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जानकारी की कमी से हानि होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस वर्ष वर्षा में कमी रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mohalat-dena",
+  "kind": "phrase",
+  "lemma": "मोहलत देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अतिरिक्त समय देना",
+      "to": [
+        "अतिरिक्त समय देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक ने मोहलत देना स्वीकार किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भुगतान की मोहलत मिली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

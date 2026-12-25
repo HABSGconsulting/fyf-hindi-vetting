@@ -1,0 +1,45 @@
+{
+  "id": "naqadi",
+  "kind": "word",
+  "lemma": "नक़दी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रोकड़",
+      "to": [
+        "रोकड़",
+        "तरल धन"
+      ],
+      "not_after": [
+        "प्रवाहों",
+        "प्रवाह"
+      ],
+      "not_within": [
+        "नक़दी संकट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर में कम नक़दी रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी का नक़दी प्रवाह घटा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

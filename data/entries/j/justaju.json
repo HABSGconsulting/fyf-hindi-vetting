@@ -1,0 +1,39 @@
+{
+  "id": "justaju",
+  "kind": "word",
+  "lemma": "जुस्तजू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "f",
+  "variants": [
+    "जुस्तजूें",
+    "जुस्तजूों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खोज",
+      "to": [
+        "खोज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज्ञान की जुस्तजू कभी रुकती नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

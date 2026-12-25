@@ -1,0 +1,34 @@
+{
+  "id": "paison-ki-barish",
+  "kind": "phrase",
+  "lemma": "पैसों की बारिश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as धन-वर्षा",
+      "to": [
+        "धन-वर्षा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विज्ञापन पैसों की बारिश का सपना दिखाते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": "phirak",
+  "kind": "word",
+  "lemma": "फिराक",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खोज",
+      "to": [
+        "खोज",
+        "प्रतीक्षा",
+        "टोह"
+      ],
+      "not_earlier": [
+        "लुटेरा",
+        "लुटेरे",
+        "डकैत",
+        "शिकारी",
+        "हमलावर"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as घात",
+      "to": [
+        "घात"
+      ],
+      "earlier": [
+        "लुटेरा",
+        "लुटेरे",
+        "डकैत",
+        "शिकारी",
+        "हमलावर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह सस्ते सौदे की फिराक में है।",
+      "sense": "s1"
+    },
+    {
+      "text": "लुटेरे यात्री की फिराक में थे।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense",
+      "origin_unverified",
+      "v1_conflict"
+    ]
+  }
+}

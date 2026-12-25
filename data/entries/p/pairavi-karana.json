@@ -1,0 +1,34 @@
+{
+  "id": "pairavi-karana",
+  "kind": "phrase",
+  "lemma": "पैरवी करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पक्ष रखना",
+      "to": [
+        "पक्ष रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने मित्र की पैरवी करना उचित माना।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसकी पैरवी काम आई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

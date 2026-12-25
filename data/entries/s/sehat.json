@@ -1,0 +1,41 @@
+{
+  "id": "sehat",
+  "kind": "word",
+  "lemma": "सेहत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वास्थ्य",
+      "to": [
+        "स्वास्थ्य",
+        "आरोग्य"
+      ],
+      "not_within": [
+        "वित्तीय सेहत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेहत पर खर्च करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी की वित्तीय सेहत जाँचें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

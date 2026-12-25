@@ -1,0 +1,48 @@
+{
+  "id": "saf",
+  "kind": "word",
+  "lemma": "साफ़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्पष्ट",
+      "to": [
+        "स्पष्ट",
+        "स्वच्छ"
+      ],
+      "not_within": [
+        "साफ़ सुथरा",
+        "साफ़ करना",
+        "साफ़ करता",
+        "साफ़ करती",
+        "साफ़ करते",
+        "साफ़ किया",
+        "साफ़ की",
+        "साफ़ किए",
+        "साफ़ करें",
+        "साफ़ करो",
+        "साफ़ इनकार किया",
+        "साफ़ इनकार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शर्तें साफ़ लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घर साफ़ सुथरा रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

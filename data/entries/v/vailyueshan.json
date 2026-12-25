@@ -1,0 +1,41 @@
+{
+  "id": "vailyueshan",
+  "kind": "word",
+  "lemma": "वैल्यूएशन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मूल्यांकन",
+      "to": [
+        "मूल्यांकन"
+      ],
+      "english_gloss": {
+        "text": "Valuation",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ वैल्यूएशन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

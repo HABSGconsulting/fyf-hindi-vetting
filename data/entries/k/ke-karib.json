@@ -1,0 +1,32 @@
+{
+  "id": "ke-karib",
+  "kind": "phrase",
+  "lemma": "के करीब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as के पास",
+      "to": [
+        "के पास",
+        "के निकट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सूचकांक शिखर के करीब है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

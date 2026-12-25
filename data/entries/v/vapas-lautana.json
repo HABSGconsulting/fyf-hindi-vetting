@@ -1,0 +1,51 @@
+{
+  "id": "vapas-lautana",
+  "kind": "phrase",
+  "lemma": "वापस लौटना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस लौटना",
+    "x_wctppr": "वापस लौटने",
+    "hab_m": "वापस लौटता",
+    "hab_f": "वापस लौटती",
+    "hab_pl": "वापस लौटते",
+    "past_m": "वापस लौटा",
+    "past_f": "वापस लौटी",
+    "past_pl": "वापस लौटे",
+    "x_kejrlt": "वापस लौटीं",
+    "sub": "वापस लौटें",
+    "imp_fam": "वापस लौटो",
+    "x_cmcrwb": "वापस लौटेगा",
+    "x_qfelvv": "वापस लौटेगी",
+    "x_hdbtkb": "वापस लौटेंगे",
+    "x_gozrcq": "वापस लौटेंगी",
+    "x_lbwxfx": "वापस लौटकर",
+    "x_tfehyc": "वापस लौट"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लौटना",
+      "to": [
+        "लौटना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "धन वापस लौटता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

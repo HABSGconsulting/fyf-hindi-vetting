@@ -1,0 +1,36 @@
+{
+  "id": "otm",
+  "kind": "word",
+  "lemma": "OTM",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as लाभ-रहित विकल्प",
+      "to": [
+        "लाभ-रहित विकल्प"
+      ],
+      "english_gloss": {
+        "text": "Out of the Money",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह कॉल अभी OTM है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

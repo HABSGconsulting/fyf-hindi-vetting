@@ -1,0 +1,33 @@
+{
+  "id": "insaf-karana",
+  "kind": "phrase",
+  "lemma": "इंसाफ़ करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as न्याय करना",
+      "to": [
+        "न्याय करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पंच को इंसाफ़ करना चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे इंसाफ़ मिला।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "philing",
+  "kind": "word",
+  "lemma": "फीलिंग",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भावना",
+      "to": [
+        "भावना"
+      ],
+      "english_gloss": {
+        "text": "Feeling",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "फीलिंग पर सौदा न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

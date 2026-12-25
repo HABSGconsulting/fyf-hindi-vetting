@@ -1,0 +1,32 @@
+{
+  "id": "nami",
+  "kind": "word",
+  "lemma": "नामी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as जाने-माने",
+      "to": [
+        "जाने-माने"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ नामी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

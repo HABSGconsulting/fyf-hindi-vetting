@@ -1,0 +1,36 @@
+{
+  "id": "ke-badale-men",
+  "kind": "phrase",
+  "lemma": "के बदले में",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "variants": [
+    "के बदले",
+    "बदले में"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के स्थान पर",
+      "to": [
+        "के स्थान पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पैसे के बदले में रसीद लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

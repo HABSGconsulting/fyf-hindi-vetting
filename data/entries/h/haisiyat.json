@@ -1,0 +1,36 @@
+{
+  "id": "haisiyat",
+  "kind": "word",
+  "lemma": "हैसियत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सामर्थ्य",
+      "to": [
+        "सामर्थ्य",
+        "प्रतिष्ठा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपनी हैसियत देखकर ऋण लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

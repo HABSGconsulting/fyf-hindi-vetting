@@ -1,0 +1,35 @@
+{
+  "id": "kashti",
+  "kind": "word",
+  "lemma": "कश्ती",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नौका",
+      "to": [
+        "नौका",
+        "नाव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नदी पार करने को कश्ती मिली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

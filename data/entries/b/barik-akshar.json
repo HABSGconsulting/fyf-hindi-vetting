@@ -1,0 +1,40 @@
+{
+  "id": "barik-akshar",
+  "kind": "phrase",
+  "lemma": "बारीक अक्षर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as छोटे अक्षर",
+      "to": [
+        "छोटे अक्षर"
+      ],
+      "english_gloss": {
+        "text": "Fine Print",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनुबंध के बारीक अक्षर पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "धागा बारीक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vapas-aana",
+  "kind": "phrase",
+  "lemma": "वापस आना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस आना",
+    "x_mfibcf": "वापस आने",
+    "hab_m": "वापस आता",
+    "hab_f": "वापस आती",
+    "hab_pl": "वापस आते",
+    "past_m": "वापस आया",
+    "past_f": "वापस आई",
+    "past_pl": "वापस आए",
+    "x_lcsoeg": "वापस आईं",
+    "sub": "वापस आएँ",
+    "imp_fam": "वापस आओ",
+    "x_qntgzy": "वापस आएगा",
+    "x_ptcoyy": "वापस आएगी",
+    "x_drznwl": "वापस आएँगे",
+    "x_elazkm": "वापस आएँगी",
+    "x_huutpy": "वापस आकर",
+    "x_tqbfue": "वापस आ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लौटना",
+      "to": [
+        "लौटना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह शाम को घर वापस आता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

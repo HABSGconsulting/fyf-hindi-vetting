@@ -1,0 +1,42 @@
+{
+  "id": "salah",
+  "kind": "word",
+  "lemma": "सलाह",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परामर्श",
+      "to": [
+        "परामर्श",
+        "सुझाव"
+      ],
+      "not_within": [
+        "सलाह लेना",
+        "सलाह मशविरा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी की सलाह पर आँख मूँदकर न चलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बड़ा निवेश करने से पहले सलाह लेना अच्छा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

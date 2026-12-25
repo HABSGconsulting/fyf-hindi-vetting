@@ -1,0 +1,39 @@
+{
+  "id": "zindagi",
+  "kind": "word",
+  "lemma": "ज़िंदगी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जीवन",
+      "to": [
+        "जीवन"
+      ],
+      "not_within": [
+        "ज़िंदगी भर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़िंदगी अनिश्चित है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने ज़िंदगी भर बचत की।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

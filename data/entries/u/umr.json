@@ -1,0 +1,42 @@
+{
+  "id": "umr",
+  "kind": "word",
+  "lemma": "उम्र",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आयु",
+      "to": [
+        "आयु",
+        "अवस्था"
+      ],
+      "not_within": [
+        "उम्र क़ैद"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश शुरू करने की कोई तय उम्र नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत ने उम्र क़ैद सुनाई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

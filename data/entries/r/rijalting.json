@@ -1,0 +1,36 @@
+{
+  "id": "rijalting",
+  "kind": "word",
+  "lemma": "रिजल्टिंग",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as परिणामी",
+      "to": [
+        "परिणामी"
+      ],
+      "english_gloss": {
+        "text": "Resulting",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "रिजल्टिंग राशि जोड़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

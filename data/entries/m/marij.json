@@ -1,0 +1,37 @@
+{
+  "id": "marij",
+  "kind": "word",
+  "lemma": "मरीज",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रोगी",
+      "to": [
+        "रोगी",
+        "आतुर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मरीज का बीमा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

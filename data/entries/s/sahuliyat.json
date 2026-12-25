@@ -1,0 +1,36 @@
+{
+  "id": "sahuliyat",
+  "kind": "word",
+  "lemma": "सहूलियत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुविधा",
+      "to": [
+        "सुविधा",
+        "सुगमता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान की सहूलियत मिली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "raftar-pakarana",
+  "kind": "phrase",
+  "lemma": "रफ़्तार पकड़ना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as गति पकड़ना",
+      "to": [
+        "गति पकड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिक्री ने रफ़्तार पकड़ना शुरू किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वृद्धि की रफ़्तार घटी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

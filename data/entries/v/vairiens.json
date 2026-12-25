@@ -1,0 +1,40 @@
+{
+  "id": "vairiens",
+  "kind": "word",
+  "lemma": "वैरिएंस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रसरण",
+      "to": [
+        "प्रसरण",
+        "विचलन"
+      ],
+      "english_gloss": {
+        "text": "Variance",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "प्रतिफल का वैरिएंस अधिक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

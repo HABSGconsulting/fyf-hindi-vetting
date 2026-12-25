@@ -1,0 +1,33 @@
+{
+  "id": "rah-dekhana",
+  "kind": "phrase",
+  "lemma": "राह देखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रतीक्षा करना",
+      "to": [
+        "प्रतीक्षा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह धन वापसी की राह देखना छोड़ चुका।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सफलता की राह कठिन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

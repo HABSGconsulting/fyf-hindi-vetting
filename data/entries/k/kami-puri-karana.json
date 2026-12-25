@@ -1,0 +1,36 @@
+{
+  "id": "kami-puri-karana",
+  "kind": "phrase",
+  "lemma": "कमी पूरी करना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as घाटा भरना",
+      "to": [
+        "घाटा भरना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत से कमी पूरी करना आसान हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस वर्ष वर्षा में कमी रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "sabamit-karen",
+  "kind": "phrase",
+  "lemma": "सबमिट करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रस्तुत करें",
+      "to": [
+        "प्रस्तुत करें"
+      ],
+      "english_gloss": {
+        "text": "Submit",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "विवरणी सबमिट करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "hak-men",
+  "kind": "phrase",
+  "lemma": "हक में",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पक्ष में",
+      "to": [
+        "पक्ष में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फ़ैसला उसके हक में आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह आपका हक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

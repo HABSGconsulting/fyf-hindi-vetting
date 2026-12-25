@@ -1,0 +1,32 @@
+{
+  "id": "betahasha",
+  "kind": "word",
+  "lemma": "बेतहाशा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अंधाधुंध",
+      "to": [
+        "अंधाधुंध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बेतहाशा देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

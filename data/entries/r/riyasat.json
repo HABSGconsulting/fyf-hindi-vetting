@@ -1,0 +1,36 @@
+{
+  "id": "riyasat",
+  "kind": "word",
+  "lemma": "रियासत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as राज्य",
+      "to": [
+        "राज्य",
+        "रजवाड़ा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आज़ादी के समय कई रियासत अलग थीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

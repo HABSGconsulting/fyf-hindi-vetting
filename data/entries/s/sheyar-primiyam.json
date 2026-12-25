@@ -1,0 +1,49 @@
+{
+  "id": "sheyar-primiyam",
+  "kind": "phrase",
+  "lemma": "शेयर प्रीमियम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "अंश प्रीमियम",
+    "इश्यू प्रीमियम"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अधिमूल्य",
+      "to": [
+        "अधिमूल्य"
+      ],
+      "english_gloss": {
+        "text": "Share Premium",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "पर"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "खाते में शेयर प्रीमियम दिखता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमे का प्रीमियम भरें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "vindo",
+  "kind": "word",
+  "lemma": "विंडो",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "variants": [
+    "विंडोें",
+    "विंडोों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खिड़की",
+      "to": [
+        "खिड़की"
+      ],
+      "english_gloss": {
+        "text": "Window",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "नई विंडो खुली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

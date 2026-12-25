@@ -1,0 +1,40 @@
+{
+  "id": "saval",
+  "kind": "word",
+  "lemma": "सवाल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रश्न",
+      "to": [
+        "प्रश्न",
+        "जिज्ञासा"
+      ],
+      "not_within": [
+        "सवाल करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश से पहले सवाल पूछें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शुल्क पर सवाल करना आपका अधिकार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

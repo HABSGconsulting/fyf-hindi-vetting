@@ -1,0 +1,36 @@
+{
+  "id": "taratib",
+  "kind": "word",
+  "lemma": "तरतीब",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रम",
+      "to": [
+        "क्रम",
+        "अनुक्रम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "काग़ज़ तरतीब से रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

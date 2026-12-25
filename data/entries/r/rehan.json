@@ -1,0 +1,39 @@
+{
+  "id": "rehan",
+  "kind": "word",
+  "lemma": "रेहन",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बंधक",
+      "to": [
+        "बंधक"
+      ],
+      "not_within": [
+        "रेहन रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रेहन की शर्तें पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घर रेहन रखना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

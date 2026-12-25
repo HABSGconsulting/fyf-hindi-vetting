@@ -1,0 +1,38 @@
+{
+  "id": "kiraye-ka-makan",
+  "kind": "phrase",
+  "lemma": "किराये का मकान",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाड़े का घर",
+      "to": [
+        "भाड़े का घर",
+        "भाटक का घर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह किराये का मकान खोज रहा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर महीने किराया देना पड़ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

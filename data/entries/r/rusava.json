@@ -1,0 +1,32 @@
+{
+  "id": "rusava",
+  "kind": "word",
+  "lemma": "रुसवा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अपमानित",
+      "to": [
+        "अपमानित",
+        "कलंकित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह सबके सामने रुसवा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

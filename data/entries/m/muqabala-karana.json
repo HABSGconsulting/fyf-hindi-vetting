@@ -1,0 +1,34 @@
+{
+  "id": "muqabala-karana",
+  "kind": "phrase",
+  "lemma": "मुक़ाबला करना",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सामना करना",
+      "to": [
+        "सामना करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव ने बाढ़ का मुक़ाबला करना सीखा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

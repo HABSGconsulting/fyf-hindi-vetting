@@ -1,0 +1,51 @@
+{
+  "id": "bond",
+  "kind": "word",
+  "lemma": "बॉन्ड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "बॉन्ड्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बंधपत्र",
+      "to": [
+        "बंधपत्र"
+      ],
+      "english_gloss": {
+        "text": "Bond",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "बॉन्ड भरना",
+        "सरकारी बॉन्ड"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बॉन्ड पर निश्चित ब्याज मिलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नौकरी से पहले बॉन्ड भरना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "inflection_gap",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

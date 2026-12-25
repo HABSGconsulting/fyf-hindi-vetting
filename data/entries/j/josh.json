@@ -1,0 +1,35 @@
+{
+  "id": "josh",
+  "kind": "word",
+  "lemma": "जोश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्साह",
+      "to": [
+        "उत्साह",
+        "उमंग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जोश में निवेश न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

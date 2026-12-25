@@ -1,0 +1,33 @@
+{
+  "id": "aitabar-karana",
+  "kind": "phrase",
+  "lemma": "ऐतबार करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विश्वास करना",
+      "to": [
+        "विश्वास करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनजान पर ऐतबार करना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अनजान संदेश पर ऐतबार न करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

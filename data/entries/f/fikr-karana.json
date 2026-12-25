@@ -1,0 +1,38 @@
+{
+  "id": "fikr-karana",
+  "kind": "phrase",
+  "lemma": "फ़िक्र करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as चिंता करना",
+      "to": [
+        "चिंता करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रोज़ भाव की फ़िक्र करना बेकार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भविष्य की फ़िक्र बचत से घटती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mudakhalat",
+  "kind": "word",
+  "lemma": "मुदाख़लत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हस्तक्षेप",
+      "to": [
+        "हस्तक्षेप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निजी मामलों में मुदाख़लत न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

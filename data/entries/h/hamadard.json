@@ -1,0 +1,35 @@
+{
+  "id": "hamadard",
+  "kind": "word",
+  "lemma": "हमदर्द",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हितैषी",
+      "to": [
+        "हितैषी",
+        "सहानुभूतिशील"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर हमदर्द भरोसेमंद नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

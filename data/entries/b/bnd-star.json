@@ -1,0 +1,41 @@
+{
+  "id": "bnd-star",
+  "kind": "phrase",
+  "lemma": "बंद स्तर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "बंद भाव",
+    "बंद से बंद"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समापन स्तर",
+      "to": [
+        "समापन स्तर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंश का बंद भाव देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कारखाना बंद है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

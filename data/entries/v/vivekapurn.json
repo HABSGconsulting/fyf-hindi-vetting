@@ -1,0 +1,32 @@
+{
+  "id": "vivekapurn",
+  "kind": "word",
+  "lemma": "विवेकपूर्ण",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सूझ-बूझ भरा",
+      "to": [
+        "सूझ-बूझ भरा",
+        "विचारपूर्ण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह विवेकपूर्ण निर्णय है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

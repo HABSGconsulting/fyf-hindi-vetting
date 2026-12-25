@@ -1,0 +1,38 @@
+{
+  "id": "sahi",
+  "kind": "word",
+  "lemma": "सही",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उचित",
+      "to": [
+        "उचित",
+        "शुद्ध",
+        "ठीक"
+      ],
+      "not_within": [
+        "सही करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सही योजना चुनें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "काग़ज़ पर सही करना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

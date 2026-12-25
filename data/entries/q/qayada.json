@@ -1,0 +1,40 @@
+{
+  "id": "qayada",
+  "kind": "word",
+  "lemma": "क़ायदा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नियम",
+      "to": [
+        "नियम",
+        "विधान"
+      ],
+      "not_within": [
+        "क़ायदे से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "क़ायदा पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सारा काम क़ायदे से करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

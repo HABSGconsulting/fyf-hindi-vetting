@@ -1,0 +1,40 @@
+{
+  "id": "kirayedar-satyapan",
+  "kind": "phrase",
+  "lemma": "किरायेदार सत्यापन",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाटकधारी की जाँच",
+      "to": [
+        "भाटकधारी की जाँच"
+      ],
+      "english_gloss": {
+        "text": "Tenant Verification",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मकान देने से पहले किरायेदार सत्यापन कराएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किरायेदार ने अनुबंध पढ़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

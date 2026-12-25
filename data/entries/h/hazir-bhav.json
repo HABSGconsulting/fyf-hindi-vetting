@@ -1,0 +1,38 @@
+{
+  "id": "hazir-bhav",
+  "kind": "phrase",
+  "lemma": "हाज़िर भाव",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as तत्काल भाव",
+      "to": [
+        "तत्काल भाव"
+      ],
+      "english_gloss": {
+        "text": "Spot Price",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोने का हाज़िर भाव देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सुनवाई में हाज़िर रहें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

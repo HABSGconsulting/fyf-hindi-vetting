@@ -1,0 +1,44 @@
+{
+  "id": "mauqa-dena",
+  "kind": "phrase",
+  "lemma": "मौक़ा देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मौक़ा देना",
+    "hab_m": "मौक़ा देता",
+    "hab_f": "मौक़ा देती",
+    "hab_pl": "मौक़ा देते",
+    "past_m": "मौक़ा दिया",
+    "past_f": "मौक़ा दी",
+    "past_pl": "मौक़ा दिए",
+    "sub": "मौक़ा दें",
+    "imp_fam": "मौक़ा दो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अवसर देना",
+      "to": [
+        "अवसर देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चक्रवृद्धि को समय का मौक़ा दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश का मौक़ा आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

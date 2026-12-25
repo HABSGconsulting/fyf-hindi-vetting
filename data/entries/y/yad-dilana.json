@@ -1,0 +1,33 @@
+{
+  "id": "yad-dilana",
+  "kind": "phrase",
+  "lemma": "याद दिलाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as स्मरण कराना",
+      "to": [
+        "स्मरण कराना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक किश्त की याद दिलाना नहीं भूलता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुरानी याद ताज़ा हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

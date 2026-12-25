@@ -1,0 +1,41 @@
+{
+  "id": "kuling-of",
+  "kind": "phrase",
+  "lemma": "कूलिंग-ऑफ़",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शांत होने का समय",
+      "to": [
+        "शांत होने का समय"
+      ],
+      "english_gloss": {
+        "text": "Cooling-off",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ कूलिंग-ऑफ़ देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

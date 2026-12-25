@@ -1,0 +1,33 @@
+{
+  "id": "muqadama-dayar-karana",
+  "kind": "phrase",
+  "lemma": "मुक़दमा दायर करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as वाद प्रस्तुत करना",
+      "to": [
+        "वाद प्रस्तुत करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक मुक़दमा दायर करना चाहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने बैंक पर मुक़दमा किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

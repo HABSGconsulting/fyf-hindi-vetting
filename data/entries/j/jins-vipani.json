@@ -1,0 +1,40 @@
+{
+  "id": "jins-vipani",
+  "kind": "phrase",
+  "lemma": "जिंस विपणि",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पण्य-वस्तु विपणि",
+      "to": [
+        "पण्य-वस्तु विपणि"
+      ],
+      "english_gloss": {
+        "text": "Commodity Market",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "जिंस विपणि में उतार-चढ़ाव है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जिंस के भाव चढ़े।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

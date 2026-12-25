@@ -1,0 +1,34 @@
+{
+  "id": "tarikh",
+  "kind": "word",
+  "lemma": "तारीख",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दिनांक",
+      "to": [
+        "दिनांक",
+        "तिथि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान की तारीख याद रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

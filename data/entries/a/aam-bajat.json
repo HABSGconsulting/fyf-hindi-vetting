@@ -1,0 +1,41 @@
+{
+  "id": "aam-bajat",
+  "kind": "phrase",
+  "lemma": "आम बजट",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सामान्य आय-व्ययक",
+      "to": [
+        "सामान्य आय-व्ययक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आम बजट संसद में आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आम निवेशक घबरा जाता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

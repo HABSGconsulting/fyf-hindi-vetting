@@ -1,0 +1,34 @@
+{
+  "id": "muaayana",
+  "kind": "word",
+  "lemma": "मुआयना",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निरीक्षण",
+      "to": [
+        "निरीक्षण",
+        "परीक्षण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अभियंता ने पुल का मुआयना किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "aakhir",
+  "kind": "word",
+  "lemma": "आख़िर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अंततः",
+      "to": [
+        "अंततः",
+        "अंत में"
+      ],
+      "not_within": [
+        "आख़िर में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आख़िर धैर्य काम आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महीने के आख़िर में पैसा घटा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

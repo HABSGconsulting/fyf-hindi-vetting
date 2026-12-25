@@ -1,0 +1,40 @@
+{
+  "id": "malik",
+  "kind": "word",
+  "lemma": "मालिक",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वामी",
+      "to": [
+        "स्वामी",
+        "अधिपति"
+      ],
+      "not_within": [
+        "मकान मालिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खाते का मालिक वही है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मकान मालिक ने भाटक बढ़ाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

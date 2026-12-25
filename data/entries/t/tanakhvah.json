@@ -1,0 +1,36 @@
+{
+  "id": "tanakhvah",
+  "kind": "word",
+  "lemma": "तनख़्वाह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वेतन",
+      "to": [
+        "वेतन",
+        "पारिश्रमिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तनख़्वाह आते ही बचत अलग करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "tip",
+  "kind": "word",
+  "lemma": "टिप",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुझाव",
+      "to": [
+        "सुझाव"
+      ],
+      "english_gloss": {
+        "text": "Tip",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुफ़्त टिप पर पैसा न लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "prejenteshan",
+  "kind": "word",
+  "lemma": "प्रेजेंटेशन",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रस्तुति",
+      "to": [
+        "प्रस्तुति"
+      ],
+      "english_gloss": {
+        "text": "Presentation",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "प्रेजेंटेशन देखकर निर्णय न लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

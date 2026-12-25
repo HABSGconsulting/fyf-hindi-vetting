@@ -1,0 +1,33 @@
+{
+  "id": "zimma-saunpana",
+  "kind": "phrase",
+  "lemma": "ज़िम्मा सौंपना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as कार्यभार देना",
+      "to": [
+        "कार्यभार देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर का ज़िम्मा सौंपना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह ज़िम्मा आपका है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

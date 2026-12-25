@@ -1,0 +1,33 @@
+{
+  "id": "gurabat",
+  "kind": "word",
+  "lemma": "ग़ुरबत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निर्धनता",
+      "to": [
+        "निर्धनता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग़ुरबत से निकलने में शिक्षा सहायक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

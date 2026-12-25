@@ -1,0 +1,41 @@
+{
+  "id": "dil-ka-daura",
+  "kind": "phrase",
+  "lemma": "दिल का दौरा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हृदयाघात",
+      "to": [
+        "हृदयाघात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दिल का दौरा पड़ने पर बीमा काम आता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दिल से धन्यवाद।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

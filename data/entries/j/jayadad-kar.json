@@ -1,0 +1,40 @@
+{
+  "id": "jayadad-kar",
+  "kind": "phrase",
+  "lemma": "जायदाद कर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संपत्ति कर",
+      "to": [
+        "संपत्ति कर"
+      ],
+      "english_gloss": {
+        "text": "Property Tax",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "जायदाद कर हर वर्ष भरें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जायदाद का बँटवारा हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

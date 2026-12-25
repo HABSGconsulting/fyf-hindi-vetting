@@ -1,0 +1,37 @@
+{
+  "id": "hazm-karana",
+  "kind": "phrase",
+  "lemma": "हज़्म करना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "हज़्म हो"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पचाना",
+      "to": [
+        "पचाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इतनी बड़ी बात हज़्म करना कठिन था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

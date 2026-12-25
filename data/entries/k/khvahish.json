@@ -1,0 +1,34 @@
+{
+  "id": "khvahish",
+  "kind": "word",
+  "lemma": "ख़्वाहिश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as इच्छा",
+      "to": [
+        "इच्छा",
+        "अभिलाषा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर की ख़्वाहिश पूरी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

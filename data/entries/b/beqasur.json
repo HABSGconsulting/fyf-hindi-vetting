@@ -1,0 +1,35 @@
+{
+  "id": "beqasur",
+  "kind": "word",
+  "lemma": "बेक़सूर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "बे क़सूर"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निर्दोष",
+      "to": [
+        "निर्दोष",
+        "निरपराध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह बेक़सूर निकला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

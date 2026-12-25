@@ -1,0 +1,33 @@
+{
+  "id": "khun-karana",
+  "kind": "phrase",
+  "lemma": "खून करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as हत्या करना",
+      "to": [
+        "हत्या करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लालच में खून करना तक हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घाव से खून बहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

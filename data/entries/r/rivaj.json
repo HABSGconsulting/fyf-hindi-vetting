@@ -1,0 +1,35 @@
+{
+  "id": "rivaj",
+  "kind": "word",
+  "lemma": "रिवाज",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परंपरा",
+      "to": [
+        "परंपरा",
+        "प्रथा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दहेज का रिवाज ग़ैरक़ानूनी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

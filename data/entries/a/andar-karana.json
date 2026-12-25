@@ -1,0 +1,34 @@
+{
+  "id": "andar-karana",
+  "kind": "phrase",
+  "lemma": "अंदर करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बंदी बनाना",
+      "to": [
+        "बंदी बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुलिस ने उसे अंदर करना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सीमा के अंदर रहें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

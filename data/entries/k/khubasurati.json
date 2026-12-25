@@ -1,0 +1,34 @@
+{
+  "id": "khubasurati",
+  "kind": "word",
+  "lemma": "खूबसूरती",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुंदरता",
+      "to": [
+        "सुंदरता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "योजना की खूबसूरती सरलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

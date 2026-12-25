@@ -1,0 +1,33 @@
+{
+  "id": "nazara",
+  "kind": "word",
+  "lemma": "नज़ारा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दृश्य",
+      "to": [
+        "दृश्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पहाड़ से घाटी का नज़ारा सुंदर था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

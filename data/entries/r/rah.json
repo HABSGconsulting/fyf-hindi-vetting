@@ -1,0 +1,41 @@
+{
+  "id": "rah",
+  "kind": "word",
+  "lemma": "राह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मार्ग",
+      "to": [
+        "मार्ग",
+        "पथ"
+      ],
+      "not_within": [
+        "राह देखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सफलता की राह कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह धन वापसी की राह देखना छोड़ चुका।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

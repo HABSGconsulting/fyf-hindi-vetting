@@ -1,0 +1,38 @@
+{
+  "id": "zahan-se-utarana",
+  "kind": "phrase",
+  "lemma": "ज़हन से उतरना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भूल जाना",
+      "to": [
+        "भूल जाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह बात ज़हन से उतरना नहीं चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह बात ज़हन में रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

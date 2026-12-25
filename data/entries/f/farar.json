@@ -1,0 +1,42 @@
+{
+  "id": "farar",
+  "kind": "word",
+  "lemma": "फ़रार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as भगोड़ा",
+      "to": [
+        "भगोड़ा",
+        "पलायित"
+      ],
+      "not_within": [
+        "फ़रार होना",
+        "फ़रार हो गया",
+        "फ़रार हो गई",
+        "फ़रार हो गए",
+        "फ़रार हुआ",
+        "फ़रार हुए"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आरोपी तीन दिन से फ़रार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आरोपी फ़रार हो गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

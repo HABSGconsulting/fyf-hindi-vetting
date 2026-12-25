@@ -1,0 +1,43 @@
+{
+  "id": "mohalat",
+  "kind": "word",
+  "lemma": "मोहलत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अतिरिक्त समय",
+      "to": [
+        "अतिरिक्त समय",
+        "अनुग्रह-अवधि"
+      ],
+      "not_within": [
+        "मोहलत माँगना",
+        "मोहलत देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान की मोहलत मिली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक ने मोहलत देना स्वीकार किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified",
+      "v1_conflict"
+    ]
+  }
+}

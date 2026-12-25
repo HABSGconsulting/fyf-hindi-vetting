@@ -1,0 +1,33 @@
+{
+  "id": "bari-hona",
+  "kind": "phrase",
+  "lemma": "बरी होना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दोषमुक्त होना",
+      "to": [
+        "दोषमुक्त होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह आरोप से बरी होना चाहता था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत ने उसे बरी किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

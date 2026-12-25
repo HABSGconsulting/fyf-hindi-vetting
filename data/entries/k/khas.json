@@ -1,0 +1,37 @@
+{
+  "id": "khas",
+  "kind": "word",
+  "lemma": "ख़ास",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as विशेष",
+      "to": [
+        "विशेष",
+        "मुख्य"
+      ],
+      "not_within": [
+        "ख़ास तौर पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस निधि में कुछ ख़ास है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ख़ास तौर पर कर देखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "phnd-mainejar",
+  "kind": "phrase",
+  "lemma": "फंड मैनेजर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निधि प्रबंधक",
+      "to": [
+        "निधि प्रबंधक"
+      ],
+      "english_gloss": {
+        "text": "Fund Manager",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "फंड मैनेजर अंश चुनता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह फंड पुराना है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

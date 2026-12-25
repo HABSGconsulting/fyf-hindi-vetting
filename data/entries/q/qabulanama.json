@@ -1,0 +1,38 @@
+{
+  "id": "qabulanama",
+  "kind": "word",
+  "lemma": "क़बूलनामा",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अपराध-स्वीकृति पत्र",
+      "to": [
+        "अपराध-स्वीकृति पत्र",
+        "संस्वीकृति-पत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आरोपी का क़बूलनामा दर्ज हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने दोष क़बूल लिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

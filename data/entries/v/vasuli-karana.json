@@ -1,0 +1,44 @@
+{
+  "id": "vasuli-karana",
+  "kind": "phrase",
+  "lemma": "वसूली करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वसूली करना",
+    "hab_m": "वसूली करता",
+    "hab_f": "वसूली करती",
+    "hab_pl": "वसूली करते",
+    "past_m": "वसूली किया",
+    "past_f": "वसूली की",
+    "past_pl": "वसूली किए",
+    "sub": "वसूली करें",
+    "imp_fam": "वसूली करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उगाही करना",
+      "to": [
+        "उगाही करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बकाया की वसूली करना बैंक का काम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कर वसूली बढ़ी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

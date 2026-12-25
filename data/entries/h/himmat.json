@@ -1,0 +1,40 @@
+{
+  "id": "himmat",
+  "kind": "word",
+  "lemma": "हिम्मत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as साहस",
+      "to": [
+        "साहस"
+      ],
+      "not_within": [
+        "हिम्मत हारना",
+        "हिम्मत जुटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घाटा मानने की हिम्मत रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घाटे से हिम्मत हारना ठीक नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

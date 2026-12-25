@@ -1,0 +1,40 @@
+{
+  "id": "pasabuk",
+  "kind": "word",
+  "lemma": "पासबुक",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खाता-पुस्तिका",
+      "to": [
+        "खाता-पुस्तिका"
+      ],
+      "english_gloss": {
+        "text": "Passbook",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "पासबुक भरवाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

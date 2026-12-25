@@ -1,0 +1,31 @@
+{
+  "id": "manahus",
+  "kind": "word",
+  "lemma": "मनहूस",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अशुभ",
+      "to": [
+        "अशुभ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी दिन को मनहूस मानना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

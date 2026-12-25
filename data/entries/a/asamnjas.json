@@ -1,0 +1,36 @@
+{
+  "id": "asamnjas",
+  "kind": "word",
+  "lemma": "असमंजस",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दुविधा",
+      "to": [
+        "दुविधा",
+        "ऊहापोह"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेशक असमंजस में है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

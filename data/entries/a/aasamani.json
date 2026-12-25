@@ -1,0 +1,36 @@
+{
+  "id": "aasamani",
+  "kind": "word",
+  "lemma": "आसमानी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आकाशीय",
+      "to": [
+        "आकाशीय"
+      ],
+      "not_within": [
+        "आसमानी रंग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसान आसमानी आपदा से घबराए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दीवार पर आसमानी रंग लगाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

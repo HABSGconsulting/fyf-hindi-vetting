@@ -1,0 +1,34 @@
+{
+  "id": "path-parhana",
+  "kind": "phrase",
+  "lemma": "पाठ पढ़ाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दंड देना",
+      "to": [
+        "दंड देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि लालची को पाठ पढ़ाना जानती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गिरावट से सबक लें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

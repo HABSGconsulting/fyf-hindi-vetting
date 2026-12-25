@@ -1,0 +1,38 @@
+{
+  "id": "setap",
+  "kind": "word",
+  "lemma": "सेटअप",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आरंभिक व्यवस्था",
+      "to": [
+        "आरंभिक व्यवस्था"
+      ],
+      "english_gloss": {
+        "text": "Setup",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "खाते का सेटअप करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

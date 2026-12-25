@@ -1,0 +1,32 @@
+{
+  "id": "dhun-savar-hona",
+  "kind": "phrase",
+  "lemma": "धुन सवार होना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लगन लग जाना",
+      "to": [
+        "लगन लग जाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे धन की धुन सवार होना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

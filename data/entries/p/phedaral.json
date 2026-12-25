@@ -1,0 +1,41 @@
+{
+  "id": "phedaral",
+  "kind": "word",
+  "lemma": "फेडरल",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as संघीय",
+      "to": [
+        "संघीय"
+      ],
+      "english_gloss": {
+        "text": "Federal",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "फेडरल रिज़र्व"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फेडरल बैंक ने दर बढ़ाई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फेडरल रिज़र्व ब्याज दर तय करता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

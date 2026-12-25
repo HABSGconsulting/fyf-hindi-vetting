@@ -1,0 +1,33 @@
+{
+  "id": "jeb-katana",
+  "kind": "phrase",
+  "lemma": "जेब काटना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अधिक दाम वसूलना",
+      "to": [
+        "अधिक दाम वसूलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छिपे शुल्क जेब काटना जानते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च का भार जेब पर पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

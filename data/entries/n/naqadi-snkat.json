@@ -1,0 +1,36 @@
+{
+  "id": "naqadi-snkat",
+  "kind": "phrase",
+  "lemma": "नक़दी संकट",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रोकड़ संकट",
+      "to": [
+        "रोकड़ संकट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कारोबार पर नक़दी संकट आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घर में कम नक़दी रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

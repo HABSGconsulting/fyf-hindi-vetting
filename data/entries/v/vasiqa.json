@@ -1,0 +1,37 @@
+{
+  "id": "vasiqa",
+  "kind": "word",
+  "lemma": "वसीक़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विलेख",
+      "to": [
+        "विलेख",
+        "लिखित अनुबंध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भूमि का वसीक़ा पंजीकृत कराया गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

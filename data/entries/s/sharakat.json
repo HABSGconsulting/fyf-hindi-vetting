@@ -1,0 +1,36 @@
+{
+  "id": "sharakat",
+  "kind": "word",
+  "lemma": "शराकत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सहभागिता",
+      "to": [
+        "सहभागिता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों भाइयों की शराकत में दुकान चलती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "dava-2",
+  "kind": "word",
+  "lemma": "दवा",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as औषधि",
+      "to": [
+        "औषधि",
+        "भेषज"
+      ],
+      "not_within": [
+        "दवा दुकान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दवा महँगी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पास में दवा दुकान है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

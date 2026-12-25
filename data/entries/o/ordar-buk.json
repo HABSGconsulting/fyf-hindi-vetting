@@ -1,0 +1,43 @@
+{
+  "id": "ordar-buk",
+  "kind": "phrase",
+  "lemma": "ऑर्डर बुक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आदेश बही",
+      "to": [
+        "आदेश बही",
+        "क्रय-विक्रय बही"
+      ],
+      "english_gloss": {
+        "text": "Order Book",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "ऑर्डर बुक देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

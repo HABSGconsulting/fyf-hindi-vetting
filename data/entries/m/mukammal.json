@@ -1,0 +1,32 @@
+{
+  "id": "mukammal",
+  "kind": "word",
+  "lemma": "मुकम्मल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पूर्ण",
+      "to": [
+        "पूर्ण",
+        "संपूर्ण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "काम अभी मुकम्मल नहीं हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

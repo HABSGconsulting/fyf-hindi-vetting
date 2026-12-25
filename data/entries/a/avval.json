@@ -1,0 +1,32 @@
+{
+  "id": "avval",
+  "kind": "word",
+  "lemma": "अव्वल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रथम",
+      "to": [
+        "प्रथम",
+        "सर्वप्रथम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह परीक्षा में अव्वल रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

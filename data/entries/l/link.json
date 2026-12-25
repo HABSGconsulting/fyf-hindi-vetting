@@ -1,0 +1,43 @@
+{
+  "id": "link",
+  "kind": "word",
+  "lemma": "लिंक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कड़ी",
+      "to": [
+        "कड़ी"
+      ],
+      "english_gloss": {
+        "text": "Link",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "करें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनजान लिंक न खोलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आधार को खाते से लिंक करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

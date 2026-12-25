@@ -1,0 +1,42 @@
+{
+  "id": "kasino",
+  "kind": "word",
+  "lemma": "कसीनो",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "कसीनोों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as द्यूत-गृह",
+      "to": [
+        "द्यूत-गृह"
+      ],
+      "english_gloss": {
+        "text": "Casino",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि कसीनो नहीं है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

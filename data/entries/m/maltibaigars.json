@@ -1,0 +1,38 @@
+{
+  "id": "maltibaigars",
+  "kind": "word",
+  "lemma": "मल्टीबैगर्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कई गुना बढ़ने वाले अंश",
+      "to": [
+        "कई गुना बढ़ने वाले अंश"
+      ],
+      "english_gloss": {
+        "text": "Multibaggers",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मल्टीबैगर्स का लालच न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

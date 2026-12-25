@@ -1,0 +1,40 @@
+{
+  "id": "peshagi-kar",
+  "kind": "phrase",
+  "lemma": "पेशगी कर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अग्रिम कर",
+      "to": [
+        "अग्रिम कर"
+      ],
+      "english_gloss": {
+        "text": "Advance Tax",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "पेशगी कर समय पर भरें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पेशगी देकर रसीद लें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

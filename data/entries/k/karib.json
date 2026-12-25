@@ -1,0 +1,38 @@
+{
+  "id": "karib",
+  "kind": "word",
+  "lemma": "करीब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as लगभग",
+      "to": [
+        "लगभग",
+        "प्रायः"
+      ],
+      "not_within": [
+        "के करीब"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "करीब आधी राशि ऋणपत्र में रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सूचकांक शिखर के करीब है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "saport",
+  "kind": "word",
+  "lemma": "सपोर्ट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आधार-स्तर",
+      "to": [
+        "आधार-स्तर",
+        "समर्थन"
+      ],
+      "english_gloss": {
+        "text": "Support",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "ग्राहक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव सपोर्ट पर रुका।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक सपोर्ट से बात करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

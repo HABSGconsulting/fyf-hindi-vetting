@@ -1,0 +1,37 @@
+{
+  "id": "hamasafar",
+  "kind": "word",
+  "lemma": "हमसफ़र",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सहयात्री",
+      "to": [
+        "सहयात्री",
+        "जीवनसाथी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हमसफ़र के साथ बजट बनाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

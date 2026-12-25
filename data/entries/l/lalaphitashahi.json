@@ -1,0 +1,38 @@
+{
+  "id": "lalaphitashahi",
+  "kind": "word",
+  "lemma": "लालफीताशाही",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कार्यालयी विलंब",
+      "to": [
+        "कार्यालयी विलंब",
+        "लालफीता-तंत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लालफीताशाही से काम अटकता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

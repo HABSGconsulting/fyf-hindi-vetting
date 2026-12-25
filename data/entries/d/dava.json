@@ -1,0 +1,50 @@
+{
+  "id": "dava",
+  "kind": "word",
+  "lemma": "दावा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as माँग",
+      "to": [
+        "माँग",
+        "अध्यर्थन"
+      ],
+      "not_within": [
+        "दावा करना",
+        "दावा करने",
+        "दावा करता",
+        "दावा करती",
+        "दावा करते",
+        "दावा करे",
+        "दावा किया",
+        "दावा निपटान",
+        "दावा ठोकना",
+        "दावा प्रपत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बीमा दावा समय पर करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "विज्ञापन पक्के लाभ का दावा करना चाहता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

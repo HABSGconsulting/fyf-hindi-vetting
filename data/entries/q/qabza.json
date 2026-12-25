@@ -1,0 +1,45 @@
+{
+  "id": "qabza",
+  "kind": "word",
+  "lemma": "क़ब्ज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आधिपत्य",
+      "to": [
+        "आधिपत्य",
+        "अधिग्रहण"
+      ],
+      "not_within": [
+        "अवैध क़ब्ज़ा",
+        "अवैध क़ब्ज़े",
+        "क़ब्ज़ा करना",
+        "क़ब्ज़ा किया",
+        "क़ब्ज़ा कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मकान पर बैंक का क़ब्ज़ा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसी की भूमि पर क़ब्ज़ा करना अपराध है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

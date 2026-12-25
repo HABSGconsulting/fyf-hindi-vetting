@@ -1,0 +1,32 @@
+{
+  "id": "tanaha",
+  "kind": "word",
+  "lemma": "तनहा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अकेला",
+      "to": [
+        "अकेला",
+        "एकाकी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह घर में तनहा रहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

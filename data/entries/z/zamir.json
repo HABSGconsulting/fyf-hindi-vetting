@@ -1,0 +1,37 @@
+{
+  "id": "zamir",
+  "kind": "word",
+  "lemma": "ज़मीर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंतरात्मा",
+      "to": [
+        "अंतरात्मा",
+        "विवेक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसके ज़मीर ने अनुमति नहीं दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

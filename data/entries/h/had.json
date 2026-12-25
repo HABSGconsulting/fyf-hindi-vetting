@@ -1,0 +1,42 @@
+{
+  "id": "had",
+  "kind": "word",
+  "lemma": "हद",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सीमा",
+      "to": [
+        "सीमा",
+        "मर्यादा"
+      ],
+      "not_within": [
+        "हद से ज़्यादा",
+        "उधार की हद",
+        "हद तक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लालच की कोई हद नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हद से ज़्यादा कर्ज़ न लें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "mubarak",
+  "kind": "word",
+  "lemma": "मुबारक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as शुभ",
+      "to": [
+        "शुभ",
+        "मंगलमय"
+      ],
+      "not_within": [
+        "मुबारक हो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह मुबारक घड़ी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपको नया वर्ष मुबारक हो।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

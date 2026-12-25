@@ -1,0 +1,34 @@
+{
+  "id": "dava-thokana",
+  "kind": "phrase",
+  "lemma": "दावा ठोकना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अधिकार जताना",
+      "to": [
+        "अधिकार जताना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाई ने भूमि पर दावा ठोकना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमा दावा समय पर करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

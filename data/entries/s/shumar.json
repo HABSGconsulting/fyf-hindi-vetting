@@ -1,0 +1,35 @@
+{
+  "id": "shumar",
+  "kind": "word",
+  "lemma": "शुमार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as गणना",
+      "to": [
+        "गणना",
+        "गिनती"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह बड़े निवेशकों में शुमार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "tarakib",
+  "kind": "word",
+  "lemma": "तरकीब",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as युक्ति",
+      "to": [
+        "युक्ति",
+        "उपाय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने समय बचाने की तरकीब निकाली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

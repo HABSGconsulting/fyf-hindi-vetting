@@ -1,0 +1,58 @@
+{
+  "id": "mauqa",
+  "kind": "word",
+  "lemma": "मौक़ा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अवसर",
+      "to": [
+        "अवसर",
+        "सुयोग"
+      ],
+      "not_within": [
+        "मौक़ा देना",
+        "मौक़ा देता",
+        "मौक़ा देती",
+        "मौक़ा देते",
+        "मौक़ा दिया",
+        "मौक़ा दी",
+        "मौक़ा दिए",
+        "मौक़ा दें",
+        "मौक़ा दो",
+        "मौक़ा मिलना",
+        "मौक़ा मिलता",
+        "मौक़ा मिलती",
+        "मौक़ा मिलते",
+        "मौक़ा मिला",
+        "मौक़ा मिली",
+        "मौक़ा मिले",
+        "मौक़ा मिलें",
+        "मौक़ा मिलो",
+        "मौक़े पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश का मौक़ा आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दल मौक़े पर पहुँचा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

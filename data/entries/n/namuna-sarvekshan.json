@@ -1,0 +1,40 @@
+{
+  "id": "namuna-sarvekshan",
+  "kind": "phrase",
+  "lemma": "नमूना सर्वेक्षण",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिदर्श सर्वेक्षण",
+      "to": [
+        "प्रतिदर्श सर्वेक्षण"
+      ],
+      "english_gloss": {
+        "text": "Sample Survey",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "नमूना सर्वेक्षण से आय आँकी गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कपड़े का नमूना देखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

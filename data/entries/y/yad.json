@@ -1,0 +1,42 @@
+{
+  "id": "yad",
+  "kind": "word",
+  "lemma": "याद",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्मरण",
+      "to": [
+        "स्मरण",
+        "स्मृति"
+      ],
+      "not_within": [
+        "याद रखना",
+        "याद दिलाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुरानी याद ताज़ा हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपना गुप्त अंक याद रखना चाहिए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

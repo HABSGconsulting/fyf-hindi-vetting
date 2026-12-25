@@ -1,0 +1,41 @@
+{
+  "id": "der",
+  "kind": "word",
+  "lemma": "देर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विलंब",
+      "to": [
+        "विलंब"
+      ],
+      "not_within": [
+        "देर से",
+        "देर तक",
+        "देर रात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान में देर हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किश्त देर से भरी गई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pharma",
+  "kind": "word",
+  "lemma": "फार्मा",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as औषधि उद्योग",
+      "to": [
+        "औषधि उद्योग"
+      ],
+      "english_gloss": {
+        "text": "Pharma",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "फार्मा क्षेत्र स्थिर रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

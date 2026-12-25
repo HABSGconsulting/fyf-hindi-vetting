@@ -1,0 +1,33 @@
+{
+  "id": "zaminadoz",
+  "kind": "word",
+  "lemma": "ज़मीनदोज़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as भूमिगत",
+      "to": [
+        "भूमिगत",
+        "ध्वस्त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नगर में ज़मीनदोज़ नाली बनी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

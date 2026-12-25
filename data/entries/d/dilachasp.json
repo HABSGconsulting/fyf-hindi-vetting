@@ -1,0 +1,32 @@
+{
+  "id": "dilachasp",
+  "kind": "word",
+  "lemma": "दिलचस्प",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as रोचक",
+      "to": [
+        "रोचक",
+        "मनोरंजक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह आँकड़ा दिलचस्प है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

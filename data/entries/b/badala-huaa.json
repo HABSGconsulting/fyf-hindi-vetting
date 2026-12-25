@@ -1,0 +1,34 @@
+{
+  "id": "badala-huaa",
+  "kind": "phrase",
+  "lemma": "बदला हुआ",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as परिवर्तित",
+      "to": [
+        "परिवर्तित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अब नियम बदला हुआ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने बदला लेने की बात की।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

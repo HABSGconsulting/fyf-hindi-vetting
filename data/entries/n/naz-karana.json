@@ -1,0 +1,33 @@
+{
+  "id": "naz-karana",
+  "kind": "phrase",
+  "lemma": "नाज़ करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as गर्व करना",
+      "to": [
+        "गर्व करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "देश को उन पर नाज़ करना चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हमें आप पर नाज़ है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

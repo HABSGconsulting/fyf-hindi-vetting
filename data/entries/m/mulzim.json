@@ -1,0 +1,45 @@
+{
+  "id": "mulzim",
+  "kind": "word",
+  "lemma": "मुल्ज़िम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "मुलज़िम"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभियुक्त",
+      "to": [
+        "अभियुक्त",
+        "आरोपी"
+      ],
+      "not_within": [
+        "मुल्ज़िम बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुल्ज़िम अदालत में आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुलिस ने उसे मुल्ज़िम बनाना उचित न समझा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

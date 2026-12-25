@@ -1,0 +1,38 @@
+{
+  "id": "ke-evaz-men",
+  "kind": "phrase",
+  "lemma": "के एवज़ में",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "के एवज़"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as के स्थान पर",
+      "to": [
+        "के स्थान पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़मीन के एवज़ में मुआवज़ा मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

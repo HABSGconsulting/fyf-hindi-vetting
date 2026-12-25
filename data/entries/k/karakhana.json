@@ -1,0 +1,36 @@
+{
+  "id": "karakhana",
+  "kind": "word",
+  "lemma": "कारखाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उद्योगशाला",
+      "to": [
+        "उद्योगशाला",
+        "निर्माणशाला"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कारखाना बंद पड़ा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

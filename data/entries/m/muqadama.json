@@ -1,0 +1,82 @@
+{
+  "id": "muqadama",
+  "kind": "word",
+  "lemma": "मुक़दमा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वाद",
+      "to": [],
+      "not_within": [
+        "मुक़दमा दायर करना",
+        "मुक़दमा लड़ना"
+      ],
+      "not_earlier": [
+        "हत्या",
+        "चोरी",
+        "आपराधिक",
+        "फ़ौजदारी",
+        "पुलिस",
+        "धोखाधड़ी"
+      ],
+      "advice": "सुझाव हाथ से जाँचें: वाद"
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as अभियोग",
+      "to": [
+        "अभियोग"
+      ],
+      "not_after": [
+        "लड़ता",
+        "लड़ती",
+        "लड़ते",
+        "लड़ा",
+        "लड़ी",
+        "लड़े",
+        "लड़ें",
+        "लड़ो"
+      ],
+      "not_within": [
+        "मुक़दमा दायर करना",
+        "मुक़दमा लड़ना"
+      ],
+      "earlier": [
+        "हत्या",
+        "चोरी",
+        "आपराधिक",
+        "फ़ौजदारी",
+        "पुलिस",
+        "धोखाधड़ी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने बैंक पर मुक़दमा किया।",
+      "sense": "s1"
+    },
+    {
+      "text": "धोखाधड़ी का मुक़दमा चला।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक मुक़दमा दायर करना चाहता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

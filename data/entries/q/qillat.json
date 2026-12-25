@@ -1,0 +1,34 @@
+{
+  "id": "qillat",
+  "kind": "word",
+  "lemma": "क़िल्लत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभाव",
+      "to": [
+        "अभाव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गर्मियों में पानी की क़िल्लत रहती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

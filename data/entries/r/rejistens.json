@@ -1,0 +1,38 @@
+{
+  "id": "rejistens",
+  "kind": "word",
+  "lemma": "रेजिस्टेंस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिरोध-स्तर",
+      "to": [
+        "प्रतिरोध-स्तर"
+      ],
+      "english_gloss": {
+        "text": "Resistance",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव रेजिस्टेंस से लौटा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

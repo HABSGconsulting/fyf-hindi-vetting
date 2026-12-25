@@ -1,0 +1,51 @@
+{
+  "id": "vapas-jana",
+  "kind": "phrase",
+  "lemma": "वापस जाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस जाना",
+    "x_rgabec": "वापस जाने",
+    "hab_m": "वापस जाता",
+    "hab_f": "वापस जाती",
+    "hab_pl": "वापस जाते",
+    "past_m": "वापस गया",
+    "past_f": "वापस गई",
+    "past_pl": "वापस गए",
+    "x_sijqvj": "वापस गईं",
+    "sub": "वापस जाएँ",
+    "imp_fam": "वापस जाओ",
+    "x_tjdimt": "वापस जाएगा",
+    "x_lbiyzx": "वापस जाएगी",
+    "x_yfrydr": "वापस जाएँगे",
+    "x_apufxr": "वापस जाएँगी",
+    "x_qxtnof": "वापस जाकर",
+    "x_ejyihq": "वापस जा"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लौट जाना",
+      "to": [
+        "लौट जाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह गाँव वापस जाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

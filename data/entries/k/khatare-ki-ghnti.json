@@ -1,0 +1,37 @@
+{
+  "id": "khatare-ki-ghnti",
+  "kind": "phrase",
+  "lemma": "ख़तरे की घंटी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चेतावनी का संकेत",
+      "to": [
+        "चेतावनी का संकेत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह ख़तरे की घंटी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एक ही जगह सारा धन रखने में ख़तरा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

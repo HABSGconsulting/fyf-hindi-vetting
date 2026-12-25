@@ -1,0 +1,32 @@
+{
+  "id": "beshak",
+  "kind": "word",
+  "lemma": "बेशक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as निस्संदेह",
+      "to": [
+        "निस्संदेह",
+        "अवश्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेशक बचत ज़रूरी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

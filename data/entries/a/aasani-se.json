@@ -1,0 +1,36 @@
+{
+  "id": "aasani-se",
+  "kind": "phrase",
+  "lemma": "आसानी से",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सरलता से",
+      "to": [
+        "सरलता से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पैसा आसानी से निकल जाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऐप से काम में आसानी हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

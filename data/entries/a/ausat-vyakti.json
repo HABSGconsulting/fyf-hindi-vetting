@@ -1,0 +1,33 @@
+{
+  "id": "ausat-vyakti",
+  "kind": "phrase",
+  "lemma": "औसत व्यक्ति",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सामान्य व्यक्ति",
+      "to": [
+        "सामान्य व्यक्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "औसत व्यक्ति देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च का औसत निकालें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "tavaqqo",
+  "kind": "word",
+  "lemma": "तवक़्क़ो",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "variants": [
+    "तवक़्क़ोें",
+    "तवक़्क़ोों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आशा",
+      "to": [
+        "आशा",
+        "अपेक्षा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उनसे यही तवक़्क़ो थी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

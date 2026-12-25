@@ -1,0 +1,47 @@
+{
+  "id": "khayal",
+  "kind": "word",
+  "lemma": "ख़याल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "ख्याल"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विचार",
+      "to": [
+        "विचार",
+        "धारणा",
+        "ध्यान"
+      ],
+      "not_after": [
+        "गायन"
+      ],
+      "not_within": [
+        "ख़याल रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपका ख़याल अच्छा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उन्होंने ख़याल गायन सीखा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

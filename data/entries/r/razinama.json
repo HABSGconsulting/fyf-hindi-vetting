@@ -1,0 +1,35 @@
+{
+  "id": "razinama",
+  "kind": "word",
+  "lemma": "राज़ीनामा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सहमति-पत्र",
+      "to": [
+        "सहमति-पत्र",
+        "समझौता-पत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों पक्षों ने राज़ीनामा लिखा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

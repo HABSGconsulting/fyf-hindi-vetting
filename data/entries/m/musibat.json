@@ -1,0 +1,40 @@
+{
+  "id": "musibat",
+  "kind": "word",
+  "lemma": "मुसीबत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संकट",
+      "to": [
+        "संकट",
+        "विपत्ति"
+      ],
+      "not_within": [
+        "मुसीबत में पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुसीबत आने पर निधि काम आती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उधार लेकर मुसीबत में पड़ना आसान है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

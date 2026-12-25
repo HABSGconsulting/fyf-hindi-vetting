@@ -1,0 +1,41 @@
+{
+  "id": "yaqin",
+  "kind": "word",
+  "lemma": "यक़ीन",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विश्वास",
+      "to": [
+        "विश्वास",
+        "भरोसा"
+      ],
+      "not_within": [
+        "यक़ीन करना",
+        "यक़ीन दिलाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुझे यक़ीन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर संदेश पर यक़ीन करना ठीक नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "risensi-bayas",
+  "kind": "phrase",
+  "lemma": "रिसेंसी बायस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ताज़ा घटना का झुकाव",
+      "to": [],
+      "english_gloss": {
+        "text": "Recency bias",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: ताज़ा घटना का झुकाव"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ रिसेंसी बायस देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

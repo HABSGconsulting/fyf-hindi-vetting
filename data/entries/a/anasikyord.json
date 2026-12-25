@@ -1,0 +1,38 @@
+{
+  "id": "anasikyord",
+  "kind": "word",
+  "lemma": "अनसिक्योर्ड",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अप्रतिभूत",
+      "to": [
+        "अप्रतिभूत"
+      ],
+      "english_gloss": {
+        "text": "Unsecured",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "अनसिक्योर्ड ऋण महँगा होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

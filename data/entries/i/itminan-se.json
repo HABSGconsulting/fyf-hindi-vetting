@@ -1,0 +1,33 @@
+{
+  "id": "itminan-se",
+  "kind": "phrase",
+  "lemma": "इत्मीनान से",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as धैर्यपूर्वक",
+      "to": [
+        "धैर्यपूर्वक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इत्मीनान से पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उत्तर सुनकर उसे इत्मीनान हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

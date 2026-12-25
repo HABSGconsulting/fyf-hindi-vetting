@@ -1,0 +1,34 @@
+{
+  "id": "milkiyat",
+  "kind": "word",
+  "lemma": "मिल्कियत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वामित्व",
+      "to": [
+        "स्वामित्व"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़मीन की मिल्कियत जाँचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

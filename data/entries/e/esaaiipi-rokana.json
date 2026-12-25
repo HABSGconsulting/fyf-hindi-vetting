@@ -1,0 +1,35 @@
+{
+  "id": "esaaiipi-rokana",
+  "kind": "phrase",
+  "lemma": "एसआईपी रोकना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as व्यवस्थित निवेश रोकना",
+      "to": [
+        "व्यवस्थित निवेश रोकना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "गिरावट में एसआईपी रोकना भूल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एसआईपी हर महीने कटती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

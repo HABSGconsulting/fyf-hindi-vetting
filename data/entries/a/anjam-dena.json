@@ -1,0 +1,33 @@
+{
+  "id": "anjam-dena",
+  "kind": "phrase",
+  "lemma": "अंजाम देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पूरा करना",
+      "to": [
+        "पूरा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चोरों ने वारदात को अंजाम देना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लालच का अंजाम बुरा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

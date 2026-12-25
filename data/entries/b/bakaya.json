@@ -1,0 +1,37 @@
+{
+  "id": "bakaya",
+  "kind": "word",
+  "lemma": "बकाया",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as शेष देय",
+      "to": [
+        "शेष देय",
+        "अवशेष"
+      ],
+      "not_within": [
+        "बकाया राशि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बकाया कर चुकाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बकाया राशि पर ब्याज लगता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

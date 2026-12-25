@@ -1,0 +1,49 @@
+{
+  "id": "kasar-puri-kar",
+  "kind": "phrase",
+  "lemma": "कसर पूरी कर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "कसर पूरी करना",
+    "कसर पूरी करने",
+    "कसर पूरी करता",
+    "कसर पूरी करती",
+    "कसर पूरी करते",
+    "कसर पूरी की",
+    "कसर पूरी हो",
+    "कसर पूरी होना",
+    "कसर पूरी होने",
+    "कसर पूरी हुई",
+    "कसर पूरी होगी"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पूर्ति कर",
+      "to": [
+        "पूर्ति कर",
+        "भरपाई करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अगली फ़सल ने पिछली कसर पूरी कर दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "kasarat",
+  "kind": "word",
+  "lemma": "कसरत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यायाम",
+      "to": [
+        "व्यायाम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सुबह की कसरत लाभकारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

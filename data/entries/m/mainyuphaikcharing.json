@@ -1,0 +1,39 @@
+{
+  "id": "mainyuphaikcharing",
+  "kind": "word",
+  "lemma": "मैन्युफैक्चरिंग",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विनिर्माण",
+      "to": [
+        "विनिर्माण"
+      ],
+      "english_gloss": {
+        "text": "Manufacturing",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मैन्युफैक्चरिंग क्षेत्र बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

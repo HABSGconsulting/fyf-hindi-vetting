@@ -1,0 +1,42 @@
+{
+  "id": "sank-kost",
+  "kind": "phrase",
+  "lemma": "सन्क कॉस्ट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as डूबी लागत",
+      "to": [
+        "डूबी लागत"
+      ],
+      "english_gloss": {
+        "text": "Sunk cost",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ सन्क कॉस्ट देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

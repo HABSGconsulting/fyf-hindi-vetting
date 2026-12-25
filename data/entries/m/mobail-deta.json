@@ -1,0 +1,38 @@
+{
+  "id": "mobail-deta",
+  "kind": "phrase",
+  "lemma": "मोबाइल डेटा",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंतर्जाल आँकड़े",
+      "to": [
+        "अंतर्जाल आँकड़े"
+      ],
+      "english_gloss": {
+        "text": "Mobile Data",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "आज मेरा मोबाइल डेटा समाप्त हो गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

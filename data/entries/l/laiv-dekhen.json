@@ -1,0 +1,32 @@
+{
+  "id": "laiv-dekhen",
+  "kind": "phrase",
+  "lemma": "लाइव देखें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as तत्काल आँकड़े देखें",
+      "to": [
+        "तत्काल आँकड़े देखें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पूरी तालिका लाइव देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

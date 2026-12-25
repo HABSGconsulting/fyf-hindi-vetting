@@ -1,0 +1,33 @@
+{
+  "id": "yad-rakhana",
+  "kind": "phrase",
+  "lemma": "याद रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as स्मरण रखना",
+      "to": [
+        "स्मरण रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपना गुप्त अंक याद रखना चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुरानी याद ताज़ा हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

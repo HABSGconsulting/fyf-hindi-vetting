@@ -1,0 +1,33 @@
+{
+  "id": "peshevar",
+  "kind": "word",
+  "lemma": "पेशेवर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as व्यावसायिक",
+      "to": [
+        "व्यावसायिक",
+        "वृत्तिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पेशेवर सलाह लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "zabt",
+  "kind": "word",
+  "lemma": "ज़ब्त",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अधिहृत",
+      "to": [
+        "अधिहृत",
+        "राज्यसात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बकाया न देने पर संपत्ति ज़ब्त हो सकती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

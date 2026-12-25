@@ -1,0 +1,36 @@
+{
+  "id": "kurki-aadesh",
+  "kind": "phrase",
+  "lemma": "कुर्की आदेश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अधिग्रहण आदेश",
+      "to": [
+        "अधिग्रहण आदेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बकाया पर कुर्की आदेश निकला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बकाया पर कुर्की हो सकती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

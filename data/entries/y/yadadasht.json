@@ -1,0 +1,35 @@
+{
+  "id": "yadadasht",
+  "kind": "word",
+  "lemma": "याददाश्त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्मृति",
+      "to": [
+        "स्मृति",
+        "स्मरण-शक्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "याददाश्त पर न रहें, लिख लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

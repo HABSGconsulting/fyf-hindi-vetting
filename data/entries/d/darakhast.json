@@ -1,0 +1,36 @@
+{
+  "id": "darakhast",
+  "kind": "word",
+  "lemma": "दरख़ास्त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रार्थना-पत्र",
+      "to": [
+        "प्रार्थना-पत्र",
+        "आवेदन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने छुट्टी की दरख़ास्त दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "aazadi",
+  "kind": "word",
+  "lemma": "आज़ादी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वतंत्रता",
+      "to": [
+        "स्वतंत्रता",
+        "स्वाधीनता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आर्थिक आज़ादी का लक्ष्य रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

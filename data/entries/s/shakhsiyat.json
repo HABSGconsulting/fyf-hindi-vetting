@@ -1,0 +1,34 @@
+{
+  "id": "shakhsiyat",
+  "kind": "word",
+  "lemma": "शख़्सियत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यक्तित्व",
+      "to": [
+        "व्यक्तित्व"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी शख़्सियत सरल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "id": "indeks",
+  "kind": "word",
+  "lemma": "इंडेक्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "इंडेक्स्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सूचकांक",
+      "to": [
+        "सूचकांक"
+      ],
+      "english_gloss": {
+        "text": "Index",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "इंडेक्स फंड"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इंडेक्स ऊपर गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इंडेक्स फंड का शुल्क कम होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

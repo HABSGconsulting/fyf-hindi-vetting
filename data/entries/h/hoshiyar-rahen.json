@@ -1,0 +1,32 @@
+{
+  "id": "hoshiyar-rahen",
+  "kind": "phrase",
+  "lemma": "होशियार रहें",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सावधान रहें",
+      "to": [
+        "सावधान रहें",
+        "सचेत रहें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठगों से होशियार रहें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

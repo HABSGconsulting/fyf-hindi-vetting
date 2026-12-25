@@ -1,0 +1,32 @@
+{
+  "id": "bakhil",
+  "kind": "word",
+  "lemma": "बख़ील",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कृपण",
+      "to": [
+        "कृपण",
+        "कंजूस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह धनी होकर भी बख़ील था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

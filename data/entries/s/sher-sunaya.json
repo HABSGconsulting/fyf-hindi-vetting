@@ -1,0 +1,41 @@
+{
+  "id": "sher-sunaya",
+  "kind": "phrase",
+  "lemma": "शेर सुनाया",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "शेर सुनाए"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as काव्य-पंक्ति सुनाई",
+      "to": [
+        "काव्य-पंक्ति सुनाई",
+        "दोहा सुनाया"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कवि ने एक शेर सुनाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जंगल में शेर दहाड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

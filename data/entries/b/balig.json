@@ -1,0 +1,31 @@
+{
+  "id": "balig",
+  "kind": "word",
+  "lemma": "बालिग़",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as वयस्क",
+      "to": [
+        "वयस्क"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बालिग़ होने पर खाता स्वयं चलाया जा सकता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

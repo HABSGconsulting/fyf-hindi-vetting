@@ -1,0 +1,42 @@
+{
+  "id": "beyar-market",
+  "kind": "phrase",
+  "lemma": "बेयर मार्केट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मंदी का बाज़ार",
+      "to": [],
+      "english_gloss": {
+        "text": "Bear market",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: मंदी का बाज़ार"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बेयर मार्केट देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

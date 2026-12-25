@@ -1,0 +1,51 @@
+{
+  "id": "vapas-jorana",
+  "kind": "phrase",
+  "lemma": "वापस जोड़ना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस जोड़ना",
+    "x_lghnab": "वापस जोड़ने",
+    "hab_m": "वापस जोड़ता",
+    "hab_f": "वापस जोड़ती",
+    "hab_pl": "वापस जोड़ते",
+    "past_m": "वापस जोड़ा",
+    "past_f": "वापस जोड़ी",
+    "past_pl": "वापस जोड़े",
+    "x_xfadbm": "वापस जोड़ीं",
+    "sub": "वापस जोड़ें",
+    "imp_fam": "वापस जोड़ो",
+    "x_uslven": "वापस जोड़ेगा",
+    "x_btwsmu": "वापस जोड़ेगी",
+    "x_jafwkr": "वापस जोड़ेंगे",
+    "x_rgtbra": "वापस जोड़ेंगी",
+    "x_tgokey": "वापस जोड़कर",
+    "x_rapzlz": "वापस जोड़"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः जोड़ना",
+      "to": [
+        "पुनः जोड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह ब्याज को मूल राशि में वापस जोड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

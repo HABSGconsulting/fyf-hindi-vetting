@@ -1,0 +1,42 @@
+{
+  "id": "udhar-ki-had",
+  "kind": "phrase",
+  "lemma": "उधार की हद",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उधार सीमा",
+      "to": [
+        "उधार सीमा"
+      ],
+      "english_gloss": {
+        "text": "Credit Limit",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "पत्रक पर उधार की हद लिखी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लालच की कोई हद नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

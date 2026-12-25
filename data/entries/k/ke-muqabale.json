@@ -1,0 +1,42 @@
+{
+  "id": "ke-muqabale",
+  "kind": "phrase",
+  "lemma": "के मुक़ाबले",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "इसके मुक़ाबले",
+    "उसके मुक़ाबले",
+    "इनके मुक़ाबले",
+    "उनके मुक़ाबले",
+    "जिसके मुक़ाबले",
+    "अपने मुक़ाबले",
+    "मेरे मुक़ाबले",
+    "आपके मुक़ाबले"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as की तुलना में",
+      "to": [
+        "की अपेक्षा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पिछले साल के मुक़ाबले वृद्धि हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

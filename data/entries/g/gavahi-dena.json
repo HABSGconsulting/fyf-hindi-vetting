@@ -1,0 +1,33 @@
+{
+  "id": "gavahi-dena",
+  "kind": "phrase",
+  "lemma": "गवाही देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as साक्ष्य देना",
+      "to": [
+        "साक्ष्य देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने अदालत में गवाही देना माना।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गवाही दर्ज हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

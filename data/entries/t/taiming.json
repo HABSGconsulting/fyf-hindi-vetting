@@ -1,0 +1,39 @@
+{
+  "id": "taiming",
+  "kind": "word",
+  "lemma": "टाइमिंग",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समय-चयन",
+      "to": [
+        "समय-चयन"
+      ],
+      "english_gloss": {
+        "text": "Timing",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि की टाइमिंग कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

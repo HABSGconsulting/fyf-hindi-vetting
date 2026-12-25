@@ -1,0 +1,39 @@
+{
+  "id": "harakat-men-aana",
+  "kind": "phrase",
+  "lemma": "हरकत में आना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "हरकत में आना",
+    "past_m": "हरकत में आया",
+    "past_f": "हरकत में आई",
+    "x_oqcgsh": "हरकत में आ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सक्रिय होना",
+      "to": [
+        "सक्रिय होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शिकायत के बाद विभाग हरकत में आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सीमा पर संदिग्ध हरकत दिखी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

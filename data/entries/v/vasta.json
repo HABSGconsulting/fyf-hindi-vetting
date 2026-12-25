@@ -1,0 +1,39 @@
+{
+  "id": "vasta",
+  "kind": "word",
+  "lemma": "वास्ता",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संबंध",
+      "to": [
+        "संबंध"
+      ],
+      "not_within": [
+        "का वास्ता देकर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस झगड़े से मेरा कोई वास्ता नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने मित्रता का वास्ता देकर रोका।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

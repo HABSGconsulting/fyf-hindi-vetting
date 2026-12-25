@@ -1,0 +1,36 @@
+{
+  "id": "tadabir",
+  "kind": "word",
+  "lemma": "तदबीर",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपाय",
+      "to": [
+        "उपाय",
+        "युक्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर समस्या की कोई तदबीर होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

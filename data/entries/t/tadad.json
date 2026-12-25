@@ -1,0 +1,40 @@
+{
+  "id": "tadad",
+  "kind": "word",
+  "lemma": "तादाद",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संख्या",
+      "to": [
+        "संख्या",
+        "गिनती"
+      ],
+      "not_within": [
+        "बड़ी तादाद में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आवेदकों की तादाद बढ़ी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लोग बड़ी तादाद में पहुँचे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

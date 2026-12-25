@@ -1,0 +1,36 @@
+{
+  "id": "kharid-farokht",
+  "kind": "phrase",
+  "lemma": "ख़रीद फ़रोख़्त",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रय-विक्रय",
+      "to": [
+        "क्रय-विक्रय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंशों की ख़रीद फ़रोख़्त बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घर की ख़रीद बड़ा निर्णय है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

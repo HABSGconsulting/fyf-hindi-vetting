@@ -1,0 +1,36 @@
+{
+  "id": "matalabi",
+  "kind": "word",
+  "lemma": "मतलबी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वार्थी",
+      "to": [
+        "स्वार्थी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मतलबी सलाहकार से बचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस शब्द का मतलब समझें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "misal-qayam",
+  "kind": "phrase",
+  "lemma": "मिसाल क़ायम",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आदर्श स्थापित",
+      "to": [
+        "आदर्श स्थापित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने ईमानदारी की मिसाल क़ायम की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एक मिसाल से बात समझिए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "anafiltard",
+  "kind": "word",
+  "lemma": "अनफ़िल्टर्ड",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अछँटा",
+      "to": [
+        "अछँटा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह अनफ़िल्टर्ड जानकारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

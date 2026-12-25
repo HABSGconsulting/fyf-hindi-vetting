@@ -1,0 +1,32 @@
+{
+  "id": "kam-aay",
+  "kind": "prefix_compound",
+  "lemma": "कम-आय",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अल्प-आय",
+      "to": [
+        "अल्प-आय",
+        "निम्न-आय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कम-आय वाले परिवार बचत कैसे करें?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

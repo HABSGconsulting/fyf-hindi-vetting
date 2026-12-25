@@ -1,0 +1,34 @@
+{
+  "id": "gunjaish",
+  "kind": "word",
+  "lemma": "गुंजाइश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संभावना",
+      "to": [
+        "संभावना",
+        "अवकाश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सुधार की गुंजाइश है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

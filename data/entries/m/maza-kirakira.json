@@ -1,0 +1,37 @@
+{
+  "id": "maza-kirakira",
+  "kind": "phrase",
+  "lemma": "मज़ा किरकिरा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आनंद फीका",
+      "to": [
+        "आनंद फीका"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वर्षा ने खेल का मज़ा किरकिरा कर दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पहाड़ की यात्रा में बड़ा मज़ा आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "chauhaddi",
+  "kind": "word",
+  "lemma": "चौहद्दी",
+  "origin": "mixed",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सीमा",
+      "to": [
+        "सीमा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ चौहद्दी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "andar",
+  "kind": "word",
+  "lemma": "अंदर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as भीतर",
+      "to": [
+        "भीतर"
+      ],
+      "not_within": [
+        "अंदर करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सीमा के अंदर रहें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुलिस ने उसे अंदर करना चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

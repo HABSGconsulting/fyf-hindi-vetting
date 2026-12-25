@@ -1,0 +1,41 @@
+{
+  "id": "shikayat",
+  "kind": "word",
+  "lemma": "शिकायत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिवाद",
+      "to": [
+        "परिवाद",
+        "आपत्ति"
+      ],
+      "not_within": [
+        "शिकायत पेटी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक की शिकायत दर्ज हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शाखा में शिकायत पेटी रखी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

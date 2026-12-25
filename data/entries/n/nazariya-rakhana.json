@@ -1,0 +1,33 @@
+{
+  "id": "nazariya-rakhana",
+  "kind": "phrase",
+  "lemma": "नज़रिया रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दृष्टिकोण रखना",
+      "to": [
+        "दृष्टिकोण रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दीर्घ अवधि का नज़रिया रखना लाभ देता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश पर नज़रिया बदलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

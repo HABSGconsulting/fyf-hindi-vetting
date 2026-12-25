@@ -1,0 +1,32 @@
+{
+  "id": "kurban",
+  "kind": "word",
+  "lemma": "कुर्बान",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as न्योछावर",
+      "to": [
+        "न्योछावर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ कुर्बान देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

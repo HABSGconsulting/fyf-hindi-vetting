@@ -1,0 +1,35 @@
+{
+  "id": "sheyar-karana",
+  "kind": "phrase",
+  "lemma": "शेयर करना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as साझा करना",
+      "to": [
+        "साझा करना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "अपना गुप्त अंक किसी से शेयर करना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी का शेयर गिरा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

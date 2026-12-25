@@ -1,0 +1,45 @@
+{
+  "id": "qabul-karana",
+  "kind": "phrase",
+  "lemma": "क़बूल करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "क़बूल करना",
+    "hab_m": "क़बूल करता",
+    "hab_f": "क़बूल करती",
+    "hab_pl": "क़बूल करते",
+    "past_m": "क़बूल किया",
+    "past_f": "क़बूल की",
+    "past_pl": "क़बूल किए",
+    "sub": "क़बूल करें",
+    "imp_fam": "क़बूल करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as स्वीकार करना",
+      "to": [
+        "स्वीकार करना",
+        "मान लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपनी भूल क़बूल करना अच्छा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह शर्त उसे क़बूल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

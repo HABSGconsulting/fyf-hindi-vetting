@@ -1,0 +1,33 @@
+{
+  "id": "kamayabi",
+  "kind": "word",
+  "lemma": "कामयाबी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सफलता",
+      "to": [
+        "सफलता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "परिश्रम से कामयाबी मिलती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "intazar-karana",
+  "kind": "phrase",
+  "lemma": "इंतज़ार करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "इंतज़ार करना",
+    "hab_m": "इंतज़ार करता",
+    "hab_f": "इंतज़ार करती",
+    "hab_pl": "इंतज़ार करते",
+    "past_m": "इंतज़ार किया",
+    "past_f": "इंतज़ार की",
+    "past_pl": "इंतज़ार किए",
+    "imp_fam": "इंतज़ार करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रतीक्षा करना",
+      "to": [
+        "प्रतीक्षा करना",
+        "बाट जोहना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सही भाव का इंतज़ार करना व्यर्थ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसका इंतज़ार लंबा रहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

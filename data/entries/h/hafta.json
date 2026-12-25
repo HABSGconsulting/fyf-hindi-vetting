@@ -1,0 +1,40 @@
+{
+  "id": "hafta",
+  "kind": "word",
+  "lemma": "हफ़्ता",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सप्ताह",
+      "to": [
+        "सप्ताह",
+        "सात दिन"
+      ],
+      "not_after": [
+        "वसूली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अगले हफ़्ता भर प्रतीक्षा करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गुंडे हफ़्ता वसूली करते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

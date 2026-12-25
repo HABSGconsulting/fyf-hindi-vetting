@@ -1,0 +1,39 @@
+{
+  "id": "kamiz",
+  "kind": "word",
+  "lemma": "कमीज़",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ऊपरी वस्त्र",
+      "to": [
+        "ऊपरी वस्त्र"
+      ],
+      "english_gloss": {
+        "text": "Shirt",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने नई कमीज़ पहनी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

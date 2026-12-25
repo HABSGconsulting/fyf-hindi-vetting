@@ -1,0 +1,35 @@
+{
+  "id": "ki-gardish",
+  "kind": "phrase",
+  "lemma": "की गर्दिश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as का चक्कर",
+      "to": [
+        "का चक्कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पृथ्वी की गर्दिश से दिन-रात होते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

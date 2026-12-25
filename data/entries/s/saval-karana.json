@@ -1,0 +1,33 @@
+{
+  "id": "saval-karana",
+  "kind": "phrase",
+  "lemma": "सवाल करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रश्न करना",
+      "to": [
+        "प्रश्न करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शुल्क पर सवाल करना आपका अधिकार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश से पहले सवाल पूछें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

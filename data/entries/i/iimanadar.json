@@ -1,0 +1,32 @@
+{
+  "id": "iimanadar",
+  "kind": "word",
+  "lemma": "ईमानदार",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सच्चा",
+      "to": [
+        "सच्चा",
+        "सत्यनिष्ठ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ईमानदार सलाहकार शुल्क खुलकर बताता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

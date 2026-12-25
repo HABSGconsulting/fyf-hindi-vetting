@@ -1,0 +1,40 @@
+{
+  "id": "akauntent",
+  "kind": "word",
+  "lemma": "अकाउंटेंट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लेखाकार",
+      "to": [
+        "लेखाकार",
+        "लेखापाल"
+      ],
+      "english_gloss": {
+        "text": "Accountant",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अकाउंटेंट से पूछें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

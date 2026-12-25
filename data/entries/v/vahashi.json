@@ -1,0 +1,32 @@
+{
+  "id": "vahashi",
+  "kind": "word",
+  "lemma": "वहशी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as बर्बर",
+      "to": [
+        "बर्बर",
+        "जंगली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वहशी व्यवहार की सब ने निंदा की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

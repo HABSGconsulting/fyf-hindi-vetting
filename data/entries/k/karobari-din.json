@@ -1,0 +1,36 @@
+{
+  "id": "karobari-din",
+  "kind": "phrase",
+  "lemma": "कारोबारी दिन",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कार्य-दिवस",
+      "to": [
+        "कार्य-दिवस",
+        "व्यापार-दिवस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "राशि तीन कारोबारी दिन में आती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

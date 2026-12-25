@@ -1,0 +1,37 @@
+{
+  "id": "kagaj-par",
+  "kind": "phrase",
+  "lemma": "कागज पर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लेखे में",
+      "to": [
+        "लेखे में",
+        "कहने भर को"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कागज पर लाभ था, हाथ में धन नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कागज सँभालकर रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

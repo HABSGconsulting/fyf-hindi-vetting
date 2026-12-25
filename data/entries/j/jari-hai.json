@@ -1,0 +1,51 @@
+{
+  "id": "jari-hai",
+  "kind": "phrase",
+  "lemma": "जारी है",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_daaxhf": "जारी है",
+    "x_jpjbpt": "जारी हैं",
+    "x_wewojn": "जारी था",
+    "x_qjcsvb": "जारी थी",
+    "x_chlius": "जारी थे",
+    "x_afbbmo": "जारी रहा",
+    "x_xkfnbs": "जारी रही",
+    "x_jtuarg": "जारी रहे",
+    "x_psvapm": "जारी रहता",
+    "x_yagaow": "जारी रहती",
+    "x_rcvver": "जारी रहते",
+    "x_bfsiwy": "जारी रहेगा",
+    "x_tonuqv": "जारी रहेगी",
+    "x_usjeyh": "जारी रहेंगे",
+    "x_atikji": "जारी रहना",
+    "x_cvobce": "जारी रहने"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as चालू है",
+      "to": [
+        "चालू है"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश की बिक्री जारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आदेश जारी हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

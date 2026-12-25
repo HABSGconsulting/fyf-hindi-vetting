@@ -1,0 +1,40 @@
+{
+  "id": "dikapaling",
+  "kind": "word",
+  "lemma": "डीकपलिंग",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विलगाव",
+      "to": [
+        "विलगाव",
+        "पृथक्करण"
+      ],
+      "english_gloss": {
+        "text": "Decoupling",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणियों का डीकपलिंग टिकता नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

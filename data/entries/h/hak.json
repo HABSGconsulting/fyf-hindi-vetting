@@ -1,0 +1,40 @@
+{
+  "id": "hak",
+  "kind": "word",
+  "lemma": "हक",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अधिकार",
+      "to": [
+        "अधिकार",
+        "स्वत्व"
+      ],
+      "not_within": [
+        "हक में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह आपका हक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फ़ैसला उसके हक में आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "zakhm-par-namak",
+  "kind": "phrase",
+  "lemma": "ज़ख़्म पर नमक",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पीड़ा पर और चोट",
+      "to": [
+        "पीड़ा पर और चोट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह ताना ज़ख़्म पर नमक जैसा था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ज़ख़्म को साफ़ रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

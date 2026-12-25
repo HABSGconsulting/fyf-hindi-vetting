@@ -1,0 +1,46 @@
+{
+  "id": "badala-jata",
+  "kind": "phrase",
+  "lemma": "बदला जाता",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_ugmnup": "बदला जाता",
+    "x_ukovjp": "बदला जाना",
+    "x_kaeofh": "बदला जा",
+    "x_kzkble": "बदला गया",
+    "x_hzfywf": "बदले जाते",
+    "x_bcndnd": "बदली जाती",
+    "x_zjxpzp": "बदले जा",
+    "x_rimiyc": "बदली जा",
+    "x_uiuxwo": "बदले गए",
+    "x_isgeay": "बदली गई"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित किया जाता",
+      "to": [
+        "परिवर्तित किया जाता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आँकड़ों को कैसे बदला जाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने बदला लेने की बात की।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "jirah",
+  "kind": "word",
+  "lemma": "जिरह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रति-परीक्षण",
+      "to": [
+        "प्रति-परीक्षण",
+        "तर्क-वितर्क"
+      ],
+      "not_within": [
+        "जिरह करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गवाह से जिरह हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वकील को गवाह से जिरह करना होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

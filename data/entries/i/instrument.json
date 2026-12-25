@@ -1,0 +1,45 @@
+{
+  "id": "instrument",
+  "kind": "word",
+  "lemma": "इन्स्ट्रूमेंट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निवेश-साधन",
+      "to": [
+        "निवेश-साधन",
+        "लिखत"
+      ],
+      "english_gloss": {
+        "text": "Instrument",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "पैनल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर इन्स्ट्रूमेंट का जोखिम अलग है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इन्स्ट्रूमेंट पैनल टूट गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

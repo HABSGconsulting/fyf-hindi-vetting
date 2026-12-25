@@ -1,0 +1,40 @@
+{
+  "id": "vazan",
+  "kind": "word",
+  "lemma": "वज़न",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भार",
+      "to": [
+        "भार",
+        "तौल"
+      ],
+      "not_within": [
+        "बात में वज़न"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "थैले का वज़न जाँचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसकी बात में वज़न है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

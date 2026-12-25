@@ -1,0 +1,40 @@
+{
+  "id": "qadam-uthana",
+  "kind": "phrase",
+  "lemma": "क़दम उठाना",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपाय करना",
+      "to": [
+        "उपाय करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सरकार को क़दम उठाना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अगला उचित क़दम कौन-सा रहेगा?"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  },
+  "forms_override": {
+    "pl_dir": null,
+    "sg_obl": null
+  }
+}

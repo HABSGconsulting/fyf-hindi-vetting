@@ -1,0 +1,34 @@
+{
+  "id": "safaya-karana",
+  "kind": "phrase",
+  "lemma": "सफ़ाया करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पूर्णतः हटाना",
+      "to": [
+        "पूर्णतः हटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठगों का सफ़ाया करना कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बचत का सफ़ाया हो गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

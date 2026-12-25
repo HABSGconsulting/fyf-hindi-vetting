@@ -1,0 +1,56 @@
+{
+  "id": "badali",
+  "kind": "word",
+  "lemma": "बदली",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_rivjeu": "बदली",
+    "x_rouoqu": null,
+    "x_kahkmt": null
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित हुई",
+      "to": [
+        "परिवर्तित हुई"
+      ],
+      "before": [
+        "क्या",
+        "कैसे"
+      ],
+      "not_within": [
+        "के बदले में",
+        "के बदले",
+        "बदले में"
+      ],
+      "not_earlier": [
+        "ने",
+        "को",
+        "इसे",
+        "उसे",
+        "इन्हें",
+        "उन्हें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ क्या बदली देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नीति में बदल आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

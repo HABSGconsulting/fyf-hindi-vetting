@@ -1,0 +1,32 @@
+{
+  "id": "snjida",
+  "kind": "word",
+  "lemma": "संजीदा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as गंभीर",
+      "to": [
+        "गंभीर",
+        "विचारशील"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह पढ़ाई को लेकर संजीदा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

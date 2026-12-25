@@ -1,0 +1,43 @@
+{
+  "id": "pairavi",
+  "kind": "word",
+  "lemma": "पैरवी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पक्ष-समर्थन",
+      "to": [
+        "पक्ष-समर्थन",
+        "अनुसरण"
+      ],
+      "not_within": [
+        "पैरवी करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी पैरवी काम आई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने मित्र की पैरवी करना उचित माना।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

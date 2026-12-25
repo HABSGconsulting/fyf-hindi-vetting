@@ -1,0 +1,31 @@
+{
+  "id": "pad-par-qabiz",
+  "kind": "phrase",
+  "lemma": "पद पर क़ाबिज़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पद पर आसीन",
+      "to": [
+        "पद पर आसीन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह वर्षों से पद पर क़ाबिज़ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

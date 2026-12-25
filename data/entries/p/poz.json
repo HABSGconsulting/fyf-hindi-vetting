@@ -1,0 +1,41 @@
+{
+  "id": "poz",
+  "kind": "word",
+  "lemma": "पॉज़",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विराम",
+      "to": [
+        "विराम",
+        "ठहराव"
+      ],
+      "english_gloss": {
+        "text": "Pause",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "बोलते समय थोड़ा पॉज़ लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

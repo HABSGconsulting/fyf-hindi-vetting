@@ -1,0 +1,40 @@
+{
+  "id": "laiv-bhav",
+  "kind": "phrase",
+  "lemma": "लाइव भाव",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तात्कालिक भाव",
+      "to": [
+        "तात्कालिक भाव"
+      ],
+      "english_gloss": {
+        "text": "Live",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "लाइव भाव देखकर आदेश दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह मैच लाइव है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

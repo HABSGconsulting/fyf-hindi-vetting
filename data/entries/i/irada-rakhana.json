@@ -1,0 +1,41 @@
+{
+  "id": "irada-rakhana",
+  "kind": "phrase",
+  "lemma": "इरादा रखना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "इरादा रखना",
+    "hab_m": "इरादा रखता",
+    "hab_f": "इरादा रखती",
+    "hab_pl": "इरादा रखते",
+    "past_m": "इरादा रखा"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विचार रखना",
+      "to": [
+        "विचार रखना",
+        "आशय रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह घर लेने का इरादा रखना चाहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घर लेने का इरादा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

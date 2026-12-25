@@ -1,0 +1,38 @@
+{
+  "id": "satah-par-aana",
+  "kind": "phrase",
+  "lemma": "सतह पर आना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "सतह पर आना",
+    "past_m": "सतह पर आया",
+    "past_f": "सतह पर आई"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उजागर होना",
+      "to": [
+        "उजागर होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जाँच के बाद सच सतह पर आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पानी की सतह पर तेल तैरता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "aavaz",
+  "kind": "word",
+  "lemma": "आवाज़",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वर",
+      "to": [
+        "स्वर",
+        "ध्वनि",
+        "वाणी"
+      ],
+      "not_after": [
+        "उठाएँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फ़ोन पर अनजान आवाज़ से सावधान रहें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गलत शुल्क पर आवाज़ उठाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

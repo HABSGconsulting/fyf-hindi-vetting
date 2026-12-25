@@ -1,0 +1,41 @@
+{
+  "id": "mehanat",
+  "kind": "word",
+  "lemma": "मेहनत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिश्रम",
+      "to": [
+        "परिश्रम",
+        "श्रम"
+      ],
+      "not_within": [
+        "मेहनत की कमाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मेहनत से सब संभव है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह मेहनत की कमाई है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

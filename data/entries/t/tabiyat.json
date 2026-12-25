@@ -1,0 +1,40 @@
+{
+  "id": "tabiyat",
+  "kind": "word",
+  "lemma": "तबीयत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वास्थ्य",
+      "to": [
+        "स्वास्थ्य"
+      ],
+      "not_within": [
+        "तबीयत ख़राब",
+        "तबीयत ख़ुश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दादी की तबीयत ठीक नहीं है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह दृश्य देखकर तबीयत ख़ुश हो गई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

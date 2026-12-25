@@ -1,0 +1,50 @@
+{
+  "id": "phiksd",
+  "kind": "word",
+  "lemma": "फिक्स्ड",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्थिर",
+      "to": [
+        "स्थिर",
+        "निश्चित"
+      ],
+      "english_gloss": {
+        "text": "Fixed",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "डिपॉजिट"
+      ],
+      "not_within": [
+        "फिक्स्ड चार्ज",
+        "फिक्स्ड लागत",
+        "फिक्स्ड इनकम",
+        "फिक्स्ड तारीख"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "फिक्स्ड ब्याज दर चुनें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फिक्स्ड डिपॉजिट कराएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

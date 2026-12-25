@@ -1,0 +1,45 @@
+{
+  "id": "havas",
+  "kind": "word",
+  "lemma": "हवस",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वासना",
+      "to": [
+        "वासना",
+        "लिप्सा"
+      ],
+      "not_within": [
+        "धन की हवस",
+        "पैसे की हवस",
+        "पैसों की हवस",
+        "सत्ता की हवस",
+        "मुनाफ़े की हवस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी हवस बढ़ती गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "धन की हवस घातक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

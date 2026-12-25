@@ -1,0 +1,40 @@
+{
+  "id": "qatar",
+  "kind": "word",
+  "lemma": "क़तार",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पंक्ति",
+      "to": [
+        "पंक्ति",
+        "श्रेणी"
+      ],
+      "not_within": [
+        "क़तार में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक में क़तार लगी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपका आवेदन क़तार में है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

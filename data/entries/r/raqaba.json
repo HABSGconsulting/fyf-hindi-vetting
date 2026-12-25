@@ -1,0 +1,34 @@
+{
+  "id": "raqaba",
+  "kind": "word",
+  "lemma": "रक़बा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्षेत्रफल",
+      "to": [
+        "क्षेत्रफल",
+        "भू-क्षेत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खेत का रक़बा लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

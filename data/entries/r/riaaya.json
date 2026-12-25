@@ -1,0 +1,38 @@
+{
+  "id": "riaaya",
+  "kind": "word",
+  "lemma": "रिआया",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रजा",
+      "to": [
+        "प्रजा",
+        "जनता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "राजा अपनी रिआया का ध्यान रखता था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

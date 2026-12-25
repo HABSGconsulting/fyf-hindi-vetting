@@ -1,0 +1,45 @@
+{
+  "id": "madad-karana",
+  "kind": "phrase",
+  "lemma": "मदद करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मदद करना",
+    "hab_m": "मदद करता",
+    "hab_f": "मदद करती",
+    "hab_pl": "मदद करते",
+    "past_m": "मदद किया",
+    "past_f": "मदद की",
+    "past_pl": "मदद किए",
+    "sub": "मदद करें",
+    "imp_fam": "मदद करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सहायता करना",
+      "to": [
+        "सहायता करना",
+        "हाथ बँटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बजट बनाने में बच्चों की मदद करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे सरकारी मदद मिली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

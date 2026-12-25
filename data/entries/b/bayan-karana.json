@@ -1,0 +1,45 @@
+{
+  "id": "bayan-karana",
+  "kind": "phrase",
+  "lemma": "बयान करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "बयान करना",
+    "hab_m": "बयान करता",
+    "hab_f": "बयान करती",
+    "hab_pl": "बयान करते",
+    "past_m": "बयान किया",
+    "past_f": "बयान की",
+    "past_pl": "बयान किए",
+    "sub": "बयान करें",
+    "imp_fam": "बयान करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as वर्णन करना",
+      "to": [
+        "वर्णन करना",
+        "कहना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपनी समस्या बयान करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी का बयान आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

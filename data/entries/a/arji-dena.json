@@ -1,0 +1,33 @@
+{
+  "id": "arji-dena",
+  "kind": "phrase",
+  "lemma": "अर्जी देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आवेदन करना",
+      "to": [
+        "आवेदन करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण के लिए अर्जी देना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अर्जी जमा करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

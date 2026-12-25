@@ -1,0 +1,51 @@
+{
+  "id": "kasar",
+  "kind": "word",
+  "lemma": "कसर",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as न्यूनता",
+      "to": [
+        "न्यूनता",
+        "त्रुटि"
+      ],
+      "not_within": [
+        "कसर पूरी कर",
+        "कसर पूरी करना",
+        "कसर पूरी करने",
+        "कसर पूरी करता",
+        "कसर पूरी करती",
+        "कसर पूरी करते",
+        "कसर पूरी की",
+        "कसर पूरी हो",
+        "कसर पूरी होना",
+        "कसर पूरी होने",
+        "कसर पूरी हुई",
+        "कसर पूरी होगी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने मेहनत में कोई कसर नहीं छोड़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अगली फ़सल ने पिछली कसर पूरी कर दी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

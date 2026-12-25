@@ -1,0 +1,45 @@
+{
+  "id": "tamil",
+  "kind": "word",
+  "lemma": "तामील",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पालन",
+      "to": [
+        "पालन",
+        "क्रियान्वयन"
+      ],
+      "not_before": [
+        "समन की"
+      ],
+      "not_within": [
+        "समन की तामील"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आदेश की तामील तुरंत हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "समन की तामील अभी शेष है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

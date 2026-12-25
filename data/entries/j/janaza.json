@@ -1,0 +1,36 @@
+{
+  "id": "janaza",
+  "kind": "word",
+  "lemma": "जनाज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शवयात्रा",
+      "to": [
+        "शवयात्रा",
+        "अर्थी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जनाज़ा धीरे-धीरे आगे बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "samay-ka-pabnd",
+  "kind": "phrase",
+  "lemma": "समय का पाबंद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as समयनिष्ठ",
+      "to": [
+        "समयनिष्ठ",
+        "नियमित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हमारे शिक्षक समय का पाबंद व्यक्ति हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर सदस्य नियम मानने को पाबंद है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

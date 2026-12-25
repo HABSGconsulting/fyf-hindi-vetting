@@ -1,0 +1,44 @@
+{
+  "id": "kamazor-parana",
+  "kind": "phrase",
+  "lemma": "कमज़ोर पड़ना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "कमज़ोर पड़ना",
+    "hab_m": "कमज़ोर पड़ता",
+    "hab_f": "कमज़ोर पड़ती",
+    "hab_pl": "कमज़ोर पड़ते",
+    "past_m": "कमज़ोर पड़ा",
+    "past_f": "कमज़ोर पड़ी",
+    "past_pl": "कमज़ोर पड़े",
+    "sub": "कमज़ोर पड़ें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दुर्बल पड़ना",
+      "to": [
+        "दुर्बल पड़ना",
+        "शिथिल पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तेजी का ज़ोर कमज़ोर पड़ना संकेत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रुपया कमज़ोर हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "karagar",
+  "kind": "word",
+  "lemma": "कारगर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रभावी",
+      "to": [
+        "प्रभावी",
+        "सफल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह उपाय कारगर रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vapas-bhejana",
+  "kind": "phrase",
+  "lemma": "वापस भेजना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस भेजना",
+    "x_rnrjep": "वापस भेजने",
+    "hab_m": "वापस भेजता",
+    "hab_f": "वापस भेजती",
+    "hab_pl": "वापस भेजते",
+    "past_m": "वापस भेजा",
+    "past_f": "वापस भेजी",
+    "past_pl": "वापस भेजे",
+    "x_broqrb": "वापस भेजीं",
+    "sub": "वापस भेजें",
+    "imp_fam": "वापस भेजो",
+    "x_otbfpf": "वापस भेजेगा",
+    "x_phlxje": "वापस भेजेगी",
+    "x_ydzqma": "वापस भेजेंगे",
+    "x_ouxqmg": "वापस भेजेंगी",
+    "x_rohlnj": "वापस भेजकर",
+    "x_tthojc": "वापस भेज"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः भेजना",
+      "to": [
+        "पुनः भेजना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "प्रपत्र वापस भेज दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

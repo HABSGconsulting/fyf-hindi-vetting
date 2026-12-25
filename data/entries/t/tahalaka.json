@@ -1,0 +1,36 @@
+{
+  "id": "tahalaka",
+  "kind": "word",
+  "lemma": "तहलका",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सनसनी",
+      "to": [
+        "सनसनी",
+        "खलबली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रिपोर्ट ने तहलका मचा दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

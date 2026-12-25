@@ -1,0 +1,38 @@
+{
+  "id": "salika",
+  "kind": "word",
+  "lemma": "सलीका",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शिष्टता",
+      "to": [
+        "शिष्टता",
+        "शालीनता",
+        "सुव्यवस्था"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पैसे सँभालने का सलीका सीखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

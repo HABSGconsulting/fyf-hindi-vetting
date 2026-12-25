@@ -1,0 +1,39 @@
+{
+  "id": "elan-karana",
+  "kind": "phrase",
+  "lemma": "एलान करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "एलान करना",
+    "past_m": "एलान किया",
+    "hab_pl": "एलान करते",
+    "x_moaeqv": "एलान करेगी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as घोषणा करना",
+      "to": [
+        "घोषणा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक ने नई दर का एलान किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नई योजना का एलान आज हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

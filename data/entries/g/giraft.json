@@ -1,0 +1,34 @@
+{
+  "id": "giraft",
+  "kind": "word",
+  "lemma": "गिरफ़्त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पकड़",
+      "to": [
+        "पकड़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आरोपी पुलिस की गिरफ़्त में है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

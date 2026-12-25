@@ -1,0 +1,40 @@
+{
+  "id": "jashn",
+  "kind": "word",
+  "lemma": "जश्न",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्सव",
+      "to": [
+        "उत्सव"
+      ],
+      "not_within": [
+        "जश्न मनाना",
+        "जश्न मनाया",
+        "जश्न मनाते"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जीत का जश्न देर तक चला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पूरे गाँव ने जश्न मनाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

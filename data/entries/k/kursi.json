@@ -1,0 +1,42 @@
+{
+  "id": "kursi",
+  "kind": "word",
+  "lemma": "कुर्सी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आसन",
+      "to": [
+        "आसन",
+        "पीठिका"
+      ],
+      "not_after": [
+        "बचाने"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह कुर्सी पर बैठा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह कुर्सी बचाने में लगा रहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

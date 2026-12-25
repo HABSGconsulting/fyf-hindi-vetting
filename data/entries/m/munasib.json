@@ -1,0 +1,32 @@
+{
+  "id": "munasib",
+  "kind": "word",
+  "lemma": "मुनासिब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उपयुक्त",
+      "to": [
+        "उपयुक्त",
+        "उचित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह समय निर्णय के लिए मुनासिब है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

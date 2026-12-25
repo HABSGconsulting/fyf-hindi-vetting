@@ -1,0 +1,32 @@
+{
+  "id": "gayab",
+  "kind": "word",
+  "lemma": "गायब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as लुप्त",
+      "to": [
+        "लुप्त",
+        "अदृश्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खाते से पैसा गायब हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

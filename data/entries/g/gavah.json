@@ -1,0 +1,35 @@
+{
+  "id": "gavah",
+  "kind": "word",
+  "lemma": "गवाह",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as साक्षी",
+      "to": [
+        "साक्षी",
+        "प्रत्यक्षदर्शी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनुबंध पर गवाह के हस्ताक्षर लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

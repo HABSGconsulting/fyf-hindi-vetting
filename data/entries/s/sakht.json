@@ -1,0 +1,32 @@
+{
+  "id": "sakht",
+  "kind": "word",
+  "lemma": "सख्त",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कठोर",
+      "to": [
+        "कठोर",
+        "कड़ा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सख्त नियम लागू हुए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "deta",
+  "kind": "word",
+  "lemma": "डेटा",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आँकड़े",
+      "to": [
+        "आँकड़े"
+      ],
+      "english_gloss": {
+        "text": "Data",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "मोबाइल डेटा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पिछले डेटा देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मोबाइल डेटा बंद करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

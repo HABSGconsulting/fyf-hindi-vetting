@@ -1,0 +1,39 @@
+{
+  "id": "lutf-uthana",
+  "kind": "phrase",
+  "lemma": "लुत्फ़ उठाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "लुत्फ़ उठाना",
+    "past_m": "लुत्फ़ उठाया",
+    "sub": "लुत्फ़ उठाएँ",
+    "hab_pl": "लुत्फ़ उठाते"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आनंद लेना",
+      "to": [
+        "आनंद लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यात्रियों ने मौसम का लुत्फ़ उठाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यात्रा का लुत्फ़ ही अलग था।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

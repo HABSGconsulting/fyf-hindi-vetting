@@ -1,0 +1,33 @@
+{
+  "id": "zyadatar",
+  "kind": "word",
+  "lemma": "ज़्यादातर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अधिकतर",
+      "to": [
+        "अधिकतर",
+        "बहुधा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़्यादातर लोग देर करते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

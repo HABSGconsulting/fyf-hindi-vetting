@@ -1,0 +1,38 @@
+{
+  "id": "baundri",
+  "kind": "word",
+  "lemma": "बाउंड्री",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सीमा",
+      "to": [
+        "सीमा"
+      ],
+      "english_gloss": {
+        "text": "Boundary",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च की बाउंड्री तय करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

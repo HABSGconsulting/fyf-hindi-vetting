@@ -1,0 +1,40 @@
+{
+  "id": "vasuli-ejent",
+  "kind": "phrase",
+  "lemma": "वसूली एजेंट",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उगाही अभिकर्ता",
+      "to": [
+        "उगाही अभिकर्ता"
+      ],
+      "english_gloss": {
+        "text": "Recovery Agent",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "वसूली एजेंट धमका नहीं सकता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कर वसूली बढ़ी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

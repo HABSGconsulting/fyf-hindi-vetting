@@ -1,0 +1,37 @@
+{
+  "id": "beizzati",
+  "kind": "word",
+  "lemma": "बेइज़्ज़ती",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अपमान",
+      "to": [
+        "अपमान",
+        "तिरस्कार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वसूलने वाले बेइज़्ज़ती नहीं कर सकते।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

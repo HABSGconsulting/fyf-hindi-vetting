@@ -1,0 +1,35 @@
+{
+  "id": "taslim",
+  "kind": "word",
+  "lemma": "तस्लीम",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वीकार",
+      "to": [
+        "स्वीकार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने अपनी भूल तस्लीम की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

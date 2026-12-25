@@ -1,0 +1,32 @@
+{
+  "id": "shanadar",
+  "kind": "word",
+  "lemma": "शानदार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उत्कृष्ट",
+      "to": [
+        "उत्कृष्ट",
+        "भव्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "प्रतिफल शानदार रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

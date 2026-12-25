@@ -1,0 +1,48 @@
+{
+  "id": "men-badal",
+  "kind": "phrase",
+  "lemma": "में बदल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as में परिवर्तन",
+      "to": [
+        "में परिवर्तन",
+        "परिवर्तन"
+      ],
+      "after": [
+        "आया",
+        "आई",
+        "हुआ",
+        "हुए",
+        "हुई",
+        "से",
+        "का",
+        "की"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नीति में बदल आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस दवा का बदल उपलब्ध है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

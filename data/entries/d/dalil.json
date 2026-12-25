@@ -1,0 +1,36 @@
+{
+  "id": "dalil",
+  "kind": "word",
+  "lemma": "दलील",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तर्क",
+      "to": [
+        "तर्क",
+        "युक्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विक्रेता की दलील परखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

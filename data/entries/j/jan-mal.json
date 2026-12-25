@@ -1,0 +1,42 @@
+{
+  "id": "jan-mal",
+  "kind": "phrase",
+  "lemma": "जान माल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्राण और संपत्ति",
+      "to": [
+        "प्राण और संपत्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाढ़ में जान माल की हानि हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जान का जोखिम है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

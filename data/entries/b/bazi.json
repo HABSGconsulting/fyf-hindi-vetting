@@ -1,0 +1,47 @@
+{
+  "id": "bazi",
+  "kind": "word",
+  "lemma": "बाज़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "strict_nukta": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दाँव",
+      "to": [
+        "दाँव",
+        "होड़"
+      ],
+      "not_within": [
+        "बाज़ी मार",
+        "बाज़ी मारी",
+        "बाज़ी मारता",
+        "बाज़ी मारती",
+        "बाज़ी मारते",
+        "बाज़ी मारेगा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने बड़ी बाज़ी लगाई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "छोटी कंपनियों ने बाज़ी मारी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

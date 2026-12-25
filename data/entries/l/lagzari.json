@@ -1,0 +1,38 @@
+{
+  "id": "lagzari",
+  "kind": "word",
+  "lemma": "लग्ज़री",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विलासिता",
+      "to": [
+        "विलासिता"
+      ],
+      "english_gloss": {
+        "text": "Luxury",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "लग्ज़री पर खर्च घटाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

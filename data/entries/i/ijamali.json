@@ -1,0 +1,33 @@
+{
+  "id": "ijamali",
+  "kind": "word",
+  "lemma": "इजमाली",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as साझा",
+      "to": [
+        "साझा",
+        "अविभाजित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव की इजमाली भूमि पर विवाद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

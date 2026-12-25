@@ -1,0 +1,39 @@
+{
+  "id": "pojishan",
+  "kind": "word",
+  "lemma": "पोजीशन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खुली स्थिति",
+      "to": [
+        "खुली स्थिति"
+      ],
+      "english_gloss": {
+        "text": "Position",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपनी पोजीशन घटाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

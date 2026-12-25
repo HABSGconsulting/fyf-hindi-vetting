@@ -1,0 +1,35 @@
+{
+  "id": "tahasil",
+  "kind": "word",
+  "lemma": "तहसील",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपखंड",
+      "to": [
+        "उपखंड",
+        "राजस्व-क्षेत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तहसील में भूमि-पत्र मिलते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

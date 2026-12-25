@@ -1,0 +1,37 @@
+{
+  "id": "nadan-bachcha",
+  "kind": "phrase",
+  "lemma": "नादान बच्चा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "variants": [
+    "नादान बच्चों",
+    "नादान बालक"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अबोध बच्चा",
+      "to": [
+        "अबोध बच्चा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नादान बच्चा रोने लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नादान निवेशक फँसता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

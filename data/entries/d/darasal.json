@@ -1,0 +1,35 @@
+{
+  "id": "darasal",
+  "kind": "word",
+  "lemma": "दरअसल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "दरसअल"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as वास्तव में",
+      "to": [
+        "वास्तव में",
+        "यथार्थ में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दरअसल यह ऋण है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

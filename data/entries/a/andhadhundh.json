@@ -1,0 +1,29 @@
+{
+  "id": "andhadhundh",
+  "kind": "word",
+  "lemma": "अंधाधुंध",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "Indic word, kept as it is",
+      "to": []
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ अंधाधुंध देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vapas-pahunchana",
+  "kind": "phrase",
+  "lemma": "वापस पहुँचना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस पहुँचना",
+    "x_tblifs": "वापस पहुँचने",
+    "hab_m": "वापस पहुँचता",
+    "hab_f": "वापस पहुँचती",
+    "hab_pl": "वापस पहुँचते",
+    "past_m": "वापस पहुँचा",
+    "past_f": "वापस पहुँची",
+    "past_pl": "वापस पहुँचे",
+    "x_nanpmk": "वापस पहुँचीं",
+    "sub": "वापस पहुँचें",
+    "imp_fam": "वापस पहुँचो",
+    "x_lixnyy": "वापस पहुँचेगा",
+    "x_kipbfg": "वापस पहुँचेगी",
+    "x_tsfbih": "वापस पहुँचेंगे",
+    "x_jzerqv": "वापस पहुँचेंगी",
+    "x_zcblxm": "वापस पहुँचकर",
+    "x_tuppou": "वापस पहुँच"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः पहुँचना",
+      "to": [
+        "पुनः पहुँचना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसी स्तर पर वापस पहुँचने में समय लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

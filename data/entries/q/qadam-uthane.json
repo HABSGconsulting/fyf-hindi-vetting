@@ -1,0 +1,41 @@
+{
+  "id": "qadam-uthane",
+  "kind": "phrase",
+  "lemma": "क़दम उठाने",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_alzcjz": "क़दम उठाने",
+    "x_egvlmu": "क़दम उठाए",
+    "x_hbmafn": "क़दम उठाया",
+    "x_zdatpk": "क़दम उठाता",
+    "x_tqrjkt": "क़दम उठाती",
+    "x_bageck": "क़दम उठाते",
+    "x_gwpipe": "क़दम उठाएगा"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उपाय करने",
+      "to": [
+        "उपाय करने"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "समय रहते ठोस क़दम उठाने होंगे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "likhit-iqarar",
+  "kind": "phrase",
+  "lemma": "लिखित इक़रार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लिखित समझौता",
+      "to": [
+        "लिखित समझौता",
+        "लिखित सहमति",
+        "अनुबंध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों के बीच लिखित इक़रार हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने अपनी भूल का इक़रार किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

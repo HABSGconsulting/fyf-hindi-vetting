@@ -1,0 +1,44 @@
+{
+  "id": "javab-dena",
+  "kind": "phrase",
+  "lemma": "जवाब देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "जवाब देना",
+    "hab_m": "जवाब देता",
+    "hab_f": "जवाब देती",
+    "hab_pl": "जवाब देते",
+    "past_m": "जवाब दिया",
+    "past_f": "जवाब दी",
+    "past_pl": "जवाब दिए",
+    "sub": "जवाब दें",
+    "imp_fam": "जवाब दो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उत्तर देना",
+      "to": [
+        "उत्तर देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक के प्रश्न का जवाब दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक से लिखित जवाब लें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

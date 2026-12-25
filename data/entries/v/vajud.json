@@ -1,0 +1,35 @@
+{
+  "id": "vajud",
+  "kind": "word",
+  "lemma": "वजूद",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अस्तित्व",
+      "to": [
+        "अस्तित्व",
+        "सत्ता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी का वजूद नहीं था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "dava-dukan",
+  "kind": "phrase",
+  "lemma": "दवा दुकान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as औषधि भंडार",
+      "to": [
+        "औषधि भंडार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पास में दवा दुकान है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दवा महँगी हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

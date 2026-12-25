@@ -1,0 +1,36 @@
+{
+  "id": "anukulan",
+  "kind": "word",
+  "lemma": "अनुकूलन",
+  "origin": "indic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुधार",
+      "to": [
+        "सुधार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ अनुकूलन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

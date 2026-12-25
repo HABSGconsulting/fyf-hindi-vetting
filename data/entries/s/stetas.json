@@ -1,0 +1,45 @@
+{
+  "id": "stetas",
+  "kind": "word",
+  "lemma": "स्टेटस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्थिति",
+      "to": [
+        "स्थिति",
+        "दशा"
+      ],
+      "english_gloss": {
+        "text": "Status",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "सिंबल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपने आवेदन का स्टेटस देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महँगी गाड़ी स्टेटस सिंबल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "savar",
+  "kind": "word",
+  "lemma": "सवार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आरूढ़",
+      "to": [
+        "आरूढ़"
+      ],
+      "not_within": [
+        "दोपहिया सवार",
+        "धुन सवार होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह घोड़े पर सवार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दोपहिया सवार ने शिरस्त्राण पहना।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

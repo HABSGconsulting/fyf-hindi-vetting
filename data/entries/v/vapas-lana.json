@@ -1,0 +1,51 @@
+{
+  "id": "vapas-lana",
+  "kind": "phrase",
+  "lemma": "वापस लाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस लाना",
+    "x_fpyljl": "वापस लाने",
+    "hab_m": "वापस लाता",
+    "hab_f": "वापस लाती",
+    "hab_pl": "वापस लाते",
+    "past_m": "वापस लाया",
+    "past_f": "वापस लाई",
+    "past_pl": "वापस लाए",
+    "x_ptetbn": "वापस लाईं",
+    "sub": "वापस लाएँ",
+    "imp_fam": "वापस लाओ",
+    "x_dxheff": "वापस लाएगा",
+    "x_kejvkh": "वापस लाएगी",
+    "x_bbyxfk": "वापस लाएँगे",
+    "x_zpkded": "वापस लाएँगी",
+    "x_hqgmku": "वापस लाकर",
+    "x_slyyfy": "वापस ला"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः लाना",
+      "to": [
+        "पुनः लाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उधार दी गई पुस्तक वापस लाना न भूलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

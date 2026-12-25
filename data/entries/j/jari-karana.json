@@ -1,0 +1,76 @@
+{
+  "id": "jari-karana",
+  "kind": "phrase",
+  "lemma": "जारी करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "जारी करना",
+    "hab_m": "जारी करता",
+    "hab_f": "जारी करती",
+    "hab_pl": "जारी करते",
+    "past_m": "जारी किया",
+    "past_f": "जारी की",
+    "past_pl": "जारी किए",
+    "sub": "जारी करें",
+    "imp_fam": "जारी करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as निर्गत करना",
+      "to": [
+        "निर्गत करना",
+        "निकालना"
+      ],
+      "earlier": [
+        "आदेश",
+        "परिपत्र",
+        "अधिसूचना",
+        "नोटिस",
+        "निर्देश"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "verb",
+      "meaning": "verb, as प्रकाशित करना",
+      "to": [
+        "प्रकाशित करना"
+      ],
+      "earlier": [
+        "आँकड़े",
+        "आँकड़ा",
+        "आंकड़े",
+        "रिपोर्ट",
+        "विज्ञप्ति",
+        "सूचकांक",
+        "मार्गदर्शन",
+        "अनुमान",
+        "सूची",
+        "पुस्तक",
+        "किताब"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सरकार ने आदेश जारी करना तय किया।",
+      "sense": "s1"
+    },
+    {
+      "text": "विभाग की रिपोर्ट जारी करना तय है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

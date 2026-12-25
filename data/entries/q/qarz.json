@@ -1,0 +1,48 @@
+{
+  "id": "qarz",
+  "kind": "word",
+  "lemma": "क़र्ज़",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ऋण",
+      "to": [
+        "ऋण",
+        "उधार"
+      ],
+      "not_within": [
+        "क़र्ज़ लेना",
+        "क़र्ज़ लेता",
+        "क़र्ज़ लेती",
+        "क़र्ज़ लेते",
+        "क़र्ज़ लिया",
+        "क़र्ज़ ली",
+        "क़र्ज़ लिए",
+        "क़र्ज़ लें",
+        "क़र्ज़ लो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगा क़र्ज़ पहले चुकाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घर के लिए क़र्ज़ लेना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

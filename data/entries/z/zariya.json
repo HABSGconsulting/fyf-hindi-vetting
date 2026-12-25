@@ -1,0 +1,40 @@
+{
+  "id": "zariya",
+  "kind": "word",
+  "lemma": "ज़रिया",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as साधन",
+      "to": [
+        "साधन",
+        "माध्यम"
+      ],
+      "not_within": [
+        "रोज़ी का ज़रिया"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आय का दूसरा ज़रिया रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खेती ही रोज़ी का ज़रिया है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

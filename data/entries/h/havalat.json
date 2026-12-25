@@ -1,0 +1,34 @@
+{
+  "id": "havalat",
+  "kind": "word",
+  "lemma": "हवालात",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बंदीगृह",
+      "to": [
+        "बंदीगृह"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे रात भर हवालात में रखा गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

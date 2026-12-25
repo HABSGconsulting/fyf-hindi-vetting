@@ -1,0 +1,36 @@
+{
+  "id": "saraparasti",
+  "kind": "word",
+  "lemma": "सरपरस्ती",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संरक्षण",
+      "to": [
+        "संरक्षण",
+        "आश्रय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने चाचा की सरपरस्ती में काम सीखा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

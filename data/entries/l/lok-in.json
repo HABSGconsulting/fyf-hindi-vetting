@@ -1,0 +1,45 @@
+{
+  "id": "lok-in",
+  "kind": "phrase",
+  "lemma": "लॉक-इन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनिवार्य रोक-अवधि",
+      "to": [
+        "अनिवार्य रोक-अवधि"
+      ],
+      "english_gloss": {
+        "text": "Lock-in",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "लॉक-इन अवधि"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "तीन वर्ष का लॉक-इन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस योजना की लॉक-इन अवधि तीन वर्ष है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

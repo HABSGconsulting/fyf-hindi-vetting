@@ -1,0 +1,39 @@
+{
+  "id": "divar",
+  "kind": "word",
+  "lemma": "दीवार",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भित्ति",
+      "to": [
+        "भित्ति",
+        "भीत"
+      ],
+      "english_gloss": {
+        "text": "Wall",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "दीवार में दरार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

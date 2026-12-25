@@ -1,0 +1,34 @@
+{
+  "id": "khvab-men-bhi",
+  "kind": "phrase",
+  "lemma": "ख़्वाब में भी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as कल्पना में भी",
+      "to": [
+        "कल्पना में भी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मैंने ख़्वाब में भी ऐसा नहीं सोचा था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसका ख़्वाब अपना घर बनाना है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

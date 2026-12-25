@@ -1,0 +1,39 @@
+{
+  "id": "parcha",
+  "kind": "word",
+  "lemma": "पर्चा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पत्रक",
+      "to": [
+        "पत्रक",
+        "पत्र"
+      ],
+      "not_within": [
+        "चुनाव पर्चा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पर्चा पर शुल्क लिखा था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उम्मीदवार ने चुनाव पर्चा भरा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

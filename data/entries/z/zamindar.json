@@ -1,0 +1,37 @@
+{
+  "id": "zamindar",
+  "kind": "word",
+  "lemma": "ज़मींदार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भूस्वामी",
+      "to": [
+        "भूस्वामी",
+        "भूमिधर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़मींदार के पास खेत थे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

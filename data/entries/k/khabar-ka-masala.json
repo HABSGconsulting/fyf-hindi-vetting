@@ -1,0 +1,35 @@
+{
+  "id": "khabar-ka-masala",
+  "kind": "phrase",
+  "lemma": "खबर का मसाला",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समाचार की सामग्री",
+      "to": [
+        "समाचार की सामग्री"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अखबार को खबर का मसाला मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

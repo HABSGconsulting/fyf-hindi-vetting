@@ -1,0 +1,38 @@
+{
+  "id": "sabr-ka-bandh",
+  "kind": "phrase",
+  "lemma": "सब्र का बाँध",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as धैर्य की सीमा",
+      "to": [
+        "धैर्य की सीमा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेशकों के सब्र का बाँध टूटा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सब्र रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

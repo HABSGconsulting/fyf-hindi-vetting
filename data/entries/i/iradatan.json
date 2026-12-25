@@ -1,0 +1,32 @@
+{
+  "id": "iradatan",
+  "kind": "word",
+  "lemma": "इरादतन",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as जान-बूझकर",
+      "to": [
+        "जान-बूझकर",
+        "सोच-समझकर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने इरादतन ग़लत सूचना नहीं दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

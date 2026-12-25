@@ -1,0 +1,33 @@
+{
+  "id": "paidavar",
+  "kind": "word",
+  "lemma": "पैदावार",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपज",
+      "to": [
+        "उपज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस साल गेहूँ की पैदावार अच्छी रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

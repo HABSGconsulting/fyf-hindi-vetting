@@ -1,0 +1,32 @@
+{
+  "id": "namumakin",
+  "kind": "word",
+  "lemma": "नामुमकिन",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as असंभव",
+      "to": [
+        "असंभव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इतना लाभ नामुमकिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

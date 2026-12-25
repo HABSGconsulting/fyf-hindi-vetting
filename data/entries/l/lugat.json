@@ -1,0 +1,33 @@
+{
+  "id": "lugat",
+  "kind": "word",
+  "lemma": "लुग़त",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शब्दकोश",
+      "to": [
+        "शब्दकोश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस शब्द का अर्थ लुग़त में देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

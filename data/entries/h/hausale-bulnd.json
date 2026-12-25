@@ -1,0 +1,34 @@
+{
+  "id": "hausale-bulnd",
+  "kind": "phrase",
+  "lemma": "हौसले बुलंद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as मनोबल ऊँचा",
+      "to": [
+        "मनोबल ऊँचा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जीत से दल के हौसले बुलंद हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने बुलंद स्वर में घोषणा की।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

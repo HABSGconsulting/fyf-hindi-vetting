@@ -1,0 +1,52 @@
+{
+  "id": "aadat",
+  "kind": "word",
+  "lemma": "आदत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बान",
+      "to": [
+        "बान",
+        "स्वभाव",
+        "अभ्यास"
+      ],
+      "not_within": [
+        "आदत डालना",
+        "आदत डालता",
+        "आदत डालती",
+        "आदत डालते",
+        "आदत डाला",
+        "आदत डाली",
+        "आदत डाले",
+        "आदत डालें",
+        "आदत डालो",
+        "आदत से मजबूर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह आदत अच्छी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बचत की आदत डालें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

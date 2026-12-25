@@ -1,0 +1,37 @@
+{
+  "id": "ravaiya",
+  "kind": "word",
+  "lemma": "रवैया",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दृष्टिकोण",
+      "to": [
+        "दृष्टिकोण",
+        "मनोवृत्ति",
+        "आचरण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक का रवैया बदला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

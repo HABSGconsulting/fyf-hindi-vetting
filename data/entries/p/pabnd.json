@@ -1,0 +1,36 @@
+{
+  "id": "pabnd",
+  "kind": "word",
+  "lemma": "पाबंद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as बाध्य",
+      "to": [
+        "बाध्य"
+      ],
+      "not_within": [
+        "समय का पाबंद"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर सदस्य नियम मानने को पाबंद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हमारे शिक्षक समय का पाबंद व्यक्ति हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "egzit",
+  "kind": "word",
+  "lemma": "एग्ज़िट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निकासी",
+      "to": [
+        "निकासी",
+        "बाहर निकलना"
+      ],
+      "english_gloss": {
+        "text": "Exit",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ एग्ज़िट देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "slash_list"
+    ]
+  }
+}

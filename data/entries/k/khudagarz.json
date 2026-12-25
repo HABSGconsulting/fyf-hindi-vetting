@@ -1,0 +1,32 @@
+{
+  "id": "khudagarz",
+  "kind": "word",
+  "lemma": "ख़ुदग़र्ज़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वार्थी",
+      "to": [
+        "स्वार्थी",
+        "आत्मकेंद्रित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ख़ुदग़र्ज़ सलाह से बचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

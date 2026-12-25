@@ -1,0 +1,35 @@
+{
+  "id": "mejaban",
+  "kind": "word",
+  "lemma": "मेजबान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आयोजक",
+      "to": [
+        "आयोजक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ मेजबान देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

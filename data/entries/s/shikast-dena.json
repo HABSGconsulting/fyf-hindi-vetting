@@ -1,0 +1,38 @@
+{
+  "id": "shikast-dena",
+  "kind": "phrase",
+  "lemma": "शिकस्त देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "शिकस्त देना",
+    "past_f": "शिकस्त दी",
+    "x_kttjgc": "शिकस्त देकर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पराजित करना",
+      "to": [
+        "पराजित करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने अनुभवी खिलाड़ी को शिकस्त दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दल को पहली बार शिकस्त मिली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

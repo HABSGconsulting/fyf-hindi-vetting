@@ -1,0 +1,41 @@
+{
+  "id": "zarurat-par",
+  "kind": "phrase",
+  "lemma": "ज़रूरत पड़",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "ज़रूरत पड़ती",
+    "ज़रूरत पड़ी"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आवश्यकता पड़",
+      "to": [
+        "आवश्यकता पड़",
+        "काम पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अचानक पैसों की ज़रूरत पड़ सकती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर परिवार की ज़रूरत अलग है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

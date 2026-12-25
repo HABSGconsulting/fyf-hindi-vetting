@@ -1,0 +1,33 @@
+{
+  "id": "vaqt-par",
+  "kind": "phrase",
+  "lemma": "वक़्त पर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as समय पर",
+      "to": [
+        "समय पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किश्त वक़्त पर भरें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वक़्त बदल चुका है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

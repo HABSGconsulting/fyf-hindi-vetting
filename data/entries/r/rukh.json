@@ -1,0 +1,48 @@
+{
+  "id": "rukh",
+  "kind": "word",
+  "lemma": "रुख़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दृष्टिकोण",
+      "to": [
+        "दृष्टिकोण",
+        "झुकाव",
+        "दिशा"
+      ],
+      "not_within": [
+        "रुख़ करना",
+        "ओर रुख़ करना",
+        "ओर रुख़ करने",
+        "ओर रुख़ करता",
+        "ओर रुख़ करती",
+        "ओर रुख़ करते",
+        "ओर रुख़ किया",
+        "ओर रुख़ करें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक का रुख़ बदल गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने विदेश का रुख़ करना चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "der-rat",
+  "kind": "phrase",
+  "lemma": "देर रात",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as बहुत रात गए",
+      "to": [
+        "बहुत रात गए"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "संदेश देर रात आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

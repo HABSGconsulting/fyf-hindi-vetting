@@ -1,0 +1,43 @@
+{
+  "id": "bes",
+  "kind": "word",
+  "lemma": "बेस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आधार",
+      "to": [
+        "आधार"
+      ],
+      "english_gloss": {
+        "text": "Base",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "बेस रेट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर का बेस बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बेस रेट से ऋण महँगा हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

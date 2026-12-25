@@ -1,0 +1,37 @@
+{
+  "id": "ghate-ka-sauda",
+  "kind": "phrase",
+  "lemma": "घाटे का सौदा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हानिकारक व्यवहार",
+      "to": [
+        "हानिकारक व्यवहार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिना समझे निवेश घाटे का सौदा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर सौदा लिखकर रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "jurmana",
+  "kind": "word",
+  "lemma": "जुर्माना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अर्थदंड",
+      "to": [
+        "अर्थदंड",
+        "शास्ति"
+      ],
+      "not_within": [
+        "जुर्माना भरना",
+        "जुर्माना लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "देरी पर जुर्माना लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "देर हुई तो जुर्माना भरना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

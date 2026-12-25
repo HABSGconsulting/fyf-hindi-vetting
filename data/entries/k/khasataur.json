@@ -1,0 +1,32 @@
+{
+  "id": "khasataur",
+  "kind": "word",
+  "lemma": "ख़ासतौर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as विशेष रूप से",
+      "to": [
+        "विशेष रूप से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ ख़ासतौर देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

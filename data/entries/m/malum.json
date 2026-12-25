@@ -1,0 +1,32 @@
+{
+  "id": "malum",
+  "kind": "word",
+  "lemma": "मालूम",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as ज्ञात",
+      "to": [
+        "ज्ञात",
+        "विदित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "क्या आपको शुल्क मालूम है?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": "badalane-laga",
+  "kind": "phrase",
+  "lemma": "बदलने लगा",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_zggqrp": "बदलने लगा",
+    "x_umkvpc": "बदलने लगी",
+    "x_mqbbbv": "बदलने लगे"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित होने लगा",
+      "to": [
+        "परिवर्तित होने लगा"
+      ],
+      "not_earlier": [
+        "ने",
+        "को",
+        "इसे",
+        "उसे",
+        "इन्हें",
+        "उन्हें"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित करने लगा",
+      "to": [
+        "परिवर्तित करने लगा"
+      ],
+      "earlier": [
+        "ने",
+        "को",
+        "इसे",
+        "उसे",
+        "इन्हें",
+        "उन्हें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शाम होते ही मौसम बदलने लगा।",
+      "sense": "s1"
+    },
+    {
+      "text": "वे हर बात को बदलने लगे।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [
+    "नीति में बदल आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

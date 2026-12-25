@@ -1,0 +1,36 @@
+{
+  "id": "shiknja",
+  "kind": "word",
+  "lemma": "शिकंजा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जकड़",
+      "to": [
+        "जकड़",
+        "पाश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण का शिकंजा कसता गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

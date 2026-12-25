@@ -1,0 +1,35 @@
+{
+  "id": "shikayat-peti",
+  "kind": "phrase",
+  "lemma": "शिकायत पेटी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिवाद-पेटिका",
+      "to": [
+        "परिवाद-पेटिका"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शाखा में शिकायत पेटी रखी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक की शिकायत दर्ज हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

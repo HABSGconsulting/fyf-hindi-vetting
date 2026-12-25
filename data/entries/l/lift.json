@@ -1,0 +1,47 @@
+{
+  "id": "lift",
+  "kind": "word",
+  "lemma": "लिफ़्ट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्थापक",
+      "to": [
+        "उत्थापक"
+      ],
+      "english_gloss": {
+        "text": "Lift",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "लिफ़्ट देना",
+        "लिफ़्ट दी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लिफ़्ट बंद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पड़ोसी ने मुझे लिफ़्ट दी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "malagari",
+  "kind": "word",
+  "lemma": "मालगाड़ी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "variants": [
+    "माल ढुलाई"
+  ],
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भार-गाड़ी",
+      "to": [
+        "भार-गाड़ी",
+        "वस्तु-परिवहन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "माल ढुलाई महँगी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

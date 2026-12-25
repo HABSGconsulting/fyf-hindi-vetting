@@ -1,0 +1,51 @@
+{
+  "id": "vapas-dena",
+  "kind": "phrase",
+  "lemma": "वापस देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस देना",
+    "x_rlmnly": "वापस देने",
+    "hab_m": "वापस देता",
+    "hab_f": "वापस देती",
+    "hab_pl": "वापस देते",
+    "past_m": "वापस दिया",
+    "past_f": "वापस दी",
+    "past_pl": "वापस दिए",
+    "x_ahiwkq": "वापस दीं",
+    "sub": "वापस दें",
+    "imp_fam": "वापस दो",
+    "x_byptny": "वापस देगा",
+    "x_tjjgbc": "वापस देगी",
+    "x_sqfqji": "वापस देंगे",
+    "x_kuslkz": "वापस देंगी",
+    "x_njuwwv": "वापस देकर",
+    "x_uytpid": "वापस दे"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लौटाना",
+      "to": [
+        "लौटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उधार वापस देना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

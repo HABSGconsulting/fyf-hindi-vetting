@@ -1,0 +1,37 @@
+{
+  "id": "raishanal",
+  "kind": "word",
+  "lemma": "रैशनल",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as तर्कसंगत",
+      "to": [
+        "तर्कसंगत",
+        "विवेकशील"
+      ],
+      "english_gloss": {
+        "text": "Rational",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "रैशनल निवेशक घबराता नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "raqam",
+  "kind": "word",
+  "lemma": "रक़म",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "रकमें"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as राशि",
+      "to": [
+        "राशि",
+        "धनराशि"
+      ],
+      "not_within": [
+        "रक़म दोगुनी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पूरी रक़म एक साथ न लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रक़म दोगुनी होने का दावा परखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

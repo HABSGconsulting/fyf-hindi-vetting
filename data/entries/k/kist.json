@@ -1,0 +1,45 @@
+{
+  "id": "kist",
+  "kind": "word",
+  "lemma": "किस्त",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "variants": [
+    "किश्त"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाग-भुगतान",
+      "to": [
+        "भाग-भुगतान",
+        "अंशिका"
+      ],
+      "not_within": [
+        "किस्त चूकना",
+        "किस्तों पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बीमे की किस्त भर दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किस्त चूकना साख घटाता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

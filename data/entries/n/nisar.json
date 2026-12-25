@@ -1,0 +1,31 @@
+{
+  "id": "nisar",
+  "kind": "word",
+  "lemma": "निसार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as न्योछावर",
+      "to": [
+        "न्योछावर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सैनिक देश पर निसार हो गए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

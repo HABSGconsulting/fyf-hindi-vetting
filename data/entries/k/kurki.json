@@ -1,0 +1,43 @@
+{
+  "id": "kurki",
+  "kind": "word",
+  "lemma": "कुर्की",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संपत्ति-अधिग्रहण",
+      "to": [
+        "संपत्ति-अधिग्रहण",
+        "आसंजन"
+      ],
+      "not_within": [
+        "कुर्की आदेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बकाया पर कुर्की हो सकती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बकाया पर कुर्की आदेश निकला।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

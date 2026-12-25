@@ -1,0 +1,45 @@
+{
+  "id": "aaiipio",
+  "kind": "word",
+  "lemma": "आईपीओ",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "आईपीओों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रथम सार्वजनिक निर्गम",
+      "to": [
+        "प्रथम सार्वजनिक निर्गम",
+        "आरंभिक लोक-प्रस्ताव"
+      ],
+      "english_gloss": {
+        "text": "IPO",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "आईपीओ में आवेदन किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

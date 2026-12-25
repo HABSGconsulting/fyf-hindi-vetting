@@ -1,0 +1,41 @@
+{
+  "id": "intaqal",
+  "kind": "word",
+  "lemma": "इंतक़ाल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as देहांत",
+      "to": [
+        "देहांत",
+        "निधन"
+      ],
+      "not_within": [
+        "इंतक़ाल दर्ज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कवि का इंतक़ाल पिछले महीने हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पटवारी ने भूमि का इंतक़ाल दर्ज किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

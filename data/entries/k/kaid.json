@@ -1,0 +1,56 @@
+{
+  "id": "kaid",
+  "kind": "word",
+  "lemma": "कैद",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कारावास",
+      "to": [
+        "कारावास",
+        "बंदीगृह"
+      ],
+      "before": [
+        "की"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "adjective",
+      "meaning": "adjective, as बँधा",
+      "to": [
+        "बँधा",
+        "अवरुद्ध"
+      ],
+      "not_before": [
+        "की"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे दो साल की कैद हुई।",
+      "sense": "s1"
+    },
+    {
+      "text": "पैसा पाँच साल के लिए कैद रहता है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "kharab-ho",
+  "kind": "phrase",
+  "lemma": "ख़राब हो",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_animts": "ख़राब हो",
+    "x_ptvvwx": "ख़राब हुआ",
+    "x_pyxurv": "ख़राब करना",
+    "x_ltfbwm": "ख़राब कर",
+    "x_qadwiu": "ख़राब होता",
+    "x_jjbgso": "ख़राब होती",
+    "x_ywqyei": "ख़राब होते",
+    "x_ozprgq": "ख़राब हुई",
+    "x_cvknfl": "ख़राब हुए",
+    "x_rvhedi": "ख़राब करता",
+    "x_jshydy": "ख़राब करती",
+    "x_oqlwko": "ख़राब करते",
+    "x_tqozho": "ख़राब किया",
+    "x_qwmzkd": "ख़राब करें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बिगड़",
+      "to": [
+        "बिगड़",
+        "क्षतिग्रस्त होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक भूल से लेखा ख़राब हो सकता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

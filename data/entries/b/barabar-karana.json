@@ -1,0 +1,34 @@
+{
+  "id": "barabar-karana",
+  "kind": "phrase",
+  "lemma": "बराबर करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as चुकता करना",
+      "to": [
+        "चुकता करना",
+        "समतल करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने पुराना हिसाब बराबर करना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दोनों दरें बराबर हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

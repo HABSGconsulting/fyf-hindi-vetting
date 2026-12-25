@@ -1,0 +1,37 @@
+{
+  "id": "mana-karana",
+  "kind": "phrase",
+  "lemma": "मना करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मना करना",
+    "past_m": "मना किया",
+    "x_gntdme": "मना कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अस्वीकार करना",
+      "to": [
+        "अस्वीकार करना",
+        "निषेध करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने ऋण देने से मना किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

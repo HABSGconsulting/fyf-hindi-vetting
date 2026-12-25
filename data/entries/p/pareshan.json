@@ -1,0 +1,44 @@
+{
+  "id": "pareshan",
+  "kind": "word",
+  "lemma": "परेशान",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as चिंतित",
+      "to": [
+        "चिंतित",
+        "व्याकुल"
+      ],
+      "not_within": [
+        "परेशान करना",
+        "परेशान करता",
+        "परेशान करती",
+        "परेशान करते",
+        "परेशान किया",
+        "परेशान करें",
+        "परेशान करो",
+        "परेशान कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह किश्त से परेशान है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बार-बार परेशान करना उत्पीड़न है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

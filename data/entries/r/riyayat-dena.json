@@ -1,0 +1,33 @@
+{
+  "id": "riyayat-dena",
+  "kind": "phrase",
+  "lemma": "रियायत देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as छूट देना",
+      "to": [
+        "छूट देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सरकार बुज़ुर्गों को रियायत देना चाहती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वरिष्ठ नागरिकों को रियायत मिलती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

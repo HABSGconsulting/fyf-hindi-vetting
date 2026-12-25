@@ -1,0 +1,37 @@
+{
+  "id": "sheyaraholdar-ikviti",
+  "kind": "phrase",
+  "lemma": "शेयरहोल्डर इक्विटी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंशधारक पूँजी",
+      "to": [
+        "अंशधारक पूँजी"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "शेयरहोल्डर इक्विटी तुलन-पत्र में दिखती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इक्विटी में जोखिम अधिक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "nigah-rakhana",
+  "kind": "phrase",
+  "lemma": "निगाह रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "निगाह रखें",
+    "निगाह रखता",
+    "निगाह रखती",
+    "निगाह रखते"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as ध्यान रखना",
+      "to": [
+        "ध्यान रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपने खाते पर निगाह रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेशकों की निगाह इस निर्णय पर है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

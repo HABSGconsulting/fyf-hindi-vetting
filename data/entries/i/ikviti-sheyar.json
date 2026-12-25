@@ -1,0 +1,43 @@
+{
+  "id": "ikviti-sheyar",
+  "kind": "phrase",
+  "lemma": "इक्विटी शेयर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "इक्विटी अंश"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as साम्य अंश",
+      "to": [
+        "साम्य अंश"
+      ],
+      "english_gloss": {
+        "text": "Equity Share",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "हर इक्विटी शेयर पर एक मत मिलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

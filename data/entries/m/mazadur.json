@@ -1,0 +1,35 @@
+{
+  "id": "mazadur",
+  "kind": "word",
+  "lemma": "मज़दूर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as श्रमिक",
+      "to": [
+        "श्रमिक",
+        "कामगार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मज़दूर को पूरा पारिश्रमिक मिले।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

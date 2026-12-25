@@ -1,0 +1,32 @@
+{
+  "id": "gustakh",
+  "kind": "word",
+  "lemma": "गुस्ताख़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as ढीठ",
+      "to": [
+        "ढीठ",
+        "अशिष्ट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गुस्ताख़ उत्तर से सब चौंके।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hukm-dena",
+  "kind": "phrase",
+  "lemma": "हुक्म देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आदेश देना",
+      "to": [
+        "आदेश देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अधिकारी ने जाँच का हुक्म देना ठीक समझा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत का हुक्म मानें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

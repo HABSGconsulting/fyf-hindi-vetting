@@ -1,0 +1,41 @@
+{
+  "id": "tarm-inshyorens",
+  "kind": "phrase",
+  "lemma": "टर्म इंश्योरेंस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सावधि जीवन सुरक्षा-अनुबंध",
+      "to": [
+        "सावधि जीवन सुरक्षा-अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Term Insurance",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "टर्म इंश्योरेंस सस्ता होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

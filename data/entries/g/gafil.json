@@ -1,0 +1,32 @@
+{
+  "id": "gafil",
+  "kind": "word",
+  "lemma": "ग़ाफ़िल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as असावधान",
+      "to": [
+        "असावधान",
+        "बेसुध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेशक जोखिम से ग़ाफ़िल न रहे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

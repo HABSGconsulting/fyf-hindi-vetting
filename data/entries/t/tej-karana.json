@@ -1,0 +1,38 @@
+{
+  "id": "tej-karana",
+  "kind": "phrase",
+  "lemma": "तेज करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बढ़ाना",
+      "to": [
+        "बढ़ाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी ने काम तेज करना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गिरावट तेज रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "phyuchars",
+  "kind": "word",
+  "lemma": "फ्यूचर्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भावी अनुबंध",
+      "to": [
+        "भावी अनुबंध",
+        "भविष्य अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Futures",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "इंडेक्स फ्यूचर्स",
+        "फ्यूचर्स अनुबंध",
+        "फ्यूचर्स अनुबंधों"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "फ्यूचर्स में मार्जिन लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इंडेक्स फ्यूचर्स में जोखिम ऊँचा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

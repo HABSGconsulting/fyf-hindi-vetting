@@ -1,0 +1,37 @@
+{
+  "id": "mushkil",
+  "kind": "word",
+  "lemma": "मुश्किल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कठिन",
+      "to": [
+        "कठिन",
+        "दुष्कर"
+      ],
+      "not_within": [
+        "मुश्किल में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हिसाब रखना मुश्किल नहीं है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह मुश्किल में है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

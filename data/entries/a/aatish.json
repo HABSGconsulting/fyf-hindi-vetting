@@ -1,0 +1,36 @@
+{
+  "id": "aatish",
+  "kind": "word",
+  "lemma": "आतिश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अग्नि",
+      "to": [
+        "अग्नि",
+        "ज्वाला"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कविता में आतिश शब्द आया है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

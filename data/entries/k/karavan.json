@@ -1,0 +1,40 @@
+{
+  "id": "karavan",
+  "kind": "word",
+  "lemma": "कारवाँ",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "कारवाँों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दल",
+      "to": [
+        "दल",
+        "जत्था"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यात्रियों का कारवाँ आगे बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

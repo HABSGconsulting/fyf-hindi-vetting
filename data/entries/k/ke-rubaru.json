@@ -1,0 +1,31 @@
+{
+  "id": "ke-rubaru",
+  "kind": "phrase",
+  "lemma": "के रूबरू",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as के सम्मुख",
+      "to": [
+        "के सम्मुख"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह जनता के रूबरू आए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

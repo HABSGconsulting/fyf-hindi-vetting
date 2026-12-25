@@ -1,0 +1,42 @@
+{
+  "id": "guftagu",
+  "kind": "word",
+  "lemma": "गुफ़्तगू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "f",
+  "variants": [
+    "गुफ़्तगूें",
+    "गुफ़्तगूों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वार्तालाप",
+      "to": [
+        "वार्तालाप",
+        "बातचीत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों में लंबी गुफ़्तगू हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

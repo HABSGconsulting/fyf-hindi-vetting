@@ -1,0 +1,40 @@
+{
+  "id": "haindal-karen",
+  "kind": "phrase",
+  "lemma": "हैंडल करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_zolwne": "हैंडल करें",
+    "x_yytpvs": "हैंडल करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सँभालें",
+      "to": [
+        "सँभालें"
+      ],
+      "english_gloss": {
+        "text": "Handle",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "गिरावट को धैर्य से हैंडल करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

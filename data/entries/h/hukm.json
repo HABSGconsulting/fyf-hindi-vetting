@@ -1,0 +1,40 @@
+{
+  "id": "hukm",
+  "kind": "word",
+  "lemma": "हुक्म",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आदेश",
+      "to": [
+        "आदेश",
+        "आज्ञा"
+      ],
+      "not_within": [
+        "हुक्म देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ हुक्म देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अधिकारी ने जाँच का हुक्म देना ठीक समझा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

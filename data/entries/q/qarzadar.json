@@ -1,0 +1,35 @@
+{
+  "id": "qarzadar",
+  "kind": "word",
+  "lemma": "क़र्ज़दार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ऋणी",
+      "to": [
+        "ऋणी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "क़र्ज़दार समय पर किश्त भरे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महँगा क़र्ज़ पहले चुकाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

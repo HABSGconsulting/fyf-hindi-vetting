@@ -1,0 +1,42 @@
+{
+  "id": "nigah",
+  "kind": "word",
+  "lemma": "निगाह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दृष्टि",
+      "to": [
+        "दृष्टि"
+      ],
+      "not_within": [
+        "निगाह रखना",
+        "निगाह रखें",
+        "निगाह रखता",
+        "निगाह रखती",
+        "निगाह रखते"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेशकों की निगाह इस निर्णय पर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपने खाते पर निगाह रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

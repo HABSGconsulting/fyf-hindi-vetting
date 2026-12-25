@@ -1,0 +1,39 @@
+{
+  "id": "shortaphol",
+  "kind": "word",
+  "lemma": "शॉर्टफॉल",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as न्यूनता",
+      "to": [
+        "न्यूनता"
+      ],
+      "english_gloss": {
+        "text": "Shortfall",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "लक्ष्य में शॉर्टफॉल रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

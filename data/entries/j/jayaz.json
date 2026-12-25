@@ -1,0 +1,32 @@
+{
+  "id": "jayaz",
+  "kind": "word",
+  "lemma": "जायज़",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उचित",
+      "to": [
+        "उचित",
+        "वैध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह शुल्क जायज़ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

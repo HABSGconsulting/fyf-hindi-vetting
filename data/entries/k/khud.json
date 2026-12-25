@@ -1,0 +1,38 @@
+{
+  "id": "khud",
+  "kind": "word",
+  "lemma": "ख़ुद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as स्वयं",
+      "to": [
+        "स्वयं",
+        "आप"
+      ],
+      "not_within": [
+        "ख़ुद-ब-ख़ुद",
+        "ख़ुद ब ख़ुद"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपना हिसाब ख़ुद रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किस्त ख़ुद-ब-ख़ुद कट जाती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

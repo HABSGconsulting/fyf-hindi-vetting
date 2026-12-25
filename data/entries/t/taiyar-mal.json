@@ -1,0 +1,33 @@
+{
+  "id": "taiyar-mal",
+  "kind": "phrase",
+  "lemma": "तैयार माल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निर्मित वस्तु",
+      "to": [
+        "निर्मित वस्तु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तैयार माल गोदाम में है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह जोखिम को तैयार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

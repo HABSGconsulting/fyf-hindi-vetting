@@ -1,0 +1,32 @@
+{
+  "id": "sanasanikhez",
+  "kind": "word",
+  "lemma": "सनसनीख़ेज़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as चौंकाने वाला",
+      "to": [
+        "चौंकाने वाला"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सनसनीख़ेज़ शीर्षक से बचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

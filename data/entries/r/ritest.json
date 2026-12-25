@@ -1,0 +1,40 @@
+{
+  "id": "ritest",
+  "kind": "word",
+  "lemma": "रीटेस्ट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुनः परीक्षण",
+      "to": [
+        "पुनः परीक्षण",
+        "पुनर्परीक्षा"
+      ],
+      "english_gloss": {
+        "text": "Retest",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव ने स्तर का रीटेस्ट किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

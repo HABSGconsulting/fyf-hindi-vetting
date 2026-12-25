@@ -1,0 +1,34 @@
+{
+  "id": "aaramagah",
+  "kind": "word",
+  "lemma": "आरामगाह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विश्राम-स्थल",
+      "to": [
+        "विश्राम-स्थल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यात्रियों के लिए आरामगाह बनी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

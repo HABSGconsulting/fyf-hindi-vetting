@@ -1,0 +1,38 @@
+{
+  "id": "tahazib",
+  "kind": "word",
+  "lemma": "तहज़ीब",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सभ्यता",
+      "to": [
+        "सभ्यता",
+        "शिष्टाचार",
+        "शालीनता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह हमारी तहज़ीब है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "asar-parana",
+  "kind": "phrase",
+  "lemma": "असर पड़ना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "असर पड़ना",
+    "hab_m": "असर पड़ता",
+    "hab_f": "असर पड़ती",
+    "hab_pl": "असर पड़ते",
+    "past_m": "असर पड़ा",
+    "past_f": "असर पड़ी",
+    "past_pl": "असर पड़े",
+    "sub": "असर पड़ें",
+    "imp_fam": "असर पड़ो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रभाव पड़ना",
+      "to": [
+        "प्रभाव पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई का बचत पर असर पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दवा का असर धीमा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

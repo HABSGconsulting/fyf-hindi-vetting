@@ -1,0 +1,43 @@
+{
+  "id": "afasos-karana",
+  "kind": "phrase",
+  "lemma": "अफ़सोस करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "अफ़सोस करना",
+    "hab_m": "अफ़सोस करता",
+    "hab_f": "अफ़सोस करती",
+    "hab_pl": "अफ़सोस करते",
+    "past_m": "अफ़सोस किया",
+    "sub": "अफ़सोस करें",
+    "imp_fam": "अफ़सोस करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as खेद प्रकट करना",
+      "to": [
+        "खेद प्रकट करना",
+        "पछताना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाद में अफ़सोस करना व्यर्थ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे निर्णय पर अफ़सोस है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

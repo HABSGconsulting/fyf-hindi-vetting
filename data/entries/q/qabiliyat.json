@@ -1,0 +1,42 @@
+{
+  "id": "qabiliyat",
+  "kind": "word",
+  "lemma": "क़ाबिलियत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "क़ाबिलीयत"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as योग्यता",
+      "to": [
+        "योग्यता",
+        "क्षमता",
+        "सामर्थ्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपनी क़ाबिलियत बढ़ाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह भरोसे के क़ाबिल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

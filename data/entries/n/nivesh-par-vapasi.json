@@ -1,0 +1,40 @@
+{
+  "id": "nivesh-par-vapasi",
+  "kind": "phrase",
+  "lemma": "निवेश पर वापसी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निवेश पर प्रतिफल",
+      "to": [
+        "निवेश पर प्रतिफल"
+      ],
+      "english_gloss": {
+        "text": "Return",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश पर वापसी घटी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "nishpadan",
+  "kind": "word",
+  "lemma": "निष्पादन",
+  "origin": "indic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as काम पूरा करना",
+      "to": [
+        "काम पूरा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ निष्पादन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "niyat",
+  "kind": "word",
+  "lemma": "नीयत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मनोभाव",
+      "to": [
+        "मनोभाव",
+        "आशय",
+        "अभिप्राय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेचने वाले की नीयत परखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

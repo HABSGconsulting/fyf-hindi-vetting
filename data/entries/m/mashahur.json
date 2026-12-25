@@ -1,0 +1,32 @@
+{
+  "id": "mashahur",
+  "kind": "word",
+  "lemma": "मशहूर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रसिद्ध",
+      "to": [
+        "प्रसिद्ध",
+        "विख्यात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह मशहूर निधि है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

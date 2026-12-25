@@ -1,0 +1,39 @@
+{
+  "id": "nausikhiya",
+  "kind": "word",
+  "lemma": "नौसिखिया",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "नौसिखिए"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नवसिखुआ",
+      "to": [
+        "नवसिखुआ",
+        "अनुभवहीन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नौसिखिया निवेशक जल्दी घबराता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

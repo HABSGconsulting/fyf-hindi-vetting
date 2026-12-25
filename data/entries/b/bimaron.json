@@ -1,0 +1,40 @@
+{
+  "id": "bimaron",
+  "kind": "word",
+  "lemma": "बीमारों",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "बीमार को",
+    "बीमार ने"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रोगियों",
+      "to": [
+        "रोगियों"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बीमार को दवा दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह बीमार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

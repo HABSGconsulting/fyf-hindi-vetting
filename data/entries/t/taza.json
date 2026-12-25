@@ -1,0 +1,64 @@
+{
+  "id": "taza",
+  "kind": "word",
+  "lemma": "ताज़ा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as नवीन",
+      "to": [
+        "नवीन",
+        "नवीनतम"
+      ],
+      "not_after": [
+        "सब्ज़ी",
+        "सब्ज़ियाँ",
+        "फल",
+        "हवा",
+        "दूध",
+        "भोजन",
+        "पानी"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वच्छ",
+      "to": [
+        "स्वच्छ",
+        "सद्यः"
+      ],
+      "after": [
+        "सब्ज़ी",
+        "सब्ज़ियाँ",
+        "फल",
+        "हवा",
+        "दूध",
+        "भोजन",
+        "पानी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ताज़ा आँकड़े देखें।",
+      "sense": "s1"
+    },
+    {
+      "text": "ताज़ा सब्ज़ी लाओ।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

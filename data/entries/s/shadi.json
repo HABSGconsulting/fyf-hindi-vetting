@@ -1,0 +1,41 @@
+{
+  "id": "shadi",
+  "kind": "word",
+  "lemma": "शादी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विवाह",
+      "to": [
+        "विवाह",
+        "ब्याह"
+      ],
+      "not_within": [
+        "शादी का खर्च"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शादी के लिए अलग बचत करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शादी का खर्च पहले आँकें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

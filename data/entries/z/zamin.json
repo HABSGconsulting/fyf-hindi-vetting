@@ -1,0 +1,40 @@
+{
+  "id": "zamin",
+  "kind": "word",
+  "lemma": "ज़मीन",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भूमि",
+      "to": [
+        "भूमि",
+        "धरती"
+      ],
+      "not_after": [
+        "आसमान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव में ज़मीन के भाव बढ़े।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दोनों में ज़मीन आसमान का अंतर है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

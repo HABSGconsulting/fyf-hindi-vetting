@@ -1,0 +1,32 @@
+{
+  "id": "vaqif",
+  "kind": "word",
+  "lemma": "वाक़िफ़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as परिचित",
+      "to": [
+        "परिचित",
+        "जानकार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हम नए नियम से वाक़िफ़ हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

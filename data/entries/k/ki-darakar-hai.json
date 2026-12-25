@@ -1,0 +1,33 @@
+{
+  "id": "ki-darakar-hai",
+  "kind": "phrase",
+  "lemma": "की दरकार है",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as की आवश्यकता है",
+      "to": [
+        "की आवश्यकता है"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अधिक पूँजी की दरकार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उन्हें सहायता दरकार थी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

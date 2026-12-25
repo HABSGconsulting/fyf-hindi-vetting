@@ -1,0 +1,40 @@
+{
+  "id": "jins",
+  "kind": "word",
+  "lemma": "जिंस",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पण्य-वस्तु",
+      "to": [
+        "पण्य-वस्तु",
+        "सामग्री"
+      ],
+      "not_within": [
+        "जिंस विपणि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जिंस के भाव चढ़े।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जिंस विपणि में उतार-चढ़ाव है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

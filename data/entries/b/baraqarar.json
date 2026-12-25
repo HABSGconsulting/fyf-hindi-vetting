@@ -1,0 +1,32 @@
+{
+  "id": "baraqarar",
+  "kind": "word",
+  "lemma": "बरक़रार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as यथावत",
+      "to": [
+        "यथावत",
+        "स्थिर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ब्याज दर बरक़रार रखी गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

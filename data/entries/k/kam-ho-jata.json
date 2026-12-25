@@ -1,0 +1,43 @@
+{
+  "id": "kam-ho-jata",
+  "kind": "phrase",
+  "lemma": "कम हो जाता",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_scrret": "कम हो जाता",
+    "x_paurvg": "कम हो जाती",
+    "x_xziots": "कम हो जाते",
+    "x_vwazho": "कम हो जाएगा",
+    "x_rrflpy": "कम हो जाएगी",
+    "x_hkkvhq": "कम हो गया",
+    "x_mxtymt": "कम हो गई",
+    "x_kfsjjc": "कम हो गए",
+    "x_atzgac": "कम हो जाए"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as घट जाता",
+      "to": [
+        "घट जाता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "समय के साथ शेष अवधि कम हो जाती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

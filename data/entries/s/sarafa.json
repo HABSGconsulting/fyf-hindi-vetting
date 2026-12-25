@@ -1,0 +1,45 @@
+{
+  "id": "sarafa",
+  "kind": "word",
+  "lemma": "सराफ़ा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वर्ण-विपणि",
+      "to": [
+        "स्वर्ण-विपणि",
+        "आभूषण-मंडी"
+      ],
+      "english_gloss": {
+        "text": "Market",
+        "rule": "rare_hindi"
+      },
+      "not_within": [
+        "सराफ़ा बाज़ार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सराफ़ा में भाव चढ़े।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सराफ़ा बाज़ार में भीड़ रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

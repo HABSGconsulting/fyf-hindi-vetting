@@ -1,0 +1,41 @@
+{
+  "id": "sher",
+  "kind": "word",
+  "lemma": "शेर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सिंह",
+      "to": [
+        "सिंह",
+        "केसरी"
+      ],
+      "not_within": [
+        "शेर सुनाया",
+        "शेर सुनाए"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जंगल में शेर दहाड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कवि ने एक शेर सुनाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

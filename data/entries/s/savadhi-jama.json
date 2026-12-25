@@ -1,0 +1,41 @@
+{
+  "id": "savadhi-jama",
+  "kind": "phrase",
+  "lemma": "सावधि जमा",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सावधि निक्षेप",
+      "to": [
+        "सावधि निक्षेप"
+      ],
+      "english_gloss": {
+        "text": "Fixed Deposit",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "सावधि जमा सुरक्षित मानी जाती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक जमा पर ब्याज देता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

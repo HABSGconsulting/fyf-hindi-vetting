@@ -1,0 +1,41 @@
+{
+  "id": "muddat",
+  "kind": "word",
+  "lemma": "मुद्दत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लंबी अवधि",
+      "to": [
+        "लंबी अवधि",
+        "दीर्घकाल"
+      ],
+      "not_within": [
+        "मुद्दत पूरी होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुद्दत बाद धन मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पॉलिसी की मुद्दत पूरी होना बाकी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "tufan",
+  "kind": "word",
+  "lemma": "तूफ़ान",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आँधी",
+      "to": [
+        "आँधी",
+        "झंझावात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि में तूफ़ान आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "chunav-nishan",
+  "kind": "phrase",
+  "lemma": "चुनाव निशान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चुनाव चिह्न",
+      "to": [
+        "चुनाव चिह्न"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर दल का चुनाव निशान होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शिखर का निशान पार हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

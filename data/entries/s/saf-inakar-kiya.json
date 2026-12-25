@@ -1,0 +1,37 @@
+{
+  "id": "saf-inakar-kiya",
+  "kind": "phrase",
+  "lemma": "साफ़ इनकार किया",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "साफ़ इनकार"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as स्पष्ट अस्वीकार किया",
+      "to": [
+        "स्पष्ट अस्वीकार किया"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक ने साफ़ इनकार किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शर्तें साफ़ लिखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

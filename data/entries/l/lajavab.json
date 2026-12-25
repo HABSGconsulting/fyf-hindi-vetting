@@ -1,0 +1,32 @@
+{
+  "id": "lajavab",
+  "kind": "word",
+  "lemma": "लाजवाब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अनुपम",
+      "to": [
+        "अनुपम",
+        "अद्वितीय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह सुझाव लाजवाब है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

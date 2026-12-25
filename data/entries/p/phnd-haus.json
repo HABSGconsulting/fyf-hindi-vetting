@@ -1,0 +1,41 @@
+{
+  "id": "phnd-haus",
+  "kind": "phrase",
+  "lemma": "फंड हाउस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निधि संस्थान",
+      "to": [
+        "निधि संस्थान"
+      ],
+      "english_gloss": {
+        "text": "Fund House",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "फंड हाउस शुल्क लेता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह फंड पुराना है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

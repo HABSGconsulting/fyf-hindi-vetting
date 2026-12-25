@@ -1,0 +1,45 @@
+{
+  "id": "odit",
+  "kind": "word",
+  "lemma": "ऑडिट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लेखा-परीक्षा",
+      "to": [
+        "लेखा-परीक्षा"
+      ],
+      "english_gloss": {
+        "text": "Audit",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "ऑडिट रिपोर्ट"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "खातों का ऑडिट हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऑडिट रिपोर्ट पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

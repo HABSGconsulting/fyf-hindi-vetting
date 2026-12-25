@@ -1,0 +1,50 @@
+{
+  "id": "sektar",
+  "kind": "word",
+  "lemma": "सेक्टर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "सेक्टर्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्षेत्र",
+      "to": [
+        "क्षेत्र"
+      ],
+      "english_gloss": {
+        "text": "Sector",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "#NUM"
+      ],
+      "not_within": [
+        "सेक्टर फंड",
+        "सेक्टर फंडों"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक सेक्टर गिरा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह सेक्टर 15 में रहता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "id": "paida-hona",
+  "kind": "phrase",
+  "lemma": "पैदा होना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "पैदा होना",
+    "past_m": "पैदा हुआ",
+    "past_f": "पैदा हुई",
+    "hab_m": "पैदा होता",
+    "hab_f": "पैदा होती",
+    "hab_pl": "पैदा होते",
+    "past_pl": "पैदा हुए",
+    "sub": "पैदा हों",
+    "imp_fam": "पैदा हो"
+  },
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as जन्म लेना",
+      "to": [
+        "जन्म लेना"
+      ],
+      "before": [
+        "बच्चा",
+        "बच्ची",
+        "बेटा",
+        "बेटी",
+        "शिशु"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "verb",
+      "meaning": "verb, as उत्पन्न होना",
+      "to": [
+        "उत्पन्न होना"
+      ],
+      "not_before": [
+        "बच्चा",
+        "बच्ची",
+        "बेटा",
+        "बेटी",
+        "शिशु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर में बच्चा पैदा हुआ।",
+      "sense": "s1"
+    },
+    {
+      "text": "इससे भ्रम पैदा होता है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

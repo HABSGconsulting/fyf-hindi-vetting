@@ -1,0 +1,33 @@
+{
+  "id": "had-tak",
+  "kind": "phrase",
+  "lemma": "हद तक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as सीमा तक",
+      "to": [
+        "सीमा तक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कुछ हद तक जोखिम ठीक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लालच की कोई हद नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "darj",
+  "kind": "word",
+  "lemma": "दर्ज",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अंकित",
+      "to": [
+        "अंकित",
+        "लिखित"
+      ],
+      "not_within": [
+        "दर्ज करना",
+        "दर्ज कराना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नाम पंजी में दर्ज है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर खर्च दर्ज करना अच्छी आदत है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

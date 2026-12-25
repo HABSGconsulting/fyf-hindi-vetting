@@ -1,0 +1,34 @@
+{
+  "id": "khatma-karana",
+  "kind": "phrase",
+  "lemma": "खात्मा करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अंत करना",
+      "to": [
+        "अंत करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण का खात्मा करना लक्ष्य है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुरानी योजना का खात्मा हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

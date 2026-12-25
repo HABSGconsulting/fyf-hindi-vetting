@@ -1,0 +1,33 @@
+{
+  "id": "nafarat-karana",
+  "kind": "phrase",
+  "lemma": "नफ़रत करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as घृणा करना",
+      "to": [
+        "घृणा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर्ज़ से नफ़रत करना हल नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नफ़रत से बचें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

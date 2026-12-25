@@ -1,0 +1,40 @@
+{
+  "id": "sheyaraholding",
+  "kind": "word",
+  "lemma": "शेयरहोल्डिंग",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंशधारिता",
+      "to": [
+        "अंशधारिता"
+      ],
+      "english_gloss": {
+        "text": "Shareholding",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "शेयरहोल्डिंग देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

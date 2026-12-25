@@ -1,0 +1,32 @@
+{
+  "id": "zarur",
+  "kind": "word",
+  "lemma": "ज़रूर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अवश्य",
+      "to": [
+        "अवश्य",
+        "निश्चय ही"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रसीद ज़रूर लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

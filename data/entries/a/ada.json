@@ -1,0 +1,45 @@
+{
+  "id": "ada",
+  "kind": "word",
+  "lemma": "अदा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भंगिमा",
+      "to": [
+        "भंगिमा",
+        "हाव-भाव"
+      ],
+      "not_within": [
+        "अदा करना",
+        "अदा करें",
+        "अदा किया",
+        "अदा करने"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी बोलने की अदा निराली है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक ने पूरा भुगतान अदा किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

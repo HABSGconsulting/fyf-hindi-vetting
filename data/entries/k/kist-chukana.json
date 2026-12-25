@@ -1,0 +1,33 @@
+{
+  "id": "kist-chukana",
+  "kind": "phrase",
+  "lemma": "किस्त चूकना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as भाग-भुगतान चूकना",
+      "to": [
+        "भाग-भुगतान चूकना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किस्त चूकना साख घटाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमे की किस्त भर दी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

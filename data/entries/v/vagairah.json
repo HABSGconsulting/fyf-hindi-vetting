@@ -1,0 +1,32 @@
+{
+  "id": "vagairah",
+  "kind": "word",
+  "lemma": "वग़ैरह",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as आदि",
+      "to": [
+        "आदि",
+        "इत्यादि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किराया, बिजली वग़ैरह का हिसाब रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

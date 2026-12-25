@@ -1,0 +1,41 @@
+{
+  "id": "jayadad",
+  "kind": "word",
+  "lemma": "जायदाद",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संपत्ति",
+      "to": [
+        "संपत्ति",
+        "परिसंपत्ति"
+      ],
+      "not_within": [
+        "पुश्तैनी जायदाद",
+        "जायदाद कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जायदाद का बँटवारा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुश्तैनी जायदाद में सबका भाग है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

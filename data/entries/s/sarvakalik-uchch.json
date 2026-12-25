@@ -1,0 +1,29 @@
+{
+  "id": "sarvakalik-uchch",
+  "kind": "phrase",
+  "lemma": "सर्वकालिक उच्च",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "Indic word, kept as it is",
+      "to": []
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ सर्वकालिक उच्च देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register"
+    ]
+  }
+}

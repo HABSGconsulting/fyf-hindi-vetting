@@ -1,0 +1,41 @@
+{
+  "id": "dispozishan",
+  "kind": "word",
+  "lemma": "डिस्पोज़िशन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लाभ बेचने और हानि थामने की प्रवृत्ति",
+      "to": [
+        "लाभ बेचने और हानि थामने की प्रवृत्ति"
+      ],
+      "english_gloss": {
+        "text": "Disposition",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "डिस्पोज़िशन प्रभाव से निवेशक घाटा थामे रहते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

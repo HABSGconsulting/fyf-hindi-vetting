@@ -1,0 +1,45 @@
+{
+  "id": "daman",
+  "kind": "word",
+  "lemma": "दामन",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आँचल",
+      "to": [
+        "आँचल",
+        "पल्लू"
+      ],
+      "not_after": [
+        "बचाना",
+        "बचाया",
+        "बचाकर",
+        "बचाएँ",
+        "पर दाग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "माँ के दामन में बच्चा सो गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने अपना दामन बचाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

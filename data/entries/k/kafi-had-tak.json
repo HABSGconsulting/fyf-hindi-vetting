@@ -1,0 +1,32 @@
+{
+  "id": "kafi-had-tak",
+  "kind": "phrase",
+  "lemma": "काफ़ी हद तक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as बड़ी सीमा तक",
+      "to": [
+        "बड़ी सीमा तक",
+        "अधिकांशतः"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह अनुमान काफ़ी हद तक ठीक निकला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

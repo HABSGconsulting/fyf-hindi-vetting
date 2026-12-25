@@ -1,0 +1,36 @@
+{
+  "id": "fitarat",
+  "kind": "word",
+  "lemma": "फ़ितरत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वभाव",
+      "to": [
+        "स्वभाव",
+        "प्रकृति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मनुष्य की फ़ितरत जल्दी नहीं बदलती।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

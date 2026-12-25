@@ -1,0 +1,44 @@
+{
+  "id": "muqabala",
+  "kind": "word",
+  "lemma": "मुक़ाबला",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्पर्धा",
+      "to": [
+        "स्पर्धा",
+        "प्रतियोगिता"
+      ],
+      "not_within": [
+        "मुक़ाबला करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों दलों का मुक़ाबला रोचक था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गाँव ने बाढ़ का मुक़ाबला करना सीखा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  },
+  "forms_override": {
+    "pl_dir": null,
+    "sg_obl": null
+  }
+}

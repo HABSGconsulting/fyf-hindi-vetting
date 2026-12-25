@@ -1,0 +1,36 @@
+{
+  "id": "tazagi",
+  "kind": "word",
+  "lemma": "ताज़गी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्फूर्ति",
+      "to": [
+        "स्फूर्ति",
+        "नयापन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नींद के बाद ताज़गी लौट आई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

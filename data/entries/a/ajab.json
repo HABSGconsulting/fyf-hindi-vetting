@@ -1,0 +1,32 @@
+{
+  "id": "ajab",
+  "kind": "word",
+  "lemma": "अजब",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as विचित्र",
+      "to": [
+        "विचित्र",
+        "अनोखा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह अजब संयोग है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

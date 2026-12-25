@@ -1,0 +1,45 @@
+{
+  "id": "hisab-rakhana",
+  "kind": "phrase",
+  "lemma": "हिसाब रखना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "हिसाब रखना",
+    "hab_m": "हिसाब रखता",
+    "hab_f": "हिसाब रखती",
+    "hab_pl": "हिसाब रखते",
+    "past_m": "हिसाब रखा",
+    "past_f": "हिसाब रखी",
+    "past_pl": "हिसाब रखे",
+    "sub": "हिसाब रखें",
+    "imp_fam": "हिसाब रखो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लेखा रखना",
+      "to": [
+        "लेखा रखना",
+        "विवरण रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर खर्च का हिसाब रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महीने का हिसाब लिखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

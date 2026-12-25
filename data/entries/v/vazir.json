@@ -1,0 +1,40 @@
+{
+  "id": "vazir",
+  "kind": "word",
+  "lemma": "वज़ीर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मंत्री",
+      "to": [
+        "मंत्री",
+        "अमात्य"
+      ],
+      "not_within": [
+        "शतरंज का वज़ीर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वज़ीर ने परामर्श दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शतरंज का वज़ीर सबसे बलवान मोहरा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

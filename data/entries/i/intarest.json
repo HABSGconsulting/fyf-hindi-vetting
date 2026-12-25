@@ -1,0 +1,77 @@
+{
+  "id": "intarest",
+  "kind": "word",
+  "lemma": "इंटरेस्ट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ब्याज",
+      "to": [
+        "ब्याज"
+      ],
+      "english_gloss": {
+        "text": "Interest",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "नहीं",
+        "रखते",
+        "रखता",
+        "रखती",
+        "लेते",
+        "लेता"
+      ],
+      "not_within": [
+        "कॉन्फ्लिक्ट ऑफ इंटरेस्ट"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as रुचि",
+      "to": [
+        "रुचि"
+      ],
+      "after": [
+        "नहीं",
+        "रखते",
+        "रखता",
+        "रखती",
+        "लेते",
+        "लेता"
+      ],
+      "not_within": [
+        "कॉन्फ्लिक्ट ऑफ इंटरेस्ट"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "इस पर इंटरेस्ट मिलता है।",
+      "sense": "s1"
+    },
+    {
+      "text": "मुझे इसमें इंटरेस्ट नहीं है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

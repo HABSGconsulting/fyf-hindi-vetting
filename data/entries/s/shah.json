@@ -1,0 +1,37 @@
+{
+  "id": "shah",
+  "kind": "word",
+  "lemma": "शह",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रोत्साहन",
+      "to": [
+        "प्रोत्साहन",
+        "बढ़ावा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसकी शह पर यह काम हुआ?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

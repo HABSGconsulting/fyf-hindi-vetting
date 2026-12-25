@@ -1,0 +1,38 @@
+{
+  "id": "barish",
+  "kind": "word",
+  "lemma": "बारिश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वर्षा",
+      "to": [
+        "वर्षा"
+      ],
+      "not_within": [
+        "पैसों की बारिश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस वर्ष अच्छी बारिश हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "विज्ञापन पैसों की बारिश का सपना दिखाते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

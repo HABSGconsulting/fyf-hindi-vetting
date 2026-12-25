@@ -1,0 +1,45 @@
+{
+  "id": "mnzur-karana",
+  "kind": "phrase",
+  "lemma": "मंज़ूर करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मंज़ूर करना",
+    "hab_m": "मंज़ूर करता",
+    "hab_f": "मंज़ूर करती",
+    "hab_pl": "मंज़ूर करते",
+    "past_m": "मंज़ूर किया",
+    "past_f": "मंज़ूर की",
+    "past_pl": "मंज़ूर किए",
+    "sub": "मंज़ूर करें",
+    "imp_fam": "मंज़ूर करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as स्वीकार करना",
+      "to": [
+        "स्वीकार करना",
+        "अनुमोदन करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक आवेदन मंज़ूर करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऋण मंज़ूर हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

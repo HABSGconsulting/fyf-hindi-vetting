@@ -1,0 +1,33 @@
+{
+  "id": "dakhil-hona",
+  "kind": "phrase",
+  "lemma": "दाख़िल होना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रवेश करना",
+      "to": [
+        "प्रवेश करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सभा में दाख़िल होना मना था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दाख़िल आवेदन जाँचा गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

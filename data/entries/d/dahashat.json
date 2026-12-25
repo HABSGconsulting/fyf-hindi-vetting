@@ -1,0 +1,36 @@
+{
+  "id": "dahashat",
+  "kind": "word",
+  "lemma": "दहशत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आतंक",
+      "to": [
+        "आतंक",
+        "भय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गिरावट से दहशत फैली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

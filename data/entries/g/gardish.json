@@ -1,0 +1,42 @@
+{
+  "id": "gardish",
+  "kind": "word",
+  "lemma": "गर्दिश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दुर्दिन",
+      "to": [
+        "दुर्दिन",
+        "कठिन समय"
+      ],
+      "not_within": [
+        "की गर्दिश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसके सितारे गर्दिश में हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पृथ्वी की गर्दिश से दिन-रात होते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

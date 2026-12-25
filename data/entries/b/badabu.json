@@ -1,0 +1,35 @@
+{
+  "id": "badabu",
+  "kind": "word",
+  "lemma": "बदबू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दुर्गंध",
+      "to": [
+        "दुर्गंध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बदबू आ रही है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

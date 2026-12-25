@@ -1,0 +1,31 @@
+{
+  "id": "mutabik",
+  "kind": "word",
+  "lemma": "मुताबिक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as अनुसार",
+      "to": [
+        "अनुसार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नियम के मुताबिक कर लगेगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

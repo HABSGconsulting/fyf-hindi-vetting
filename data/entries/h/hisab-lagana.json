@@ -1,0 +1,45 @@
+{
+  "id": "hisab-lagana",
+  "kind": "phrase",
+  "lemma": "हिसाब लगाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "हिसाब लगाना",
+    "hab_m": "हिसाब लगाता",
+    "hab_f": "हिसाब लगाती",
+    "hab_pl": "हिसाब लगाते",
+    "past_m": "हिसाब लगाया",
+    "past_f": "हिसाब लगाई",
+    "past_pl": "हिसाब लगाए",
+    "sub": "हिसाब लगाएँ",
+    "imp_fam": "हिसाब लगाओ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as गणना करना",
+      "to": [
+        "गणना करना",
+        "आकलन करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेवानिवृत्ति की राशि का हिसाब लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महीने का हिसाब लिखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

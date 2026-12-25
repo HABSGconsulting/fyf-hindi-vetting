@@ -1,0 +1,33 @@
+{
+  "id": "kabu-pana",
+  "kind": "phrase",
+  "lemma": "काबू पाना",
+  "origin": "turkic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as नियंत्रण पाना",
+      "to": [
+        "नियंत्रण पाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च पर काबू पाना पहला कदम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च पर काबू रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

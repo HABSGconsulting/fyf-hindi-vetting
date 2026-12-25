@@ -1,0 +1,32 @@
+{
+  "id": "buniyadi",
+  "kind": "word",
+  "lemma": "बुनियादी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as मूलभूत",
+      "to": [
+        "मूलभूत",
+        "आधारभूत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बुनियादी नियम सीखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

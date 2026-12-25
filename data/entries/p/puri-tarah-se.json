@@ -1,0 +1,41 @@
+{
+  "id": "puri-tarah-se",
+  "kind": "phrase",
+  "lemma": "पूरी तरह से",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "पूरी तरह",
+    "अच्छी तरह से",
+    "अच्छी तरह",
+    "बुरी तरह से",
+    "बुरी तरह"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as पूर्ण रूप से",
+      "to": [
+        "पूर्ण रूप से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शर्तें पूरी तरह पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दो तरह के खाते होते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

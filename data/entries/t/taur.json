@@ -1,0 +1,40 @@
+{
+  "id": "taur",
+  "kind": "word",
+  "lemma": "तौर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रूप",
+      "to": [
+        "रूप",
+        "प्रकार"
+      ],
+      "not_within": [
+        "तौर तरीक़े"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अग्रिम के तौर पर राशि दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कामकाज के तौर तरीक़े बदले।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

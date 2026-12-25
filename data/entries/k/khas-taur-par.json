@@ -1,0 +1,32 @@
+{
+  "id": "khas-taur-par",
+  "kind": "phrase",
+  "lemma": "ख़ास तौर पर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as विशेष रूप से",
+      "to": [
+        "विशेष रूप से",
+        "मुख्यतः"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ख़ास तौर पर कर देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

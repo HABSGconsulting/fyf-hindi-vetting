@@ -1,0 +1,38 @@
+{
+  "id": "smolakaip",
+  "kind": "word",
+  "lemma": "स्मॉलकैप",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लघु-पूँजी समवाय",
+      "to": [
+        "लघु-पूँजी समवाय"
+      ],
+      "english_gloss": {
+        "text": "Smallcap",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "स्मॉलकैप में उतार-चढ़ाव अधिक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

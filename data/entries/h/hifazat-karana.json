@@ -1,0 +1,33 @@
+{
+  "id": "hifazat-karana",
+  "kind": "phrase",
+  "lemma": "हिफ़ाज़त करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as रक्षा करना",
+      "to": [
+        "रक्षा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपने गुप्त अंक की हिफ़ाज़त करना सीखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह आपकी हिफ़ाज़त के लिए है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

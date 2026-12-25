@@ -1,0 +1,32 @@
+{
+  "id": "tndurust",
+  "kind": "word",
+  "lemma": "तंदुरुस्त",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वस्थ",
+      "to": [
+        "स्वस्थ",
+        "निरोग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तंदुरुस्त रहना भी बचत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

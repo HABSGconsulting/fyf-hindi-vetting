@@ -1,0 +1,43 @@
+{
+  "id": "kharch-karana",
+  "kind": "phrase",
+  "lemma": "ख़र्च करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "ख़र्च करना",
+    "sub": "ख़र्च करें",
+    "past_m": "ख़र्च किया",
+    "hab_m": "ख़र्च करता",
+    "hab_f": "ख़र्च करती",
+    "hab_pl": "ख़र्च करते",
+    "past_f": "ख़र्च की",
+    "past_pl": "ख़र्च किए",
+    "imp_fam": "ख़र्च करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as व्यय करना",
+      "to": [
+        "व्यय करना",
+        "लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोच-समझकर ख़र्च करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

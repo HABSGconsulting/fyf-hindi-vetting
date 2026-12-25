@@ -1,0 +1,44 @@
+{
+  "id": "fayada-uthana",
+  "kind": "phrase",
+  "lemma": "फ़ायदा उठाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "फ़ायदा उठाना",
+    "hab_m": "फ़ायदा उठाता",
+    "hab_f": "फ़ायदा उठाती",
+    "hab_pl": "फ़ायदा उठाते",
+    "past_m": "फ़ायदा उठाया",
+    "past_f": "फ़ायदा उठाई",
+    "past_pl": "फ़ायदा उठाए",
+    "sub": "फ़ायदा उठाएँ",
+    "imp_fam": "फ़ायदा उठाओ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लाभ उठाना",
+      "to": [
+        "लाभ उठाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर छूट का फ़ायदा उठाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लंबे निवेश का फ़ायदा मिलता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

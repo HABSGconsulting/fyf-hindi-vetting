@@ -1,0 +1,45 @@
+{
+  "id": "koshish-karana",
+  "kind": "phrase",
+  "lemma": "कोशिश करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "कोशिश करना",
+    "hab_m": "कोशिश करता",
+    "hab_f": "कोशिश करती",
+    "hab_pl": "कोशिश करते",
+    "past_m": "कोशिश किया",
+    "past_f": "कोशिश की",
+    "past_pl": "कोशिश किए",
+    "sub": "कोशिश करें",
+    "imp_fam": "कोशिश करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रयास करना",
+      "to": [
+        "प्रयास करना",
+        "यत्न करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर महीने बचाने की कोशिश करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसकी कोशिश रंग लाई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

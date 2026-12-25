@@ -1,0 +1,40 @@
+{
+  "id": "opshan-anubndh",
+  "kind": "phrase",
+  "lemma": "ऑप्शन अनुबंध",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विकल्प अनुबंध",
+      "to": [
+        "विकल्प अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Option",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "ऑप्शन अनुबंध में पहले शुल्क देना पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

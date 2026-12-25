@@ -1,0 +1,40 @@
+{
+  "id": "ummid",
+  "kind": "word",
+  "lemma": "उम्मीद",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आशा",
+      "to": [
+        "आशा",
+        "अपेक्षा"
+      ],
+      "not_within": [
+        "उम्मीद रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अधिक प्रतिफल की उम्मीद न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पक्के लाभ की उम्मीद रखना भूल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

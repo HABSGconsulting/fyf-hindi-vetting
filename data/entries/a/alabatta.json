@@ -1,0 +1,34 @@
+{
+  "id": "alabatta",
+  "kind": "word",
+  "lemma": "अलबत्ता",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as हाँ, पर",
+      "to": [
+        "हाँ, पर",
+        "किंतु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अलबत्ता शुल्क लगेगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review",
+      "v1_conflict"
+    ]
+  }
+}

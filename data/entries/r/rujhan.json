@@ -1,0 +1,57 @@
+{
+  "id": "rujhan",
+  "kind": "word",
+  "lemma": "रुझान",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as झुकाव",
+      "to": [
+        "झुकाव",
+        "दिशा"
+      ],
+      "not_before": [
+        "ओर",
+        "तरफ़"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as रुचि",
+      "to": [
+        "रुचि"
+      ],
+      "before": [
+        "ओर",
+        "तरफ़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि का रुझान ऊपर है।",
+      "sense": "s1"
+    },
+    {
+      "text": "बच्चे का संगीत की ओर रुझान है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

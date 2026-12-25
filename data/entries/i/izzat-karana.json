@@ -1,0 +1,33 @@
+{
+  "id": "izzat-karana",
+  "kind": "phrase",
+  "lemma": "इज़्ज़त करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आदर करना",
+      "to": [
+        "आदर करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक की इज़्ज़त करना सीखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पैसे से अधिक इज़्ज़त कमाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

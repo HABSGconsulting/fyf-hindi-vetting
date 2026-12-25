@@ -1,0 +1,35 @@
+{
+  "id": "hami",
+  "kind": "word",
+  "lemma": "हामी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सहमति",
+      "to": [
+        "सहमति",
+        "स्वीकृति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिना पढ़े हामी न भरें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

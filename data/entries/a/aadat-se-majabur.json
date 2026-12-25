@@ -1,0 +1,36 @@
+{
+  "id": "aadat-se-majabur",
+  "kind": "phrase",
+  "lemma": "आदत से मजबूर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वभाव से विवश",
+      "to": [
+        "स्वभाव से विवश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह आदत से मजबूर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह आदत अच्छी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

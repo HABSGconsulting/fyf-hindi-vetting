@@ -1,0 +1,37 @@
+{
+  "id": "qayam",
+  "kind": "word",
+  "lemma": "क़ायम",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्थापित",
+      "to": [
+        "स्थापित",
+        "अटल"
+      ],
+      "not_within": [
+        "क़ायम रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नियम आज भी क़ायम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अनुशासन क़ायम रखना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

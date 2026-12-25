@@ -1,0 +1,37 @@
+{
+  "id": "chunav-parcha",
+  "kind": "phrase",
+  "lemma": "चुनाव पर्चा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नामांकन-पत्र",
+      "to": [
+        "नामांकन-पत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उम्मीदवार ने चुनाव पर्चा भरा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पर्चा पर शुल्क लिखा था।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

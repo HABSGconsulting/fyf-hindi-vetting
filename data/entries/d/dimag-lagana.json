@@ -1,0 +1,34 @@
+{
+  "id": "dimag-lagana",
+  "kind": "phrase",
+  "lemma": "दिमाग लगाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विचार करना",
+      "to": [
+        "विचार करना",
+        "बुद्धि लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश में दिमाग लगाना पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दिमाग शांत रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

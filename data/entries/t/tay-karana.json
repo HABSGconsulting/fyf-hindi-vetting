@@ -1,0 +1,48 @@
+{
+  "id": "tay-karana",
+  "kind": "phrase",
+  "lemma": "तय करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "तय करना",
+    "hab_m": "तय करता",
+    "hab_f": "तय करती",
+    "hab_pl": "तय करते",
+    "past_m": "तय किया",
+    "past_f": "तय की",
+    "past_pl": "तय किए",
+    "sub": "तय करें",
+    "imp_fam": "तय करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as निश्चित करना",
+      "to": [
+        "निश्चित करना",
+        "निर्धारित करना"
+      ],
+      "not_within": [
+        "सफ़र तय करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पहले अपना लक्ष्य तय करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ब्याज दर पहले से तय है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

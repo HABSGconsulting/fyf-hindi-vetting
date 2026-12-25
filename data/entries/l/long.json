@@ -1,0 +1,42 @@
+{
+  "id": "long",
+  "kind": "word",
+  "lemma": "लॉन्ग",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खरीद वाली स्थिति",
+      "to": [],
+      "english_gloss": {
+        "text": "Long",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: खरीद वाली स्थिति"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ लॉन्ग देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

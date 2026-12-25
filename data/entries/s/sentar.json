@@ -1,0 +1,38 @@
+{
+  "id": "sentar",
+  "kind": "word",
+  "lemma": "सेंटर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as केंद्र",
+      "to": [
+        "केंद्र"
+      ],
+      "english_gloss": {
+        "text": "Centre",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेवा सेंटर पर जाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "gauratalab",
+  "kind": "word",
+  "lemma": "ग़ौरतलब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as ध्यान देने योग्य",
+      "to": [
+        "ध्यान देने योग्य",
+        "उल्लेखनीय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह तथ्य ग़ौरतलब है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

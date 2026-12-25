@@ -1,0 +1,32 @@
+{
+  "id": "banam",
+  "kind": "word",
+  "lemma": "बनाम",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as विरुद्ध",
+      "to": [
+        "विरुद्ध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "राज्य बनाम रमेश का वाद चला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

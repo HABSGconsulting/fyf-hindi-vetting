@@ -1,0 +1,33 @@
+{
+  "id": "khush-karana",
+  "kind": "phrase",
+  "lemma": "ख़ुश करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रसन्न करना",
+      "to": [
+        "प्रसन्न करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक को ख़ुश करना लक्ष्य है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक ख़ुश है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

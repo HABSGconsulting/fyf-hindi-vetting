@@ -1,0 +1,36 @@
+{
+  "id": "ensilari",
+  "kind": "word",
+  "lemma": "एंसिलरी",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सहायक",
+      "to": [
+        "सहायक"
+      ],
+      "english_gloss": {
+        "text": "Ancillary",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "एंसिलरी इकाइयों को ऋण मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

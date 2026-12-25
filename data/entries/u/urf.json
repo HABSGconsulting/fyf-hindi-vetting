@@ -1,0 +1,32 @@
+{
+  "id": "urf",
+  "kind": "word",
+  "lemma": "उर्फ़",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as उपनाम",
+      "to": [
+        "उपनाम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "राम उर्फ़ पप्पू सभा में आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

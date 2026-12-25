@@ -1,0 +1,44 @@
+{
+  "id": "karekshan",
+  "kind": "word",
+  "lemma": "करेक्शन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाव-सुधार",
+      "to": [
+        "भाव-सुधार",
+        "गिरावट"
+      ],
+      "english_gloss": {
+        "text": "Correction",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "विंडो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि में करेक्शन आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आवेदन की करेक्शन विंडो खुली है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

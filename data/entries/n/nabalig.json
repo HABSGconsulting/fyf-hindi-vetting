@@ -1,0 +1,37 @@
+{
+  "id": "nabalig",
+  "kind": "word",
+  "lemma": "नाबालिग",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अवयस्क",
+      "to": [
+        "अवयस्क",
+        "अप्राप्तवय"
+      ],
+      "not_within": [
+        "नाबालिग खाता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नाबालिग के खाते का संरक्षक होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नाबालिग खाता माता-पिता चलाते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

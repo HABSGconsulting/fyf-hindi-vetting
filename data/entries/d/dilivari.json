@@ -1,0 +1,48 @@
+{
+  "id": "dilivari",
+  "kind": "word",
+  "lemma": "डिलीवरी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिदान",
+      "to": [
+        "परिदान"
+      ],
+      "english_gloss": {
+        "text": "Delivery",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "डिलीवरी के बाद माँ",
+        "सामान्य डिलीवरी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंशों की डिलीवरी ली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अस्पताल में सामान्य डिलीवरी हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

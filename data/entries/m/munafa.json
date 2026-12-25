@@ -1,0 +1,47 @@
+{
+  "id": "munafa",
+  "kind": "word",
+  "lemma": "मुनाफ़ा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लाभ",
+      "to": [
+        "लाभ",
+        "प्राप्ति"
+      ],
+      "not_within": [
+        "मुनाफ़ा कमाना",
+        "मुनाफ़ा कमाता",
+        "मुनाफ़ा कमाती",
+        "मुनाफ़ा कमाते",
+        "मुनाफ़ा कमाया",
+        "मुनाफ़ा कमाई",
+        "मुनाफ़ा कमाए",
+        "मुनाफ़ा कमाएँ",
+        "मुनाफ़ा कमाओ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी का मुनाफ़ा बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी ने अच्छा मुनाफ़ा कमाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "aafat",
+  "kind": "word",
+  "lemma": "आफ़त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विपत्ति",
+      "to": [
+        "विपत्ति",
+        "संकट"
+      ],
+      "not_within": [
+        "आफ़त मोल लेना",
+        "आफ़त मोल ली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव पर आफ़त आ पड़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बिना पढ़े हस्ताक्षर करके उसने आफ़त मोल ली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

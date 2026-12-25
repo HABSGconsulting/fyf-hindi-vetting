@@ -1,0 +1,39 @@
+{
+  "id": "dhan-vapasi",
+  "kind": "phrase",
+  "lemma": "धन वापसी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "variants": [
+    "धनवापसी"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिदान",
+      "to": [
+        "प्रतिदान",
+        "प्रतिदाय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रद्द टिकट पर धन वापसी होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "sarkit",
+  "kind": "word",
+  "lemma": "सर्किट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिपथ",
+      "to": [
+        "परिपथ"
+      ],
+      "english_gloss": {
+        "text": "Circuit",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "ब्रेकर",
+        "हाउस"
+      ],
+      "not_within": [
+        "अपर सर्किट",
+        "लोअर सर्किट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिजली का सर्किट जल गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मंत्री सर्किट हाउस में रुके।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

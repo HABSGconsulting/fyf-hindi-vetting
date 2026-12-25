@@ -1,0 +1,32 @@
+{
+  "id": "khilaph",
+  "kind": "word",
+  "lemma": "खिलाफ",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as विरुद्ध",
+      "to": [
+        "विरुद्ध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ खिलाफ देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

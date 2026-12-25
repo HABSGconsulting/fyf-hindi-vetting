@@ -1,0 +1,35 @@
+{
+  "id": "beparavah",
+  "kind": "word",
+  "lemma": "बेपरवाह",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as असावधान",
+      "to": [
+        "असावधान",
+        "उदासीन",
+        "उपेक्षापूर्ण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह खर्च से बेपरवाह है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified",
+      "v1_conflict"
+    ]
+  }
+}

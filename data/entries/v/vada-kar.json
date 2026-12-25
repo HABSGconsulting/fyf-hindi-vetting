@@ -1,0 +1,34 @@
+{
+  "id": "vada-kar",
+  "kind": "phrase",
+  "lemma": "वादा कर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as वचन दे",
+      "to": [
+        "वचन दे",
+        "आश्वासन देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वादा कर के मुकरना बुरा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वादे से मुकरना बुरा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

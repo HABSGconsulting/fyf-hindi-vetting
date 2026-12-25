@@ -1,0 +1,87 @@
+{
+  "id": "bonas",
+  "kind": "word",
+  "lemma": "बोनस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अतिरिक्त लाभांश",
+      "to": [
+        "अतिरिक्त लाभांश",
+        "अधिलाभ"
+      ],
+      "english_gloss": {
+        "text": "Bonus",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "बोनस शेयर"
+      ],
+      "earlier": [
+        "कंपनी",
+        "निवेशक",
+        "निवेशकों",
+        "लाभांश",
+        "शेयरधारक"
+      ],
+      "not_earlier": [
+        "वेतन",
+        "कर्मचारी",
+        "कर्मचारियों",
+        "नौकरी"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as अतिरिक्त पारिश्रमिक",
+      "to": [
+        "अतिरिक्त पारिश्रमिक"
+      ],
+      "english_gloss": {
+        "text": "Bonus",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "बोनस शेयर"
+      ],
+      "earlier": [
+        "वेतन",
+        "कर्मचारी",
+        "कर्मचारियों",
+        "नौकरी"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "कंपनी ने बोनस दिया।",
+      "sense": "s1"
+    },
+    {
+      "text": "हर कर्मचारी को बोनस मिला।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी ने बोनस शेयर दिए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "karigar",
+  "kind": "word",
+  "lemma": "कारीगर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शिल्पी",
+      "to": [
+        "शिल्पी",
+        "शिल्पकार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कारीगर को भुगतान करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

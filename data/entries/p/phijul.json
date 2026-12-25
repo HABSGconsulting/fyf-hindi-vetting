@@ -1,0 +1,36 @@
+{
+  "id": "phijul",
+  "kind": "word",
+  "lemma": "फिजूल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "फ़ज़ूल"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as व्यर्थ",
+      "to": [
+        "व्यर्थ",
+        "निरर्थक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फिजूल खर्च रोकें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "pasnd",
+  "kind": "word",
+  "lemma": "पसंद",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रुचि",
+      "to": [
+        "रुचि"
+      ],
+      "not_within": [
+        "पसंद आना",
+        "पसंद आता",
+        "पसंद आती",
+        "पसंद आते",
+        "पसंद आया",
+        "पसंद आई",
+        "पसंद आए",
+        "पसंद आएगा",
+        "पसंद आएगी",
+        "पसंद करना",
+        "पसंद करता",
+        "पसंद करती",
+        "पसंद करते",
+        "पसंद किया",
+        "पसंद करें",
+        "पसंद करो",
+        "पसंद कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह मेरी पसंद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुझे यह योजना पसंद आई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

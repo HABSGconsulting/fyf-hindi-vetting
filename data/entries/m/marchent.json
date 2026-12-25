@@ -1,0 +1,45 @@
+{
+  "id": "marchent",
+  "kind": "word",
+  "lemma": "मर्चेंट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यापारी",
+      "to": [
+        "व्यापारी",
+        "वणिक्"
+      ],
+      "english_gloss": {
+        "text": "Merchant",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "नेवी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मर्चेंट को भुगतान किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह मर्चेंट नेवी में है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

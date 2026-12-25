@@ -1,0 +1,32 @@
+{
+  "id": "nazadik",
+  "kind": "word",
+  "lemma": "नज़दीक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निकट",
+      "to": [
+        "निकट",
+        "पास"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विद्यालय घर के नज़दीक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

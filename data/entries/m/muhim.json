@@ -1,0 +1,34 @@
+{
+  "id": "muhim",
+  "kind": "word",
+  "lemma": "मुहिम",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभियान",
+      "to": [
+        "अभियान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "स्वच्छता की मुहिम चल रही है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

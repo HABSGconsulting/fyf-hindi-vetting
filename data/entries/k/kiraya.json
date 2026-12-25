@@ -1,0 +1,42 @@
+{
+  "id": "kiraya",
+  "kind": "word",
+  "lemma": "किराया",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "किराए"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाड़ा",
+      "to": [
+        "भाड़ा"
+      ],
+      "not_within": [
+        "किराये का मकान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर महीने किराया देना पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह किराये का मकान खोज रहा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "halafanama-dena",
+  "kind": "phrase",
+  "lemma": "हलफ़नामा देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as शपथ-पत्र देना",
+      "to": [
+        "शपथ-पत्र देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आवेदक को हलफ़नामा देना होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हलफ़नामा जमा करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

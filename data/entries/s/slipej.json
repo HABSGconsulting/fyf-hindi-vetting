@@ -1,0 +1,38 @@
+{
+  "id": "slipej",
+  "kind": "word",
+  "lemma": "स्लिपेज",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाव-फिसलन",
+      "to": [
+        "भाव-फिसलन"
+      ],
+      "english_gloss": {
+        "text": "Slippage",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "स्लिपेज से लागत बढ़ती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "ibtida",
+  "kind": "word",
+  "lemma": "इब्तिदा",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आरंभ",
+      "to": [
+        "आरंभ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह तो अभी इब्तिदा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

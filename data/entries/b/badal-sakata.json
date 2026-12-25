@@ -1,0 +1,82 @@
+{
+  "id": "badal-sakata",
+  "kind": "phrase",
+  "lemma": "बदल सकता",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_rsritm": "बदल सकता",
+    "x_fklpzi": "बदल सकती",
+    "x_hwequm": "बदल सकते",
+    "x_aquizl": "बदल रहा",
+    "x_qqkhzt": "बदल रही",
+    "x_awfqns": "बदल रहे",
+    "x_egxxhj": "बदल चुका",
+    "x_iryrwu": "बदल चुकी",
+    "x_uartkp": "बदल चुके"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित कर सकता",
+      "to": [
+        "परिवर्तित कर सकता"
+      ],
+      "earlier": [
+        "ने",
+        "को",
+        "इसे",
+        "उसे",
+        "इन्हें",
+        "उन्हें"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित हो सकता",
+      "to": [
+        "परिवर्तित हो सकता"
+      ],
+      "before": [
+        "दर",
+        "दरें",
+        "भाव",
+        "स्थिति",
+        "समय",
+        "मौसम"
+      ],
+      "not_earlier": [
+        "ने",
+        "को",
+        "इसे",
+        "उसे",
+        "इन्हें",
+        "उन्हें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आप इसे बदल सकते हैं।",
+      "sense": "s1"
+    },
+    {
+      "text": "ब्याज दर बदल सकती है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [
+    "नीति में बदल आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

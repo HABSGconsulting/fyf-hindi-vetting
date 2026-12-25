@@ -1,0 +1,38 @@
+{
+  "id": "vakalat",
+  "kind": "word",
+  "lemma": "वकालत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अधिवक्ता-कर्म",
+      "to": [
+        "अधिवक्ता-कर्म",
+        "पक्षधरता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह वकालत करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

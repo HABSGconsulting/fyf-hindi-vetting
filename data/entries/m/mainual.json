@@ -1,0 +1,42 @@
+{
+  "id": "mainual",
+  "kind": "word",
+  "lemma": "मैनुअल",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as हाथ से किया जाने वाला",
+      "to": [
+        "हाथ से किया जाने वाला",
+        "हस्तचालित"
+      ],
+      "english_gloss": {
+        "text": "Manual",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "पढ़ें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मैनुअल भुगतान भूल सकते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मशीन का मैनुअल पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

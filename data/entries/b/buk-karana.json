@@ -1,0 +1,40 @@
+{
+  "id": "buk-karana",
+  "kind": "phrase",
+  "lemma": "बुक करना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पहले से आरक्षित करना",
+      "to": [
+        "पहले से आरक्षित करना"
+      ],
+      "not_within": [
+        "पहले बुक करना",
+        "पहले से बुक करना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "कमरा बुक करना सस्ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह बुक पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

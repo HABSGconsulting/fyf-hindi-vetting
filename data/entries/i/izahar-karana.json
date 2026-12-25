@@ -1,0 +1,33 @@
+{
+  "id": "izahar-karana",
+  "kind": "phrase",
+  "lemma": "इज़हार करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as व्यक्त करना",
+      "to": [
+        "व्यक्त करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने चिंता का इज़हार करना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह प्रेम का इज़हार था।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

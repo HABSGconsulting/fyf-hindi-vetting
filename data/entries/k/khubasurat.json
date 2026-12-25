@@ -1,0 +1,32 @@
+{
+  "id": "khubasurat",
+  "kind": "word",
+  "lemma": "खूबसूरत",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सुंदर",
+      "to": [
+        "सुंदर",
+        "मनोहर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर खूबसूरत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

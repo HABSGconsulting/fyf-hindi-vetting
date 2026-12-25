@@ -1,0 +1,45 @@
+{
+  "id": "qabul",
+  "kind": "word",
+  "lemma": "क़बूल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वीकार",
+      "to": [
+        "स्वीकार",
+        "अंगीकार"
+      ],
+      "not_within": [
+        "क़बूल करना",
+        "क़बूल करता",
+        "क़बूल करती",
+        "क़बूल करते",
+        "क़बूल किया",
+        "क़बूल की",
+        "क़बूल किए",
+        "क़बूल करें",
+        "क़बूल करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने दोष क़बूल लिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आरोपी का क़बूलनामा दर्ज हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

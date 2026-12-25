@@ -1,0 +1,35 @@
+{
+  "id": "gussa",
+  "kind": "word",
+  "lemma": "ग़ुस्सा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रोध",
+      "to": [
+        "क्रोध",
+        "रोष"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग़ुस्सा करने से काम बिगड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

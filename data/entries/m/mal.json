@@ -1,0 +1,53 @@
+{
+  "id": "mal",
+  "kind": "word",
+  "lemma": "माल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वस्तु-भंडार",
+      "to": [
+        "वस्तु-भंडार",
+        "सामग्री"
+      ],
+      "before": [
+        "का",
+        "दुकान",
+        "गोदाम",
+        "तैयार",
+        "कच्चा"
+      ],
+      "not_within": [
+        "माल ढुलाई",
+        "माल और सेवा कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कच्चा माल महँगा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह माल घूमने गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

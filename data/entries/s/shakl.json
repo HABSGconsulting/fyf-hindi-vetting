@@ -1,0 +1,38 @@
+{
+  "id": "shakl",
+  "kind": "word",
+  "lemma": "शक्ल",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रूप",
+      "to": [
+        "रूप",
+        "आकृति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश ने नई शक्ल ली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

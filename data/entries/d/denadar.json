@@ -1,0 +1,42 @@
+{
+  "id": "denadar",
+  "kind": "word",
+  "lemma": "देनदार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ऋणी",
+      "to": [
+        "ऋणी",
+        "अधमर्ण"
+      ],
+      "not_within": [
+        "विविध देनदार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "देनदार से राशि मिलेगी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "तुलन-पत्र में विविध देनदार दिखते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

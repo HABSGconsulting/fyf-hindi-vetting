@@ -1,0 +1,36 @@
+{
+  "id": "nazm",
+  "kind": "word",
+  "lemma": "नज़्म",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कविता",
+      "to": [
+        "कविता",
+        "पद्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कवि ने एक नज़्म पढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

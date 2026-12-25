@@ -1,0 +1,45 @@
+{
+  "id": "shuru",
+  "kind": "word",
+  "lemma": "शुरू",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आरंभ",
+      "to": [
+        "आरंभ",
+        "प्रारंभ"
+      ],
+      "not_within": [
+        "शुरू होना",
+        "शुरू होता",
+        "शुरू होती",
+        "शुरू होते",
+        "शुरू हुआ",
+        "शुरू हुई",
+        "शुरू हुए",
+        "शुरू हों",
+        "शुरू हो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश आज ही शुरू करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नया वित्त वर्ष अप्रैल में शुरू होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

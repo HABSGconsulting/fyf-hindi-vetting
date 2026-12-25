@@ -1,0 +1,43 @@
+{
+  "id": "giravi",
+  "kind": "word",
+  "lemma": "गिरवी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बंधक",
+      "to": [
+        "बंधक"
+      ],
+      "not_within": [
+        "गिरवी रखना",
+        "गिरवी रखा",
+        "गिरवी रखे",
+        "गिरवी रखी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर गिरवी रखकर ऋण लिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसान को खेत गिरवी रखना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "fasal",
+  "kind": "word",
+  "lemma": "फ़सल",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपज",
+      "to": [
+        "उपज",
+        "शस्य"
+      ],
+      "not_within": [
+        "फ़सल बीमा कराना",
+        "फ़सल बीमा कराते",
+        "फ़सल बीमा"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "इस वर्ष फ़सल अच्छी रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसान फ़सल बीमा कराते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

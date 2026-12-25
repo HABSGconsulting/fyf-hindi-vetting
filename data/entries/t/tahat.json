@@ -1,0 +1,32 @@
+{
+  "id": "tahat",
+  "kind": "word",
+  "lemma": "तहत",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as अंतर्गत",
+      "to": [
+        "अंतर्गत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ तहत देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

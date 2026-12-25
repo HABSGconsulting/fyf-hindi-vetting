@@ -1,0 +1,34 @@
+{
+  "id": "had-se-zyada",
+  "kind": "phrase",
+  "lemma": "हद से ज़्यादा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अत्यधिक",
+      "to": [
+        "अत्यधिक",
+        "सीमा से अधिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हद से ज़्यादा कर्ज़ न लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लालच की कोई हद नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

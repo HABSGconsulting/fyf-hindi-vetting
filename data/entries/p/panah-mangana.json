@@ -1,0 +1,71 @@
+{
+  "id": "panah-mangana",
+  "kind": "phrase",
+  "lemma": "पनाह माँगना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "पनाह माँगना",
+    "hab_m": "पनाह माँगता",
+    "hab_f": "पनाह माँगती",
+    "hab_pl": "पनाह माँगते",
+    "past_m": "पनाह माँगा",
+    "past_f": "पनाह माँगी",
+    "sub": "पनाह माँगें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as शरण माँगना",
+      "to": [
+        "शरण माँगना"
+      ],
+      "not_earlier": [
+        "महँगाई",
+        "गर्मी",
+        "ठंड",
+        "आतंक",
+        "दाम",
+        "कीमत",
+        "कीमतों"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "verb",
+      "meaning": "verb, as त्राहि-त्राहि करना",
+      "to": [],
+      "earlier": [
+        "महँगाई",
+        "गर्मी",
+        "ठंड",
+        "आतंक",
+        "दाम",
+        "कीमत",
+        "कीमतों"
+      ],
+      "advice": "सुझाव हाथ से जाँचें: त्राहि-त्राहि करना"
+    }
+  ],
+  "examples": [
+    {
+      "text": "पीड़ित पनाह माँगते रहे।",
+      "sense": "s1"
+    },
+    {
+      "text": "महँगाई से लोग पनाह माँगते हैं।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

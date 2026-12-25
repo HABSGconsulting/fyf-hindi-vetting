@@ -1,0 +1,45 @@
+{
+  "id": "hissa-lena",
+  "kind": "phrase",
+  "lemma": "हिस्सा लेना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "हिस्सा लेना",
+    "hab_m": "हिस्सा लेता",
+    "hab_f": "हिस्सा लेती",
+    "hab_pl": "हिस्सा लेते",
+    "past_m": "हिस्सा लिया",
+    "past_f": "हिस्सा ली",
+    "past_pl": "हिस्सा लिए",
+    "sub": "हिस्सा लें",
+    "imp_fam": "हिस्सा लो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as भाग लेना",
+      "to": [
+        "भाग लेना",
+        "सम्मिलित होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत अभियान में हिस्सा लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आय का एक हिस्सा बचाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

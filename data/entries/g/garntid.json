@@ -1,0 +1,39 @@
+{
+  "id": "garntid",
+  "kind": "word",
+  "lemma": "गारंटीड",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रत्याभूत",
+      "to": [
+        "प्रत्याभूत",
+        "सुनिश्चित"
+      ],
+      "english_gloss": {
+        "text": "Guaranteed",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "गारंटीड लाभ का दावा झूठा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

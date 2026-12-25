@@ -1,0 +1,35 @@
+{
+  "id": "jalasa",
+  "kind": "word",
+  "lemma": "जलसा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समारोह",
+      "to": [
+        "समारोह",
+        "सभा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विद्यालय में सालाना जलसा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

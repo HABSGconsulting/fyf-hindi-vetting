@@ -1,0 +1,55 @@
+{
+  "id": "marjin",
+  "kind": "word",
+  "lemma": "मार्जिन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "मार्जिन्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुरक्षा-राशि",
+      "to": [
+        "सुरक्षा-राशि",
+        "सीमांत राशि"
+      ],
+      "english_gloss": {
+        "text": "Margin",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "लाभ मार्जिन",
+        "मार्जिन मनी",
+        "परिचालन मार्जिन",
+        "सकल मार्जिन",
+        "सुरक्षा मार्जिन",
+        "मार्जिन राशि"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "मार्जिन जमा करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी का लाभ मार्जिन घटा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

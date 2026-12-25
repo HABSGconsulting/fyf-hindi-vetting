@@ -1,0 +1,42 @@
+{
+  "id": "phnd-oph-phnds",
+  "kind": "phrase",
+  "lemma": "फंड ऑफ फंड्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निधियों की निधि",
+      "to": [
+        "निधियों की निधि"
+      ],
+      "english_gloss": {
+        "text": "Fund of Funds",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "फंड ऑफ फंड्स में दोहरा शुल्क लग सकता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

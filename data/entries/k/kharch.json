@@ -1,0 +1,54 @@
+{
+  "id": "kharch",
+  "kind": "word",
+  "lemma": "ख़र्च",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "ख़र्चा",
+    "ख़र्चे"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यय",
+      "to": [
+        "व्यय",
+        "लागत"
+      ],
+      "not_within": [
+        "ख़र्च करना",
+        "ख़र्च करें",
+        "ख़र्च किया",
+        "ख़र्च करता",
+        "ख़र्च करती",
+        "ख़र्च करते",
+        "ख़र्च की",
+        "ख़र्च किए",
+        "ख़र्च करो",
+        "ख़र्च उठाना",
+        "ख़र्चा उठाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस महीने ख़र्च बढ़ गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पढ़ाई का ख़र्च उठाना कठिन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

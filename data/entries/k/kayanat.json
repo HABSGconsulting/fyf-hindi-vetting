@@ -1,0 +1,36 @@
+{
+  "id": "kayanat",
+  "kind": "word",
+  "lemma": "कायनात",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ब्रह्मांड",
+      "to": [
+        "ब्रह्मांड",
+        "सृष्टि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कायनात बहुत विशाल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

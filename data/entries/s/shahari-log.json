@@ -1,0 +1,36 @@
+{
+  "id": "shahari-log",
+  "kind": "phrase",
+  "lemma": "शहरी लोग",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नगरवासी",
+      "to": [
+        "नगरवासी",
+        "नागरिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शहरी लोग अधिक खर्च करते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

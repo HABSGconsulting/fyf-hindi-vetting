@@ -1,0 +1,40 @@
+{
+  "id": "ishara",
+  "kind": "word",
+  "lemma": "इशारा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संकेत",
+      "to": [
+        "संकेत",
+        "इंगित"
+      ],
+      "not_within": [
+        "इशारा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आँकड़े मंदी का इशारा देते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आँकड़े मंदी की ओर इशारा करना शुरू करते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

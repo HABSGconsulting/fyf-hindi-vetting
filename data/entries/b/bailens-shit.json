@@ -1,0 +1,41 @@
+{
+  "id": "bailens-shit",
+  "kind": "phrase",
+  "lemma": "बैलेंस शीट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तुलन-पत्र",
+      "to": [
+        "तुलन-पत्र"
+      ],
+      "english_gloss": {
+        "text": "Balance Sheet",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बैलेंस शीट पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

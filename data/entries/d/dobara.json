@@ -1,0 +1,32 @@
+{
+  "id": "dobara",
+  "kind": "word",
+  "lemma": "दोबारा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as पुनः",
+      "to": [
+        "पुनः",
+        "फिर से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आवेदन दोबारा भेजें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

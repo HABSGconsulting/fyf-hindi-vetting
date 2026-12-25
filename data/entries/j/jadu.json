@@ -1,0 +1,40 @@
+{
+  "id": "jadu",
+  "kind": "word",
+  "lemma": "जादू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as इंद्रजाल",
+      "to": [
+        "इंद्रजाल",
+        "माया"
+      ],
+      "not_within": [
+        "कोई जादू"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने जादू दिखाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "चक्रवृद्धि कोई जादू नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

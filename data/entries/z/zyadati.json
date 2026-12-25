@@ -1,0 +1,36 @@
+{
+  "id": "zyadati",
+  "kind": "word",
+  "lemma": "ज़्यादती",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अन्याय",
+      "to": [
+        "अन्याय",
+        "अति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मज़दूरों के साथ ज़्यादती हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

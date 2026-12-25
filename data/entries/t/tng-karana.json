@@ -1,0 +1,33 @@
+{
+  "id": "tng-karana",
+  "kind": "phrase",
+  "lemma": "तंग करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उत्पीड़न करना",
+      "to": [
+        "उत्पीड़न करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वसूली वाले तंग करना बंद करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गली तंग है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

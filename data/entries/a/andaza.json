@@ -1,0 +1,38 @@
+{
+  "id": "andaza",
+  "kind": "word",
+  "lemma": "अंदाज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुमान",
+      "to": [
+        "अनुमान",
+        "आकलन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च का अंदाज़ा लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  },
+  "forms_override": {
+    "pl_obl": null
+  }
+}

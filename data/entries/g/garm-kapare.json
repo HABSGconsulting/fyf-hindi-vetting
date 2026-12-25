@@ -1,0 +1,31 @@
+{
+  "id": "garm-kapare",
+  "kind": "phrase",
+  "lemma": "गर्म कपड़े",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as ऊनी कपड़े",
+      "to": [
+        "ऊनी कपड़े"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सर्दी में गर्म कपड़े पहनें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "hazir",
+  "kind": "word",
+  "lemma": "हाज़िर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उपस्थित",
+      "to": [
+        "उपस्थित",
+        "प्रस्तुत"
+      ],
+      "not_within": [
+        "हाज़िर होना",
+        "हाज़िर भाव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सुनवाई में हाज़िर रहें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अगली तारीख पर हाज़िर होना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}
