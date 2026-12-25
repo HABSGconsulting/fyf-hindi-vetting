@@ -174,7 +174,7 @@
     "खिलाफ": "विरुद्ध",
     "गवाह": "साक्षी",
     "जायज़": "उचित",
-    "इलाज": "समाधान",
+    "इलाज": "उपचार / चिकित्सा / निवारण",
     "कंगाल": "निर्धन",
     "कारोबार": "व्यापार",
     "ज़हर": "विष",
@@ -378,7 +378,7 @@
     "सूद": "ब्याज",
     "जुर्माना": "अर्थदंड",
     "फ़ीस": "शुल्क",
-    "ज़मानत": "प्रतिभूति",
+    "ज़मानत": "प्रतिभूति / बंधपत्र / आश्वासन",
     "इक़रार": "स्वीकृति",
     "इनकार": "अस्वीकार",
     "मंज़ूर": "स्वीकृत",
@@ -2271,6 +2271,8 @@
     }
   },
   "context_choice_rules": {
+    "Surety / Guarantee": {"options": [{"hi": "प्रतिभूति", "when": "Financial security, collateral or surety."}, {"hi": "प्रतिभू", "when": "The person who stands surety for another's loan."}, {"hi": "बंधपत्र", "when": "A formal bail bond or surety bond document."}, {"hi": "अवमुक्ति / मुक्तता", "when": "The release from custody itself."}, {"hi": "आश्वासन / विश्वास", "when": "Figurative guarantee or assurance (इस बात का क्या आश्वासन है?)."}]},
+    "Treatment / Cure": {"options": [{"hi": "उपचार", "when": "Medical treatment or therapy; the everyday choice."}, {"hi": "चिकित्सा", "when": "Formal medical care or a system of medicine."}, {"hi": "निदान", "when": "Diagnosis, or finding the root of a problem."}, {"hi": "निवारण / समाधान", "when": "Figurative remedy for a non-medical problem."}]},
     "Return": {
       "options": [
         {

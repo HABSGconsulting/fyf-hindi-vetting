@@ -2,6 +2,7 @@
 
 ## 1.9.1
 - Add 39 English-to-Hindi terms from recent Hindi writing to `finance_terms_hi`. No matching rule changed.
+- `ज़मानत` and `इलाज` now offer context-based suggestions, with two new `context_choice_rules`. What gets flagged is unchanged.
 - Add `word_lists/2026-12-24-words.md`: the terms, the words swapped, and suggested register fixes for review.
 
 ## 1.9.0
