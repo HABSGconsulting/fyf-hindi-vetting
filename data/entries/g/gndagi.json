@@ -1,0 +1,36 @@
+{
+  "id": "gndagi",
+  "kind": "word",
+  "lemma": "गंदगी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अस्वच्छता",
+      "to": [
+        "अस्वच्छता",
+        "मैलापन",
+        "कूड़ा-करकट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गंदगी से रोग फैलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "stokestik",
+  "kind": "word",
+  "lemma": "स्टोकेस्टिक",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अनिश्चित",
+      "to": [
+        "अनिश्चित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ स्टोकेस्टिक देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "karobari",
+  "kind": "word",
+  "lemma": "कारोबारी",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यवसायी",
+      "to": [
+        "व्यवसायी",
+        "व्यापारी"
+      ],
+      "not_after": [
+        "दिन",
+        "दिनों"
+      ],
+      "not_within": [
+        "कारोबारी माहौल",
+        "कारोबारी साल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कारोबारी ने ऋण लिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दो कारोबारी दिन लगेंगे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

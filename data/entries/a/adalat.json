@@ -1,0 +1,41 @@
+{
+  "id": "adalat",
+  "kind": "word",
+  "lemma": "अदालत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as न्यायालय",
+      "to": [
+        "न्यायालय",
+        "अधिकरण"
+      ],
+      "not_within": [
+        "अदालत का आदेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अदालत ने आदेश दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत का आदेश सबको मानना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

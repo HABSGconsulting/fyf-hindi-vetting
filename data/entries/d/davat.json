@@ -1,0 +1,37 @@
+{
+  "id": "davat",
+  "kind": "word",
+  "lemma": "दावत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भोज",
+      "to": [
+        "भोज",
+        "निमंत्रण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दावत पर खर्च हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

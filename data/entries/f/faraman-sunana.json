@@ -1,0 +1,33 @@
+{
+  "id": "faraman-sunana",
+  "kind": "phrase",
+  "lemma": "फ़रमान सुनाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आदेश सुनाना",
+      "to": [
+        "आदेश सुनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पंचायत को ऐसा फ़रमान सुनाना अनुचित था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नया फ़रमान जारी हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

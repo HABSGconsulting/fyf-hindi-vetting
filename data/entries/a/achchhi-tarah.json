@@ -1,0 +1,32 @@
+{
+  "id": "achchhi-tarah",
+  "kind": "phrase",
+  "lemma": "अच्छी तरह",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as भली-भाँति",
+      "to": [
+        "भली-भाँति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ अच्छी तरह देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

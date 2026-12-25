@@ -1,0 +1,42 @@
+{
+  "id": "pavar-baink",
+  "kind": "phrase",
+  "lemma": "पावर बैंक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुवाह्य विद्युत-भंडार",
+      "to": [
+        "सुवाह्य विद्युत-भंडार"
+      ],
+      "english_gloss": {
+        "text": "Power Bank",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यात्रा में पावर बैंक साथ रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक में खाता खोलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

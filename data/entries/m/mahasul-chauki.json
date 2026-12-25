@@ -1,0 +1,39 @@
+{
+  "id": "mahasul-chauki",
+  "kind": "phrase",
+  "lemma": "महसूल चौकी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शुल्क-नाका",
+      "to": [
+        "शुल्क-नाका"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महसूल चौकी पर वाहन रुके।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "माल पर महसूल लगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

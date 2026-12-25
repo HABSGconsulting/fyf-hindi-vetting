@@ -1,0 +1,35 @@
+{
+  "id": "varadat",
+  "kind": "word",
+  "lemma": "वारदात",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as घटना",
+      "to": [
+        "घटना",
+        "अपराध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रात की वारदात की जाँच जारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

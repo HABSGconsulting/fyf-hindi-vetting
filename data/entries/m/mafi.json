@@ -1,0 +1,43 @@
+{
+  "id": "mafi",
+  "kind": "word",
+  "lemma": "माफ़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्षमा",
+      "to": [
+        "क्षमा",
+        "छूट"
+      ],
+      "not_within": [
+        "कर्ज़ माफ़ी",
+        "कर्ज़ माफ़ियाँ",
+        "कर्ज़ माफ़ियों"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने माफ़ी माँगी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसानों की कर्ज़ माफ़ी हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

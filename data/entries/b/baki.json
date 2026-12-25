@@ -1,0 +1,32 @@
+{
+  "id": "baki",
+  "kind": "word",
+  "lemma": "बाकी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as शेष",
+      "to": [
+        "शेष",
+        "अवशिष्ट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाकी राशि निवेश करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

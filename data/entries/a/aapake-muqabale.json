@@ -1,0 +1,32 @@
+{
+  "id": "aapake-muqabale",
+  "kind": "phrase",
+  "lemma": "आपके मुक़ाबले",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as आपकी तुलना में",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: आपकी तुलना में"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ आपके मुक़ाबले देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "shinakht",
+  "kind": "word",
+  "lemma": "शिनाख़्त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पहचान",
+      "to": [
+        "पहचान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गवाह ने आरोपी की शिनाख़्त की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

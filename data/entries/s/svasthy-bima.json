@@ -1,0 +1,44 @@
+{
+  "id": "svasthy-bima",
+  "kind": "phrase",
+  "lemma": "स्वास्थ्य बीमा",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वास्थ्य सुरक्षा-अनुबंध",
+      "to": [
+        "स्वास्थ्य सुरक्षा-अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Health Insurance",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "परिवार का स्वास्थ्य बीमा लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमा समय पर नया कराएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

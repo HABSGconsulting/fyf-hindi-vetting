@@ -1,0 +1,42 @@
+{
+  "id": "bank",
+  "kind": "word",
+  "lemma": "बैंक",
+  "variants": [
+    "बैंक्स"
+  ],
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "bank",
+      "pos": "noun",
+      "meaning": "bank",
+      "to": [
+        "अधिकोष"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Bank",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बैंक में लेखा खोलें।",
+      "sense": "bank"
+    },
+    {
+      "text": "कई बैंक्स बंद रहे।",
+      "sense": "bank"
+    }
+  ],
+  "counterexamples": [
+    "भारतीय रिज़र्व बैंक ने दर घोषित की।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

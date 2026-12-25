@@ -1,0 +1,40 @@
+{
+  "id": "guzara",
+  "kind": "word",
+  "lemma": "गुज़ारा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निर्वाह",
+      "to": [
+        "निर्वाह",
+        "भरण-पोषण"
+      ],
+      "not_within": [
+        "गुज़ारा भत्ता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पेंशन से गुज़ारा होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत ने गुज़ारा भत्ता तय किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

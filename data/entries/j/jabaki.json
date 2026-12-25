@@ -1,0 +1,29 @@
+{
+  "id": "jabaki",
+  "kind": "word",
+  "lemma": "जबकि",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "Indic word, kept as it is",
+      "to": []
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ जबकि देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "indeks-phyuchars",
+  "kind": "phrase",
+  "lemma": "इंडेक्स फ्यूचर्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सूचकांक भावी अनुबंध",
+      "to": [
+        "सूचकांक भावी अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Index Futures",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "इंडेक्स फ्यूचर्स में जोखिम ऊँचा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फ्यूचर्स में मार्जिन लगता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

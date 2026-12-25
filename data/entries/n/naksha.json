@@ -1,0 +1,39 @@
+{
+  "id": "naksha",
+  "kind": "word",
+  "lemma": "नक्शा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मानचित्र",
+      "to": [
+        "मानचित्र"
+      ],
+      "not_within": [
+        "मकान का नक्शा",
+        "घर का नक्शा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भारत का नक्शा दीवार पर टँगा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मकान का नक्शा पास कराना पड़ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

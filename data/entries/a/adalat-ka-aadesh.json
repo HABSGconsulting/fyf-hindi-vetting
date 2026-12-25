@@ -1,0 +1,35 @@
+{
+  "id": "adalat-ka-aadesh",
+  "kind": "phrase",
+  "lemma": "अदालत का आदेश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as न्यायालय का आदेश",
+      "to": [
+        "न्यायालय का आदेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अदालत का आदेश सबको मानना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत ने आदेश दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "sarakari-bond",
+  "kind": "phrase",
+  "lemma": "सरकारी बॉन्ड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as राजकीय बंधपत्र",
+      "to": [
+        "राजकीय बंधपत्र"
+      ],
+      "english_gloss": {
+        "text": "Government Bond",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "सरकारी बॉन्ड अपेक्षाकृत सुरक्षित हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बॉन्ड पर निश्चित ब्याज मिलता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

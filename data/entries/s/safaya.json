@@ -1,0 +1,42 @@
+{
+  "id": "safaya",
+  "kind": "word",
+  "lemma": "सफ़ाया",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पूर्ण विनाश",
+      "to": [
+        "पूर्ण विनाश",
+        "उन्मूलन"
+      ],
+      "not_within": [
+        "सफ़ाया करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत का सफ़ाया हो गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठगों का सफ़ाया करना कठिन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified",
+      "v1_conflict"
+    ]
+  }
+}

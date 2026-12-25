@@ -1,0 +1,31 @@
+{
+  "id": "dil",
+  "kind": "word",
+  "lemma": "दिल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "heart",
+      "pos": "noun",
+      "meaning": "heart",
+      "to": [
+        "हृदय",
+        "मन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसका दिल बड़ा है।",
+      "sense": "heart"
+    }
+  ],
+  "counterexamples": [
+    "दिल्ली दूर है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

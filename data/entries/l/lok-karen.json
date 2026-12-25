@@ -1,0 +1,38 @@
+{
+  "id": "lok-karen",
+  "kind": "phrase",
+  "lemma": "लॉक करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as रोक दें",
+      "to": [
+        "रोक दें",
+        "अवरुद्ध करना"
+      ],
+      "english_gloss": {
+        "text": "Lock",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "खोया कार्ड तुरंत लॉक करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "तीन वर्ष का लॉक इन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

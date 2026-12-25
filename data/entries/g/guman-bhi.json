@@ -1,0 +1,36 @@
+{
+  "id": "guman-bhi",
+  "kind": "phrase",
+  "lemma": "गुमान भी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुमान भी",
+      "to": [
+        "अनुमान भी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे गुमान भी न था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे अपने धन पर गुमान है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

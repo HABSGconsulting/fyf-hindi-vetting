@@ -1,0 +1,34 @@
+{
+  "id": "nazar-lag",
+  "kind": "phrase",
+  "lemma": "नज़र लग",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as कुदृष्टि लग",
+      "to": [
+        "कुदृष्टि लग",
+        "दृष्टि-दोष लगना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चे को नज़र लग गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपने खर्च पर नज़र रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

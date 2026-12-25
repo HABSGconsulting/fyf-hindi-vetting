@@ -1,0 +1,39 @@
+{
+  "id": "vaii-phaii",
+  "kind": "phrase",
+  "lemma": "वाई-फाई",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बेतार अंतर्जाल",
+      "to": [
+        "बेतार अंतर्जाल"
+      ],
+      "english_gloss": {
+        "text": "Wi-Fi",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "खुले वाई-फाई पर भुगतान न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

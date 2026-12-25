@@ -1,0 +1,32 @@
+{
+  "id": "khasta-bhavan",
+  "kind": "phrase",
+  "lemma": "ख़स्ता भवन",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as जर्जर भवन",
+      "to": [
+        "जर्जर भवन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ ख़स्ता भवन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

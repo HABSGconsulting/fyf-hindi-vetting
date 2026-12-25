@@ -1,0 +1,37 @@
+{
+  "id": "tamam",
+  "kind": "word",
+  "lemma": "तमाम",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as समस्त",
+      "to": [
+        "समस्त",
+        "सब"
+      ],
+      "not_within": [
+        "काम तमाम करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तमाम शर्तें पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एक भूल ने काम तमाम करना तय कर दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

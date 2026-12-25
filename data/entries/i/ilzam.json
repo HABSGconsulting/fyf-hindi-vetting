@@ -1,0 +1,47 @@
+{
+  "id": "ilzam",
+  "kind": "word",
+  "lemma": "इल्ज़ाम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आरोप",
+      "to": [
+        "आरोप",
+        "अभियोग"
+      ],
+      "not_within": [
+        "इल्ज़ाम लगाना",
+        "इलज़ाम लगाना",
+        "इलज़ाम लगाया",
+        "इलज़ाम लगाते",
+        "इल्ज़ाम लगा",
+        "इल्ज़ाम लगी",
+        "इल्ज़ाम लगे",
+        "इलज़ाम लगा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उस पर गंभीर इल्ज़ाम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बिना प्रमाण इल्ज़ाम लगाना ठीक नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

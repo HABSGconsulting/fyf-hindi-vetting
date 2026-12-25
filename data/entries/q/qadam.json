@@ -1,0 +1,48 @@
+{
+  "id": "qadam",
+  "kind": "word",
+  "lemma": "क़दम",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पग",
+      "to": [
+        "पग",
+        "उपाय"
+      ],
+      "not_within": [
+        "क़दम उठाना",
+        "क़दम क़दम पर",
+        "क़दम उठाने",
+        "क़दम उठाए",
+        "क़दम उठाया",
+        "क़दम उठाता",
+        "क़दम उठाती",
+        "क़दम उठाते",
+        "क़दम उठाएगा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर क़दम सोचकर रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सरकार को क़दम उठाना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

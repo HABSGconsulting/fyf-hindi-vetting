@@ -1,0 +1,33 @@
+{
+  "id": "taraqqi-karana",
+  "kind": "phrase",
+  "lemma": "तरक़्क़ी करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उन्नति करना",
+      "to": [
+        "उन्नति करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर परिवार तरक़्क़ी करना चाहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गाँव में तरक़्क़ी दिखती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "id": "ishyu",
+  "kind": "word",
+  "lemma": "इश्यू",
+  "origin": "english",
+  "paradigm": "u_shortening",
+  "gender": "m",
+  "variants": [
+    "इश्यू्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निर्गम",
+      "to": [
+        "निर्गम"
+      ],
+      "english_gloss": {
+        "text": "Issue",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "कोई इश्यू"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यह इश्यू कल खुलेगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुझे कोई इश्यू नहीं है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

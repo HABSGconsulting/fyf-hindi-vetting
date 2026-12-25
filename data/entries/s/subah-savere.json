@@ -1,0 +1,36 @@
+{
+  "id": "subah-savere",
+  "kind": "phrase",
+  "lemma": "सुबह सवेरे",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भोर में",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: भोर में"
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह सुबह सवेरे निकल गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सुबह भाव देखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

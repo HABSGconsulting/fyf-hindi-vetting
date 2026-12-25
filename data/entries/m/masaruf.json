@@ -1,0 +1,32 @@
+{
+  "id": "masaruf",
+  "kind": "word",
+  "lemma": "मसरूफ़",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as व्यस्त",
+      "to": [
+        "व्यस्त",
+        "लीन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह काम में मसरूफ़ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

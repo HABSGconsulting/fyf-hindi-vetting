@@ -1,0 +1,32 @@
+{
+  "id": "jahir",
+  "kind": "word",
+  "lemma": "जाहिर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्पष्ट",
+      "to": [
+        "स्पष्ट",
+        "प्रकट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह बात जाहिर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

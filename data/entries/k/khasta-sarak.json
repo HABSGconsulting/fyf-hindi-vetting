@@ -1,0 +1,32 @@
+{
+  "id": "khasta-sarak",
+  "kind": "phrase",
+  "lemma": "ख़स्ता सड़क",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as जर्जर सड़क",
+      "to": [
+        "जर्जर सड़क"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ ख़स्ता सड़क देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

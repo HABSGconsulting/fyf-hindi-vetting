@@ -1,0 +1,33 @@
+{
+  "id": "darj-karana",
+  "kind": "phrase",
+  "lemma": "दर्ज करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अंकित करना",
+      "to": [
+        "अंकित करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर खर्च दर्ज करना अच्छी आदत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नाम पंजी में दर्ज है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

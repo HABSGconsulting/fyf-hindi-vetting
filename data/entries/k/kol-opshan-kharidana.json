@@ -1,0 +1,38 @@
+{
+  "id": "kol-opshan-kharidana",
+  "kind": "phrase",
+  "lemma": "कॉल ऑप्शन ख़रीदना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रय-विकल्प लेना",
+      "to": [
+        "क्रय-विकल्प लेना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "उसने कॉल ऑप्शन ख़रीदना शुरू किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऑप्शन में हानि तेज़ होती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

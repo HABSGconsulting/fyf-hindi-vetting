@@ -1,0 +1,32 @@
+{
+  "id": "masala-philm",
+  "kind": "phrase",
+  "lemma": "मसाला फिल्म",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as लोकरंजक चलचित्र",
+      "to": [
+        "लोकरंजक चलचित्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह एक मसाला फिल्म थी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

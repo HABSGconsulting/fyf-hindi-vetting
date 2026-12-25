@@ -1,0 +1,35 @@
+{
+  "id": "samany-star-par-vapasi",
+  "kind": "phrase",
+  "lemma": "सामान्य स्तर पर वापसी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सामान्य स्तर पर लौटना",
+      "to": [
+        "सामान्य स्तर पर लौटना",
+        "पुनर्प्राप्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव की सामान्य स्तर पर वापसी धीमी थी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "needs_review"
+    ]
+  }
+}

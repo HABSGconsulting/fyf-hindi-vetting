@@ -1,0 +1,38 @@
+{
+  "id": "chekalist",
+  "kind": "word",
+  "lemma": "चेकलिस्ट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जाँच-सूची",
+      "to": [
+        "जाँच-सूची"
+      ],
+      "english_gloss": {
+        "text": "Checklist",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश से पहले चेकलिस्ट भरें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

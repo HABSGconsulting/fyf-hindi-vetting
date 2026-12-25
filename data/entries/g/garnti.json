@@ -1,0 +1,47 @@
+{
+  "id": "garnti",
+  "kind": "word",
+  "lemma": "गारंटी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रत्याभूति",
+      "to": [
+        "प्रत्याभूति",
+        "पक्का आश्वासन"
+      ],
+      "english_gloss": {
+        "text": "Guarantee",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "कोई गारंटी नहीं",
+        "इसकी गारंटी नहीं"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "इस घड़ी पर एक वर्ष की गारंटी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कल वर्षा होगी, इसकी गारंटी नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

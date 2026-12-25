@@ -1,0 +1,37 @@
+{
+  "id": "nasl",
+  "kind": "word",
+  "lemma": "नस्ल",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वंश",
+      "to": [
+        "वंश",
+        "प्रजाति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह गाय देसी नस्ल की है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

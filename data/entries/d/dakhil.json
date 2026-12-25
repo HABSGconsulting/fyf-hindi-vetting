@@ -1,0 +1,38 @@
+{
+  "id": "dakhil",
+  "kind": "word",
+  "lemma": "दाख़िल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रस्तुत",
+      "to": [
+        "प्रस्तुत",
+        "प्रविष्ट"
+      ],
+      "not_within": [
+        "दाख़िल होना",
+        "दाख़िल ख़ारिज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दाख़िल आवेदन जाँचा गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सभा में दाख़िल होना मना था।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "rihaii",
+  "kind": "word",
+  "lemma": "रिहाई",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "रिहाइयाँ"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मुक्ति",
+      "to": [
+        "मुक्ति",
+        "छुटकारा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "क़ैदी की रिहाई का आदेश आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

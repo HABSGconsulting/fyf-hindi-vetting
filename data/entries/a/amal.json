@@ -1,0 +1,45 @@
+{
+  "id": "amal",
+  "kind": "word",
+  "lemma": "अमल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पालन",
+      "to": [
+        "पालन",
+        "क्रियान्वयन"
+      ],
+      "not_within": [
+        "अमल में लाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नियम पर अमल करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "योजना को अमल में लाना कठिन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

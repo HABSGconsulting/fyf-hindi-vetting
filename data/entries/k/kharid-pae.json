@@ -1,0 +1,47 @@
+{
+  "id": "kharid-pae",
+  "kind": "phrase",
+  "lemma": "ख़रीद पाए",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_gefmcn": "ख़रीद पाए",
+    "x_ffrrnf": "ख़रीद पाएँ",
+    "x_vflsse": "ख़रीद पाएँगे",
+    "x_bhxzik": "ख़रीद पाएँगी",
+    "x_xzhmyf": "ख़रीद पाएगा",
+    "x_zuhhto": "ख़रीद पाएगी",
+    "x_lnsuou": "ख़रीद पाता",
+    "x_kwwadb": "ख़रीद पाती",
+    "x_slrjjv": "ख़रीद पाते",
+    "x_nffxog": "ख़रीद पा",
+    "x_puvszj": "ख़रीद पाया",
+    "x_xuqnna": "ख़रीद पाई",
+    "x_kmycye": "ख़रीद पाने"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as क्रय कर पाए",
+      "to": [
+        "क्रय कर पाए"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इतने रुपयों में हम कम सामान ख़रीद पाएँगे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

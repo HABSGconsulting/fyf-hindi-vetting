@@ -1,0 +1,39 @@
+{
+  "id": "mana",
+  "kind": "word",
+  "lemma": "मना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निषिद्ध",
+      "to": [
+        "निषिद्ध",
+        "वर्जित"
+      ],
+      "not_within": [
+        "मना करना",
+        "मना किया",
+        "मना कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ धूम्रपान मना है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने ऋण देने से मना किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

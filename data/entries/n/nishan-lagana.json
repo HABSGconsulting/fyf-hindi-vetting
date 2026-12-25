@@ -1,0 +1,33 @@
+{
+  "id": "nishan-lagana",
+  "kind": "phrase",
+  "lemma": "निशान लगाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as चिह्न लगाना",
+      "to": [
+        "चिह्न लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गलत पंक्ति पर निशान लगाना उपयोगी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शिखर का निशान पार हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

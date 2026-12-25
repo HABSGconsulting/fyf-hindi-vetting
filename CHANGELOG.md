@@ -1,5 +1,8 @@
 # Changelog
 
+## Unreleased
+- v2 engine (stage 1) beside 1.x, with its own command `hindi-vet-v2`; `hindi-vet` is unchanged. See `docs/v2.md`.
+
 ## 1.10.1
 - Fix: `के बावजूद` was rewritten with a doubled `के`.
 - Fix: बेसब्र now suggests a word the checker accepts.

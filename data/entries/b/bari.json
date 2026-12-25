@@ -1,0 +1,37 @@
+{
+  "id": "bari",
+  "kind": "word",
+  "lemma": "बरी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as दोषमुक्त",
+      "to": [
+        "दोषमुक्त",
+        "निर्दोष घोषित"
+      ],
+      "not_within": [
+        "बरी होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अदालत ने उसे बरी किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह आरोप से बरी होना चाहता था।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

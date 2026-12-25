@@ -1,0 +1,38 @@
+{
+  "id": "insaf",
+  "kind": "word",
+  "lemma": "इंसाफ़",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as न्याय",
+      "to": [
+        "न्याय"
+      ],
+      "not_within": [
+        "इंसाफ़ करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे इंसाफ़ मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पंच को इंसाफ़ करना चाहिए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

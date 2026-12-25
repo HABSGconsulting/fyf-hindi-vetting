@@ -1,0 +1,31 @@
+{
+  "id": "rozamarra",
+  "kind": "word",
+  "lemma": "रोज़मर्रा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as दैनिक",
+      "to": [
+        "दैनिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रोज़मर्रा के खर्च लिख लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

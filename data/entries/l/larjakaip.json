@@ -1,0 +1,38 @@
+{
+  "id": "larjakaip",
+  "kind": "word",
+  "lemma": "लार्जकैप",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बृहत्-पूँजी समवाय",
+      "to": [
+        "बृहत्-पूँजी समवाय"
+      ],
+      "english_gloss": {
+        "text": "Largecap",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "लार्जकैप अपेक्षाकृत स्थिर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

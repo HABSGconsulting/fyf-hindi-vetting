@@ -1,0 +1,37 @@
+{
+  "id": "skrin-karana",
+  "kind": "phrase",
+  "lemma": "स्क्रीन करना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as छाँटना",
+      "to": [
+        "छाँटना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेशक अंश स्क्रीन करना सीखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "स्क्रीन साझा न करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

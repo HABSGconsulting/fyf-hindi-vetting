@@ -1,0 +1,43 @@
+{
+  "id": "khabar",
+  "kind": "word",
+  "lemma": "ख़बर",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समाचार",
+      "to": [
+        "समाचार",
+        "सूचना"
+      ],
+      "not_within": [
+        "ख़बर ली",
+        "ख़बर लेना",
+        "ख़बर ले"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर ख़बर पर सौदा न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पिता ने बेटे की ख़बर ली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

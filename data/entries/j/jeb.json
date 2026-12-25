@@ -1,0 +1,41 @@
+{
+  "id": "jeb",
+  "kind": "word",
+  "lemma": "जेब",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as थैली",
+      "to": [
+        "थैली",
+        "गोलक"
+      ],
+      "not_within": [
+        "जेब खर्च",
+        "जेब काटना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च का भार जेब पर पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बच्चे को जेब खर्च दें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

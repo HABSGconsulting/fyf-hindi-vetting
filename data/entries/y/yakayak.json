@@ -1,0 +1,32 @@
+{
+  "id": "yakayak",
+  "kind": "word",
+  "lemma": "यकायक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अचानक",
+      "to": [
+        "अचानक",
+        "सहसा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यकायक बिजली चली गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

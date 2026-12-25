@@ -1,0 +1,34 @@
+{
+  "id": "khaka",
+  "kind": "word",
+  "lemma": "ख़ाका",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रूपरेखा",
+      "to": [
+        "रूपरेखा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "योजना का ख़ाका तैयार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

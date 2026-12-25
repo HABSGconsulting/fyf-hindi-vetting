@@ -1,0 +1,36 @@
+{
+  "id": "faramaish",
+  "kind": "word",
+  "lemma": "फ़रमाइश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुरोध",
+      "to": [
+        "अनुरोध",
+        "आग्रह"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "श्रोताओं की फ़रमाइश पर गीत दोहराया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

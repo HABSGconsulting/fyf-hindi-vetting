@@ -1,0 +1,35 @@
+{
+  "id": "laparavahi",
+  "kind": "word",
+  "lemma": "लापरवाही",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as असावधानी",
+      "to": [
+        "असावधानी",
+        "चूक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "थोड़ी लापरवाही भारी पड़ती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

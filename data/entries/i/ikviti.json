@@ -1,0 +1,54 @@
+{
+  "id": "ikviti",
+  "kind": "word",
+  "lemma": "इक्विटी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंश-पूँजी",
+      "to": [
+        "अंश-पूँजी",
+        "समता पूँजी",
+        "साम्या"
+      ],
+      "english_gloss": {
+        "text": "Equity",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "इक्विटी फंड",
+        "शेयरहोल्डर इक्विटी",
+        "इक्विटी शेयर",
+        "इक्विटी शेयरों",
+        "इक्विटी अंश",
+        "इक्विटी अंशों"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "इक्विटी में जोखिम अधिक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इक्विटी फंड में उतार-चढ़ाव अधिक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

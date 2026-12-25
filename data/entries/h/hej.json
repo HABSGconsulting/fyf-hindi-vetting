@@ -1,0 +1,45 @@
+{
+  "id": "hej",
+  "kind": "word",
+  "lemma": "हेज",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जोखिम-रक्षा",
+      "to": [
+        "जोखिम-रक्षा",
+        "बचाव"
+      ],
+      "english_gloss": {
+        "text": "Hedge",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "हेज करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोना एक हेज है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसान भाव को हेज करना चाहता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

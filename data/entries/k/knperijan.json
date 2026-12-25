@@ -1,0 +1,38 @@
+{
+  "id": "knperijan",
+  "kind": "word",
+  "lemma": "कम्पेरिजन",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तुलना",
+      "to": [
+        "तुलना"
+      ],
+      "english_gloss": {
+        "text": "Comparison",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों निधियों का कम्पेरिजन करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "zamini",
+  "kind": "word",
+  "lemma": "ज़मीनी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as धरातलीय",
+      "to": [
+        "धरातलीय",
+        "व्यावहारिक",
+        "वास्तविक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़मीनी हालात अलग हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

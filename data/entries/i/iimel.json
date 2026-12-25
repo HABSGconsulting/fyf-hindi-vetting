@@ -1,0 +1,40 @@
+{
+  "id": "iimel",
+  "kind": "word",
+  "lemma": "ईमेल",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विद्युत-पत्र",
+      "to": [
+        "विद्युत-पत्र"
+      ],
+      "english_gloss": {
+        "text": "Email",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "ईमेल जाँचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

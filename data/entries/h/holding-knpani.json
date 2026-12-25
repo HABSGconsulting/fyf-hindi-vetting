@@ -1,0 +1,41 @@
+{
+  "id": "holding-knpani",
+  "kind": "phrase",
+  "lemma": "होल्डिंग कंपनी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नियंत्रक संस्थान",
+      "to": [
+        "नियंत्रक संस्थान"
+      ],
+      "english_gloss": {
+        "text": "Holding Company",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "होल्डिंग कंपनी के अधीन कई इकाइयाँ हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपनी होल्डिंग जाँचें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "khubi",
+  "kind": "word",
+  "lemma": "ख़ूबी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विशेषता",
+      "to": [
+        "विशेषता",
+        "गुण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस योजना की ख़ूबी क्या है?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

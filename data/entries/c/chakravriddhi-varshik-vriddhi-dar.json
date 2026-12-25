@@ -1,0 +1,31 @@
+{
+  "id": "chakravriddhi-varshik-vriddhi-dar",
+  "kind": "phrase",
+  "lemma": "चक्रवृद्धि वार्षिक वृद्धि दर",
+  "origin": "indic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "Indic word, kept as it is",
+      "to": []
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ चक्रवृद्धि वार्षिक वृद्धि दर देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register"
+    ]
+  }
+}

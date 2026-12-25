@@ -1,0 +1,31 @@
+{
+  "id": "darasal-2",
+  "kind": "word",
+  "lemma": "दरसअल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as वास्तव में",
+      "to": [
+        "वास्तव में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ दरसअल देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ki-tarah",
+  "kind": "phrase",
+  "lemma": "की तरह",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as की भाँति",
+      "to": [
+        "की भाँति",
+        "के समान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत को बिल की तरह चुकाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "bahana",
+  "kind": "word",
+  "lemma": "बहाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as टालमटोल",
+      "to": [
+        "टालमटोल",
+        "मिस"
+      ],
+      "not_before": [
+        "पसीना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत न करने का बहाना न बनाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खून पसीना बहाना पड़ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

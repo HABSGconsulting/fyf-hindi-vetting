@@ -1,0 +1,63 @@
+{
+  "id": "kharid",
+  "kind": "word",
+  "lemma": "ख़रीद",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रय",
+      "to": [
+        "क्रय",
+        "मोल लेना"
+      ],
+      "not_after": [
+        "ले",
+        "लेना",
+        "लेने",
+        "लेते",
+        "लिया",
+        "लें",
+        "पाए",
+        "पाएँ",
+        "पाएँगे",
+        "पाएँगी",
+        "पाएगा",
+        "पाएगी",
+        "पाता",
+        "पाती",
+        "पाते",
+        "पा",
+        "पाया",
+        "पाई",
+        "पाने"
+      ],
+      "not_within": [
+        "ख़रीद फ़रोख़्त",
+        "ख़रीद बिक्री"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर की ख़रीद बड़ा निर्णय है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अंशों की ख़रीद फ़रोख़्त बढ़ी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "kinara-karana",
+  "kind": "phrase",
+  "lemma": "किनारा करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विमुख होना",
+      "to": [
+        "विमुख होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने जोखिम से किनारा करना चुना।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नदी का किनारा सुंदर है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "dalal",
+  "kind": "word",
+  "lemma": "दलाल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विपणन मध्यस्थ",
+      "to": [
+        "विपणन मध्यस्थ",
+        "आढ़तिया",
+        "अभिकर्ता"
+      ],
+      "not_after": [
+        "स्ट्रीट"
+      ],
+      "not_within": [
+        "बीमा दलाल"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "दलाल शुल्क लेता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दलाल स्ट्रीट में हलचल रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "khudakushi",
+  "kind": "word",
+  "lemma": "ख़ुदकुशी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आत्महत्या",
+      "to": [
+        "आत्महत्या"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "समाचार में ख़ुदकुशी शब्द सावधानी से लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "sasta",
+  "kind": "word",
+  "lemma": "सस्ता",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "Indic word, kept as it is",
+      "to": []
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ सस्ता देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register"
+    ]
+  }
+}

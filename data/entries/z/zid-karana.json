@@ -1,0 +1,33 @@
+{
+  "id": "zid-karana",
+  "kind": "phrase",
+  "lemma": "ज़िद करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as हठ करना",
+      "to": [
+        "हठ करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चा खिलौने की ज़िद करना नहीं छोड़ता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ज़िद में अंश न थामें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

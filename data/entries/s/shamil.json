@@ -1,0 +1,38 @@
+{
+  "id": "shamil",
+  "kind": "word",
+  "lemma": "शामिल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सम्मिलित",
+      "to": [
+        "सम्मिलित"
+      ],
+      "not_within": [
+        "शामिल करना",
+        "शामिल होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कुल व्यय में कर शामिल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इसे अपने बजट में शामिल करना चाहिए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "id": "halanki",
+  "kind": "word",
+  "lemma": "हालाँकि",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "although",
+      "pos": "conjunction",
+      "meaning": "although",
+      "to": [
+        "यद्यपि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हालाँकि वर्षा हुई, मेला लगा।",
+      "sense": "although"
+    }
+  ],
+  "counterexamples": [
+    "यद्यपि वर्षा हुई, मेला लगा।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

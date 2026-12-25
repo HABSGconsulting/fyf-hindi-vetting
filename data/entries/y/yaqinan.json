@@ -1,0 +1,32 @@
+{
+  "id": "yaqinan",
+  "kind": "word",
+  "lemma": "यक़ीनन",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as निश्चय ही",
+      "to": [
+        "निश्चय ही",
+        "अवश्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मेहनत का फल यक़ीनन मिलेगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

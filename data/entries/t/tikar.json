@@ -1,0 +1,39 @@
+{
+  "id": "tikar",
+  "kind": "word",
+  "lemma": "टिकर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंश-संकेत",
+      "to": [
+        "अंश-संकेत"
+      ],
+      "english_gloss": {
+        "text": "Ticker",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "टिकर से कंपनी पहचानें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

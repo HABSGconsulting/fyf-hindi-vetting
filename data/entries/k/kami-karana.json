@@ -1,0 +1,33 @@
+{
+  "id": "kami-karana",
+  "kind": "phrase",
+  "lemma": "कमी करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as घटाना",
+      "to": [
+        "घटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च में कमी करना कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस वर्ष वर्षा में कमी रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

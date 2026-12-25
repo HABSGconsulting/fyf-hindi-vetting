@@ -1,0 +1,68 @@
+{
+  "id": "buk",
+  "kind": "word",
+  "lemma": "बुक",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुस्तक",
+      "to": [
+        "पुस्तक"
+      ],
+      "english_gloss": {
+        "text": "Book",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "बुक करना",
+        "ऑर्डर बुक",
+        "बुक की गई",
+        "बुक की गईं",
+        "बुक की जाती",
+        "बुक की जा",
+        "बुक की थी",
+        "बुक किया",
+        "बुक करें",
+        "बुक करने",
+        "बुक कराया",
+        "बुक कराई",
+        "पहले बुक करना",
+        "पहले बुक करें",
+        "पहले बुक करने",
+        "पहले बुक किया",
+        "पहले बुक कर",
+        "पहले से बुक करना",
+        "पहले से बुक करें",
+        "पहले से बुक करने",
+        "पहले से बुक किया",
+        "पहले से बुक कर",
+        "कैश बुक",
+        "बुक वैल्यू"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यह बुक पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कमरा बुक करना सस्ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "ilzam-lagana",
+  "kind": "phrase",
+  "lemma": "इल्ज़ाम लगाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "इल्ज़ाम लगाना",
+    "x_obhwqw": "इलज़ाम लगाना",
+    "x_actdet": "इलज़ाम लगाया",
+    "x_fakpju": "इलज़ाम लगाते"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आरोप लगाना",
+      "to": [
+        "आरोप लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिना प्रमाण इल्ज़ाम लगाना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वकील ने इल्ज़ाम पढ़कर सुनाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

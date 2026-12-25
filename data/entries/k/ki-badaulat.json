@@ -1,0 +1,31 @@
+{
+  "id": "ki-badaulat",
+  "kind": "phrase",
+  "lemma": "की बदौलत",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के बल पर",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: के बल पर / के सहयोग से"
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत की बदौलत संकट टला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

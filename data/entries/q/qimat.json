@@ -1,0 +1,44 @@
+{
+  "id": "qimat",
+  "kind": "word",
+  "lemma": "क़ीमत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मूल्य",
+      "to": [
+        "मूल्य",
+        "भाव",
+        "दाम"
+      ],
+      "not_within": [
+        "क़ीमत चुकाना",
+        "क़ीमत चुकाई",
+        "क़ीमत चुकानी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोने की क़ीमत बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने घर की पूरी क़ीमत चुकाई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

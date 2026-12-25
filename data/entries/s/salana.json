@@ -1,0 +1,32 @@
+{
+  "id": "salana",
+  "kind": "word",
+  "lemma": "सालाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as वार्षिक",
+      "to": [
+        "वार्षिक",
+        "प्रतिवर्ष"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सालाना शुल्क देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

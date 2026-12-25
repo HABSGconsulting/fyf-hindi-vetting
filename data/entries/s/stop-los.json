@@ -1,0 +1,38 @@
+{
+  "id": "stop-los",
+  "kind": "phrase",
+  "lemma": "स्टॉप-लॉस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हानि-रोक सीमा",
+      "to": [
+        "हानि-रोक सीमा"
+      ],
+      "english_gloss": {
+        "text": "Stop-loss",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "स्टॉप-लॉस लगाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

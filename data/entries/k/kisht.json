@@ -1,0 +1,39 @@
+{
+  "id": "kisht",
+  "kind": "word",
+  "lemma": "किश्त",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाग-भुगतान",
+      "to": [
+        "भाग-भुगतान"
+      ],
+      "not_within": [
+        "किस्त चूकना",
+        "किस्तों पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ किश्त देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "asali-haqadar",
+  "kind": "phrase",
+  "lemma": "असली हक़दार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वास्तविक पात्र",
+      "to": [
+        "वास्तविक पात्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "राशि असली हक़दार को मिले।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह पेंशन का हक़दार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

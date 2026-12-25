@@ -1,0 +1,40 @@
+{
+  "id": "shahadat",
+  "kind": "word",
+  "lemma": "शहादत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बलिदान",
+      "to": [
+        "बलिदान"
+      ],
+      "not_within": [
+        "शहादत दर्ज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वीरों की शहादत को नमन।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत ने उसकी शहादत दर्ज की।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

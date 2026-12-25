@@ -1,0 +1,41 @@
+{
+  "id": "inam",
+  "kind": "word",
+  "lemma": "इनाम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुरस्कार",
+      "to": [
+        "पुरस्कार",
+        "पारितोषिक"
+      ],
+      "not_within": [
+        "इनाम का झाँसा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इनाम के लालच में लिंक न खोलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इनाम का झाँसा देकर ठगते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

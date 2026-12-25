@@ -1,0 +1,34 @@
+{
+  "id": "hadaf",
+  "kind": "word",
+  "lemma": "हदफ़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लक्ष्य",
+      "to": [
+        "लक्ष्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस वर्ष का हदफ़ तय हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

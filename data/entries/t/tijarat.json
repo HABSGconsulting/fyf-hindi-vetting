@@ -1,0 +1,36 @@
+{
+  "id": "tijarat",
+  "kind": "word",
+  "lemma": "तिजारत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यापार",
+      "to": [
+        "व्यापार",
+        "वाणिज्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तिजारत बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

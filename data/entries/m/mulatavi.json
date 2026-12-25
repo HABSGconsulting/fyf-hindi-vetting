@@ -1,0 +1,32 @@
+{
+  "id": "mulatavi",
+  "kind": "word",
+  "lemma": "मुलतवी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्थगित",
+      "to": [
+        "स्थगित",
+        "टला हुआ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सुनवाई अगले महीने तक मुलतवी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

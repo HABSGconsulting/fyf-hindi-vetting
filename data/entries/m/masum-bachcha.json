@@ -1,0 +1,37 @@
+{
+  "id": "masum-bachcha",
+  "kind": "phrase",
+  "lemma": "मासूम बच्चा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "variants": [
+    "मासूम बच्चों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अबोध बच्चा",
+      "to": [
+        "अबोध बच्चा",
+        "भोला"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मासूम बच्चा सो गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत ने माना कि वह मासूम है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

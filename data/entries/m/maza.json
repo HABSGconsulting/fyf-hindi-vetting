@@ -1,0 +1,42 @@
+{
+  "id": "maza",
+  "kind": "word",
+  "lemma": "मज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आनंद",
+      "to": [
+        "आनंद",
+        "रस"
+      ],
+      "not_within": [
+        "मज़ा चखाना",
+        "मज़ा चखाया",
+        "मज़ा किरकिरा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पहाड़ की यात्रा में बड़ा मज़ा आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सेना ने शत्रु को मज़ा चखाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

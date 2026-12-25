@@ -1,0 +1,39 @@
+{
+  "id": "dakhal-dena",
+  "kind": "phrase",
+  "lemma": "दख़ल देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "दख़ल देना",
+    "x_imhevl": "दख़ल देने",
+    "sub": "दख़ल दें",
+    "past_m": "दख़ल दिया"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as हस्तक्षेप करना",
+      "to": [
+        "हस्तक्षेप करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी के निजी मामले में दख़ल देना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस मामले में सरकारी दख़ल बढ़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

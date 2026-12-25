@@ -1,0 +1,33 @@
+{
+  "id": "khasakar",
+  "kind": "word",
+  "lemma": "ख़ासकर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as विशेषकर",
+      "to": [
+        "विशेषकर",
+        "मुख्यतः"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ख़ासकर बुज़ुर्ग सावधान रहें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

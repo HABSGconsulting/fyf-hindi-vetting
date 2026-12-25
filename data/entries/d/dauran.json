@@ -1,0 +1,37 @@
+{
+  "id": "dauran",
+  "kind": "word",
+  "lemma": "दौरान",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as अवधि में",
+      "to": [
+        "समय"
+      ],
+      "not_within": [
+        "इस दौरान",
+        "के दौरान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उस दौरान भाव गिरे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस दौरान भाव गिरे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

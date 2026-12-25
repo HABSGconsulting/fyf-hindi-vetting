@@ -1,0 +1,31 @@
+{
+  "id": "muhaiya",
+  "kind": "word",
+  "lemma": "मुहैया",
+  "origin": "arabic",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उपलब्ध",
+      "to": [
+        "उपलब्ध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विद्यालय ने पुस्तकें मुहैया कराईं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "halat",
+  "kind": "word",
+  "lemma": "हालत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दशा",
+      "to": [
+        "दशा",
+        "स्थिति"
+      ],
+      "not_within": [
+        "की हालत में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाज़ार की हालत सुधरी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मृत्यु की हालत में नामित को राशि मिलती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "hazir-hona",
+  "kind": "phrase",
+  "lemma": "हाज़िर होना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उपस्थित होना",
+      "to": [
+        "उपस्थित होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अगली तारीख पर हाज़िर होना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सुनवाई में हाज़िर रहें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

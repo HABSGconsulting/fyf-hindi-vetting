@@ -1,0 +1,46 @@
+{
+  "id": "shor",
+  "kind": "word",
+  "lemma": "शोर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कोलाहल",
+      "to": [
+        "कोलाहल"
+      ],
+      "not_within": [
+        "शोर मचाना",
+        "शोर मचाता",
+        "शोर मचाती",
+        "शोर मचाते",
+        "शोर मचाया",
+        "शोर मचाई",
+        "शोर मचाएँ",
+        "शोर मचाओ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाज़ार के शोर पर ध्यान न दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठग शोर मचाना जानते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

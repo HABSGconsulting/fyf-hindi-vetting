@@ -1,0 +1,41 @@
+{
+  "id": "jagah",
+  "kind": "word",
+  "lemma": "जगह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्थान",
+      "to": [
+        "स्थान",
+        "ठौर"
+      ],
+      "not_within": [
+        "की जगह"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सुरक्षित जगह पर रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सोने की जगह निधि लें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

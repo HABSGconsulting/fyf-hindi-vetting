@@ -1,0 +1,35 @@
+{
+  "id": "maqasad",
+  "kind": "word",
+  "lemma": "मक़सद",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उद्देश्य",
+      "to": [
+        "उद्देश्य",
+        "ध्येय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश का मक़सद लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

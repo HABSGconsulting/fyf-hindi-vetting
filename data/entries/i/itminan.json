@@ -1,0 +1,43 @@
+{
+  "id": "itminan",
+  "kind": "word",
+  "lemma": "इत्मीनान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आश्वस्ति",
+      "to": [
+        "आश्वस्ति",
+        "निश्चिंतता"
+      ],
+      "not_within": [
+        "इत्मीनान हुआ",
+        "इत्मीनान था",
+        "इत्मीनान से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसके चेहरे पर इत्मीनान दिखा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इत्मीनान से पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

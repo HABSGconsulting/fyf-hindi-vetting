@@ -1,0 +1,35 @@
+{
+  "id": "paravah",
+  "kind": "word",
+  "lemma": "परवाह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चिंता",
+      "to": [
+        "चिंता",
+        "ध्यान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे खर्च की परवाह नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

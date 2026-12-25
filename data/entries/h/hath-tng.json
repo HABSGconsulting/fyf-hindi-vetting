@@ -1,0 +1,34 @@
+{
+  "id": "hath-tng",
+  "kind": "phrase",
+  "lemma": "हाथ तंग",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as धन का अभाव",
+      "to": [
+        "धन का अभाव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस महीने हाथ तंग है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गली तंग है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

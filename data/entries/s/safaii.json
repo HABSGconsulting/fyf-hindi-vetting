@@ -1,0 +1,52 @@
+{
+  "id": "safaii",
+  "kind": "word",
+  "lemma": "सफ़ाई",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "सफ़ाइयाँ"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वच्छता",
+      "to": [
+        "स्वच्छता"
+      ],
+      "not_within": [
+        "सफ़ाई देना",
+        "सफ़ाई देता",
+        "सफ़ाई देती",
+        "सफ़ाई देते",
+        "सफ़ाई दिया",
+        "सफ़ाई दी",
+        "सफ़ाई दिए",
+        "सफ़ाई दें",
+        "सफ़ाई दो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर की सफ़ाई करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी ने घाटे पर सफ़ाई दी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

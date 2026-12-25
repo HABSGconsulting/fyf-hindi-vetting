@@ -1,0 +1,33 @@
+{
+  "id": "khauphanak",
+  "kind": "word",
+  "lemma": "खौफनाक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as भयानक",
+      "to": [
+        "भयानक",
+        "भीषण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गिरावट खौफनाक थी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

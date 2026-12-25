@@ -1,0 +1,34 @@
+{
+  "id": "gair-hazir",
+  "kind": "prefix_compound",
+  "lemma": "गैर-हाज़िर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अनुपस्थित",
+      "to": [
+        "अनुपस्थित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह बैठक से गैर-हाज़िर रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह बैठक से अनुपस्थित रहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

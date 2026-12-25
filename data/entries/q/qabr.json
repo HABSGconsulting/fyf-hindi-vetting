@@ -1,0 +1,36 @@
+{
+  "id": "qabr",
+  "kind": "word",
+  "lemma": "क़ब्र",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शव-स्थल",
+      "to": [
+        "शव-स्थल",
+        "मृतक-स्थल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुरानी क़ब्र पर फूल रखे थे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

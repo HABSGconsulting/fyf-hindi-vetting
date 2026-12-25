@@ -1,0 +1,38 @@
+{
+  "id": "garm",
+  "kind": "word",
+  "lemma": "गर्म",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उष्ण",
+      "to": [
+        "उष्ण",
+        "तप्त"
+      ],
+      "not_within": [
+        "गर्म कपड़े"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पानी गर्म है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सर्दी में गर्म कपड़े पहनें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

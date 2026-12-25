@@ -1,0 +1,42 @@
+{
+  "id": "duaa",
+  "kind": "word",
+  "lemma": "दुआ",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "variants": [
+    "दुआें",
+    "दुआों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रार्थना",
+      "to": [
+        "प्रार्थना",
+        "शुभकामना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "माँ की दुआ साथ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

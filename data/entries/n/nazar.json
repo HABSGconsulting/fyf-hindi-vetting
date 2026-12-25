@@ -1,0 +1,58 @@
+{
+  "id": "nazar",
+  "kind": "word",
+  "lemma": "नज़र",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दृष्टि",
+      "to": [
+        "दृष्टि",
+        "ध्यान"
+      ],
+      "not_within": [
+        "नज़र आना",
+        "नज़र आता",
+        "नज़र आती",
+        "नज़र आते",
+        "नज़र आया",
+        "नज़र आई",
+        "नज़र आए",
+        "नज़र आएँ",
+        "नज़र आओ",
+        "नज़र रखना",
+        "नज़र रखता",
+        "नज़र रखती",
+        "नज़र रखते",
+        "नज़र रखा",
+        "नज़र रखी",
+        "नज़र रखे",
+        "नज़र रखें",
+        "नज़र रखो",
+        "नज़र लग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस पर विशेषज्ञ की नज़र है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बच्चे को नज़र लग गई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

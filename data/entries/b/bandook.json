@@ -1,0 +1,35 @@
+{
+  "id": "bandook",
+  "kind": "word",
+  "lemma": "बंदूक़",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "gun",
+      "pos": "noun",
+      "meaning": "gun",
+      "to": [
+        "आग्नेयास्त्र",
+        "शस्त्र"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Gun",
+    "rule": "rare_hindi"
+  },
+  "examples": [
+    {
+      "text": "एक पुरानी बंदूक़ रखी थी।",
+      "sense": "gun"
+    }
+  ],
+  "counterexamples": [
+    "एक पुराना शस्त्र रखा था।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "ehasan-jatana",
+  "kind": "phrase",
+  "lemma": "एहसान जताना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "एहसान जताना",
+    "hab_m": "एहसान जताता",
+    "hab_pl": "एहसान जताते"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उपकार गिनाना",
+      "to": [
+        "उपकार गिनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मदद करके एहसान जताना अच्छा नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मैं आपका एहसान याद रखूँगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

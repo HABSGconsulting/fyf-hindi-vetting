@@ -1,0 +1,27 @@
+{
+  "id": "mahanga",
+  "kind": "word",
+  "lemma": "महँगा",
+  "origin": "indic",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "costly",
+      "pos": "adjective",
+      "meaning": "costly",
+      "to": []
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह महँगा है।",
+      "sense": "costly"
+    }
+  ],
+  "counterexamples": [
+    "महँगाई बढ़ी।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

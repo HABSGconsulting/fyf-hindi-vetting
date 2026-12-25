@@ -1,0 +1,45 @@
+{
+  "id": "entri",
+  "kind": "word",
+  "lemma": "एंट्री",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रविष्टि",
+      "to": [
+        "प्रविष्टि"
+      ],
+      "english_gloss": {
+        "text": "Entry",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "नो"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यह एंट्री जाँचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस गली में नो एंट्री है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "ke-silasile-men",
+  "kind": "phrase",
+  "lemma": "के सिलसिले में",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "किस सिलसिले में"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as के संबंध में",
+      "to": [
+        "के संबंध में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह काम के सिलसिले में बाहर गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गिरावट का सिलसिला जारी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

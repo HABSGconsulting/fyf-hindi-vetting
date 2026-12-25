@@ -1,0 +1,37 @@
+{
+  "id": "sir-dard",
+  "kind": "phrase",
+  "lemma": "सिर दर्द",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शिरोवेदना",
+      "to": [
+        "शिरोवेदना",
+        "सिर की पीड़ा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कागज़ी काम सिर दर्द बन गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घुटने का दर्द बढ़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

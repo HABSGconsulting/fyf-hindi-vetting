@@ -1,0 +1,43 @@
+{
+  "id": "jama-hona",
+  "kind": "phrase",
+  "lemma": "जमा होना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "जमा होना",
+    "x_ddvbby": "जमा होने",
+    "hab_m": "जमा होता",
+    "hab_f": "जमा होती",
+    "hab_pl": "जमा होते",
+    "past_m": "जमा हुआ",
+    "past_pl": "जमा हुए",
+    "past_f": "जमा हुई"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as इकट्ठा होना",
+      "to": [
+        "इकट्ठा होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भीड़ जमा होना शुरू हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक जमा पर ब्याज देता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

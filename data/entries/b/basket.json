@@ -1,0 +1,45 @@
+{
+  "id": "basket",
+  "kind": "word",
+  "lemma": "बास्केट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समूह",
+      "to": [
+        "समूह",
+        "गुच्छ"
+      ],
+      "english_gloss": {
+        "text": "Basket",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "बॉल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंशों का एक बास्केट चुनें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बास्केट बॉल खेलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

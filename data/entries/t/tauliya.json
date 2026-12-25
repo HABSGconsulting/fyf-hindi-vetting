@@ -1,0 +1,39 @@
+{
+  "id": "tauliya",
+  "kind": "word",
+  "lemma": "तौलिया",
+  "origin": "portuguese",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "तौलिए"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंगोछा",
+      "to": [
+        "अंगोछा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तौलिया सूखा रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "awaiting_ruling",
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

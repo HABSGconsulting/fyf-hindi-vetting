@@ -1,0 +1,38 @@
+{
+  "id": "sistam",
+  "kind": "word",
+  "lemma": "सिस्टम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तंत्र",
+      "to": [
+        "तंत्र"
+      ],
+      "english_gloss": {
+        "text": "System",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक का सिस्टम बंद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "taqadir",
+  "kind": "word",
+  "lemma": "तक़दीर",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाग्य",
+      "to": [
+        "भाग्य",
+        "प्रारब्ध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मेहनत से तक़दीर बदलती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

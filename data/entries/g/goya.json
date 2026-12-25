@@ -1,0 +1,32 @@
+{
+  "id": "goya",
+  "kind": "word",
+  "lemma": "गोया",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as मानो",
+      "to": [
+        "मानो",
+        "जैसे"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह ऐसे बोला गोया सब जानता हो।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

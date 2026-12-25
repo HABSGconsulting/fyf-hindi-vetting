@@ -1,0 +1,33 @@
+{
+  "id": "asal-men",
+  "kind": "phrase",
+  "lemma": "असल में",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as वास्तव में",
+      "to": [
+        "वास्तव में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "असल में शुल्क अधिक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "असल बात कुछ और है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

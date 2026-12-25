@@ -1,0 +1,40 @@
+{
+  "id": "mulk",
+  "kind": "word",
+  "lemma": "मुल्क",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as देश",
+      "to": [
+        "देश",
+        "राष्ट्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुल्क की अर्थव्यवस्था बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

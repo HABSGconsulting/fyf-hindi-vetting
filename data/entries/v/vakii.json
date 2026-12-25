@@ -1,0 +1,32 @@
+{
+  "id": "vakii",
+  "kind": "word",
+  "lemma": "वाकई",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as सचमुच",
+      "to": [
+        "सचमुच",
+        "वास्तव में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह वाकई सस्ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

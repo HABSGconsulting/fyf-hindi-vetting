@@ -1,0 +1,34 @@
+{
+  "id": "ausat-darje",
+  "kind": "phrase",
+  "lemma": "औसत दर्जे",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as साधारण स्तर",
+      "to": [
+        "साधारण स्तर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेवा औसत दर्जे की थी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च का औसत निकालें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

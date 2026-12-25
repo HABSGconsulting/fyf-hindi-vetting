@@ -1,0 +1,37 @@
+{
+  "id": "khun-pasine-ki-kamaii",
+  "kind": "phrase",
+  "lemma": "खून पसीने की कमाई",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कठिन परिश्रम की कमाई",
+      "to": [
+        "कठिन परिश्रम की कमाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह खून पसीने की कमाई है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घाव से खून बहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

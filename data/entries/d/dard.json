@@ -1,0 +1,40 @@
+{
+  "id": "dard",
+  "kind": "word",
+  "lemma": "दर्द",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पीड़ा",
+      "to": [
+        "पीड़ा",
+        "वेदना"
+      ],
+      "not_within": [
+        "सिर दर्द"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घुटने का दर्द बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कागज़ी काम सिर दर्द बन गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "mnzuri-dena",
+  "kind": "phrase",
+  "lemma": "मंज़ूरी देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as स्वीकृति देना",
+      "to": [
+        "स्वीकृति देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बोर्ड ने योजना को मंज़ूरी देना टाल दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऋण की मंज़ूरी मिली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

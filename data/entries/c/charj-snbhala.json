@@ -1,0 +1,42 @@
+{
+  "id": "charj-snbhala",
+  "kind": "phrase",
+  "lemma": "चार्ज सँभाला",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "चार्ज सँभालना"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रभार सँभाला",
+      "to": [
+        "प्रभार सँभाला"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "नए अधिकारी ने चार्ज सँभाला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सालाना चार्ज देखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Target lexicon (data/targets.json)",
+  "description": "Every pure-Hindi replacement, once, with its forms and gender. Entries refer to it by lemma.",
+  "type": "object",
+  "minProperties": 1,
+  "propertyNames": { "pattern": "^\\S+( \\S+)*$" },
+  "additionalProperties": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["paradigm"],
+    "properties": {
+      "paradigm": { "enum": ["adj_marked", "f_i", "f_unmarked", "f_ya", "invariable", "m_marked", "m_unmarked", "m_unmarked_a", "u_shortening"] },
+      "gender": { "enum": ["f", "m"] },
+      "singular_only": { "const": true },
+      "forms_override": {
+        "type": "object", "minProperties": 1,
+        "propertyNames": { "pattern": "^[a-z]+(_[a-z]+)*$" },
+        "additionalProperties": { "type": "string", "minLength": 1, "maxLength": 60 }
+      }
+    }
+  }
+}

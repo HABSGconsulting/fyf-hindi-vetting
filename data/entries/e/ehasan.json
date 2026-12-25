@@ -1,0 +1,40 @@
+{
+  "id": "ehasan",
+  "kind": "word",
+  "lemma": "एहसान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपकार",
+      "to": [
+        "उपकार"
+      ],
+      "not_within": [
+        "एहसान जताना",
+        "एहसान जताता",
+        "एहसान जताते"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मैं आपका एहसान याद रखूँगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मदद करके एहसान जताना अच्छा नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

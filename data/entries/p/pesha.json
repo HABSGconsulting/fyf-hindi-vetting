@@ -1,0 +1,41 @@
+{
+  "id": "pesha",
+  "kind": "word",
+  "lemma": "पेशा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यवसाय",
+      "to": [
+        "व्यवसाय",
+        "वृत्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपका पेशा क्या है?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह पेशे से शिक्षक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  },
+  "forms_override": {
+    "pl_dir": null,
+    "sg_obl": null
+  }
+}

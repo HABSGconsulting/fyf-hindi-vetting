@@ -1,0 +1,34 @@
+{
+  "id": "bagavat",
+  "kind": "word",
+  "lemma": "बग़ावत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विद्रोह",
+      "to": [
+        "विद्रोह"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सिपाहियों की बग़ावत इतिहास में दर्ज है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

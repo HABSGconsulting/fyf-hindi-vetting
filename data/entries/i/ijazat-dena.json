@@ -1,0 +1,45 @@
+{
+  "id": "ijazat-dena",
+  "kind": "phrase",
+  "lemma": "इजाज़त देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "इजाज़त देना",
+    "hab_m": "इजाज़त देता",
+    "hab_f": "इजाज़त देती",
+    "hab_pl": "इजाज़त देते",
+    "past_m": "इजाज़त दिया",
+    "past_f": "इजाज़त दी",
+    "past_pl": "इजाज़त दिए",
+    "sub": "इजाज़त दें",
+    "imp_fam": "इजाज़त दो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अनुमति देना",
+      "to": [
+        "अनुमति देना",
+        "स्वीकृति देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक को स्वतः कटौती की इजाज़त दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बिना इजाज़त पैसा नहीं कटता।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

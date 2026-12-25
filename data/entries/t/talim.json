@@ -1,0 +1,41 @@
+{
+  "id": "talim",
+  "kind": "word",
+  "lemma": "तालीम",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शिक्षा",
+      "to": [
+        "शिक्षा",
+        "पढ़ाई"
+      ],
+      "not_within": [
+        "तालीम देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चों की तालीम के लिए बचाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बच्चों को बचत की तालीम देना अच्छा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

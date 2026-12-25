@@ -1,0 +1,37 @@
+{
+  "id": "hissedari",
+  "kind": "word",
+  "lemma": "हिस्सेदारी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सहभागिता",
+      "to": [
+        "सहभागिता",
+        "अंश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "प्रवर्तक की हिस्सेदारी घटी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "narazagi",
+  "kind": "word",
+  "lemma": "नाराज़गी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अप्रसन्नता",
+      "to": [
+        "अप्रसन्नता",
+        "रोष"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहकों की नाराज़गी बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

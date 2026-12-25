@@ -1,0 +1,32 @@
+{
+  "id": "pukhta",
+  "kind": "word",
+  "lemma": "पुख्ता",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as दृढ़",
+      "to": [
+        "दृढ़",
+        "पक्का"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुख्ता प्रमाण रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

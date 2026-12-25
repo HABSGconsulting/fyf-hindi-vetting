@@ -1,0 +1,39 @@
+{
+  "id": "spredashit",
+  "kind": "word",
+  "lemma": "स्प्रेडशीट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as गणना-पत्रक",
+      "to": [
+        "गणना-पत्रक"
+      ],
+      "english_gloss": {
+        "text": "Spreadsheet",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "स्प्रेडशीट में खर्च लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

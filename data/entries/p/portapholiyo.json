@@ -1,0 +1,49 @@
+{
+  "id": "portapholiyo",
+  "kind": "word",
+  "lemma": "पोर्टफोलियो",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "पोर्टफोलियोों",
+    "पोर्टफोलियो्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निवेश-संग्रह",
+      "to": [
+        "निवेश-संग्रह",
+        "निवेश-सूची"
+      ],
+      "english_gloss": {
+        "text": "Portfolio",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "पोर्टफोलियो मैनेजर",
+        "पोर्टफोलियो निवेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपना पोर्टफोलियो जाँचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पोर्टफोलियो मैनेजर शुल्क लेता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

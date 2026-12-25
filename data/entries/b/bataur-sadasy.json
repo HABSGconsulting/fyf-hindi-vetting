@@ -1,0 +1,32 @@
+{
+  "id": "bataur-sadasy",
+  "kind": "phrase",
+  "lemma": "बतौर सदस्य",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as सदस्य के रूप में",
+      "to": [
+        "सदस्य के रूप में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बतौर सदस्य देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "khunkhar",
+  "kind": "word",
+  "lemma": "ख़ूँख़ार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as हिंसक",
+      "to": [
+        "हिंसक",
+        "भयानक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जंगल में ख़ूँख़ार पशु रहते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

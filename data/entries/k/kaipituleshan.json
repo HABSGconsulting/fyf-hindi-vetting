@@ -1,0 +1,41 @@
+{
+  "id": "kaipituleshan",
+  "kind": "word",
+  "lemma": "कैपिटुलेशन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as घबराकर बिकवाली",
+      "to": [
+        "घबराकर बिकवाली",
+        "आत्मसमर्पण"
+      ],
+      "english_gloss": {
+        "text": "Capitulation",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "कैपिटुलेशन के दिन विपणि तल पर होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "fasal-bima-karana",
+  "kind": "phrase",
+  "lemma": "फ़सल बीमा कराना",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "फ़सल बीमा कराते"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपज सुरक्षा-अनुबंध कराना",
+      "to": [
+        "उपज सुरक्षा-अनुबंध कराना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "किसान फ़सल बीमा कराते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस वर्ष फ़सल अच्छी रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

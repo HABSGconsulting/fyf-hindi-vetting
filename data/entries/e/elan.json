@@ -1,0 +1,41 @@
+{
+  "id": "elan",
+  "kind": "word",
+  "lemma": "एलान",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as घोषणा",
+      "to": [
+        "घोषणा"
+      ],
+      "not_within": [
+        "एलान करना",
+        "एलान किया",
+        "एलान करते",
+        "एलान करेगी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नई योजना का एलान आज हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक ने नई दर का एलान किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

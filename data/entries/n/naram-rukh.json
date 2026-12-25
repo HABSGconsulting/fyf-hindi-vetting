@@ -1,0 +1,32 @@
+{
+  "id": "naram-rukh",
+  "kind": "phrase",
+  "lemma": "नरम रुख",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उदार दृष्टिकोण",
+      "to": [
+        "उदार दृष्टिकोण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "केंद्रीय बैंक ने नरम रुख अपनाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "aardar",
+  "kind": "word",
+  "lemma": "आर्डर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आदेश",
+      "to": [
+        "आदेश",
+        "क्रयादेश"
+      ],
+      "english_gloss": {
+        "text": "Order",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "एंड"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विक्रय का आर्डर लगाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लॉ एंड आर्डर बिगड़ गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

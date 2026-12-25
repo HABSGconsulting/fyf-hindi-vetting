@@ -1,0 +1,36 @@
+{
+  "id": "ekjikyut-karata",
+  "kind": "phrase",
+  "lemma": "एक्जीक्यूट करता",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as निष्पादित करता",
+      "to": [
+        "निष्पादित करता",
+        "कार्यान्वित करना"
+      ],
+      "english_gloss": {
+        "text": "Execute",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "ब्रोकर आर्डर एक्जीक्यूट करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

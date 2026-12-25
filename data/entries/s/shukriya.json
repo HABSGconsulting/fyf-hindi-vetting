@@ -1,0 +1,35 @@
+{
+  "id": "shukriya",
+  "kind": "word",
+  "lemma": "शुक्रिया",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as धन्यवाद",
+      "to": [
+        "धन्यवाद",
+        "आभार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपका शुक्रिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

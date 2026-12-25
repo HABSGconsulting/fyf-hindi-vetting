@@ -1,0 +1,42 @@
+{
+  "id": "vidiyo",
+  "kind": "word",
+  "lemma": "वीडियो",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "वीडियोों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चलचित्र",
+      "to": [
+        "चलचित्र"
+      ],
+      "english_gloss": {
+        "text": "Video",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "वीडियो देखकर न ख़रीदें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "mahasul",
+  "kind": "word",
+  "lemma": "महसूल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कर",
+      "to": [
+        "कर",
+        "शुल्क"
+      ],
+      "not_within": [
+        "महसूल चौकी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "माल पर महसूल लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महसूल चौकी पर वाहन रुके।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

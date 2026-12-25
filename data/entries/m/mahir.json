@@ -1,0 +1,33 @@
+{
+  "id": "mahir",
+  "kind": "word",
+  "lemma": "माहिर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निपुण",
+      "to": [
+        "निपुण",
+        "कुशल",
+        "पारंगत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह हिसाब में माहिर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

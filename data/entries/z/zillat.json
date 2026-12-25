@@ -1,0 +1,36 @@
+{
+  "id": "zillat",
+  "kind": "word",
+  "lemma": "ज़िल्लत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अपमान",
+      "to": [
+        "अपमान",
+        "तिरस्कार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे बिना कारण ज़िल्लत सहनी पड़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

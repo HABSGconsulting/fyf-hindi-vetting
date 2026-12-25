@@ -1,0 +1,32 @@
+{
+  "id": "taumr",
+  "kind": "word",
+  "lemma": "ताउम्र",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as जीवन भर",
+      "to": [
+        "जीवन भर",
+        "आजीवन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह सीख ताउम्र याद रहेगी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

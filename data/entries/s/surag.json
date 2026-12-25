@@ -1,0 +1,40 @@
+{
+  "id": "surag",
+  "kind": "word",
+  "lemma": "सुराग़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संकेत",
+      "to": [
+        "संकेत",
+        "सूत्र"
+      ],
+      "not_within": [
+        "सुराग़ लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठग का सुराग़ मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुलिस सुराग़ लगाना चाहती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

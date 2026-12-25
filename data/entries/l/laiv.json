@@ -1,0 +1,44 @@
+{
+  "id": "laiv",
+  "kind": "word",
+  "lemma": "लाइव",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सीधा प्रसारण",
+      "to": [
+        "सीधा प्रसारण"
+      ],
+      "english_gloss": {
+        "text": "Live",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "लाइव भाव",
+        "लाइव प्रसारण",
+        "लाइव देखें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह मैच लाइव है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लाइव भाव देखकर आदेश दें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

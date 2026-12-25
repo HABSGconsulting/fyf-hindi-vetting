@@ -1,0 +1,35 @@
+{
+  "id": "malal",
+  "kind": "word",
+  "lemma": "मलाल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खेद",
+      "to": [
+        "खेद",
+        "पछतावा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अवसर छूटने का मलाल रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

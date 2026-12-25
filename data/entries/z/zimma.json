@@ -1,0 +1,50 @@
+{
+  "id": "zimma",
+  "kind": "word",
+  "lemma": "ज़िम्मा",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्तरदायित्व",
+      "to": [
+        "उत्तरदायित्व",
+        "भार"
+      ],
+      "not_within": [
+        "ज़िम्मा लेना",
+        "ज़िम्मा लेता",
+        "ज़िम्मा लेती",
+        "ज़िम्मा लेते",
+        "ज़िम्मा लिया",
+        "ज़िम्मा ली",
+        "ज़िम्मा लिए",
+        "ज़िम्मा लें",
+        "ज़िम्मा लो",
+        "ज़िम्मा सौंपना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह ज़िम्मा आपका है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऋण का ज़िम्मा लेना सोचकर।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

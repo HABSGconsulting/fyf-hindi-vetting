@@ -1,0 +1,35 @@
+{
+  "id": "is-bina-par",
+  "kind": "phrase",
+  "lemma": "इस बिना पर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "near": "इस बिना पर",
+    "far": "उस बिना पर",
+    "which": "किस बिना पर"
+  },
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "basis",
+      "pos": "postposition",
+      "meaning": "on this basis",
+      "to": [
+        "इस आधार पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस बिना पर माँग अस्वीकार हुई।",
+      "sense": "basis"
+    }
+  ],
+  "counterexamples": [
+    "बिना देखे हस्ताक्षर न करें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

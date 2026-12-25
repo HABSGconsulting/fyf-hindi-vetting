@@ -1,0 +1,66 @@
+{
+  "id": "galat",
+  "kind": "word",
+  "lemma": "ग़लत",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अशुद्ध",
+      "to": [
+        "अशुद्ध",
+        "त्रुटिपूर्ण"
+      ],
+      "before": [
+        "गणना",
+        "हिसाब",
+        "वर्तनी",
+        "उत्तर",
+        "अंक"
+      ],
+      "not_within": [
+        "ग़लत फ़हमी"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "adjective",
+      "meaning": "adjective, as अनुचित",
+      "to": [
+        "अनुचित",
+        "अधर्मपूर्ण"
+      ],
+      "not_before": [
+        "गणना",
+        "हिसाब",
+        "वर्तनी",
+        "उत्तर",
+        "अंक"
+      ],
+      "not_within": [
+        "ग़लत फ़हमी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपका हिसाब ग़लत है।",
+      "sense": "s1"
+    },
+    {
+      "text": "झूठ बोलना ग़लत है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

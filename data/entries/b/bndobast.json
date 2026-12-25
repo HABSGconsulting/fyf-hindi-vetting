@@ -1,0 +1,41 @@
+{
+  "id": "bndobast",
+  "kind": "word",
+  "lemma": "बंदोबस्त",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यवस्था",
+      "to": [
+        "व्यवस्था",
+        "प्रबंध"
+      ],
+      "not_within": [
+        "भूमि बंदोबस्त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठहरने का बंदोबस्त हो गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भूमि बंदोबस्त के अभिलेख देखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

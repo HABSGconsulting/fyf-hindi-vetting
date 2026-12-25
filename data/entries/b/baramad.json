@@ -1,0 +1,33 @@
+{
+  "id": "baramad",
+  "kind": "word",
+  "lemma": "बरामद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्राप्त",
+      "to": [
+        "प्राप्त",
+        "मिला हुआ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुलिस ने चोरी का सामान बरामद किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

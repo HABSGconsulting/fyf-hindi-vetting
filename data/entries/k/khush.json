@@ -1,0 +1,37 @@
+{
+  "id": "khush",
+  "kind": "word",
+  "lemma": "ख़ुश",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रसन्न",
+      "to": [
+        "प्रसन्न",
+        "हर्षित"
+      ],
+      "not_within": [
+        "ख़ुश करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक ख़ुश है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक को ख़ुश करना लक्ष्य है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

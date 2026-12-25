@@ -1,0 +1,39 @@
+{
+  "id": "rasid",
+  "kind": "word",
+  "lemma": "रसीद",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पावती",
+      "to": [
+        "पावती",
+        "प्राप्ति-पत्र"
+      ],
+      "not_within": [
+        "रसीद काटना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर भुगतान की रसीद लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दुकानदार को रसीद काटना चाहिए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "inam-ka-jhansa",
+  "kind": "phrase",
+  "lemma": "इनाम का झाँसा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुरस्कार का प्रलोभन",
+      "to": [
+        "पुरस्कार का प्रलोभन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इनाम का झाँसा देकर ठगते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इनाम के लालच में लिंक न खोलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

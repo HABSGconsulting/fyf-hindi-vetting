@@ -1,0 +1,43 @@
+{
+  "id": "phidabaik",
+  "kind": "word",
+  "lemma": "फीडबैक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिपुष्टि",
+      "to": [
+        "प्रतिपुष्टि"
+      ],
+      "english_gloss": {
+        "text": "Feedback",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "लूप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहकों का फीडबैक पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फीडबैक लूप भय बढ़ाता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "phiksd-tarikh",
+  "kind": "phrase",
+  "lemma": "फिक्स्ड तारीख",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as नियत तिथि",
+      "to": [
+        "नियत तिथि"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ फिक्स्ड तारीख देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

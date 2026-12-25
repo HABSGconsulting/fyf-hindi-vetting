@@ -1,0 +1,33 @@
+{
+  "id": "ke-siva",
+  "kind": "phrase",
+  "lemma": "के सिवा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as को छोड़कर",
+      "to": [
+        "को छोड़कर",
+        "के अतिरिक्त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोने के सिवा सब गिरा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

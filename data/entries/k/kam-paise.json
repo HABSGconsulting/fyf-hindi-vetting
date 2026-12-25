@@ -1,0 +1,38 @@
+{
+  "id": "kam-paise",
+  "kind": "phrase",
+  "lemma": "कम पैसे",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "variants": [
+    "कम पैसा"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as थोड़े पैसे",
+      "to": [
+        "थोड़े पैसे",
+        "अल्प",
+        "न्यून"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मेरे पास कम पैसे हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शुल्क कम हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

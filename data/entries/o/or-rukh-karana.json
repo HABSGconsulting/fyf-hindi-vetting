@@ -1,0 +1,41 @@
+{
+  "id": "or-rukh-karana",
+  "kind": "phrase",
+  "lemma": "ओर रुख़ करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "ओर रुख़ करना",
+    "x_ebawbk": "ओर रुख़ करने",
+    "hab_m": "ओर रुख़ करता",
+    "hab_f": "ओर रुख़ करती",
+    "hab_pl": "ओर रुख़ करते",
+    "past_m": "ओर रुख़ किया",
+    "sub": "ओर रुख़ करें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as ओर बढ़ना",
+      "to": [
+        "ओर बढ़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लोग गाँव की ओर रुख़ करने लगे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

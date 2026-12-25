@@ -1,0 +1,33 @@
+{
+  "id": "ki-talash-men",
+  "kind": "phrase",
+  "lemma": "की तलाश में",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as की खोज में",
+      "to": [
+        "की खोज में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह काम की तलाश में है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सस्ते ऋण की तलाश है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

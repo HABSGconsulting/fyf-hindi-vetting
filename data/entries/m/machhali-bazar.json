@@ -1,0 +1,34 @@
+{
+  "id": "machhali-bazar",
+  "kind": "phrase",
+  "lemma": "मछली बाज़ार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मछली हाट",
+      "to": [
+        "मछली हाट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ मछली बाज़ार देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

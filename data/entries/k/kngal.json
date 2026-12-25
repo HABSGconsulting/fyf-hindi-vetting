@@ -1,0 +1,34 @@
+{
+  "id": "kngal",
+  "kind": "word",
+  "lemma": "कंगाल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as दरिद्र",
+      "to": [
+        "दरिद्र",
+        "धनहीन",
+        "अकिंचन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जुए ने उसे कंगाल कर दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

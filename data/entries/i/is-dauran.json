@@ -1,0 +1,36 @@
+{
+  "id": "is-dauran",
+  "kind": "phrase",
+  "lemma": "इस दौरान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as इस बीच",
+      "to": [
+        "इस बीच"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस दौरान भाव गिरे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उस दौरान भाव गिरे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

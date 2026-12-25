@@ -1,0 +1,71 @@
+{
+  "id": "susti",
+  "kind": "word",
+  "lemma": "सुस्ती",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आलस्य",
+      "to": [
+        "आलस्य",
+        "शिथिलता"
+      ],
+      "not_within": [
+        "सुस्ती दूर करना"
+      ],
+      "not_earlier": [
+        "बिक्री",
+        "बाज़ार",
+        "विपणि",
+        "अर्थव्यवस्था",
+        "माँग",
+        "कारोबार"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as मंदी",
+      "to": [
+        "मंदी"
+      ],
+      "not_within": [
+        "सुस्ती दूर करना"
+      ],
+      "earlier": [
+        "बिक्री",
+        "बाज़ार",
+        "विपणि",
+        "अर्थव्यवस्था",
+        "माँग",
+        "कारोबार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोपहर में सुस्ती आती है।",
+      "sense": "s1"
+    },
+    {
+      "text": "बिक्री में सुस्ती रही।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

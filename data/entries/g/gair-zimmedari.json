@@ -1,0 +1,38 @@
+{
+  "id": "gair-zimmedari",
+  "kind": "prefix_compound",
+  "lemma": "गैर-ज़िम्मेदारी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुत्तरदायित्व",
+      "to": [
+        "अनुत्तरदायित्व"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह गैर-ज़िम्मेदारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह अनुत्तरदायित्व है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

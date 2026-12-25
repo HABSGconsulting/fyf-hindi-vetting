@@ -1,0 +1,42 @@
+{
+  "id": "vividh-lenadar",
+  "kind": "phrase",
+  "lemma": "विविध लेनदार",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विविध ऋणदाता",
+      "to": [
+        "विविध ऋणदाता"
+      ],
+      "english_gloss": {
+        "text": "Sundry Creditors",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "विविध लेनदार दायित्व में आते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लेनदार भुगतान चाहता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "kadar",
+  "kind": "word",
+  "lemma": "कदर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "क़द्र"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सम्मान",
+      "to": [
+        "सम्मान",
+        "आदर",
+        "महत्त्व"
+      ],
+      "not_within": [
+        "इस कदर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उन्हें समय की कदर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भाव इस कदर गिरे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

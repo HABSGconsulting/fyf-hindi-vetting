@@ -1,0 +1,42 @@
+{
+  "id": "harjana",
+  "kind": "word",
+  "lemma": "हर्जाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्षतिपूर्ति",
+      "to": [
+        "क्षतिपूर्ति",
+        "प्रतिकर"
+      ],
+      "not_within": [
+        "हर्जाना भरना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिल्डर ने हर्जाना दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठेकेदार को हर्जाना भरना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

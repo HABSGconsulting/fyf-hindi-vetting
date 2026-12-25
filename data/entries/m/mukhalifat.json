@@ -1,0 +1,36 @@
+{
+  "id": "mukhalifat",
+  "kind": "word",
+  "lemma": "मुख़ालिफ़त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विरोध",
+      "to": [
+        "विरोध",
+        "प्रतिरोध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "प्रस्ताव की मुख़ालिफ़त हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

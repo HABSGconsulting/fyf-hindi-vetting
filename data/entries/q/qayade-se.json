@@ -1,0 +1,37 @@
+{
+  "id": "qayade-se",
+  "kind": "phrase",
+  "lemma": "क़ायदे से",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नियमानुसार",
+      "to": [
+        "नियमानुसार",
+        "विधिवत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सारा काम क़ायदे से करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "क़ायदा पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

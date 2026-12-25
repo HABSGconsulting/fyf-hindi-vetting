@@ -1,0 +1,44 @@
+{
+  "id": "bnd-karana",
+  "kind": "phrase",
+  "lemma": "बंद करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "बंद करना",
+    "sub": "बंद करें",
+    "past_m": "बंद किया",
+    "x_oikvfv": "बंद करने",
+    "hab_m": "बंद करता",
+    "hab_f": "बंद करती",
+    "hab_pl": "बंद करते",
+    "x_jksvcn": "बंद कर",
+    "past_pl": "बंद किए"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as रोकना",
+      "to": [
+        "रोकना",
+        "समाप्त करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक ने सेवा बंद करना तय किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

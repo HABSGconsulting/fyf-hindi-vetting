@@ -1,0 +1,32 @@
+{
+  "id": "jadid",
+  "kind": "word",
+  "lemma": "जदीद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आधुनिक",
+      "to": [
+        "आधुनिक",
+        "नवीन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वे जदीद विचारों के समर्थक थे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

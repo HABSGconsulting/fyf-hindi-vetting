@@ -1,0 +1,48 @@
+{
+  "id": "vasuli",
+  "kind": "word",
+  "lemma": "वसूली",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उगाही",
+      "to": [
+        "उगाही",
+        "संग्रहण"
+      ],
+      "not_within": [
+        "वसूली करना",
+        "वसूली करता",
+        "वसूली करती",
+        "वसूली करते",
+        "वसूली किया",
+        "वसूली किए",
+        "वसूली करें",
+        "वसूली करो",
+        "वसूली एजेंट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर वसूली बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बकाया की वसूली करना बैंक का काम है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

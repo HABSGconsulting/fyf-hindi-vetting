@@ -1,0 +1,31 @@
+{
+  "id": "aam-taur-par",
+  "kind": "phrase",
+  "lemma": "आम तौर पर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "usually",
+      "pos": "adverb",
+      "meaning": "usually",
+      "to": [
+        "प्रायः",
+        "सामान्यतः"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आम तौर पर भाव धीरे बढ़ते हैं।",
+      "sense": "usually"
+    }
+  ],
+  "counterexamples": [
+    "आम निवेशक घबरा जाता है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

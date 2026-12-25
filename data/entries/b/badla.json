@@ -1,0 +1,48 @@
+{
+  "id": "badla",
+  "kind": "word",
+  "lemma": "बदला",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "revenge",
+      "pos": "noun",
+      "meaning": "revenge",
+      "to": [
+        "प्रतिशोध",
+        "प्रतिकार"
+      ],
+      "after": [
+        "लेना",
+        "लेने",
+        "लिया",
+        "लेता",
+        "लेती",
+        "लेते",
+        "लेंगे",
+        "चुकाना",
+        "चुकाया"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "past tense of बदलना, not ruled on yet"
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने बदला लेने की ठानी।",
+      "sense": "revenge"
+    }
+  ],
+  "counterexamples": [
+    "आँकड़ा बदला।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

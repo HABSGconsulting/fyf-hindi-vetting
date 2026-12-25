@@ -1,0 +1,36 @@
+{
+  "id": "nasihat",
+  "kind": "word",
+  "lemma": "नसीहत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सीख",
+      "to": [
+        "सीख",
+        "उपदेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बड़ों की नसीहत काम आई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

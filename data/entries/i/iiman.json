@@ -1,0 +1,41 @@
+{
+  "id": "iiman",
+  "kind": "word",
+  "lemma": "ईमान",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निष्ठा",
+      "to": [
+        "निष्ठा",
+        "सच्चाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह ईमान का पक्का है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

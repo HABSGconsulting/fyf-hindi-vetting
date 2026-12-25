@@ -1,0 +1,32 @@
+{
+  "id": "khud-b-khud",
+  "kind": "phrase",
+  "lemma": "ख़ुद-ब-ख़ुद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अपने आप",
+      "to": [
+        "अपने आप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किस्त ख़ुद-ब-ख़ुद कट जाती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

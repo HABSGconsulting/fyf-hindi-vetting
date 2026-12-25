@@ -1,0 +1,36 @@
+{
+  "id": "koii-jadu",
+  "kind": "phrase",
+  "lemma": "कोई जादू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कोई चमत्कार",
+      "to": [
+        "कोई चमत्कार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चक्रवृद्धि कोई जादू नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने जादू दिखाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "knpaunding",
+  "kind": "word",
+  "lemma": "कंपाउंडिंग",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चक्रवृद्धि",
+      "to": [
+        "चक्रवृद्धि"
+      ],
+      "english_gloss": {
+        "text": "Compounding",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ कंपाउंडिंग देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

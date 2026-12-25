@@ -1,0 +1,38 @@
+{
+  "id": "balti",
+  "kind": "word",
+  "lemma": "बाल्टी",
+  "origin": "portuguese",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as डोल",
+      "to": [
+        "डोल",
+        "द्रोणी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक बाल्टी पानी लाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "awaiting_ruling",
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

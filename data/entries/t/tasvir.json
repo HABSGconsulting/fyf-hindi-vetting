@@ -1,0 +1,36 @@
+{
+  "id": "tasvir",
+  "kind": "word",
+  "lemma": "तस्वीर",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चित्र",
+      "to": [
+        "चित्र",
+        "छवि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आँकड़े साफ़ तस्वीर देते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

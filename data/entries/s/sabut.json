@@ -1,0 +1,40 @@
+{
+  "id": "sabut",
+  "kind": "word",
+  "lemma": "सबूत",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रमाण",
+      "to": [
+        "प्रमाण",
+        "साक्ष्य"
+      ],
+      "not_within": [
+        "सबूत पेश करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान का सबूत रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक को सबूत पेश करना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

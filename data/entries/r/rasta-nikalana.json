@@ -1,0 +1,33 @@
+{
+  "id": "rasta-nikalana",
+  "kind": "phrase",
+  "lemma": "रास्ता निकालना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उपाय खोजना",
+      "to": [
+        "उपाय खोजना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर्ज़ से निकलने का रास्ता निकालना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घर का रास्ता लंबा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

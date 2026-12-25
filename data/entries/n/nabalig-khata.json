@@ -1,0 +1,39 @@
+{
+  "id": "nabalig-khata",
+  "kind": "phrase",
+  "lemma": "नाबालिग खाता",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अवयस्क खाता",
+      "to": [
+        "अवयस्क खाता"
+      ],
+      "english_gloss": {
+        "text": "Minor Account",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "नाबालिग खाता माता-पिता चलाते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नाबालिग के खाते का संरक्षक होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "kism",
+  "kind": "word",
+  "lemma": "किस्म",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रकार",
+      "to": [
+        "प्रकार",
+        "भाँति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कई किस्म की निधि हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

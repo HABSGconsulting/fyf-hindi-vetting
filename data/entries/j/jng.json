@@ -1,0 +1,45 @@
+{
+  "id": "jng",
+  "kind": "word",
+  "lemma": "जंग",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as युद्ध",
+      "to": [
+        "युद्ध",
+        "संग्राम"
+      ],
+      "not_within": [
+        "जंग लग",
+        "जंग लगा",
+        "जंग लगी",
+        "जंग लगना",
+        "जंग लगने"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोनों राज्यों में जंग छिड़ गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लोहे पर जंग लग गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

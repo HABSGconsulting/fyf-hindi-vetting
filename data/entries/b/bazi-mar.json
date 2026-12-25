@@ -1,0 +1,41 @@
+{
+  "id": "bazi-mar",
+  "kind": "phrase",
+  "lemma": "बाज़ी मार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "strict_nukta": true,
+  "forms_override": {
+    "x_escnhe": "बाज़ी मार",
+    "x_efzdjf": "बाज़ी मारी",
+    "x_uclfco": "बाज़ी मारता",
+    "x_odedzo": "बाज़ी मारती",
+    "x_fkfrwh": "बाज़ी मारते",
+    "x_ydkwbt": "बाज़ी मारेगा"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आगे निकल",
+      "to": [
+        "आगे निकल",
+        "विजय पाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छोटी कंपनियों ने बाज़ी मारी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

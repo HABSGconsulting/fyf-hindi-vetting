@@ -1,0 +1,42 @@
+{
+  "id": "larj",
+  "kind": "word",
+  "lemma": "लार्ज",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as बृहत्",
+      "to": [
+        "बृहत्",
+        "बड़ा"
+      ],
+      "english_gloss": {
+        "text": "Large",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "लार्ज कैप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लार्ज निधियों की लागत कम होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लार्ज कैप निधि चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

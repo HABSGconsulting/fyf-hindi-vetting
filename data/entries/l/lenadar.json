@@ -1,0 +1,43 @@
+{
+  "id": "lenadar",
+  "kind": "word",
+  "lemma": "लेनदार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ऋणदाता",
+      "to": [
+        "ऋणदाता",
+        "उत्तमर्ण"
+      ],
+      "not_within": [
+        "विविध लेनदार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लेनदार भुगतान चाहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "विविध लेनदार दायित्व में आते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

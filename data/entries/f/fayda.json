@@ -1,0 +1,31 @@
+{
+  "id": "fayda",
+  "kind": "word",
+  "lemma": "फ़ायदा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "benefit",
+      "pos": "noun",
+      "meaning": "benefit",
+      "to": [
+        "लाभ",
+        "हित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इससे फ़ायदा हुआ।",
+      "sense": "benefit"
+    }
+  ],
+  "counterexamples": [
+    "इससे लाभ हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

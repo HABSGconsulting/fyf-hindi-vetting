@@ -1,0 +1,40 @@
+{
+  "id": "phiksd-dipojit",
+  "kind": "phrase",
+  "lemma": "फिक्स्ड डिपॉजिट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सावधि निक्षेप",
+      "to": [
+        "सावधि निक्षेप"
+      ],
+      "english_gloss": {
+        "text": "Fixed Deposit",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बैंक में फिक्स्ड डिपॉजिट पर ब्याज मिलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

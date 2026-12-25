@@ -1,0 +1,36 @@
+{
+  "id": "mashaqqat",
+  "kind": "word",
+  "lemma": "मशक़्क़त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिश्रम",
+      "to": [
+        "परिश्रम",
+        "कड़ा श्रम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बड़ी मशक़्क़त से फ़सल बची।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

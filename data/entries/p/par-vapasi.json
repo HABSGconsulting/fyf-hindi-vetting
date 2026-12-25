@@ -1,0 +1,43 @@
+{
+  "id": "par-vapasi",
+  "kind": "phrase",
+  "lemma": "पर वापसी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पर लौटना",
+      "to": [
+        "पर लौटना",
+        "पर लौटें"
+      ],
+      "not_within": [
+        "निवेश पर वापसी",
+        "सामान्य स्तर पर वापसी",
+        "स्तर पर वापसी का",
+        "स्तर पर वापसी की",
+        "स्तर पर वापसी के"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पाठ पर वापसी",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रद्द टिकट पर धन वापसी होती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "gender_guessed",
+      "gender_unverified",
+      "needs_review"
+    ]
+  }
+}

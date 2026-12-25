@@ -1,0 +1,42 @@
+{
+  "id": "baikatest",
+  "kind": "word",
+  "lemma": "बैकटेस्ट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुराने आँकड़ों पर जाँच",
+      "to": [
+        "पुराने आँकड़ों पर जाँच"
+      ],
+      "english_gloss": {
+        "text": "Backtest",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बैकटेस्ट देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

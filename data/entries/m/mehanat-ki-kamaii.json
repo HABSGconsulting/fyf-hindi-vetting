@@ -1,0 +1,36 @@
+{
+  "id": "mehanat-ki-kamaii",
+  "kind": "phrase",
+  "lemma": "मेहनत की कमाई",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिश्रम की कमाई",
+      "to": [
+        "परिश्रम की कमाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह मेहनत की कमाई है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मेहनत से सब संभव है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

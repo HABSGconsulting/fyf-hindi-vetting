@@ -1,0 +1,38 @@
+{
+  "id": "qabiz",
+  "kind": "word",
+  "lemma": "क़ाबिज़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अधिकार में लिए हुए",
+      "to": [
+        "अधिकार में लिए हुए",
+        "आधिपत्य वाला"
+      ],
+      "not_within": [
+        "पद पर क़ाबिज़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह भूमि पर क़ाबिज़ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह वर्षों से पद पर क़ाबिज़ है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "primiyam-seva",
+  "kind": "phrase",
+  "lemma": "प्रीमियम सेवा",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्तम सेवा",
+      "to": [
+        "उत्तम सेवा"
+      ],
+      "english_gloss": {
+        "text": "Premium",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "प्रीमियम सेवा का शुल्क अलग है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमे का प्रीमियम भरें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

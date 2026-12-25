@@ -1,0 +1,32 @@
+{
+  "id": "behad",
+  "kind": "word",
+  "lemma": "बेहद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अत्यंत",
+      "to": [
+        "अत्यंत",
+        "अत्यधिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह बेहद जोखिम भरा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

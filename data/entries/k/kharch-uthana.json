@@ -1,0 +1,38 @@
+{
+  "id": "kharch-uthana",
+  "kind": "phrase",
+  "lemma": "ख़र्च उठाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "ख़र्च उठाना",
+    "x_jexbta": "ख़र्चा उठाना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as व्यय वहन करना",
+      "to": [
+        "व्यय वहन करना",
+        "भार उठाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पढ़ाई का ख़र्च उठाना कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस महीने ख़र्च बढ़ गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

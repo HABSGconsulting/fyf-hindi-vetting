@@ -13,12 +13,26 @@ license = { text = "MIT" }
 [project.scripts]
 hindi-vet = "hindi_vetting.core:main"
 hindi-learn = "hindi_vetting.learn:main"
+hindi-vet-v2 = "hindi_vetting.v2.cli:main"
 
 [tool.setuptools]
-packages = ["hindi_vetting"]
+packages = [
+  "hindi_vetting", "hindi_vetting.v2",
+  "hindi_vetting.v2._data", "hindi_vetting.v2._data.entries", "hindi_vetting.v2._profiles", "hindi_vetting.v2._schema",
+]
+
+# The v2 data lives at the top of the repository and is copied into the package when it is built.
+[tool.setuptools.package-dir]
+"hindi_vetting.v2._data" = "data"
+"hindi_vetting.v2._profiles" = "profiles"
+"hindi_vetting.v2._schema" = "schema"
 
 [tool.setuptools.package-data]
 hindi_vetting = ["hindi_register.json", "hindi_register.pending.json", "lexicon/*"]
+"hindi_vetting.v2._data" = ["*.json"]
+"hindi_vetting.v2._data.entries" = ["*/*.json"]
+"hindi_vetting.v2._profiles" = ["*.json"]
+"hindi_vetting.v2._schema" = ["*.json"]
 
 # Keep package metadata aligned with the version bumped by hindi-learn.
 [tool.setuptools.dynamic]

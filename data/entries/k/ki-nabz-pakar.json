@@ -1,0 +1,33 @@
+{
+  "id": "ki-nabz-pakar",
+  "kind": "phrase",
+  "lemma": "की नब्ज़ पकड़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as की दशा भाँप",
+      "to": [
+        "की दशा भाँप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अच्छा नेता जनता की नब्ज़ पकड़ लेता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वैद्य ने नब्ज़ देखी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

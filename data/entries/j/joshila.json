@@ -1,0 +1,33 @@
+{
+  "id": "joshila",
+  "kind": "word",
+  "lemma": "जोशीला",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उत्साही",
+      "to": [
+        "उत्साही",
+        "उमंगी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जोशीला निवेशक जल्दी करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

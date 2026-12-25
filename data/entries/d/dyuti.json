@@ -1,0 +1,52 @@
+{
+  "id": "dyuti",
+  "kind": "word",
+  "lemma": "ड्यूटी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शुल्क",
+      "to": [
+        "शुल्क",
+        "कर्तव्य"
+      ],
+      "english_gloss": {
+        "text": "Duty",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "ड्यूटी पर",
+        "अपनी ड्यूटी",
+        "ड्यूटी निभाना",
+        "ड्यूटी निभाई"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "आयात पर ड्यूटी लगती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह ड्यूटी पर है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

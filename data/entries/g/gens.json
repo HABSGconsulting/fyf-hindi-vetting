@@ -1,0 +1,43 @@
+{
+  "id": "gens",
+  "kind": "word",
+  "lemma": "गेंस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लाभ",
+      "to": [
+        "लाभ"
+      ],
+      "english_gloss": {
+        "text": "Gains",
+        "rule": "english_term"
+      },
+      "not_before": [
+        "कैपिटल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अल्पकालिक गेंस पर कर लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कैपिटल गेंस पर कर लगता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

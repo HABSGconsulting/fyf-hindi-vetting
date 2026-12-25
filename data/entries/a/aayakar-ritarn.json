@@ -1,0 +1,41 @@
+{
+  "id": "aayakar-ritarn",
+  "kind": "phrase",
+  "lemma": "आयकर रिटर्न",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आयकर विवरणी",
+      "to": [
+        "आयकर विवरणी"
+      ],
+      "english_gloss": {
+        "text": "Income Tax Return",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "आयकर रिटर्न समय पर भरें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शेयर का रिटर्न अच्छा रहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

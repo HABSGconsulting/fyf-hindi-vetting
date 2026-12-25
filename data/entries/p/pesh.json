@@ -1,0 +1,32 @@
+{
+  "id": "pesh",
+  "kind": "word",
+  "lemma": "पेश",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रस्तुत",
+      "to": [
+        "प्रस्तुत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ पेश देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

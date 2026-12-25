@@ -1,0 +1,31 @@
+{
+  "id": "ke-maddenazar",
+  "kind": "phrase",
+  "lemma": "के मद्देनज़र",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as को देखते हुए",
+      "to": [
+        "को देखते हुए"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई के मद्देनज़र वेतन बढ़ाया गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

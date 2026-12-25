@@ -1,0 +1,38 @@
+{
+  "id": "nabz",
+  "kind": "word",
+  "lemma": "नब्ज़",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नाड़ी",
+      "to": [
+        "नाड़ी"
+      ],
+      "not_within": [
+        "की नब्ज़ पकड़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वैद्य ने नब्ज़ देखी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अच्छा नेता जनता की नब्ज़ पकड़ लेता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

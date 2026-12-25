@@ -1,0 +1,35 @@
+{
+  "id": "gaphalat",
+  "kind": "word",
+  "lemma": "गफलत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as असावधानी",
+      "to": [
+        "असावधानी",
+        "चूक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "थोड़ी सी गफलत से हानि हो गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

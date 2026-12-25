@@ -1,0 +1,39 @@
+{
+  "id": "mal-dhulaii",
+  "kind": "phrase",
+  "lemma": "माल ढुलाई",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भार ढुलाई",
+      "to": [
+        "भार ढुलाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ माल ढुलाई देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "gair-zimmedar",
+  "kind": "prefix_compound",
+  "lemma": "गैर-ज़िम्मेदार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अनुत्तरदायी",
+      "to": [
+        "अनुत्तरदायी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह गैर-ज़िम्मेदार व्यवहार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह अनुत्तरदायी व्यवहार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

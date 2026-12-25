@@ -1,0 +1,32 @@
+{
+  "id": "maujud",
+  "kind": "word",
+  "lemma": "मौजूद",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उपस्थित",
+      "to": [
+        "उपस्थित",
+        "विद्यमान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खाते में राशि मौजूद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

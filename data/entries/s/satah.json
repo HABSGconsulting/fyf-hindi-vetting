@@ -1,0 +1,41 @@
+{
+  "id": "satah",
+  "kind": "word",
+  "lemma": "सतह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तल",
+      "to": [
+        "तल"
+      ],
+      "not_within": [
+        "सतह पर आना",
+        "सतह पर आया",
+        "सतह पर आई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पानी की सतह पर तेल तैरता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जाँच के बाद सच सतह पर आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

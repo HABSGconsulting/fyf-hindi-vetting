@@ -1,0 +1,41 @@
+{
+  "id": "market-kaip",
+  "kind": "phrase",
+  "lemma": "मार्केट कैप",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बाज़ार मूल्य",
+      "to": [],
+      "english_gloss": {
+        "text": "Market cap",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: बाज़ार मूल्य"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ मार्केट कैप देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

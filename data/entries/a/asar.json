@@ -1,0 +1,48 @@
+{
+  "id": "asar",
+  "kind": "word",
+  "lemma": "असर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रभाव",
+      "to": [
+        "प्रभाव",
+        "परिणाम"
+      ],
+      "not_within": [
+        "असर पड़ना",
+        "असर पड़ता",
+        "असर पड़ती",
+        "असर पड़ते",
+        "असर पड़ा",
+        "असर पड़ी",
+        "असर पड़े",
+        "असर पड़ें",
+        "असर पड़ो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ब्याज दर का असर किश्तों पर पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महँगाई का बचत पर असर पड़ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

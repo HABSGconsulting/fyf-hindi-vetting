@@ -1,0 +1,36 @@
+{
+  "id": "jaldabazi",
+  "kind": "word",
+  "lemma": "जल्दबाज़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हड़बड़ी",
+      "to": [
+        "हड़बड़ी",
+        "उतावली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जल्दबाज़ी में अनुबंध न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "volyum",
+  "kind": "word",
+  "lemma": "वॉल्यूम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यापार-मात्रा",
+      "to": [
+        "व्यापार-मात्रा"
+      ],
+      "english_gloss": {
+        "text": "Volume",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "घटाएँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आज वॉल्यूम कम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "टीवी का वॉल्यूम घटाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

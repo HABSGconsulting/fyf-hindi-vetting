@@ -1,0 +1,46 @@
+{
+  "id": "irada",
+  "kind": "word",
+  "lemma": "इरादा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आशय",
+      "to": [
+        "आशय",
+        "उद्देश्य",
+        "विचार"
+      ],
+      "not_within": [
+        "इरादा रखना",
+        "इरादा रखता",
+        "इरादा रखती",
+        "इरादा रखते",
+        "इरादा रखा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर लेने का इरादा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह घर लेने का इरादा रखना चाहता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

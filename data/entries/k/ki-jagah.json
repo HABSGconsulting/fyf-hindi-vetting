@@ -1,0 +1,33 @@
+{
+  "id": "ki-jagah",
+  "kind": "phrase",
+  "lemma": "की जगह",
+  "variants": [
+    "की जगह पर"
+  ],
+  "origin": "persian",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "instead",
+      "pos": "postposition",
+      "meaning": "instead of",
+      "to": [
+        "के स्थान पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोने की जगह निधि लें।",
+      "sense": "instead"
+    }
+  ],
+  "counterexamples": [
+    "सोने के स्थान पर निधि लें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

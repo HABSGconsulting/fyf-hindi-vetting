@@ -1,0 +1,38 @@
+{
+  "id": "resipi",
+  "kind": "word",
+  "lemma": "रेसिपी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विधि",
+      "to": [
+        "विधि"
+      ],
+      "english_gloss": {
+        "text": "Recipe",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "धन की कोई रेसिपी नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "indeks-phnd",
+  "kind": "phrase",
+  "lemma": "इंडेक्स फंड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सूचकांक निधि",
+      "to": [
+        "सूचकांक निधि"
+      ],
+      "english_gloss": {
+        "text": "Index Fund",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "इंडेक्स फंड का शुल्क कम होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इंडेक्स ऊपर गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

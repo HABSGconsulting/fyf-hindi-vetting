@@ -1,0 +1,38 @@
+{
+  "id": "hold-karen",
+  "kind": "phrase",
+  "lemma": "होल्ड करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as थामे रखें",
+      "to": [
+        "थामे रखें",
+        "धारण करना"
+      ],
+      "english_gloss": {
+        "text": "Hold",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश को लंबे समय तक होल्ड करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कृपया कॉल होल्ड पर रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

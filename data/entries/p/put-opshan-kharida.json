@@ -1,0 +1,43 @@
+{
+  "id": "put-opshan-kharida",
+  "kind": "phrase",
+  "lemma": "पुट ऑप्शन ख़रीदा",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_hkxlaf": "पुट ऑप्शन ख़रीदा",
+    "x_rnrtiu": "पुट ऑप्शन ख़रीदे",
+    "x_htymgm": "पुट ऑप्शन ख़रीदता",
+    "x_hkalju": "पुट ऑप्शन ख़रीदती",
+    "x_erxbug": "पुट ऑप्शन ख़रीदते",
+    "x_xriojb": "पुट ऑप्शन ख़रीदें",
+    "x_blaaql": "पुट ऑप्शन ख़रीदने"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विक्रय-विकल्प लिया",
+      "to": [
+        "विक्रय-विकल्प लिया"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "उसने एक पुट ऑप्शन ख़रीदा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

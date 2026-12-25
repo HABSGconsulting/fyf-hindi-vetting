@@ -1,0 +1,62 @@
+{
+  "id": "giroh",
+  "kind": "word",
+  "lemma": "गिरोह",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आपराधिक समूह",
+      "to": [
+        "आपराधिक समूह",
+        "टोली",
+        "ठग-दल"
+      ],
+      "not_before": [
+        "ठगों का",
+        "अपराधियों का",
+        "लुटेरों का",
+        "चोरों का"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as टोली",
+      "to": [
+        "टोली"
+      ],
+      "before": [
+        "ठगों का",
+        "अपराधियों का",
+        "लुटेरों का",
+        "चोरों का"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक गिरोह पकड़ा गया।",
+      "sense": "s1"
+    },
+    {
+      "text": "ठगों का गिरोह पकड़ा गया।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

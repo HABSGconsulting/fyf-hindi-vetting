@@ -1,0 +1,31 @@
+{
+  "id": "bakhubi",
+  "kind": "word",
+  "lemma": "बख़ूबी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as भली-भाँति",
+      "to": [
+        "भली-भाँति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने काम बख़ूबी निभाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

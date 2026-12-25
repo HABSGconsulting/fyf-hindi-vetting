@@ -1,0 +1,42 @@
+{
+  "id": "fasal-bima",
+  "kind": "phrase",
+  "lemma": "फ़सल बीमा",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपज सुरक्षा-अनुबंध",
+      "to": [
+        "उपज सुरक्षा-अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Crop Insurance",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ फ़सल बीमा देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

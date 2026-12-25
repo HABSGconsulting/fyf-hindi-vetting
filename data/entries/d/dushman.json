@@ -1,0 +1,35 @@
+{
+  "id": "dushman",
+  "kind": "word",
+  "lemma": "दुश्मन",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शत्रु",
+      "to": [
+        "शत्रु",
+        "बैरी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई बचत की दुश्मन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

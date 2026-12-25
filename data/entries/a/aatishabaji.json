@@ -1,0 +1,49 @@
+{
+  "id": "aatishabaji",
+  "kind": "word",
+  "lemma": "आतिशबाजी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पटाखे",
+      "to": [
+        "पटाखे"
+      ],
+      "not_within": [
+        "आतिशबाजी का प्रदर्शन",
+        "आतिशबाजी हुई",
+        "आतिशबाजी होगी",
+        "आतिशबाजी देखी",
+        "आतिशबाजी देखने",
+        "आतिशबाजी चलाई",
+        "आतिशबाजी चलाना",
+        "आतिशबाजी चलाते",
+        "आतिशबाजी चलाएँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दुकान पर आतिशबाजी बिकती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उत्सव पर आतिशबाजी हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

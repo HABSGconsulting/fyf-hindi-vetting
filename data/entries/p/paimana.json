@@ -1,0 +1,40 @@
+{
+  "id": "paimana",
+  "kind": "word",
+  "lemma": "पैमाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मापक्रम",
+      "to": [
+        "मापक्रम",
+        "मापनी"
+      ],
+      "not_within": [
+        "बड़े पैमाने पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सफलता का पैमाना क्या है?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बड़े पैमाने पर उत्पादन सस्ता पड़ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

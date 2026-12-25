@@ -1,0 +1,43 @@
+{
+  "id": "tariph-karana",
+  "kind": "phrase",
+  "lemma": "तारीफ करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "तारीफ करना",
+    "hab_m": "तारीफ करता",
+    "hab_f": "तारीफ करती",
+    "hab_pl": "तारीफ करते",
+    "past_m": "तारीफ किया",
+    "past_pl": "तारीफ किए",
+    "sub": "तारीफ करें",
+    "imp_fam": "तारीफ करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रशंसा करना",
+      "to": [
+        "प्रशंसा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लोग उसकी तारीफ करते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसकी बचत की तारीफ हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

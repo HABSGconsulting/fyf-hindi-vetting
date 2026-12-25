@@ -1,0 +1,42 @@
+{
+  "id": "garmi",
+  "kind": "word",
+  "lemma": "गर्मी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ग्रीष्म",
+      "to": [
+        "ग्रीष्म",
+        "ताप"
+      ],
+      "not_within": [
+        "गर्मी लग",
+        "बहुत गर्मी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गर्मी में बिजली का खर्च बढ़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आज दोपहर बहुत गर्मी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

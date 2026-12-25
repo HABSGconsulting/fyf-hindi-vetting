@@ -1,0 +1,40 @@
+{
+  "id": "izahar",
+  "kind": "word",
+  "lemma": "इज़हार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभिव्यक्ति",
+      "to": [
+        "अभिव्यक्ति",
+        "प्रकटीकरण"
+      ],
+      "not_within": [
+        "इज़हार करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह प्रेम का इज़हार था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने चिंता का इज़हार करना चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

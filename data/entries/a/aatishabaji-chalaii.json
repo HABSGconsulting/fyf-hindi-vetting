@@ -1,0 +1,40 @@
+{
+  "id": "aatishabaji-chalaii",
+  "kind": "phrase",
+  "lemma": "आतिशबाजी चलाई",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "आतिशबाजी चलाना",
+    "आतिशबाजी चलाते",
+    "आतिशबाजी चलाएँ"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पटाखे चलाए",
+      "to": [
+        "पटाखे चलाए"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चों ने रात में आतिशबाजी चलाई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

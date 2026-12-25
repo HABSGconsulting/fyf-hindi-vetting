@@ -1,0 +1,33 @@
+{
+  "id": "sabit-karana",
+  "kind": "phrase",
+  "lemma": "साबित करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सिद्ध करना",
+      "to": [
+        "सिद्ध करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दावा साबित करना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह दावा झूठा साबित हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

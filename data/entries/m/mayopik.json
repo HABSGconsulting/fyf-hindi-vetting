@@ -1,0 +1,37 @@
+{
+  "id": "mayopik",
+  "kind": "word",
+  "lemma": "मायोपिक",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अदूरदर्शी",
+      "to": [
+        "अदूरदर्शी",
+        "निकटदर्शी"
+      ],
+      "english_gloss": {
+        "text": "Myopic",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मायोपिक सोच से हानि होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

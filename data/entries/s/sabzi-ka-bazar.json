@@ -1,0 +1,36 @@
+{
+  "id": "sabzi-ka-bazar",
+  "kind": "phrase",
+  "lemma": "सब्ज़ी का बाज़ार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शाक का हाट",
+      "to": [
+        "शाक का हाट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सब्ज़ी का बाज़ार पास है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बाज़ार में मंदी आई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "nasamajh-balak",
+  "kind": "phrase",
+  "lemma": "नासमझ बालक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अबोध बालक",
+      "to": [
+        "अबोध बालक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ नासमझ बालक देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

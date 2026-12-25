@@ -1,0 +1,38 @@
+{
+  "id": "aatishabaji-huii",
+  "kind": "phrase",
+  "lemma": "आतिशबाजी हुई",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "आतिशबाजी होगी"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पटाखों का प्रदर्शन हुआ",
+      "to": [
+        "पटाखों का प्रदर्शन हुआ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ आतिशबाजी हुई देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

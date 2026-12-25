@@ -1,0 +1,32 @@
+{
+  "id": "filahal",
+  "kind": "word",
+  "lemma": "फ़िलहाल",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अभी",
+      "to": [
+        "अभी",
+        "इस समय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फ़िलहाल दर स्थिर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

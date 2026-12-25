@@ -1,0 +1,46 @@
+{
+  "id": "agar",
+  "kind": "word",
+  "lemma": "अगर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "if",
+      "pos": "conjunction",
+      "meaning": "if",
+      "to": [
+        "यदि"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "agarwood",
+      "after": [
+        "की लकड़ी",
+        "का पेड़",
+        "के पेड़",
+        "का वृक्ष",
+        "का तेल",
+        "की सुगंध",
+        "बत्ती",
+        "चंदन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अगर आय रुके तो निधि काम आए।",
+      "sense": "if"
+    }
+  ],
+  "counterexamples": [
+    "अगर की लकड़ी सुगंधित होती है।",
+    "अगर बत्ती जलाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

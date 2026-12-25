@@ -1,0 +1,33 @@
+{
+  "id": "muqadama-larana",
+  "kind": "phrase",
+  "lemma": "मुक़दमा लड़ना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as वाद लड़ना",
+      "to": [
+        "वाद लड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुक़दमा लड़ना महँगा पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने बैंक पर मुक़दमा किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

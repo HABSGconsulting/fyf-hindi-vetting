@@ -1,0 +1,36 @@
+{
+  "id": "raqam-doguni",
+  "kind": "phrase",
+  "lemma": "रक़म दोगुनी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as राशि दोगुनी",
+      "to": [
+        "राशि दोगुनी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रक़म दोगुनी होने का दावा परखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पूरी रक़म एक साथ न लगाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

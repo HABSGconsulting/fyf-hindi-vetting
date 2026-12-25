@@ -1,0 +1,33 @@
+{
+  "id": "paigam",
+  "kind": "word",
+  "lemma": "पैग़ाम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संदेश",
+      "to": [
+        "संदेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने शांति का पैग़ाम भेजा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

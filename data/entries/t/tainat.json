@@ -1,0 +1,39 @@
+{
+  "id": "tainat",
+  "kind": "word",
+  "lemma": "तैनात",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as नियुक्त",
+      "to": [
+        "नियुक्त"
+      ],
+      "not_within": [
+        "तैनात करना",
+        "तैनात किया",
+        "तैनात किए",
+        "तैनात करने"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चौक पर सिपाही तैनात हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "विभाग ने अतिरिक्त कर्मचारी तैनात किए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

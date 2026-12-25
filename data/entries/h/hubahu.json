@@ -1,0 +1,32 @@
+{
+  "id": "hubahu",
+  "kind": "word",
+  "lemma": "हूबहू",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as ज्यों का त्यों",
+      "to": [
+        "ज्यों का त्यों"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "संदेश हूबहू भेजा गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

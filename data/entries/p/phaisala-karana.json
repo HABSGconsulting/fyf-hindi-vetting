@@ -1,0 +1,45 @@
+{
+  "id": "phaisala-karana",
+  "kind": "phrase",
+  "lemma": "फैसला करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "फैसला करना",
+    "hab_m": "फैसला करता",
+    "hab_f": "फैसला करती",
+    "hab_pl": "फैसला करते",
+    "past_m": "फैसला किया",
+    "past_pl": "फैसला किए",
+    "sub": "फैसला करें",
+    "imp_fam": "फैसला करो",
+    "x_tknbqb": "फैसला कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as निर्णय लेना",
+      "to": [
+        "निर्णय लेना",
+        "निर्णय करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश का फैसला करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अदालत का फैसला आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

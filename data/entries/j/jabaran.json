@@ -1,0 +1,32 @@
+{
+  "id": "jabaran",
+  "kind": "word",
+  "lemma": "जबरन",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as बलपूर्वक",
+      "to": [
+        "बलपूर्वक",
+        "हठात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कोई जबरन पॉलिसी नहीं बेच सकता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

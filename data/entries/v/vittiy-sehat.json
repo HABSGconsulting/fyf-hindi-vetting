@@ -1,0 +1,36 @@
+{
+  "id": "vittiy-sehat",
+  "kind": "phrase",
+  "lemma": "वित्तीय सेहत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वित्तीय दशा",
+      "to": [
+        "वित्तीय दशा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी की वित्तीय सेहत जाँचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सेहत पर खर्च करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "odit-riport",
+  "kind": "phrase",
+  "lemma": "ऑडिट रिपोर्ट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लेखा-परीक्षा प्रतिवेदन",
+      "to": [
+        "लेखा-परीक्षा प्रतिवेदन"
+      ],
+      "english_gloss": {
+        "text": "Audit Report",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "ऑडिट रिपोर्ट पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खातों का ऑडिट हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

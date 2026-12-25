@@ -1,0 +1,41 @@
+{
+  "id": "qismat",
+  "kind": "word",
+  "lemma": "क़िस्मत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाग्य",
+      "to": [
+        "भाग्य",
+        "नियति"
+      ],
+      "not_within": [
+        "क़िस्मत आज़माना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "धन केवल क़िस्मत से नहीं बनता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लोग आईपीओ में क़िस्मत आज़माना चाहते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

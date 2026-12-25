@@ -1,0 +1,37 @@
+{
+  "id": "sattebaz",
+  "kind": "word",
+  "lemma": "सट्टेबाज़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिकल्पी",
+      "to": [
+        "परिकल्पी",
+        "दाँव लगाने वाला"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सट्टेबाज़ जल्दी लाभ चाहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

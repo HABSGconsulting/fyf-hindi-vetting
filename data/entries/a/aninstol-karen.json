@@ -1,0 +1,40 @@
+{
+  "id": "aninstol-karen",
+  "kind": "phrase",
+  "lemma": "अनइंस्टॉल करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_ougzwx": "अनइंस्टॉल करें",
+    "x_tiiyjh": "अनइंस्टॉल करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as हटाएँ",
+      "to": [
+        "हटाएँ"
+      ],
+      "english_gloss": {
+        "text": "Uninstall",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "संदिग्ध ऐप अनइंस्टॉल करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

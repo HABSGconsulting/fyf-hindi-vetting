@@ -1,0 +1,31 @@
+{
+  "id": "ke-bajay",
+  "kind": "phrase",
+  "lemma": "के बजाय",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के स्थान पर",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: के स्थान पर"
+    }
+  ],
+  "examples": [
+    {
+      "text": "सोने के बजाय निधि चुनें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

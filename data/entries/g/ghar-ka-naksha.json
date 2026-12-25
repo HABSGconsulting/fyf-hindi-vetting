@@ -1,0 +1,34 @@
+{
+  "id": "ghar-ka-naksha",
+  "kind": "phrase",
+  "lemma": "घर का नक्शा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as घर का रेखाचित्र",
+      "to": [
+        "घर का रेखाचित्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ घर का नक्शा देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

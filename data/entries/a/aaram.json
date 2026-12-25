@@ -1,0 +1,47 @@
+{
+  "id": "aaram",
+  "kind": "word",
+  "lemma": "आराम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विश्राम",
+      "to": [
+        "विश्राम",
+        "चैन",
+        "सुविधा"
+      ],
+      "not_within": [
+        "आराम से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "काम के बाद आराम करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किश्त आराम से भर सकते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "kamobesh",
+  "kind": "word",
+  "lemma": "कमोबेश",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as लगभग",
+      "to": [
+        "लगभग",
+        "थोड़ा-बहुत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सब जगह हाल कमोबेश एक-सा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

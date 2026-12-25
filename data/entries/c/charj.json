@@ -1,0 +1,56 @@
+{
+  "id": "charj",
+  "kind": "word",
+  "lemma": "चार्ज",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "चार्ज्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शुल्क",
+      "to": [
+        "शुल्क",
+        "प्रभार"
+      ],
+      "english_gloss": {
+        "text": "Charge",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "करें"
+      ],
+      "not_within": [
+        "चार्ज सँभाला",
+        "चार्ज सँभालना",
+        "चार्ज सौंपा",
+        "चार्ज सौंपना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "सालाना चार्ज देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रात को फ़ोन चार्ज करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "kasar-puri-ho",
+  "kind": "phrase",
+  "lemma": "कसर पूरी हो",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "कसर पूरी होना",
+    "कसर पूरी होने",
+    "कसर पूरी हुई",
+    "कसर पूरी होगी"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पूर्ति हो",
+      "to": [
+        "पूर्ति हो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ कसर पूरी हो देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

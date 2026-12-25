@@ -1,0 +1,50 @@
+{
+  "id": "badal-dena",
+  "kind": "phrase",
+  "lemma": "बदल देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "बदल देना",
+    "x_wvgjvr": "बदल देने",
+    "hab_m": "बदल देता",
+    "hab_f": "बदल देती",
+    "hab_pl": "बदल देते",
+    "past_m": "बदल दिया",
+    "past_f": "बदल दी",
+    "past_pl": "बदल दिए",
+    "x_otuwfo": "बदल दीं",
+    "sub": "बदल दें",
+    "imp_fam": "बदल दो",
+    "x_kuqqsp": "बदल देगा",
+    "x_vwwajp": "बदल देगी",
+    "x_tyijhh": "बदल देंगे",
+    "x_irddzb": "बदल देंगी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित कर देना",
+      "to": [
+        "परिवर्तित कर देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने नियम बदल दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "awaiting_ruling",
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

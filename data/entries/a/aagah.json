@@ -1,0 +1,32 @@
+{
+  "id": "aagah",
+  "kind": "word",
+  "lemma": "आगाह",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सचेत",
+      "to": [
+        "सचेत",
+        "सावधान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक ने ग्राहकों को ठगी से आगाह किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

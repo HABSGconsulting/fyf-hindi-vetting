@@ -1,0 +1,36 @@
+{
+  "id": "bariki",
+  "kind": "word",
+  "lemma": "बारीकी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सूक्ष्मता",
+      "to": [
+        "सूक्ष्मता",
+        "विस्तार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनुबंध बारीकी से पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

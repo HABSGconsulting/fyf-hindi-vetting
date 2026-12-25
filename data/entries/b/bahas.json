@@ -1,0 +1,48 @@
+{
+  "id": "bahas",
+  "kind": "word",
+  "lemma": "बहस",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चर्चा",
+      "to": [
+        "चर्चा",
+        "वाद-विवाद"
+      ],
+      "not_within": [
+        "बहस करना",
+        "बहस करता",
+        "बहस करती",
+        "बहस करते",
+        "बहस किया",
+        "बहस किए",
+        "बहस करें",
+        "बहस करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस पर लंबी बहस हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एजेंट से बहस करना व्यर्थ है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

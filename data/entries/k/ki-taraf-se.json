@@ -1,0 +1,33 @@
+{
+  "id": "ki-taraf-se",
+  "kind": "phrase",
+  "lemma": "की तरफ़ से",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as की ओर से",
+      "to": [
+        "की ओर से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी की तरफ़ से सूचना आई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सूचकांक ऊपर गया, यह तरफ़ बदली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "zyada",
+  "kind": "word",
+  "lemma": "ज़्यादा",
+  "origin": "arabic",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अधिक",
+      "to": [
+        "अधिक"
+      ],
+      "not_within": [
+        "ज़्यादा से ज़्यादा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़्यादा खर्च से बचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ज़्यादा से ज़्यादा ₹1,50,000 की छूट है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

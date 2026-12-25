@@ -1,0 +1,44 @@
+{
+  "id": "mnzur",
+  "kind": "word",
+  "lemma": "मंज़ूर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वीकृत",
+      "to": [
+        "स्वीकृत",
+        "अनुमोदित"
+      ],
+      "not_within": [
+        "मंज़ूर करना",
+        "मंज़ूर करता",
+        "मंज़ूर करती",
+        "मंज़ूर करते",
+        "मंज़ूर किया",
+        "मंज़ूर किए",
+        "मंज़ूर करें",
+        "मंज़ूर करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण मंज़ूर हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक आवेदन मंज़ूर करता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "aasamani-rng",
+  "kind": "phrase",
+  "lemma": "आसमानी रंग",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as नीला रंग",
+      "to": [
+        "नीला रंग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दीवार पर आसमानी रंग लगाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

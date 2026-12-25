@@ -1,0 +1,32 @@
+{
+  "id": "ke-tahat",
+  "kind": "phrase",
+  "lemma": "के तहत",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के अंतर्गत",
+      "to": [
+        "के अंतर्गत",
+        "के अधीन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "धारा के तहत छूट मिलती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "iqarar",
+  "kind": "word",
+  "lemma": "इक़रार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्वीकृति",
+      "to": [
+        "स्वीकृति",
+        "अंगीकार"
+      ],
+      "not_within": [
+        "लिखित इक़रार",
+        "लिखित इक़रारों"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने अपनी भूल का इक़रार किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इक़रारनामा पर दोनों ने हस्ताक्षर किए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

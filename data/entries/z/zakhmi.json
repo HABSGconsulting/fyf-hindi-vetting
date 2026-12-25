@@ -1,0 +1,32 @@
+{
+  "id": "zakhmi",
+  "kind": "word",
+  "lemma": "ज़ख़्मी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as घायल",
+      "to": [
+        "घायल",
+        "आहत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़ख़्मी यात्री को अस्पताल पहुँचाया गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

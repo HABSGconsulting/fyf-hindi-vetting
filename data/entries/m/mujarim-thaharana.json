@@ -1,0 +1,33 @@
+{
+  "id": "mujarim-thaharana",
+  "kind": "phrase",
+  "lemma": "मुजरिम ठहराना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दोषी ठहराना",
+      "to": [
+        "दोषी ठहराना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिना प्रमाण किसी को मुजरिम ठहराना ग़लत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुजरिम पकड़ा गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "dakhal",
+  "kind": "word",
+  "lemma": "दख़ल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हस्तक्षेप",
+      "to": [
+        "हस्तक्षेप"
+      ],
+      "not_within": [
+        "दख़ल देना",
+        "दख़ल देने",
+        "दख़ल दें",
+        "दख़ल दिया"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस मामले में सरकारी दख़ल बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसी के निजी मामले में दख़ल देना ठीक नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

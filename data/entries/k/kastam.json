@@ -1,0 +1,46 @@
+{
+  "id": "kastam",
+  "kind": "word",
+  "lemma": "कस्टम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सीमा-शुल्क",
+      "to": [
+        "सीमा-शुल्क"
+      ],
+      "english_gloss": {
+        "text": "Custom",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "रिपोर्ट"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "कस्टम विभाग ने जाँच की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपनी कस्टम रिपोर्ट बनाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

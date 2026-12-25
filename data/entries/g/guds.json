@@ -1,0 +1,39 @@
+{
+  "id": "guds",
+  "kind": "word",
+  "lemma": "गुड्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वस्तुएँ",
+      "to": [
+        "वस्तुएँ"
+      ],
+      "english_gloss": {
+        "text": "Goods",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "गुड्स पर कर लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

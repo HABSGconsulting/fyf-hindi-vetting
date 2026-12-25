@@ -1,0 +1,32 @@
+{
+  "id": "aakhirakar",
+  "kind": "word",
+  "lemma": "आख़िरकार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अंततः",
+      "to": [
+        "अंततः",
+        "अंत में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आख़िरकार ऋण चुक गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

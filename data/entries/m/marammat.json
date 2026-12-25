@@ -1,0 +1,41 @@
+{
+  "id": "marammat",
+  "kind": "word",
+  "lemma": "मरम्मत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुधार-कार्य",
+      "to": [
+        "सुधार-कार्य",
+        "जीर्णोद्धार"
+      ],
+      "not_within": [
+        "मरम्मत खर्च"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छत की मरम्मत कराएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मरम्मत खर्च लेखे में लिखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

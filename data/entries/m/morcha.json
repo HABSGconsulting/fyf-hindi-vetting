@@ -1,0 +1,41 @@
+{
+  "id": "morcha",
+  "kind": "word",
+  "lemma": "मोर्चा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अग्रभाग",
+      "to": [
+        "अग्रभाग",
+        "गठबंधन"
+      ],
+      "not_within": [
+        "मोर्चा खोलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई के मोर्चा पर राहत मिली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेशकों ने कंपनी के विरुद्ध मोर्चा खोलना तय किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "asaliyat",
+  "kind": "word",
+  "lemma": "असलियत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वास्तविकता",
+      "to": [
+        "वास्तविकता",
+        "सच्चाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विज्ञापन की असलियत जानें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

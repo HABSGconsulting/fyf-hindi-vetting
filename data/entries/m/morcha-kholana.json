@@ -1,0 +1,33 @@
+{
+  "id": "morcha-kholana",
+  "kind": "phrase",
+  "lemma": "मोर्चा खोलना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अभियान छेड़ना",
+      "to": [
+        "अभियान छेड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेशकों ने कंपनी के विरुद्ध मोर्चा खोलना तय किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महँगाई के मोर्चा पर राहत मिली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

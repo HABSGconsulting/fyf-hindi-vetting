@@ -1,0 +1,40 @@
+{
+  "id": "mazak",
+  "kind": "word",
+  "lemma": "मज़ाक",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिहास",
+      "to": [
+        "परिहास",
+        "ठिठोली"
+      ],
+      "not_within": [
+        "मज़ाक उड़ाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर्ज़ मज़ाक नहीं है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसी की हानि का मज़ाक उड़ाना ठीक नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

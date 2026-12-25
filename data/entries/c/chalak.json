@@ -1,0 +1,32 @@
+{
+  "id": "chalak",
+  "kind": "word",
+  "lemma": "चालाक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as चतुर",
+      "to": [
+        "चतुर",
+        "धूर्त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चालाक ठग झूठे वादे करते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

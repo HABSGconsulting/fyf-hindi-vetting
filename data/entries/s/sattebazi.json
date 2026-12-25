@@ -1,0 +1,38 @@
+{
+  "id": "sattebazi",
+  "kind": "word",
+  "lemma": "सट्टेबाज़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिकल्पना-व्यापार",
+      "to": [
+        "परिकल्पना-व्यापार",
+        "दाँव लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सट्टेबाज़ी निवेश नहीं है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

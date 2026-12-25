@@ -1,0 +1,35 @@
+{
+  "id": "kamazori",
+  "kind": "word",
+  "lemma": "कमज़ोरी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दुर्बलता",
+      "to": [
+        "दुर्बलता",
+        "निर्बलता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लालच निवेशक की कमज़ोरी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

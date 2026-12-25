@@ -1,0 +1,40 @@
+{
+  "id": "injiniyar",
+  "kind": "word",
+  "lemma": "इंजीनियर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभियंता",
+      "to": [
+        "अभियंता"
+      ],
+      "english_gloss": {
+        "text": "Engineer",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "इंजीनियर ने जाँच की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

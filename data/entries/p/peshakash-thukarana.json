@@ -1,0 +1,33 @@
+{
+  "id": "peshakash-thukarana",
+  "kind": "phrase",
+  "lemma": "पेशकश ठुकराना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रस्ताव अस्वीकार करना",
+      "to": [
+        "प्रस्ताव अस्वीकार करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने पेशकश ठुकराना उचित समझा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी की पेशकश आकर्षक लगी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

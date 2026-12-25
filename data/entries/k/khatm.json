@@ -1,0 +1,45 @@
+{
+  "id": "khatm",
+  "kind": "word",
+  "lemma": "ख़त्म",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as समाप्त",
+      "to": [
+        "समाप्त",
+        "पूरा"
+      ],
+      "not_within": [
+        "ख़त्म होना",
+        "ख़त्म होता",
+        "ख़त्म होती",
+        "ख़त्म होते",
+        "ख़त्म हुआ",
+        "ख़त्म हुई",
+        "ख़त्म हुए",
+        "ख़त्म हों",
+        "ख़त्म हो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "योजना की अवधि अब ख़त्म।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपात निधि ख़त्म हो गई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "jayaza-lena",
+  "kind": "phrase",
+  "lemma": "जायज़ा लेना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "जायज़ा लेना",
+    "x_fhqhbn": "जायज़ा लेने",
+    "sub": "जायज़ा लें",
+    "past_m": "जायज़ा लिया"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आकलन करना",
+      "to": [
+        "आकलन करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "टीम ने नुकसान का जायज़ा लिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हालात का जायज़ा ज़रूरी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

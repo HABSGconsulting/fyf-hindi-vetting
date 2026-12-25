@@ -1,0 +1,32 @@
+{
+  "id": "khabaradar",
+  "kind": "word",
+  "lemma": "ख़बरदार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सावधान",
+      "to": [
+        "सावधान",
+        "सचेत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठगों से ख़बरदार रहें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

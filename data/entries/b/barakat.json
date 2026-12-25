@@ -1,0 +1,36 @@
+{
+  "id": "barakat",
+  "kind": "word",
+  "lemma": "बरकत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समृद्धि",
+      "to": [
+        "समृद्धि",
+        "संपन्नता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ईमानदारी की कमाई में बरकत होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

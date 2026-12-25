@@ -1,0 +1,40 @@
+{
+  "id": "aasaman",
+  "kind": "word",
+  "lemma": "आसमान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आकाश",
+      "to": [
+        "आकाश",
+        "गगन"
+      ],
+      "not_within": [
+        "आसमान छूना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव आसमान पर हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सोने के भाव आसमान छूना शुरू हुए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

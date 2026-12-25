@@ -1,0 +1,30 @@
+{
+  "id": "chand",
+  "kind": "word",
+  "lemma": "चाँद",
+  "origin": "indic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "moon",
+      "pos": "noun",
+      "meaning": "moon",
+      "to": [
+        "चंद्रमा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चाँद निकला।",
+      "sense": "moon"
+    }
+  ],
+  "counterexamples": [
+    "चाँदी चमकी।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

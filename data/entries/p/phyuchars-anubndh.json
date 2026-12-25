@@ -1,0 +1,40 @@
+{
+  "id": "phyuchars-anubndh",
+  "kind": "phrase",
+  "lemma": "फ्यूचर्स अनुबंध",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भावी अनुबंध",
+      "to": [
+        "भावी अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Futures",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "हर फ्यूचर्स अनुबंध की एक अंतिम तिथि होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

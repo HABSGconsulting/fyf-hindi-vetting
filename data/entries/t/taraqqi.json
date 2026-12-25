@@ -1,0 +1,40 @@
+{
+  "id": "taraqqi",
+  "kind": "word",
+  "lemma": "तरक़्क़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उन्नति",
+      "to": [
+        "उन्नति",
+        "पदोन्नति"
+      ],
+      "not_within": [
+        "तरक़्क़ी करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव में तरक़्क़ी दिखती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर परिवार तरक़्क़ी करना चाहता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

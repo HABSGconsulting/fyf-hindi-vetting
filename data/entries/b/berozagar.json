@@ -1,0 +1,35 @@
+{
+  "id": "berozagar",
+  "kind": "word",
+  "lemma": "बेरोज़गार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "बेरोज़गारों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आजीविकाहीन",
+      "to": [
+        "आजीविकाहीन",
+        "कामहीन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेरोज़गार युवा के लिए योजना है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

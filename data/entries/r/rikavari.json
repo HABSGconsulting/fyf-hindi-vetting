@@ -1,0 +1,45 @@
+{
+  "id": "rikavari",
+  "kind": "word",
+  "lemma": "रिकवरी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुनरुत्थान",
+      "to": [
+        "पुनरुत्थान",
+        "पुनर्प्राप्ति"
+      ],
+      "english_gloss": {
+        "text": "Recovery",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "एजेंट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "धीरे-धीरे रिकवरी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक ने रिकवरी एजेंट भेजा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

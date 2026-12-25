@@ -1,0 +1,37 @@
+{
+  "id": "zamanat-zabt-hona",
+  "kind": "phrase",
+  "lemma": "ज़मानत ज़ब्त होना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिभूति-राशि अधिहृत होना",
+      "to": [
+        "प्रतिभूति-राशि अधिहृत होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चुनाव में उसकी ज़मानत ज़ब्त होना तय था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऋण के लिए ज़मानत माँगी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

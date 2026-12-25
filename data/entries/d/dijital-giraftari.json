@@ -1,0 +1,42 @@
+{
+  "id": "dijital-giraftari",
+  "kind": "phrase",
+  "lemma": "डिजिटल गिरफ़्तारी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंकीय बंदीकरण का छल",
+      "to": [
+        "अंकीय बंदीकरण का छल"
+      ],
+      "english_gloss": {
+        "text": "Digital Arrest",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "डिजिटल गिरफ़्तारी एक ठगी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "डिजिटल लेन-देन बढ़े।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

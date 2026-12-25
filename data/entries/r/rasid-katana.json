@@ -1,0 +1,33 @@
+{
+  "id": "rasid-katana",
+  "kind": "phrase",
+  "lemma": "रसीद काटना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पावती बनाना",
+      "to": [
+        "पावती बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दुकानदार को रसीद काटना चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर भुगतान की रसीद लें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

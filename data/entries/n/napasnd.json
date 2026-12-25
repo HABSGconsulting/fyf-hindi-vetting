@@ -1,0 +1,42 @@
+{
+  "id": "napasnd",
+  "kind": "word",
+  "lemma": "नापसंद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अप्रिय",
+      "to": [
+        "अप्रिय",
+        "अरुचिकर"
+      ],
+      "not_within": [
+        "नापसंद करना",
+        "नापसंद करता",
+        "नापसंद करती",
+        "नापसंद करते",
+        "नापसंद किया",
+        "नापसंद करें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे उधार नापसंद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वे ऊँचा शुल्क नापसंद करते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

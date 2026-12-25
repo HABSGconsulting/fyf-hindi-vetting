@@ -1,0 +1,31 @@
+{
+  "id": "dam",
+  "kind": "word",
+  "lemma": "दाम",
+  "origin": "indic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "Indic word, kept as it is",
+      "to": []
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ दाम देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register"
+    ]
+  }
+}

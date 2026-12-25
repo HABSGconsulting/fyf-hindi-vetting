@@ -1,0 +1,33 @@
+{
+  "id": "giraftar-karana",
+  "kind": "phrase",
+  "lemma": "गिरफ़्तार करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बंदी बनाना",
+      "to": [
+        "बंदी बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुलिस ने ठग को गिरफ़्तार करना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठग गिरफ़्तार हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

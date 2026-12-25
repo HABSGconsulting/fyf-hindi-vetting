@@ -1,0 +1,47 @@
+{
+  "id": "tariph",
+  "kind": "word",
+  "lemma": "तारीफ",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रशंसा",
+      "to": [
+        "प्रशंसा",
+        "सराहना"
+      ],
+      "not_within": [
+        "तारीफ करना",
+        "तारीफ करता",
+        "तारीफ करती",
+        "तारीफ करते",
+        "तारीफ किया",
+        "तारीफ किए",
+        "तारीफ करें",
+        "तारीफ करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी बचत की तारीफ हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लोग उसकी तारीफ करते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

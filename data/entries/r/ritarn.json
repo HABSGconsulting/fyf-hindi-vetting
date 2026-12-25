@@ -1,0 +1,109 @@
+{
+  "id": "ritarn",
+  "kind": "word",
+  "lemma": "रिटर्न",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "रिटर्न्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिफल",
+      "to": [
+        "प्रतिफल",
+        "लाभ"
+      ],
+      "english_gloss": {
+        "text": "Return",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "भरना",
+        "भरें",
+        "भरने",
+        "भरनी",
+        "भरा",
+        "भरते",
+        "भरता",
+        "दाखिल",
+        "दाख़िल",
+        "फाइल",
+        "फ़ाइल"
+      ],
+      "not_within": [
+        "आयकर रिटर्न",
+        "टैक्स रिटर्न",
+        "जीएसटी रिटर्न",
+        "आयकर रिटर्नों",
+        "टोटल रिटर्न",
+        "रोलिंग रिटर्न",
+        "रोलिंग रिटर्नों",
+        "आयकर का रिटर्न"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as विवरणी",
+      "to": [
+        "विवरणी"
+      ],
+      "english_gloss": {
+        "text": "Tax Return",
+        "rule": "english_term"
+      },
+      "after": [
+        "भरना",
+        "भरें",
+        "भरने",
+        "भरनी",
+        "भरा",
+        "भरते",
+        "भरता",
+        "दाखिल",
+        "दाख़िल",
+        "फाइल",
+        "फ़ाइल"
+      ],
+      "not_within": [
+        "आयकर रिटर्न",
+        "टैक्स रिटर्न",
+        "जीएसटी रिटर्न",
+        "टोटल रिटर्न",
+        "रोलिंग रिटर्न",
+        "आयकर का रिटर्न"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "सालाना रिटर्न देखें।",
+      "sense": "s1"
+    },
+    {
+      "text": "हर साल रिटर्न दाखिल करें।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [
+    "आयकर रिटर्न समय पर भरें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

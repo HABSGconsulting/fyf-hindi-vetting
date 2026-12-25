@@ -1,0 +1,34 @@
+{
+  "id": "zyada-se-zyada",
+  "kind": "phrase",
+  "lemma": "ज़्यादा से ज़्यादा",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अधिकतम",
+      "to": [
+        "अधिकतम",
+        "अधिक से अधिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़्यादा से ज़्यादा ₹1,50,000 की छूट है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ज़्यादा खर्च से बचें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

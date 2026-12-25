@@ -1,0 +1,36 @@
+{
+  "id": "shahari",
+  "kind": "word",
+  "lemma": "शहरी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as नगरीय",
+      "to": [
+        "नगरीय"
+      ],
+      "not_within": [
+        "शहरी लोग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शहरी माँग बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शहरी लोग अधिक खर्च करते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

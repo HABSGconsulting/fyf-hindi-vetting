@@ -1,0 +1,42 @@
+{
+  "id": "shikast",
+  "kind": "word",
+  "lemma": "शिकस्त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पराजय",
+      "to": [
+        "पराजय",
+        "हार"
+      ],
+      "not_within": [
+        "शिकस्त देना",
+        "शिकस्त दी",
+        "शिकस्त देकर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दल को पहली बार शिकस्त मिली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने अनुभवी खिलाड़ी को शिकस्त दी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

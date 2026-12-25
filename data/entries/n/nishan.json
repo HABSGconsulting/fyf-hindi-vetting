@@ -1,0 +1,40 @@
+{
+  "id": "nishan",
+  "kind": "word",
+  "lemma": "निशान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चिह्न",
+      "to": [
+        "चिह्न",
+        "संकेत"
+      ],
+      "not_within": [
+        "चुनाव निशान",
+        "निशान लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शिखर का निशान पार हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर दल का चुनाव निशान होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

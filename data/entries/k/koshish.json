@@ -1,0 +1,48 @@
+{
+  "id": "koshish",
+  "kind": "word",
+  "lemma": "कोशिश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रयास",
+      "to": [
+        "प्रयास",
+        "यत्न"
+      ],
+      "not_within": [
+        "कोशिश करना",
+        "कोशिश करता",
+        "कोशिश करती",
+        "कोशिश करते",
+        "कोशिश किया",
+        "कोशिश किए",
+        "कोशिश करें",
+        "कोशिश करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत की कोशिश जारी रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर महीने बचाने की कोशिश करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

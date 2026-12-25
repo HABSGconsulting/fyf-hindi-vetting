@@ -1,0 +1,32 @@
+{
+  "id": "halqa",
+  "kind": "word",
+  "lemma": "हलक़ा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "strict_nukta": true,
+  "senses": [
+    {
+      "id": "circle",
+      "pos": "noun",
+      "meaning": "administrative circle",
+      "to": [
+        "क्षेत्र",
+        "मंडल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पटवारी का हलक़ा बड़ा है।",
+      "sense": "circle"
+    }
+  ],
+  "counterexamples": [
+    "हलका भोजन करें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

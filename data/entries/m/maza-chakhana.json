@@ -1,0 +1,37 @@
+{
+  "id": "maza-chakhana",
+  "kind": "phrase",
+  "lemma": "मज़ा चखाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मज़ा चखाना",
+    "past_m": "मज़ा चखाया"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पाठ पढ़ाना",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: पाठ पढ़ाना"
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेना ने शत्रु को मज़ा चखाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पहाड़ की यात्रा में बड़ा मज़ा आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

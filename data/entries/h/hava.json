@@ -1,0 +1,42 @@
+{
+  "id": "hava",
+  "kind": "word",
+  "lemma": "हवा",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वायु",
+      "to": [
+        "वायु",
+        "पवन"
+      ],
+      "not_within": [
+        "हवा निकलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हवा प्रदूषित है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "तेजी की हवा निकलना तय था।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "shuru-hona",
+  "kind": "phrase",
+  "lemma": "शुरू होना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "शुरू होना",
+    "hab_m": "शुरू होता",
+    "hab_f": "शुरू होती",
+    "hab_pl": "शुरू होते",
+    "past_m": "शुरू हुआ",
+    "past_f": "शुरू हुई",
+    "past_pl": "शुरू हुए",
+    "sub": "शुरू हों",
+    "imp_fam": "शुरू हो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आरंभ होना",
+      "to": [
+        "आरंभ होना",
+        "चालू होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नया वित्त वर्ष अप्रैल में शुरू होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश आज ही शुरू करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

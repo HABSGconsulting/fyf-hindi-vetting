@@ -1,0 +1,44 @@
+{
+  "id": "sauda",
+  "kind": "word",
+  "lemma": "सौदा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लेन-देन",
+      "to": [
+        "लेन-देन",
+        "क्रय-विक्रय"
+      ],
+      "not_after": [
+        "सुलफ"
+      ],
+      "not_within": [
+        "घाटे का सौदा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर सौदा लिखकर रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दुकान से सौदा सुलफ ले आओ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "id": "mad",
+  "kind": "word",
+  "lemma": "मद",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "head",
+      "pos": "noun",
+      "meaning": "head of account",
+      "to": [
+        "शीर्ष",
+        "लेखा-शीर्ष"
+      ],
+      "before": [
+        "इस",
+        "उस",
+        "किस",
+        "किसी",
+        "एक",
+        "हर",
+        "जिस",
+        "व्यय",
+        "ख़र्च"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "pride",
+      "after": [
+        "में चूर",
+        "में डूबा",
+        "में अंधा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह व्यय किस मद में गया?",
+      "sense": "head"
+    }
+  ],
+  "counterexamples": [
+    "वह धन के मद में चूर था।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

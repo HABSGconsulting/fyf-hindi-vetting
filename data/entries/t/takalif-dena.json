@@ -1,0 +1,33 @@
+{
+  "id": "takalif-dena",
+  "kind": "phrase",
+  "lemma": "तकलीफ़ देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as कष्ट देना",
+      "to": [
+        "कष्ट देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छिपे शुल्क तकलीफ़ देना जानते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किश्त भरने में तकलीफ़ हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

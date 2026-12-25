@@ -1,0 +1,38 @@
+{
+  "id": "iqararanama",
+  "kind": "word",
+  "lemma": "इक़रारनामा",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुबंध-पत्र",
+      "to": [
+        "अनुबंध-पत्र",
+        "सहमति-पत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इक़रारनामा पर दोनों ने हस्ताक्षर किए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लिखित इक़रार रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

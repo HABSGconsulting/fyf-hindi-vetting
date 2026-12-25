@@ -1,0 +1,40 @@
+{
+  "id": "dabadaba",
+  "kind": "word",
+  "lemma": "दबदबा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रभुत्व",
+      "to": [
+        "प्रभुत्व",
+        "वर्चस्व"
+      ],
+      "not_within": [
+        "दबदबा बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी का दबदबा बना रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी दबदबा बनाना चाहती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

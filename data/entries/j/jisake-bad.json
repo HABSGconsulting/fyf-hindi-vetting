@@ -1,0 +1,32 @@
+{
+  "id": "jisake-bad",
+  "kind": "phrase",
+  "lemma": "जिसके बाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as जिसके पश्चात",
+      "to": [
+        "जिसके पश्चात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ जिसके बाद देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

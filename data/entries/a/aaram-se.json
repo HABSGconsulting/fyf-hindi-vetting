@@ -1,0 +1,37 @@
+{
+  "id": "aaram-se",
+  "kind": "phrase",
+  "lemma": "आराम से",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as सरलता से",
+      "to": [
+        "सरलता से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह राशि आराम से जमा हो जाती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

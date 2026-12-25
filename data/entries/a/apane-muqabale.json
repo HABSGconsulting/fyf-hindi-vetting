@@ -1,0 +1,32 @@
+{
+  "id": "apane-muqabale",
+  "kind": "phrase",
+  "lemma": "अपने मुक़ाबले",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as अपनी तुलना में",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: अपनी तुलना में"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ अपने मुक़ाबले देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

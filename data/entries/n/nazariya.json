@@ -1,0 +1,40 @@
+{
+  "id": "nazariya",
+  "kind": "word",
+  "lemma": "नज़रिया",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दृष्टिकोण",
+      "to": [
+        "दृष्टिकोण",
+        "दृष्टि"
+      ],
+      "not_within": [
+        "नज़रिया रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश पर नज़रिया बदलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दीर्घ अवधि का नज़रिया रखना लाभ देता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

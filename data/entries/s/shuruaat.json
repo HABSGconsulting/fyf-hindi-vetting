@@ -1,0 +1,36 @@
+{
+  "id": "shuruaat",
+  "kind": "word",
+  "lemma": "शुरुआत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आरंभ",
+      "to": [
+        "आरंभ",
+        "श्रीगणेश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छोटी शुरुआत भी अच्छी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

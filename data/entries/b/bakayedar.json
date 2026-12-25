@@ -1,0 +1,39 @@
+{
+  "id": "bakayedar",
+  "kind": "word",
+  "lemma": "बकायेदार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चूककर्ता",
+      "to": [
+        "चूककर्ता",
+        "अदाता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बकायेदार को सूचना भेजी गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ajanabi",
+  "kind": "word",
+  "lemma": "अजनबी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अपरिचित",
+      "to": [
+        "अपरिचित",
+        "अनजान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अजनबी व्यक्ति को अपना गुप्त अंक न बताएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

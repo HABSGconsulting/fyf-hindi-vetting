@@ -1,0 +1,38 @@
+{
+  "id": "peni-stok",
+  "kind": "phrase",
+  "lemma": "पेनी स्टॉक",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अल्पमूल्य अंश",
+      "to": [
+        "अल्पमूल्य अंश"
+      ],
+      "english_gloss": {
+        "text": "Penny Stock",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "पेनी स्टॉक से सावधान रहें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

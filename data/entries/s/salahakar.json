@@ -1,0 +1,36 @@
+{
+  "id": "salahakar",
+  "kind": "word",
+  "lemma": "सलाहकार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परामर्शदाता",
+      "to": [
+        "परामर्शदाता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश सलाहकार से बात करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "inflection_gap",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

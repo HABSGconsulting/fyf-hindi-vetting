@@ -1,0 +1,40 @@
+{
+  "id": "foravard-anubndh",
+  "kind": "phrase",
+  "lemma": "फ़ॉरवर्ड अनुबंध",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अग्रिम अनुबंध",
+      "to": [
+        "अग्रिम अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Forward",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "फ़ॉरवर्ड अनुबंध दो पक्षों के बीच होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

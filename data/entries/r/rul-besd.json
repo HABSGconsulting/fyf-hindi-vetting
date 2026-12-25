@@ -1,0 +1,41 @@
+{
+  "id": "rul-besd",
+  "kind": "phrase",
+  "lemma": "रूल-बेस्ड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नियम-आधारित",
+      "to": [
+        "नियम-आधारित"
+      ],
+      "english_gloss": {
+        "text": "Rule-based",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ रूल-बेस्ड देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

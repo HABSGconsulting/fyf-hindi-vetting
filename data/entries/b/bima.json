@@ -1,0 +1,56 @@
+{
+  "id": "bima",
+  "kind": "word",
+  "lemma": "बीमा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुरक्षा-अनुबंध",
+      "to": [
+        "सुरक्षा-अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Insurance",
+        "rule": "rare_hindi"
+      },
+      "not_within": [
+        "बीमा कराना",
+        "बीमा कराता",
+        "बीमा कराती",
+        "बीमा कराते",
+        "बीमा कराया",
+        "बीमा कराई",
+        "बीमा कराए",
+        "बीमा कराएँ",
+        "बीमा कराओ",
+        "जीवन बीमा",
+        "स्वास्थ्य बीमा"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बीमा समय पर नया कराएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हर वाहन का बीमा कराना अनिवार्य है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

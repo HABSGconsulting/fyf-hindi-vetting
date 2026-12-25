@@ -1,0 +1,37 @@
+{
+  "id": "kulhari-ka-dasta",
+  "kind": "phrase",
+  "lemma": "कुल्हाड़ी का दस्ता",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कुल्हाड़ी का हत्था",
+      "to": [
+        "कुल्हाड़ी का हत्था"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कुल्हाड़ी का दस्ता टूट गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुलिस का दस्ता मौके पर पहुँचा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

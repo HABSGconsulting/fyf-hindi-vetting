@@ -1,0 +1,37 @@
+{
+  "id": "bat-men-vazan",
+  "kind": "phrase",
+  "lemma": "बात में वज़न",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बात में दम",
+      "to": [
+        "बात में दम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी बात में वज़न है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "थैले का वज़न जाँचें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

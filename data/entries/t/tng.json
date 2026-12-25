@@ -1,0 +1,38 @@
+{
+  "id": "tng",
+  "kind": "word",
+  "lemma": "तंग",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as संकीर्ण",
+      "to": [
+        "संकीर्ण",
+        "कसा हुआ"
+      ],
+      "not_within": [
+        "तंग करना",
+        "हाथ तंग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गली तंग है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वसूली वाले तंग करना बंद करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

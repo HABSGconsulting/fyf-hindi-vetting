@@ -1,0 +1,41 @@
+{
+  "id": "amal-men-lana",
+  "kind": "phrase",
+  "lemma": "अमल में लाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लागू करना",
+      "to": [
+        "लागू करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "योजना को अमल में लाना कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नियम पर अमल करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

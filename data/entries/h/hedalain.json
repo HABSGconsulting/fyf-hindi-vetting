@@ -1,0 +1,43 @@
+{
+  "id": "hedalain",
+  "kind": "word",
+  "lemma": "हेडलाइन",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शीर्ष-पंक्ति",
+      "to": [
+        "शीर्ष-पंक्ति"
+      ],
+      "english_gloss": {
+        "text": "Headline",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "हेडलाइन मुद्रास्फीति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हेडलाइन देखकर न बेचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हेडलाइन मुद्रास्फीति में भोजन और ईंधन भी गिने जाते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "silasila",
+  "kind": "word",
+  "lemma": "सिलसिला",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रम",
+      "to": [
+        "क्रम",
+        "शृंखला"
+      ],
+      "not_within": [
+        "के सिलसिले में",
+        "इस सिलसिले में",
+        "उस सिलसिले में",
+        "किस सिलसिले में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गिरावट का सिलसिला जारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह काम के सिलसिले में बाहर गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

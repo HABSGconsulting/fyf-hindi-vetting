@@ -1,0 +1,32 @@
+{
+  "id": "mayassar",
+  "kind": "word",
+  "lemma": "मयस्सर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उपलब्ध",
+      "to": [
+        "उपलब्ध",
+        "सुलभ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव में स्वच्छ जल मयस्सर नहीं था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

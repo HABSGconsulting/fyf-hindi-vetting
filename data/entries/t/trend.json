@@ -1,0 +1,41 @@
+{
+  "id": "trend",
+  "kind": "word",
+  "lemma": "ट्रेंड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रुझान",
+      "to": [],
+      "english_gloss": {
+        "text": "Trend",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: रुझान"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ ट्रेंड देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

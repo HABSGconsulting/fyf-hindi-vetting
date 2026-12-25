@@ -1,0 +1,32 @@
+{
+  "id": "ke-bad",
+  "kind": "phrase",
+  "lemma": "के बाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के पश्चात",
+      "to": [
+        "के पश्चात",
+        "के उपरांत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान के बाद रसीद लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

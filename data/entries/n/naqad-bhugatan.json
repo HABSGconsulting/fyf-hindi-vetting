@@ -1,0 +1,34 @@
+{
+  "id": "naqad-bhugatan",
+  "kind": "phrase",
+  "lemma": "नक़द भुगतान",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as रोकड़ भुगतान",
+      "to": [
+        "रोकड़ भुगतान",
+        "तुरंत भुगतान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दुकान पर नक़द भुगतान करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "₹2,000 नक़द रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

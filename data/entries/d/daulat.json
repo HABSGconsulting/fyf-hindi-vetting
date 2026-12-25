@@ -1,0 +1,36 @@
+{
+  "id": "daulat",
+  "kind": "word",
+  "lemma": "दौलत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as धन",
+      "to": [
+        "धन",
+        "संपदा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दौलत धीरे बनती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

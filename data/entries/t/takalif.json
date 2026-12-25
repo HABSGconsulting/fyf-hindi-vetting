@@ -1,0 +1,41 @@
+{
+  "id": "takalif",
+  "kind": "word",
+  "lemma": "तकलीफ़",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कष्ट",
+      "to": [
+        "कष्ट",
+        "पीड़ा"
+      ],
+      "not_within": [
+        "तकलीफ़ देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किश्त भरने में तकलीफ़ हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "छिपे शुल्क तकलीफ़ देना जानते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

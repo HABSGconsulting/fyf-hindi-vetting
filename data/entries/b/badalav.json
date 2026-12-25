@@ -1,0 +1,33 @@
+{
+  "id": "badalav",
+  "kind": "word",
+  "lemma": "बदलाव",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिवर्तन",
+      "to": [
+        "परिवर्तन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नीति में बदलाव आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

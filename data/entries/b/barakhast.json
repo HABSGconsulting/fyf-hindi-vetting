@@ -1,0 +1,63 @@
+{
+  "id": "barakhast",
+  "kind": "word",
+  "lemma": "बरख़ास्त",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पदच्युत",
+      "to": [
+        "पदच्युत",
+        "सेवामुक्त"
+      ],
+      "not_earlier": [
+        "याचिका",
+        "अपील",
+        "मुक़दमा",
+        "वाद",
+        "अर्ज़ी",
+        "आवेदन"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "adjective",
+      "meaning": "adjective, as निरस्त",
+      "to": [
+        "निरस्त",
+        "अस्वीकृत"
+      ],
+      "earlier": [
+        "याचिका",
+        "अपील",
+        "मुक़दमा",
+        "वाद",
+        "अर्ज़ी",
+        "आवेदन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर्मचारी बरख़ास्त हुआ।",
+      "sense": "s1"
+    },
+    {
+      "text": "याचिका बरख़ास्त हुई।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense",
+      "origin_unverified"
+    ]
+  }
+}

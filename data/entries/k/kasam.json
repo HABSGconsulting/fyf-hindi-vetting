@@ -1,0 +1,36 @@
+{
+  "id": "kasam",
+  "kind": "word",
+  "lemma": "कसम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शपथ",
+      "to": [
+        "शपथ",
+        "सौगंध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने कसम खाई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

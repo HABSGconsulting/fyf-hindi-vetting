@@ -1,0 +1,40 @@
+{
+  "id": "surkhi",
+  "kind": "word",
+  "lemma": "सुर्ख़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शीर्षक",
+      "to": [
+        "शीर्षक",
+        "शीर्ष-पंक्ति"
+      ],
+      "not_within": [
+        "होंठों की सुर्ख़ी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अख़बार की सुर्ख़ी पढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कविता में होंठों की सुर्ख़ी का वर्णन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

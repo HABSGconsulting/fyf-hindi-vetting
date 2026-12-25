@@ -1,0 +1,37 @@
+{
+  "id": "rikord-torana",
+  "kind": "phrase",
+  "lemma": "रिकॉर्ड तोड़ना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कीर्तिमान तोड़ना",
+      "to": [
+        "कीर्तिमान तोड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सूचकांक ने रिकॉर्ड तोड़ना जारी रखा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लेन-देन का रिकॉर्ड रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

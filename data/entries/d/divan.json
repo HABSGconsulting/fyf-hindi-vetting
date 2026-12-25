@@ -1,0 +1,41 @@
+{
+  "id": "divan",
+  "kind": "word",
+  "lemma": "दीवान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रधान मंत्री",
+      "to": [
+        "प्रधान मंत्री",
+        "महामंत्री"
+      ],
+      "not_within": [
+        "दीवान पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रियासत के दीवान ने आदेश निकाला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह दीवान पर बैठकर पढ़ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

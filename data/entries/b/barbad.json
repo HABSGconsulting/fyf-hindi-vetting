@@ -1,0 +1,32 @@
+{
+  "id": "barbad",
+  "kind": "word",
+  "lemma": "बर्बाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as नष्ट",
+      "to": [
+        "नष्ट",
+        "ध्वस्त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सट्टे ने बचत बर्बाद कर दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

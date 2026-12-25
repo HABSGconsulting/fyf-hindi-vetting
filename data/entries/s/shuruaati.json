@@ -1,0 +1,33 @@
+{
+  "id": "shuruaati",
+  "kind": "word",
+  "lemma": "शुरुआती",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आरंभिक",
+      "to": [
+        "आरंभिक",
+        "प्रारंभिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शुरुआती निवेश छोटा रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

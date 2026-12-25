@@ -1,0 +1,36 @@
+{
+  "id": "kamayab",
+  "kind": "word",
+  "lemma": "कामयाब",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सफल",
+      "to": [
+        "सफल"
+      ],
+      "not_within": [
+        "कामयाब होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी योजना कामयाब रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "योजना से ही कामयाब होना संभव है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

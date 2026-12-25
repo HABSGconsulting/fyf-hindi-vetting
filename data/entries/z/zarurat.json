@@ -1,0 +1,30 @@
+{
+  "id": "zarurat",
+  "kind": "word",
+  "lemma": "ज़रूरत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "need",
+      "pos": "noun",
+      "meaning": "need",
+      "to": [
+        "आवश्यकता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "धन की ज़रूरत है।",
+      "sense": "need"
+    }
+  ],
+  "counterexamples": [
+    "पूँजी की आवश्यकता बनी हुई है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

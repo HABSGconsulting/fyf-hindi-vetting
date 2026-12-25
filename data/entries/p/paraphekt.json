@@ -1,0 +1,36 @@
+{
+  "id": "paraphekt",
+  "kind": "word",
+  "lemma": "परफेक्ट",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उत्तम",
+      "to": [
+        "उत्तम"
+      ],
+      "english_gloss": {
+        "text": "Perfect",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "कोई समय परफेक्ट नहीं होता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

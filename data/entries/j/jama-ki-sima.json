@@ -1,0 +1,34 @@
+{
+  "id": "jama-ki-sima",
+  "kind": "phrase",
+  "lemma": "जमा की सीमा",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निक्षेप की सीमा",
+      "to": [
+        "निक्षेप की सीमा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक की जमा की सीमा तय है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

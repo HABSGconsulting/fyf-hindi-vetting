@@ -1,0 +1,35 @@
+{
+  "id": "dilivari-ke-bad-man",
+  "kind": "phrase",
+  "lemma": "डिलीवरी के बाद माँ",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रसव के पश्चात माँ",
+      "to": [
+        "प्रसव के पश्चात माँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ डिलीवरी के बाद माँ देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

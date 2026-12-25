@@ -1,0 +1,37 @@
+{
+  "id": "aafat-mol-lena",
+  "kind": "phrase",
+  "lemma": "आफ़त मोल लेना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "आफ़त मोल लेना",
+    "past_f": "आफ़त मोल ली"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as संकट मोल लेना",
+      "to": [
+        "संकट मोल लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बिना पढ़े हस्ताक्षर करके उसने आफ़त मोल ली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गाँव पर आफ़त आ पड़ी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

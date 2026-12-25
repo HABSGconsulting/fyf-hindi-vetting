@@ -1,0 +1,31 @@
+{
+  "id": "hal-hi-men",
+  "kind": "phrase",
+  "lemma": "हाल ही में",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as कुछ समय पहले",
+      "to": [
+        "कुछ समय पहले"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हाल ही में नियम बदला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

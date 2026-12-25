@@ -1,0 +1,32 @@
+{
+  "id": "farzi",
+  "kind": "word",
+  "lemma": "फ़र्ज़ी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as झूठा",
+      "to": [
+        "झूठा",
+        "कूटरचित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फ़र्ज़ी संदेश से बचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

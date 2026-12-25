@@ -1,0 +1,45 @@
+{
+  "id": "apadet",
+  "kind": "word",
+  "lemma": "अपडेट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अद्यतन जानकारी",
+      "to": [
+        "अद्यतन जानकारी",
+        "नवीनीकरण"
+      ],
+      "english_gloss": {
+        "text": "Update",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "करें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक का अपडेट आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपना केवाईसी अपडेट करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

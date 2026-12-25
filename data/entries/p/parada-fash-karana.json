@@ -1,0 +1,38 @@
+{
+  "id": "parada-fash-karana",
+  "kind": "phrase",
+  "lemma": "परदा फ़ाश करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "परदा फ़ाश करना",
+    "past_m": "परदा फ़ाश किया",
+    "x_uiqyop": "परदा फ़ाश हुआ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as भंडाफोड़ करना",
+      "to": [
+        "भंडाफोड़ करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पत्रकार ने घोटाले का परदा फ़ाश किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खिड़की पर मोटा परदा लगा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

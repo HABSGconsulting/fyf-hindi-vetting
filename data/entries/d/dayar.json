@@ -1,0 +1,32 @@
+{
+  "id": "dayar",
+  "kind": "word",
+  "lemma": "दायर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रस्तुत",
+      "to": [
+        "प्रस्तुत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "याचिका उच्च न्यायालय में दायर हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

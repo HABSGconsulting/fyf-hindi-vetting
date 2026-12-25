@@ -1,0 +1,32 @@
+{
+  "id": "badaulat",
+  "kind": "word",
+  "lemma": "बदौलत",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के कारण",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: के कारण"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बदौलत देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

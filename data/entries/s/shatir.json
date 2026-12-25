@@ -1,0 +1,32 @@
+{
+  "id": "shatir",
+  "kind": "word",
+  "lemma": "शातिर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as धूर्त",
+      "to": [
+        "धूर्त",
+        "चतुर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शातिर ठग नए ढंग अपनाते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "vapas-kharidana",
+  "kind": "phrase",
+  "lemma": "वापस ख़रीदना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस ख़रीदना",
+    "x_vjprez": "वापस ख़रीदने",
+    "hab_m": "वापस ख़रीदता",
+    "hab_f": "वापस ख़रीदती",
+    "hab_pl": "वापस ख़रीदते",
+    "past_m": "वापस ख़रीदा",
+    "past_f": "वापस ख़रीदी",
+    "past_pl": "वापस ख़रीदे",
+    "x_zitwdn": "वापस ख़रीदीं",
+    "sub": "वापस ख़रीदें",
+    "imp_fam": "वापस ख़रीदो",
+    "x_irxcfa": "वापस ख़रीदेगा",
+    "x_fwtksf": "वापस ख़रीदेगी",
+    "x_twsvdl": "वापस ख़रीदेंगे",
+    "x_danhwq": "वापस ख़रीदेंगी",
+    "x_xdfoiy": "वापस ख़रीदकर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः क्रय करना",
+      "to": [
+        "पुनः क्रय करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी अपने अंश वापस ख़रीदती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

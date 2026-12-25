@@ -1,0 +1,38 @@
+{
+  "id": "jashn-manana",
+  "kind": "phrase",
+  "lemma": "जश्न मनाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "जश्न मनाना",
+    "past_m": "जश्न मनाया",
+    "hab_pl": "जश्न मनाते"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उत्सव मनाना",
+      "to": [
+        "उत्सव मनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पूरे गाँव ने जश्न मनाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जीत का जश्न देर तक चला।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

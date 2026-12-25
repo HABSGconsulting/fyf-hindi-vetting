@@ -1,0 +1,40 @@
+{
+  "id": "tarm-lon",
+  "kind": "phrase",
+  "lemma": "टर्म लोन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सावधि ऋण",
+      "to": [
+        "सावधि ऋण"
+      ],
+      "english_gloss": {
+        "text": "Term Loan",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "व्यापार के लिए टर्म लोन लिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऋण का टर्म पाँच साल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

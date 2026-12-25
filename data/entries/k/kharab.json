@@ -1,0 +1,50 @@
+{
+  "id": "kharab",
+  "kind": "word",
+  "lemma": "ख़राब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as बुरा",
+      "to": [
+        "बुरा",
+        "निकृष्ट"
+      ],
+      "not_within": [
+        "ख़राब हो",
+        "ख़राब हुआ",
+        "ख़राब करना",
+        "ख़राब कर",
+        "ख़राब होता",
+        "ख़राब होती",
+        "ख़राब होते",
+        "ख़राब हुई",
+        "ख़राब हुए",
+        "ख़राब करता",
+        "ख़राब करती",
+        "ख़राब करते",
+        "ख़राब किया",
+        "ख़राब करें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सौदा ख़राब रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "फ़ोन ख़राब हो गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "guzara-bhatta",
+  "kind": "phrase",
+  "lemma": "गुज़ारा भत्ता",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भरण-पोषण भत्ता",
+      "to": [
+        "भरण-पोषण भत्ता"
+      ],
+      "english_gloss": {
+        "text": "Alimony",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अदालत ने गुज़ारा भत्ता तय किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पेंशन से गुज़ारा होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

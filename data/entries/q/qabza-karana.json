@@ -1,0 +1,38 @@
+{
+  "id": "qabza-karana",
+  "kind": "phrase",
+  "lemma": "क़ब्ज़ा करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "क़ब्ज़ा करना",
+    "past_m": "क़ब्ज़ा किया",
+    "x_konime": "क़ब्ज़ा कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आधिपत्य करना",
+      "to": [
+        "आधिपत्य करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी की भूमि पर क़ब्ज़ा करना अपराध है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मकान पर बैंक का क़ब्ज़ा हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

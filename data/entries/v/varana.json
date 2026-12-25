@@ -1,0 +1,32 @@
+{
+  "id": "varana",
+  "kind": "word",
+  "lemma": "वरना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as नहीं तो",
+      "to": [
+        "नहीं तो",
+        "अन्यथा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "समय पर भुगतान करें, वरना शुल्क लगेगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ajib",
+  "kind": "word",
+  "lemma": "अजीब",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as विचित्र",
+      "to": [
+        "विचित्र",
+        "अनोखा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह अजीब शर्त है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

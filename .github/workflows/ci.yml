@@ -19,6 +19,9 @@ jobs:
         run: pip install pytest && python -m pytest -q
       - name: Validate rule register
         run: hindi-vet --validate-register
+      - name: Validate the v2 data as installed
+        working-directory: /tmp
+        run: hindi-vet-v2 --validate
       - name: CLI smoke test
         run: |
           printf 'हर साल निवेश\n' > /tmp/bad.hi.md

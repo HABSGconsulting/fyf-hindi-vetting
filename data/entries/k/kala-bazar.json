@@ -1,0 +1,43 @@
+{
+  "id": "kala-bazar",
+  "kind": "phrase",
+  "lemma": "काला बाज़ार",
+  "origin": "mixed",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "forms_override": {
+    "pl_dir": "काले बाज़ार",
+    "sg_obl": "काले बाज़ार",
+    "pl_obl": "काले बाज़ारों"
+  },
+  "senses": [
+    {
+      "id": "illegal",
+      "pos": "noun",
+      "meaning": "black market",
+      "to": [
+        "अवैध विपणि"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Black Market",
+    "rule": "english_term"
+  },
+  "examples": [
+    {
+      "text": "काला बाज़ार रोकें।",
+      "sense": "illegal"
+    },
+    {
+      "text": "काले बाज़ार में न जाएँ।",
+      "sense": "illegal"
+    }
+  ],
+  "counterexamples": [
+    "बाज़ार में मंदी आई।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

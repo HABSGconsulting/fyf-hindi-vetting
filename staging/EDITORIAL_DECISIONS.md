@@ -2,15 +2,15 @@
 
 Running record of editorial observations. `Decided` means a rule to follow, `Open` needs a ruling, `Trap to Watch`
 is a way the pipeline can go wrong. Nothing here changes the register or any batch by itself.
-Hit counts come from a corpus scan on 2026-12-22 and count words only.
+Counts from private repositories are never recorded here; they stay in `.cache/` (gitignored).
 
 ## Word rulings
 
 | Topic | Status | Notes | Action needed |
 |---|---|---|---|
-| `नक़दी`, `नकद`, `नगद` (149 hits for `नक़दी`) | Decided | `नकद` and `नगद` share the Arabic root *naqd* with `नक़दी`, so they are never pure-Hindi suggestions. Split by context: `रोकड़` / `रोकड़ राशि`, `रोकड़ प्रवाह`, `तुरंत भुगतान`. | Add the `तुरंत भुगतान` context; add `नगद` to the loanword list. |
-| `बदल`, `बदलना` (112 hits for `बदल`) | Open | Kaikki marks both as Arabic. Verify the link for `बदलना` itself. Separate noun and verb senses: `परिवर्तन`, `प्रतिस्थापन`, `अदला-बदली`, `परिवर्तित होना/करना`. `अदला-बदली` is built on `बदल`, so it needs the same check. | Rule before any ordinary verb is flagged. |
-| `वापसी` (112 hits), `वापस` | Open | Split by context, not 1:1: `धनवापसी`/`प्रतिदान` (refund, redemption; `धनवापसी` contains `वापसी`, so it cannot be a suggestion), `पुनर्प्राप्ति` (recovery), `पुनरागमन`/`लौटना` (return), `निकासी` (withdrawal). | Rule, then redraft both entries. |
+| `नक़दी`, `नकद`, `नगद` | Decided | `नकद` and `नगद` share the Arabic root *naqd* with `नक़दी`, so they are never pure-Hindi suggestions. Split by context: `रोकड़` / `रोकड़ राशि`, `रोकड़ प्रवाह`, `तुरंत भुगतान`. | Add the `तुरंत भुगतान` context; add `नगद` to the loanword list. |
+| `बदल`, `बदलना` | Open | Kaikki marks both as Arabic. Verify the link for `बदलना` itself. Separate noun and verb senses: `परिवर्तन`, `प्रतिस्थापन`, `अदला-बदली`, `परिवर्तित होना/करना`. `अदला-बदली` is built on `बदल`, so it needs the same check. | Rule before any ordinary verb is flagged. |
+| `वापसी`, `वापस` | Decided | `वापसी` is split by sense; see "Rulings before Stage 3" (2026-12-25). `वापस` keeps the 2026-12-22 and 2026-12-23 rulings. | None. |
 | `कि`, `या`, `सकता` | Trap to Watch | Kaikki homograph or origin tags collide with core Hindi conjunctions and auxiliaries. | Never draft them as replacements. |
 | `कम` | Trap to Watch | Very common and grammatical; needs the gap tokens `ही`, `भी`, `नहीं`, `तो`. | Review every context before promotion. |
 | `आम` | Trap to Watch | The fruit sense must be protected. | See "Found while checking". |
@@ -61,7 +61,7 @@ Status: Open. Words to remove from suggestions: `मद`, `वसूली`, `�
 | `padkosh` | Trap to Watch | OCR text, so check spelling. No law, banking or tax subjects: mark `pending_manual_rbi_tax_legal`. |
 | Licences | Decided | Keep our MIT text apart from CC-BY-SA material and © CSTT terms. Never copy glosses. |
 | Hindi WordNet | Open | Parked until its licence is confirmed. |
-| `staging/corpus_priority.json` | Open | Counts only, no guide text or file names. It comes from a private repository and this one is public. |
+| Corpus counts | Decided | Counts from private repositories stay in `.cache/`. `staging/corpus_priority.json` is untracked and gitignored. |
 | `release.yml` | Trap to Watch | A push to `main` touching `hindi_vetting/**` or `pyproject.toml` releases automatically. |
 
 ## Found while checking these notes
@@ -99,7 +99,7 @@ These override the pipeline's Kaikki tags where they differ.
 
 ## Corpus counts
 
-Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file names, no history rewrite).
+Superseded on 2026-12-25 by ruling 5 below: no private count is tracked, in any file. History is not rewritten.
 
 ## Matching rules
 
@@ -153,7 +153,7 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - `स्तर पर वापसी का/की/के` → `पुनर्प्राप्ति`; a `पर वापसी` not followed by a genitive stays `पर लौटना`.
 - A noun used before another noun (`बाज़ार मूल्य`) raises no agreement warning.
 - `बदलना` cues added: `लगा/लगी/लगे`, `अपना/अपनी`, and a few fixed neighbour nouns. Everything else keeps two choices.
-- Bare `वापस → पुनः` (13 guide lines): no repeated verb pattern that a phrase would improve; `पुनः` is kept.
+- Bare `वापस → पुनः`: no repeated verb pattern that a phrase would improve; `पुनः` is kept.
 - **Promotion:** the live register's `कमीज़ → शर्ट` (Persian to bare English) must be removed or replaced then. `कमीज़` has no draft.
 - Audit 11-20: `पैमाना` means a chart or measuring scale in this text, so `मापक्रम` (`मापनी`) replaces `मापदंड`, which means a criterion. `इसके बाद` and its kin were not flagged at all; now `इसके पश्चात`.
 - Parked for your ruling: `बंदूक़` (no everyday pure-Hindi word; `तुपक` is Turkish) and `मुहावरा` (the school grammar term itself). `कमीज़` stays parked.
@@ -211,16 +211,33 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 
 ## Design review rulings (2026-12-25)
 
-### The seven questions from the design review
+### The seven questions from the design review (all closed, 2026-12-25)
 | # | Question | Status | Ruling |
 |---|---|---|---|
-| 1 | FYF policy only, or a general tool with profiles? | Decided in part | Policy lives in profiles; `profiles/pure.json` is the FYF profile. |
-| 2 | May unreviewed words be warnings during the move? | Open | Not ruled. |
-| 3 | Who reviews the Hindi, and may a word be approved without review? | Open | Not ruled. |
-| 4 | Should other repositories drop their own register copies? | Open | Not ruled. |
-| 5 | May private-repository material enter this public repository? | Decided | No. Private counts stay in `.cache/`. |
-| 6 | CSTT term strings in public files | Decided | Removed. Keep match flags and counts only. |
-| 7 | Pull request #5 | Decided | Closed without merging; 1.10.1 replaces it. Its useful terms enter the v2 data directly. |
+| 1 | FYF policy only, or a general tool with profiles? | Decided | General architecture with profiles. `profiles/pure.json` is the default and holds FYF's strict pure-Hindi policy. Word facts, policy and engine are strictly separate. |
+| 2 | May unreviewed words be warnings during the move? | Decided | Yes. Converted words stay `warning` on `v2` until a person has checked their gender and senses. Review order is by hit count (counts stay private). `v1` keeps its behaviour. |
+| 3 | Who reviews the Hindi, and may a word be approved without review? | Decided | The maintainer is the sole editorial approver, working from compact review sheets. No entry becomes `approved` or `error` without that sign-off. |
+| 4 | Should other repositories drop their own register copies? | Decided | Yes, in Stage 5, one repository at a time. `fyf-nifty-ui` and `FYF-guides` each get a baseline file first. The video pipeline is checked against the generated compatibility register before it switches. |
+| 5 | May private-repository material enter this public repository? | Decided | Never: no paths, prose or counts. Files that held counts are stripped; git history is not rewritten. |
+| 6 | CSTT term strings in public files | Decided | Copyrighted term strings stay out of tracked files. Match flags and CSTT match counts only. |
+| 7 | Pull request #5 | Decided | Closed without merging. Its useful finance terms enter the v2 data later, through review. |
+
+### Rulings after stage 1 (2026-12-25)
+- `चाँद` and `महँगा` are Indic (tadbhav) and stay `off` in `profiles/pure.json`.
+- Readable front matter fields (`title`, `linkTitle`, `subtitle`, `summary`, `description`) are checked; every other key
+  is skipped. The three golden cases that expected `title` to be skipped were changed with this ruling.
+- English plurals in Hindi script (`फंड्स`) are listed as `variants` and are flagged like the word itself.
+
+### Rulings before Stage 3 (2026-12-25)
+- `परंतु`, `अपितु`, `संज्ञानात्मक`, `विवेकपूर्ण` are pure Hindi: confirmed `off` in `profiles/pure.json` (Indic).
+- `स्टॉक` / `स्टॉक्स`: `warning`, never `error` (two senses, SEBI glossary check pending). Shares: `अंश` / `अंश-पत्र`;
+  goods held: `भंडार`. `स्टॉक मार्केट` -> `अंश विपणि (Stock Market)` as a longer match.
+- `वापसी` (Persian, `वापस`): `warning`. Investment return: `प्रतिफल`; withdrawal: `आहरण` / `निकासी`; refund:
+  `प्रतिदाय`; coming back: `लौटना` / `प्रत्यावर्तन`. A market recovery keeps the earlier `पुनर्प्राप्ति`.
+- `बिल्कुल` -> `पूर्णतः` (`पूर्ण रूप से` as alternative).
+- The other nine register-and-draft conflicts keep the v2 choice: `चूँकि` -> `यतः`, `बर्बादी` -> `विनाश`, `गोदाम` ->
+  `भंडार-गृह`, `ईमानदारी` -> `सत्यनिष्ठा`, `बीमार` -> `अस्वस्थ`, `मगर` -> `किंतु`, `इरादा` -> `आशय`, `ज़रा` -> `तनिक`,
+  `क़ब्ज़ा` -> `आधिपत्य`.
 
 ### v2.0 architecture (Decided)
 - Data is JSON, with no new dependencies. No YAML.

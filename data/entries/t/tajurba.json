@@ -1,0 +1,35 @@
+{
+  "id": "tajurba",
+  "kind": "word",
+  "lemma": "तजुर्बा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुभव",
+      "to": [
+        "अनुभव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश का तजुर्बा धीरे आता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "तजुर्बेकार निवेशक घबराता नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

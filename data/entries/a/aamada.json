@@ -1,0 +1,32 @@
+{
+  "id": "aamada",
+  "kind": "word",
+  "lemma": "आमादा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उतारू",
+      "to": [
+        "उतारू"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ आमादा देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

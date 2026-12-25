@@ -1,0 +1,41 @@
+{
+  "id": "darakar",
+  "kind": "word",
+  "lemma": "दरकार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आवश्यकता",
+      "to": [
+        "आवश्यकता",
+        "अपेक्षा"
+      ],
+      "not_within": [
+        "की दरकार है"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उन्हें सहायता दरकार थी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अधिक पूँजी की दरकार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

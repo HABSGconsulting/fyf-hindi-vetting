@@ -1,0 +1,40 @@
+{
+  "id": "bimar",
+  "kind": "word",
+  "lemma": "बीमार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अस्वस्थ",
+      "to": [
+        "अस्वस्थ",
+        "रोगग्रस्त"
+      ],
+      "not_within": [
+        "बीमार को",
+        "बीमार ने",
+        "बीमार पड़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह बीमार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह अचानक बीमार पड़ गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

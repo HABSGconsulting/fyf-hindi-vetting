@@ -1,0 +1,33 @@
+{
+  "id": "jurmana-lagana",
+  "kind": "phrase",
+  "lemma": "जुर्माना लगाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अर्थदंड लगाना",
+      "to": [
+        "अर्थदंड लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सेबी ने जुर्माना लगाना तय किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "देरी पर जुर्माना लगता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "khatara-uthana",
+  "kind": "phrase",
+  "lemma": "ख़तरा उठाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as जोखिम उठाना",
+      "to": [
+        "जोखिम उठाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अधिक लाभ को ख़तरा उठाना पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एक ही जगह सारा धन रखने में ख़तरा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

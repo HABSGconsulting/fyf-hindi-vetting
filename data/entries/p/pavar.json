@@ -1,0 +1,38 @@
+{
+  "id": "pavar",
+  "kind": "word",
+  "lemma": "पावर",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शक्ति",
+      "to": [
+        "शक्ति"
+      ],
+      "english_gloss": {
+        "text": "Power",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "चक्रवृद्धि की पावर समझें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

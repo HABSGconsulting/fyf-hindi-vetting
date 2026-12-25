@@ -1,0 +1,32 @@
+{
+  "id": "pakiza",
+  "kind": "word",
+  "lemma": "पाकीज़ा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पवित्र",
+      "to": [
+        "पवित्र",
+        "निर्मल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसके विचार पाकीज़ा थे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

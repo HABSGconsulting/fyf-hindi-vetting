@@ -1,0 +1,33 @@
+{
+  "id": "gunah-karana",
+  "kind": "phrase",
+  "lemma": "गुनाह करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अपराध करना",
+      "to": [
+        "अपराध करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने कोई गुनाह करना नहीं चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "करचोरी गुनाह है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

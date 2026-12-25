@@ -1,0 +1,39 @@
+{
+  "id": "tenplet",
+  "kind": "word",
+  "lemma": "टेम्प्लेट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as साँचा",
+      "to": [
+        "साँचा"
+      ],
+      "english_gloss": {
+        "text": "Template",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "पत्र का टेम्प्लेट लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

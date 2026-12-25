@@ -1,0 +1,33 @@
+{
+  "id": "ausat-lagat",
+  "kind": "phrase",
+  "lemma": "औसत लागत",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as माध्य लागत",
+      "to": [
+        "माध्य लागत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "औसत लागत देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च का औसत निकालें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

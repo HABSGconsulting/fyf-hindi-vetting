@@ -1,0 +1,39 @@
+{
+  "id": "taqat",
+  "kind": "word",
+  "lemma": "ताक़त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शक्ति",
+      "to": [
+        "शक्ति",
+        "बल"
+      ],
+      "not_within": [
+        "ख़रीद की ताक़त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसमें बहुत ताक़त है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महँगाई ख़रीद की ताक़त घटाती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

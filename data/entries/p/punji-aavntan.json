@@ -1,0 +1,36 @@
+{
+  "id": "punji-aavntan",
+  "kind": "phrase",
+  "lemma": "पूँजी आवंटन",
+  "origin": "indic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as धन का बँटवारा",
+      "to": [
+        "धन का बँटवारा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ पूँजी आवंटन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

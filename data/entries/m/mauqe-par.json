@@ -1,0 +1,70 @@
+{
+  "id": "mauqe-par",
+  "kind": "phrase",
+  "lemma": "मौक़े पर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अवसर पर",
+      "to": [
+        "अवसर पर",
+        "समय पर"
+      ],
+      "not_earlier": [
+        "पुलिस",
+        "दुर्घटना",
+        "अपराध",
+        "चोरी",
+        "हत्या",
+        "वारदात",
+        "घटना",
+        "आग",
+        "छापा"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as घटनास्थल पर",
+      "to": [
+        "घटनास्थल पर"
+      ],
+      "earlier": [
+        "पुलिस",
+        "दुर्घटना",
+        "अपराध",
+        "चोरी",
+        "हत्या",
+        "वारदात",
+        "घटना",
+        "आग",
+        "छापा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह सही मौक़े पर आया।",
+      "sense": "s1"
+    },
+    {
+      "text": "पुलिस मौक़े पर पहुँची।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hard-biheviyar",
+  "kind": "phrase",
+  "lemma": "हर्ड बिहेवियर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भेड़चाल",
+      "to": [
+        "भेड़चाल"
+      ],
+      "english_gloss": {
+        "text": "Herd behaviour",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ हर्ड बिहेवियर देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

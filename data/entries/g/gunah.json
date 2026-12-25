@@ -1,0 +1,40 @@
+{
+  "id": "gunah",
+  "kind": "word",
+  "lemma": "गुनाह",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अपराध",
+      "to": [
+        "अपराध",
+        "पातक"
+      ],
+      "not_within": [
+        "गुनाह करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "करचोरी गुनाह है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने कोई गुनाह करना नहीं चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

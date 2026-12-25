@@ -1,0 +1,32 @@
+{
+  "id": "bekar",
+  "kind": "word",
+  "lemma": "बेकार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as व्यर्थ",
+      "to": [
+        "व्यर्थ",
+        "निरर्थक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेकार खर्च घटाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

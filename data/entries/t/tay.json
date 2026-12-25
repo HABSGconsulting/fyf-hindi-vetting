@@ -1,0 +1,45 @@
+{
+  "id": "tay",
+  "kind": "word",
+  "lemma": "तय",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निश्चित",
+      "to": [
+        "निश्चित",
+        "निर्धारित"
+      ],
+      "not_within": [
+        "तय करना",
+        "तय करता",
+        "तय करती",
+        "तय करते",
+        "तय किया",
+        "तय किए",
+        "तय करें",
+        "तय करो",
+        "सफ़र तय करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ब्याज दर पहले से तय है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "हमने लंबा सफ़र तय किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

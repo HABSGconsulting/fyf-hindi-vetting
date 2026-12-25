@@ -1,0 +1,32 @@
+{
+  "id": "aahista",
+  "kind": "word",
+  "lemma": "आहिस्ता",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as धीरे",
+      "to": [
+        "धीरे",
+        "हौले"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दरवाज़ा आहिस्ता बंद करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

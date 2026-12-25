@@ -1,0 +1,31 @@
+{
+  "id": "falana",
+  "kind": "word",
+  "lemma": "फ़लाना",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अमुक",
+      "to": [
+        "अमुक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फ़लाना व्यक्ति ने यह कहा, ऐसा न लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

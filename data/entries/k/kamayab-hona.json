@@ -1,0 +1,33 @@
+{
+  "id": "kamayab-hona",
+  "kind": "phrase",
+  "lemma": "कामयाब होना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सफल होना",
+      "to": [
+        "सफल होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "योजना से ही कामयाब होना संभव है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसकी योजना कामयाब रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

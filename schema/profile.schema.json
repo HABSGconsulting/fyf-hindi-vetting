@@ -1,0 +1,53 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Profile",
+  "description": "Policy: turns the facts of an entry into a level. The first rule whose conditions all hold decides; an override replaces that result. The engine then applies its ceiling.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "description", "rules", "default_level", "overrides"],
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "description": { "type": "string", "minLength": 1 },
+    "rules": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["when", "level", "because"],
+        "properties": {
+          "when": {
+            "type": "object", "minProperties": 1,
+            "additionalProperties": false,
+            "properties": {
+              "origin": { "$ref": "#/$defs/origins" },
+              "kind": { "type": "array", "minItems": 1, "items": { "enum": ["word", "phrase", "prefix_compound"] } },
+              "review": { "type": "array", "minItems": 1, "items": { "enum": ["approved", "rejected", "unreviewed"] } },
+              "gov_glossary_note": { "type": "array", "minItems": 1, "items": { "enum": ["differs", "matches", "pending_manual_check"] } },
+              "homograph": { "type": "boolean" },
+              "multi_sense": { "type": "boolean" },
+              "stiff": { "type": "boolean" },
+              "awaiting_ruling": { "type": "boolean" }
+            }
+          },
+          "level": { "$ref": "#/$defs/level" },
+          "because": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "default_level": { "$ref": "#/$defs/level" },
+    "overrides": {
+      "description": "Entry id to level, for the few words the rules get wrong.",
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["level", "because"],
+        "properties": { "level": { "$ref": "#/$defs/level" }, "because": { "type": "string", "minLength": 1 } }
+      }
+    }
+  },
+  "$defs": {
+    "level": { "enum": ["off", "info", "warning", "error"] },
+    "origins": { "type": "array", "minItems": 1, "items": { "enum": ["arabic", "english", "indic", "mixed", "persian", "portuguese", "turkic"] } }
+  }
+}

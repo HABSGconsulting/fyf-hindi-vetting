@@ -1,0 +1,344 @@
+{
+  "names": [
+    {
+      "name": "अनबॉक्सिंग",
+      "kind": "as_written"
+    },
+    {
+      "name": "अमीर खुसरो",
+      "kind": "person"
+    },
+    {
+      "name": "आर्किटेक्चर",
+      "kind": "as_written"
+    },
+    {
+      "name": "इंडियन बैंक्स एसोसिएशन",
+      "kind": "institution"
+    },
+    {
+      "name": "इंसुला",
+      "kind": "as_written"
+    },
+    {
+      "name": "इमोजी",
+      "kind": "as_written"
+    },
+    {
+      "name": "एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया",
+      "kind": "institution"
+    },
+    {
+      "name": "ऑटो",
+      "kind": "as_written"
+    },
+    {
+      "name": "ऑटो-पायलट",
+      "kind": "as_written"
+    },
+    {
+      "name": "कंपनी अधिनियम",
+      "kind": "statute"
+    },
+    {
+      "name": "कंपनीज़ एक्ट",
+      "kind": "statute"
+    },
+    {
+      "name": "कमाल अमरोही",
+      "kind": "person"
+    },
+    {
+      "name": "कस्टमाइज़ेशन",
+      "kind": "as_written"
+    },
+    {
+      "name": "कस्टमाइज़्ड",
+      "kind": "as_written"
+    },
+    {
+      "name": "किराना",
+      "kind": "as_written"
+    },
+    {
+      "name": "केवाईसी रिकॉर्ड्स रजिस्ट्री",
+      "kind": "institution"
+    },
+    {
+      "name": "कैफ़े",
+      "kind": "as_written"
+    },
+    {
+      "name": "कॉफ़ी",
+      "kind": "as_written"
+    },
+    {
+      "name": "कॉर्टिसोल",
+      "kind": "as_written"
+    },
+    {
+      "name": "क्लियरिंग कॉर्पोरेशन ऑफ इंडिया",
+      "kind": "institution"
+    },
+    {
+      "name": "क्लीयरिंग कॉर्पोरेशन ऑफ इंडिया",
+      "kind": "institution"
+    },
+    {
+      "name": "गियर",
+      "kind": "as_written"
+    },
+    {
+      "name": "गेट्स",
+      "kind": "as_written"
+    },
+    {
+      "name": "गैर-बैंकिंग",
+      "kind": "as_written"
+    },
+    {
+      "name": "गैरबैंकिंग",
+      "kind": "as_written"
+    },
+    {
+      "name": "ग्रेवी",
+      "kind": "as_written"
+    },
+    {
+      "name": "ग्लिच",
+      "kind": "as_written"
+    },
+    {
+      "name": "जामा मस्जिद",
+      "kind": "place"
+    },
+    {
+      "name": "टेलीग्राम",
+      "kind": "as_written"
+    },
+    {
+      "name": "टैब",
+      "kind": "as_written"
+    },
+    {
+      "name": "डंप",
+      "kind": "as_written"
+    },
+    {
+      "name": "डाइनिंग",
+      "kind": "as_written"
+    },
+    {
+      "name": "डिटॉक्स",
+      "kind": "as_written"
+    },
+    {
+      "name": "थ्रेड्स",
+      "kind": "as_written"
+    },
+    {
+      "name": "दलाल स्ट्रीट",
+      "kind": "place"
+    },
+    {
+      "name": "दिवालिया",
+      "kind": "as_written"
+    },
+    {
+      "name": "नूर जहाँ",
+      "kind": "person"
+    },
+    {
+      "name": "नेशनल स्टॉक एक्सचेंज",
+      "kind": "institution"
+    },
+    {
+      "name": "नोबेल",
+      "kind": "as_written"
+    },
+    {
+      "name": "पवेलियन",
+      "kind": "as_written"
+    },
+    {
+      "name": "पाइपलाइन",
+      "kind": "as_written"
+    },
+    {
+      "name": "पायथन",
+      "kind": "as_written"
+    },
+    {
+      "name": "पॉकेट",
+      "kind": "as_written"
+    },
+    {
+      "name": "पोस्टपार्टम",
+      "kind": "as_written"
+    },
+    {
+      "name": "प्रतिभूति संविदा अधिनियम",
+      "kind": "statute"
+    },
+    {
+      "name": "प्री",
+      "kind": "as_written"
+    },
+    {
+      "name": "फंड योर फ्रीडम",
+      "kind": "institution"
+    },
+    {
+      "name": "फाइनेंशियल बेंचमार्क्स इंडिया प्राइवेट लिमिटेड",
+      "kind": "institution"
+    },
+    {
+      "name": "फ्लैश",
+      "kind": "as_written"
+    },
+    {
+      "name": "बफ़े",
+      "kind": "as_written"
+    },
+    {
+      "name": "बल्कहेड्स",
+      "kind": "as_written"
+    },
+    {
+      "name": "बाइनरी",
+      "kind": "as_written"
+    },
+    {
+      "name": "बारात",
+      "kind": "as_written"
+    },
+    {
+      "name": "बॉम्बे स्टॉक एक्सचेंज",
+      "kind": "institution"
+    },
+    {
+      "name": "ब्लैंक-स्लेट",
+      "kind": "as_written"
+    },
+    {
+      "name": "भारतीय कंपनी अधिनियम",
+      "kind": "statute"
+    },
+    {
+      "name": "भारतीय रिज़र्व बैंक",
+      "kind": "institution"
+    },
+    {
+      "name": "भारतीय स्टेट बैंक",
+      "kind": "institution"
+    },
+    {
+      "name": "माउस",
+      "kind": "as_written"
+    },
+    {
+      "name": "मास्टर्स",
+      "kind": "as_written"
+    },
+    {
+      "name": "मॉर्टम",
+      "kind": "as_written"
+    },
+    {
+      "name": "यूट्यूब",
+      "kind": "as_written"
+    },
+    {
+      "name": "रईस ख़ान",
+      "kind": "person"
+    },
+    {
+      "name": "रडार",
+      "kind": "as_written"
+    },
+    {
+      "name": "राय बहादुर",
+      "kind": "title"
+    },
+    {
+      "name": "राय साहब",
+      "kind": "title"
+    },
+    {
+      "name": "रिज़र्व बैंक",
+      "kind": "institution"
+    },
+    {
+      "name": "रिज़र्व बैंक ऑफ इंडिया",
+      "kind": "institution"
+    },
+    {
+      "name": "रूपी",
+      "kind": "as_written"
+    },
+    {
+      "name": "रूले",
+      "kind": "as_written"
+    },
+    {
+      "name": "लिविंग",
+      "kind": "as_written"
+    },
+    {
+      "name": "वॉटरटाइट",
+      "kind": "as_written"
+    },
+    {
+      "name": "वॉट्सऐप",
+      "kind": "as_written"
+    },
+    {
+      "name": "व्यू",
+      "kind": "as_written"
+    },
+    {
+      "name": "शर्ट",
+      "kind": "as_written"
+    },
+    {
+      "name": "शेप",
+      "kind": "as_written"
+    },
+    {
+      "name": "शेल्फ",
+      "kind": "as_written"
+    },
+    {
+      "name": "शॉट",
+      "kind": "as_written"
+    },
+    {
+      "name": "सूद परिवार",
+      "kind": "person"
+    },
+    {
+      "name": "सेंट्रल केवाईसी रिकॉर्ड्स रजिस्ट्री",
+      "kind": "institution"
+    },
+    {
+      "name": "स्टीयरिंग",
+      "kind": "as_written"
+    },
+    {
+      "name": "स्टेट बैंक ऑफ इंडिया",
+      "kind": "institution"
+    },
+    {
+      "name": "स्लेट",
+      "kind": "as_written"
+    },
+    {
+      "name": "हेरिंग",
+      "kind": "as_written"
+    },
+    {
+      "name": "हॉट",
+      "kind": "as_written"
+    }
+  ]
+}

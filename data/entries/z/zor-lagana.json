@@ -1,0 +1,34 @@
+{
+  "id": "zor-lagana",
+  "kind": "phrase",
+  "lemma": "ज़ोर लगाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पूरा बल लगाना",
+      "to": [
+        "पूरा बल लगाना",
+        "भरपूर प्रयास करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लक्ष्य के लिए ज़ोर लगाना पड़ेगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बचत पर ज़ोर दें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

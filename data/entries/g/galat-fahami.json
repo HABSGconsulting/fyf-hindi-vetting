@@ -1,0 +1,34 @@
+{
+  "id": "galat-fahami",
+  "kind": "phrase",
+  "lemma": "ग़लत फ़हमी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as भ्रम",
+      "to": [
+        "भ्रम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह ग़लत फ़हमी दूर करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपका हिसाब ग़लत है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

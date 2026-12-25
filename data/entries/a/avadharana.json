@@ -1,0 +1,38 @@
+{
+  "id": "avadharana",
+  "kind": "word",
+  "lemma": "अवधारणा",
+  "origin": "indic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विचार",
+      "to": [
+        "विचार",
+        "बात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ अवधारणा देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "slash_list"
+    ]
+  }
+}

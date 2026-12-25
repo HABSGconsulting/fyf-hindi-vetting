@@ -1,0 +1,40 @@
+{
+  "id": "anasabsakraib-karen",
+  "kind": "phrase",
+  "lemma": "अनसब्सक्राइब करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_gswzyj": "अनसब्सक्राइब करें",
+    "x_ezifqw": "अनसब्सक्राइब करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सदस्यता छोड़ें",
+      "to": [
+        "सदस्यता छोड़ें"
+      ],
+      "english_gloss": {
+        "text": "Unsubscribe",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "विज्ञापन संदेश अनसब्सक्राइब करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

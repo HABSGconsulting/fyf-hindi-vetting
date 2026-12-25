@@ -1,0 +1,40 @@
+{
+  "id": "varis",
+  "kind": "word",
+  "lemma": "वारिस",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्तराधिकारी",
+      "to": [
+        "उत्तराधिकारी",
+        "दायाद"
+      ],
+      "not_within": [
+        "कानूनी वारिस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वारिस का नाम दर्ज कराएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कानूनी वारिस को राशि मिलती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

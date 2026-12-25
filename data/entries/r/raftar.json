@@ -1,0 +1,40 @@
+{
+  "id": "raftar",
+  "kind": "word",
+  "lemma": "रफ़्तार",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as गति",
+      "to": [
+        "गति",
+        "वेग"
+      ],
+      "not_within": [
+        "रफ़्तार पकड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वृद्धि की रफ़्तार घटी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बिक्री ने रफ़्तार पकड़ना शुरू किया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

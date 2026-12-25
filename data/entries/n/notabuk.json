@@ -1,0 +1,38 @@
+{
+  "id": "notabuk",
+  "kind": "word",
+  "lemma": "नोटबुक",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभ्यास-पुस्तिका",
+      "to": [
+        "अभ्यास-पुस्तिका"
+      ],
+      "english_gloss": {
+        "text": "Notebook",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "नोटबुक में लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

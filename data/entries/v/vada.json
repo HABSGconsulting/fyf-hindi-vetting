@@ -1,0 +1,31 @@
+{
+  "id": "vada",
+  "kind": "word",
+  "lemma": "वादा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "promise",
+      "pos": "noun",
+      "meaning": "promise",
+      "to": [
+        "वचन",
+        "आश्वासन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने वादा निभाया।",
+      "sense": "promise"
+    }
+  ],
+  "counterexamples": [
+    "वादी ने न्यायालय में कहा।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

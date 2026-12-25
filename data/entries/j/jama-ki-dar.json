@@ -1,0 +1,34 @@
+{
+  "id": "jama-ki-dar",
+  "kind": "phrase",
+  "lemma": "जमा की दर",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निक्षेप की दर",
+      "to": [
+        "निक्षेप की दर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ जमा की दर देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

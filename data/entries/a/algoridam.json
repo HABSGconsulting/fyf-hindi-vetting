@@ -1,0 +1,38 @@
+{
+  "id": "algoridam",
+  "kind": "word",
+  "lemma": "अल्गोरिदम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कलन-विधि",
+      "to": [
+        "कलन-विधि"
+      ],
+      "english_gloss": {
+        "text": "Algorithm",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अल्गोरिदम सौदे करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

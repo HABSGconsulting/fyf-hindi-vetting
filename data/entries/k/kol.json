@@ -1,0 +1,45 @@
+{
+  "id": "kol",
+  "kind": "word",
+  "lemma": "कॉल",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुकार",
+      "to": [
+        "पुकार"
+      ],
+      "english_gloss": {
+        "text": "Call",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "कॉल करना",
+        "मार्जिन कॉल लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनजान कॉल पर भरोसा न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सहायता के लिए कॉल करना पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

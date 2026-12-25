@@ -1,0 +1,32 @@
+{
+  "id": "khasta-halat",
+  "kind": "phrase",
+  "lemma": "ख़स्ता हालत",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as जर्जर स्थिति",
+      "to": [
+        "जर्जर स्थिति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ ख़स्ता हालत देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

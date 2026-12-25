@@ -1,0 +1,42 @@
+{
+  "id": "qabz",
+  "kind": "word",
+  "lemma": "क़ब्ज़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मलावरोध",
+      "to": [
+        "मलावरोध"
+      ],
+      "english_gloss": {
+        "text": "Constipation",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "रेशेदार भोजन क़ब्ज़ से बचाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  },
+  "forms_override": {
+    "pl_obl": null
+  }
+}

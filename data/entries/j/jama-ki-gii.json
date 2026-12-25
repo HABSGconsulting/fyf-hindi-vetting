@@ -1,0 +1,39 @@
+{
+  "id": "jama-ki-gii",
+  "kind": "phrase",
+  "lemma": "जमा की गई",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_syfiqb": "जमा की गई",
+    "x_hxmhgf": "जमा की गईं",
+    "x_toezad": "जमा की जाती",
+    "x_qdvear": "जमा की जा",
+    "x_hrfxij": "जमा की थी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as डाली गई",
+      "to": [
+        "डाली गई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मासिक किस्त समय पर जमा की गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "kagaj",
+  "kind": "word",
+  "lemma": "कागज",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पत्र",
+      "to": [
+        "पत्र",
+        "पत्रक"
+      ],
+      "not_within": [
+        "कागज पर",
+        "कागज मुद्रा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कागज सँभालकर रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कागज पर लाभ था, हाथ में धन नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

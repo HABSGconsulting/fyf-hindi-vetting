@@ -1,0 +1,40 @@
+{
+  "id": "ilzam-laga",
+  "kind": "phrase",
+  "lemma": "इल्ज़ाम लगा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_rfwkah": "इल्ज़ाम लगा",
+    "x_ijrmuv": "इल्ज़ाम लगी",
+    "x_kahshq": "इल्ज़ाम लगे",
+    "x_dcsece": "इलज़ाम लगा"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आरोप लगा",
+      "to": [
+        "आरोप लगा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उस पर इल्ज़ाम लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वकील ने इल्ज़ाम पढ़कर सुनाया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "majabur",
+  "kind": "word",
+  "lemma": "मजबूर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as विवश",
+      "to": [
+        "विवश",
+        "बाध्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घाटे ने उसे बेचने पर मजबूर किया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "rehan-rakhana",
+  "kind": "phrase",
+  "lemma": "रेहन रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बंधक रखना",
+      "to": [
+        "बंधक रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर रेहन रखना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रेहन की शर्तें पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

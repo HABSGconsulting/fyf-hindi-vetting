@@ -1,0 +1,36 @@
+{
+  "id": "rukhasat",
+  "kind": "word",
+  "lemma": "रुख़सत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रस्थान",
+      "to": [
+        "प्रस्थान",
+        "विदाई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अतिथि शाम को रुख़सत लेकर गए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "lagam-lagana",
+  "kind": "phrase",
+  "lemma": "लगाम लगाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अंकुश लगाना",
+      "to": [
+        "अंकुश लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई पर लगाम लगाना कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च की लगाम आपके हाथ में है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

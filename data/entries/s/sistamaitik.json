@@ -1,0 +1,42 @@
+{
+  "id": "sistamaitik",
+  "kind": "word",
+  "lemma": "सिस्टमैटिक",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as क्रमबद्ध",
+      "to": [
+        "क्रमबद्ध",
+        "नियमित"
+      ],
+      "english_gloss": {
+        "text": "Systematic",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "इन्वेस्टमेंट प्लान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सिस्टमैटिक निकासी योजना लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सिस्टमैटिक इन्वेस्टमेंट प्लान एक योजना का नाम है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

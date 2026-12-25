@@ -1,0 +1,38 @@
+{
+  "id": "bond-bharana",
+  "kind": "phrase",
+  "lemma": "बॉन्ड भरना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बंधपत्र भरना",
+      "to": [
+        "बंधपत्र भरना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "नौकरी से पहले बॉन्ड भरना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बॉन्ड पर निश्चित ब्याज मिलता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

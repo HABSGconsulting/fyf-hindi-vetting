@@ -1,0 +1,33 @@
+{
+  "id": "hirasat",
+  "kind": "word",
+  "lemma": "हिरासत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभिरक्षा",
+      "to": [
+        "अभिरक्षा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आरोपी को पुलिस हिरासत में भेजा गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

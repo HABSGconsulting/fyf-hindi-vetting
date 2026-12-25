@@ -1,0 +1,43 @@
+{
+  "id": "zor",
+  "kind": "word",
+  "lemma": "ज़ोर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बल",
+      "to": [
+        "बल",
+        "आग्रह"
+      ],
+      "not_within": [
+        "ज़ोर लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत पर ज़ोर दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लक्ष्य के लिए ज़ोर लगाना पड़ेगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  },
+  "forms_override": {
+    "pl_obl": null
+  }
+}

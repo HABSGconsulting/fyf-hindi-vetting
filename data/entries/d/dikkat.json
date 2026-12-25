@@ -1,0 +1,34 @@
+{
+  "id": "dikkat",
+  "kind": "word",
+  "lemma": "दिक्कत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कठिनाई",
+      "to": [
+        "कठिनाई",
+        "अड़चन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पंजीकरण में दिक्कत आ रही है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

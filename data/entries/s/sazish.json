@@ -1,0 +1,36 @@
+{
+  "id": "sazish",
+  "kind": "word",
+  "lemma": "साज़िश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as षड्यंत्र",
+      "to": [
+        "षड्यंत्र",
+        "कुचक्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठगों की साज़िश पकड़ी गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

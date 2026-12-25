@@ -1,0 +1,43 @@
+{
+  "id": "rikord-ki-gii",
+  "kind": "phrase",
+  "lemma": "रिकॉर्ड की गई",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_pqflly": "रिकॉर्ड की गई",
+    "x_nkwpto": "रिकॉर्ड की गईं",
+    "x_syvwpz": "रिकॉर्ड की जाती",
+    "x_scvtcy": "रिकॉर्ड की जा",
+    "x_ghjpbu": "रिकॉर्ड की थी",
+    "x_avmrqc": "रिकॉर्ड किया",
+    "x_rbirvp": "रिकॉर्ड किए",
+    "x_wmzpcc": "रिकॉर्ड करता",
+    "x_hwawgz": "रिकॉर्ड करते"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अंकित की गई",
+      "to": [
+        "अंकित की गई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर लेन-देन यहाँ रिकॉर्ड किया जाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "marjin-kol",
+  "kind": "phrase",
+  "lemma": "मार्जिन कॉल",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अतिरिक्त सुरक्षा-राशि की माँग",
+      "to": [
+        "अतिरिक्त सुरक्षा-राशि की माँग"
+      ],
+      "english_gloss": {
+        "text": "Margin Call",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "मार्जिन कॉल आ गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

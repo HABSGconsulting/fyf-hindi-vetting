@@ -1,0 +1,31 @@
+{
+  "id": "nuksan",
+  "kind": "word",
+  "lemma": "नुकसान",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "loss",
+      "pos": "noun",
+      "meaning": "loss",
+      "to": [
+        "हानि",
+        "क्षति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे नुकसान हुआ।",
+      "sense": "loss"
+    }
+  ],
+  "counterexamples": [
+    "उसे हानि हुई।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

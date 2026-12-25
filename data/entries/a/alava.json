@@ -1,0 +1,29 @@
+{
+  "id": "alava",
+  "kind": "word",
+  "lemma": "अलावा",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "besides",
+      "pos": "postposition",
+      "meaning": "besides, apart from",
+      "to": [
+        "अतिरिक्त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इसके अलावा शुल्क भी है।",
+      "sense": "besides"
+    }
+  ],
+  "counterexamples": [
+    "इसके अतिरिक्त शुल्क भी है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

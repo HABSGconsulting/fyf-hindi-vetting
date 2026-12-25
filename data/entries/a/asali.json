@@ -1,0 +1,37 @@
+{
+  "id": "asali",
+  "kind": "word",
+  "lemma": "असली",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as वास्तविक",
+      "to": [
+        "वास्तविक",
+        "सच्चा"
+      ],
+      "not_after": [
+        "घी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "असली प्रतिफल महँगाई घटाकर आता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह असली घी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

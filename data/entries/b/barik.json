@@ -1,0 +1,37 @@
+{
+  "id": "barik",
+  "kind": "word",
+  "lemma": "बारीक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सूक्ष्म",
+      "to": [
+        "सूक्ष्म",
+        "पतला"
+      ],
+      "not_within": [
+        "बारीक अक्षर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "धागा बारीक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अनुबंध के बारीक अक्षर पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

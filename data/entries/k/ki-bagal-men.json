@@ -1,0 +1,35 @@
+{
+  "id": "ki-bagal-men",
+  "kind": "phrase",
+  "lemma": "की बगल में",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as के पास",
+      "to": [
+        "के पास",
+        "के समीप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक की बगल में दफ़्तर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "lok-in-avadhi",
+  "kind": "phrase",
+  "lemma": "लॉक-इन अवधि",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनिवार्य रोक-अवधि",
+      "to": [
+        "अनिवार्य रोक-अवधि"
+      ],
+      "english_gloss": {
+        "text": "Lock-in Period",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "इस योजना की लॉक-इन अवधि तीन वर्ष है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

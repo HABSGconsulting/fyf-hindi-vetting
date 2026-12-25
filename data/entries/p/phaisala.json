@@ -1,0 +1,46 @@
+{
+  "id": "phaisala",
+  "kind": "word",
+  "lemma": "फैसला",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निर्णय",
+      "to": [
+        "निर्णय"
+      ],
+      "not_within": [
+        "फैसला करना",
+        "फैसला करता",
+        "फैसला करती",
+        "फैसला करते",
+        "फैसला किया",
+        "फैसला किए",
+        "फैसला करें",
+        "फैसला करो",
+        "फैसला कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घबराकर फैसला न लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश का फैसला करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

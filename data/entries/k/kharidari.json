@@ -1,0 +1,36 @@
+{
+  "id": "kharidari",
+  "kind": "word",
+  "lemma": "ख़रीदारी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रय",
+      "to": [
+        "क्रय",
+        "मोल लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "त्योहार की ख़रीदारी सोचकर करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

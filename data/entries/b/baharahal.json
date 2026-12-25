@@ -1,0 +1,34 @@
+{
+  "id": "baharahal",
+  "kind": "word",
+  "lemma": "बहरहाल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as जो भी हो",
+      "to": [
+        "जो भी हो",
+        "अस्तु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बहरहाल, बचत जारी रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified",
+      "v1_conflict"
+    ]
+  }
+}

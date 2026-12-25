@@ -1,0 +1,40 @@
+{
+  "id": "phailing",
+  "kind": "word",
+  "lemma": "फाइलिंग",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विवरणी प्रस्तुति",
+      "to": [
+        "विवरणी प्रस्तुति"
+      ],
+      "english_gloss": {
+        "text": "Filing",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "फाइलिंग की अंतिम तिथि देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

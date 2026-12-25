@@ -1,0 +1,42 @@
+{
+  "id": "aapat-phnd",
+  "kind": "phrase",
+  "lemma": "आपात फंड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आपातकालीन निधि",
+      "to": [
+        "आपातकालीन निधि"
+      ],
+      "english_gloss": {
+        "text": "Emergency Fund",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "छह महीने का आपात फंड रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह फंड पुराना है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bala",
+  "kind": "word",
+  "lemma": "बला",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विपत्ति",
+      "to": [
+        "विपत्ति",
+        "आपदा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी तरह बला टली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

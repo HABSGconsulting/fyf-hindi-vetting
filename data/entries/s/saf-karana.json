@@ -1,0 +1,44 @@
+{
+  "id": "saf-karana",
+  "kind": "phrase",
+  "lemma": "साफ़ करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "साफ़ करना",
+    "hab_m": "साफ़ करता",
+    "hab_f": "साफ़ करती",
+    "hab_pl": "साफ़ करते",
+    "past_m": "साफ़ किया",
+    "past_pl": "साफ़ किए",
+    "sub": "साफ़ करें",
+    "imp_fam": "साफ़ करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as स्वच्छ करना",
+      "to": [
+        "स्वच्छ करना",
+        "धोना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चश्मा साफ़ करना पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी ने साफ़ कहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "zehan",
+  "kind": "word",
+  "lemma": "ज़ेहन",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मस्तिष्क",
+      "to": [
+        "मस्तिष्क",
+        "मन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह बात ज़ेहन में रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

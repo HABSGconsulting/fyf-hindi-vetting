@@ -1,0 +1,32 @@
+{
+  "id": "sngin",
+  "kind": "word",
+  "lemma": "संगीन",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as गंभीर",
+      "to": [
+        "गंभीर",
+        "घोर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उस पर संगीन आरोप लगा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

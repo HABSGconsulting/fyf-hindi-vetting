@@ -1,0 +1,41 @@
+{
+  "id": "pi-ii-reshyo",
+  "kind": "phrase",
+  "lemma": "पी ई रेश्यो",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "पी/ई रेश्योों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मूल्य-आय अनुपात",
+      "to": [
+        "मूल्य-आय अनुपात"
+      ],
+      "english_gloss": {
+        "text": "P/E Ratio",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ पी ई रेश्यो देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

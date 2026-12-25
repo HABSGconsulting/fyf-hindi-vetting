@@ -1,0 +1,38 @@
+{
+  "id": "kanuni",
+  "kind": "word",
+  "lemma": "कानूनी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as विधिक",
+      "to": [
+        "विधिक",
+        "वैधानिक"
+      ],
+      "not_within": [
+        "कानूनी नोटिस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह कानूनी अधिकार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वसूली के लिए कानूनी नोटिस भेजा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

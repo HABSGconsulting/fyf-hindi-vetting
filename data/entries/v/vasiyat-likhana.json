@@ -1,0 +1,33 @@
+{
+  "id": "vasiyat-likhana",
+  "kind": "phrase",
+  "lemma": "वसीयत लिखना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as इच्छापत्र लिखना",
+      "to": [
+        "इच्छापत्र लिखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "समय रहते वसीयत लिखना अच्छा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वसीयत समय पर लिखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

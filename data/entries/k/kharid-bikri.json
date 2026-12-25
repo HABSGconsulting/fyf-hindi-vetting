@@ -1,0 +1,36 @@
+{
+  "id": "kharid-bikri",
+  "kind": "phrase",
+  "lemma": "ख़रीद बिक्री",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्रय-विक्रय",
+      "to": [
+        "क्रय-विक्रय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शेयरों की ख़रीद-बिक्री पर शुल्क लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

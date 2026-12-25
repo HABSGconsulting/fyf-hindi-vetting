@@ -1,0 +1,42 @@
+{
+  "id": "myuchual",
+  "kind": "word",
+  "lemma": "म्यूचुअल",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पारस्परिक",
+      "to": [
+        "पारस्परिक",
+        "साझा"
+      ],
+      "english_gloss": {
+        "text": "Mutual",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "म्यूचुअल ट्रांसफर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "म्यूचुअल योजना चुनें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शिक्षकों ने म्यूचुअल ट्रांसफर माँगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

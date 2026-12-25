@@ -1,0 +1,40 @@
+{
+  "id": "qasur",
+  "kind": "word",
+  "lemma": "क़सूर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दोष",
+      "to": [
+        "दोष",
+        "अपराध"
+      ],
+      "not_before": [
+        "बे"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इसमें ग्राहक का क़सूर नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जाँच में वह बे क़सूर निकला।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "radd-karana",
+  "kind": "phrase",
+  "lemma": "रद्द करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as निरस्त करना",
+      "to": [
+        "निरस्त करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने पॉलिसी रद्द करना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पॉलिसी रद्द हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

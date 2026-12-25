@@ -1,0 +1,43 @@
+{
+  "id": "tauba-karana",
+  "kind": "phrase",
+  "lemma": "तौबा करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "तौबा करना",
+    "x_momtar": "तौबा करने",
+    "hab_m": "तौबा करता",
+    "hab_f": "तौबा करती",
+    "hab_pl": "तौबा करते",
+    "x_jedrym": "तौबा कर ली",
+    "x_pswaza": "तौबा कर ले",
+    "x_xfbxhi": "तौबा कर",
+    "sub": "तौबा करें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सदैव के लिए त्याग देना",
+      "to": [
+        "सदैव के लिए त्याग देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने जुए से तौबा कर ली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

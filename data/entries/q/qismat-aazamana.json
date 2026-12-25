@@ -1,0 +1,36 @@
+{
+  "id": "qismat-aazamana",
+  "kind": "phrase",
+  "lemma": "क़िस्मत आज़माना",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाग्य परखना",
+      "to": [
+        "भाग्य परखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लोग आईपीओ में क़िस्मत आज़माना चाहते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "धन केवल क़िस्मत से नहीं बनता।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

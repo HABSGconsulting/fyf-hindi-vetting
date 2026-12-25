@@ -1,0 +1,37 @@
+{
+  "id": "guzar-basar",
+  "kind": "phrase",
+  "lemma": "गुज़र-बसर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जीवन-निर्वाह",
+      "to": [
+        "जीवन-निर्वाह",
+        "जीवनयापन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "थोड़ी आय में गुज़र-बसर कठिन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "समय गुज़र गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

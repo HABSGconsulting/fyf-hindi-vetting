@@ -1,0 +1,38 @@
+{
+  "id": "ilikviditi",
+  "kind": "word",
+  "lemma": "इलिक्विडिटी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अतरलता",
+      "to": [
+        "अतरलता"
+      ],
+      "english_gloss": {
+        "text": "Illiquidity",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "इलिक्विडिटी से बेचना कठिन होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

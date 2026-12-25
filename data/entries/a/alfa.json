@@ -1,0 +1,46 @@
+{
+  "id": "alfa",
+  "kind": "word",
+  "lemma": "अल्फ़ा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अतिरिक्त प्रतिफल",
+      "to": [
+        "अतिरिक्त प्रतिफल"
+      ],
+      "english_gloss": {
+        "text": "Alpha",
+        "rule": "rare_hindi"
+      },
+      "not_after": [
+        "टेस्टिंग"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "इस निधि का अल्फ़ा धनात्मक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऐप की अल्फ़ा टेस्टिंग चल रही है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

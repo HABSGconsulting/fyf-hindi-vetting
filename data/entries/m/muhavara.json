@@ -1,0 +1,40 @@
+{
+  "id": "muhavara",
+  "kind": "word",
+  "lemma": "मुहावरा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वाग्धारा",
+      "to": [
+        "वाग्धारा",
+        "रूढ़ वाक्यांश"
+      ],
+      "english_gloss": {
+        "text": "Idiom",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस मुहावरे का अर्थ और प्रयोग लिखिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

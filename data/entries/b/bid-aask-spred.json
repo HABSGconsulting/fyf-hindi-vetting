@@ -1,0 +1,41 @@
+{
+  "id": "bid-aask-spred",
+  "kind": "phrase",
+  "lemma": "बिड-आस्क स्प्रेड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खरीद-बिक्री भाव का अंतर",
+      "to": [],
+      "english_gloss": {
+        "text": "Bid-ask spread",
+        "rule": "english_term"
+      },
+      "advice": "सुझाव हाथ से जाँचें: खरीद-बिक्री भाव का अंतर"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बिड-आस्क स्प्रेड देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

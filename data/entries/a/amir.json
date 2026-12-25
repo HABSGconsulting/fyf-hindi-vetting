@@ -1,0 +1,31 @@
+{
+  "id": "amir",
+  "kind": "word",
+  "lemma": "अमीर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "rich",
+      "pos": "adjective",
+      "meaning": "rich",
+      "to": [
+        "धनी",
+        "धनवान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह अमीर है।",
+      "sense": "rich"
+    }
+  ],
+  "counterexamples": [
+    "अमीर खुसरो कवि थे।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

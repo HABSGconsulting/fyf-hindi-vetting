@@ -1,0 +1,35 @@
+{
+  "id": "mallah",
+  "kind": "word",
+  "lemma": "मल्लाह",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नाविक",
+      "to": [
+        "नाविक",
+        "केवट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मल्लाह ने नाव पार लगाई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

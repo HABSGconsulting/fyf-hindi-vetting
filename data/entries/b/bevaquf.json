@@ -1,0 +1,32 @@
+{
+  "id": "bevaquf",
+  "kind": "word",
+  "lemma": "बेवक़ूफ़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as मूर्ख",
+      "to": [
+        "मूर्ख",
+        "अबोध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कोई बेवक़ूफ़ नहीं बनना चाहता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

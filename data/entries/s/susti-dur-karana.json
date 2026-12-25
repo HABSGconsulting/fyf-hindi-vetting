@@ -1,0 +1,33 @@
+{
+  "id": "susti-dur-karana",
+  "kind": "phrase",
+  "lemma": "सुस्ती दूर करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as आलस्य हटाना",
+      "to": [
+        "आलस्य हटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चाय से सुस्ती दूर करना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बिक्री में सुस्ती रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

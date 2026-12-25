@@ -1,0 +1,46 @@
+{
+  "id": "parti",
+  "kind": "word",
+  "lemma": "पार्टी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पक्ष",
+      "to": [
+        "पक्ष"
+      ],
+      "english_gloss": {
+        "text": "Party",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "पार्टी देना",
+        "पार्टी दी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनुबंध की दूसरी पार्टी कौन है?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नौकरी लगने पर उसने पार्टी दी।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "saye-men",
+  "kind": "phrase",
+  "lemma": "साये में",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as छाया में",
+      "to": [
+        "छाया में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "परिवार कर्ज़ के साये में रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कर्ज़ का साया रहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

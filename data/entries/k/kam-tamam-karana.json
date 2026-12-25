@@ -1,0 +1,32 @@
+{
+  "id": "kam-tamam-karana",
+  "kind": "phrase",
+  "lemma": "काम तमाम करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अंत कर देना",
+      "to": [
+        "अंत कर देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक भूल ने काम तमाम करना तय कर दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

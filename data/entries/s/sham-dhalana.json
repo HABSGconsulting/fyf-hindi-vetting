@@ -1,0 +1,42 @@
+{
+  "id": "sham-dhalana",
+  "kind": "phrase",
+  "lemma": "शाम ढलना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as साँझ होना",
+      "to": [
+        "साँझ होना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शाम ढलना शुरू हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शाम को हिसाब लिखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

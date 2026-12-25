@@ -1,0 +1,36 @@
+{
+  "id": "afasana",
+  "kind": "word",
+  "lemma": "अफ़साना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कहानी",
+      "to": [
+        "कहानी",
+        "कथा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह पुराना अफ़साना सबने सुना है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

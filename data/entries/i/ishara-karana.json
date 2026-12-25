@@ -1,0 +1,33 @@
+{
+  "id": "ishara-karana",
+  "kind": "phrase",
+  "lemma": "इशारा करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as संकेत करना",
+      "to": [
+        "संकेत करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आँकड़े मंदी की ओर इशारा करना शुरू करते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आँकड़े मंदी का इशारा देते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

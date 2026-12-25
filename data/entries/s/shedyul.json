@@ -1,0 +1,38 @@
+{
+  "id": "shedyul",
+  "kind": "word",
+  "lemma": "शेड्यूल",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुसूची",
+      "to": [
+        "अनुसूची"
+      ],
+      "english_gloss": {
+        "text": "Schedule",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान का शेड्यूल देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "id": "qimat-chukana",
+  "kind": "phrase",
+  "lemma": "क़ीमत चुकाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "क़ीमत चुकाना",
+    "past_f": "क़ीमत चुकाई",
+    "x_ckcequ": "क़ीमत चुकानी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as मूल्य चुकाना",
+      "to": [
+        "मूल्य चुकाना",
+        "भुगतान करना"
+      ],
+      "not_before": [
+        "की"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "verb",
+      "meaning": "verb, as परिणाम भुगतना",
+      "to": [
+        "परिणाम भुगतना",
+        "दंड भुगतना"
+      ],
+      "before": [
+        "की"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने घर की पूरी क़ीमत चुकाई।",
+      "sense": "s1"
+    },
+    {
+      "text": "लापरवाही की क़ीमत चुकानी पड़ती है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

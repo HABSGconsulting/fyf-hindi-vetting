@@ -1,0 +1,34 @@
+{
+  "id": "mulzim-banana",
+  "kind": "phrase",
+  "lemma": "मुल्ज़िम बनाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अभियुक्त बनाना",
+      "to": [
+        "अभियुक्त बनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुलिस ने उसे मुल्ज़िम बनाना उचित न समझा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुल्ज़िम अदालत में आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

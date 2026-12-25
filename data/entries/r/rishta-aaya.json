@@ -1,0 +1,37 @@
+{
+  "id": "rishta-aaya",
+  "kind": "phrase",
+  "lemma": "रिश्ता आया",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विवाह-प्रस्ताव आया",
+      "to": [
+        "विवाह-प्रस्ताव आया"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेटी के लिए रिश्ता आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पैसे से रिश्ता समझें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

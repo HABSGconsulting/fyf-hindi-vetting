@@ -1,0 +1,59 @@
+{
+  "id": "fon",
+  "kind": "word",
+  "lemma": "फ़ोन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दूरभाष",
+      "to": [
+        "दूरभाष"
+      ],
+      "english_gloss": {
+        "text": "Phone",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "फ़ोन करना",
+        "फ़ोन करने",
+        "फ़ोन करता",
+        "फ़ोन करती",
+        "फ़ोन करते",
+        "फ़ोन किया",
+        "फ़ोन किए",
+        "फ़ोन कीं",
+        "फ़ोन करें",
+        "फ़ोन करो",
+        "फ़ोन करेगा",
+        "फ़ोन करेगी",
+        "फ़ोन करेंगे",
+        "फ़ोन करेंगी",
+        "फ़ोन करके",
+        "फ़ोन कर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "फ़ोन पर पिन न बताएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठग बैंक बनकर फ़ोन करना जानते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

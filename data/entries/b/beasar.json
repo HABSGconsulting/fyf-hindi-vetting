@@ -1,0 +1,33 @@
+{
+  "id": "beasar",
+  "kind": "word",
+  "lemma": "बेअसर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रभावहीन",
+      "to": [
+        "प्रभावहीन",
+        "निष्फल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उपाय बेअसर रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

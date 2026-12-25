@@ -1,0 +1,32 @@
+{
+  "id": "bataur-pratinidhi",
+  "kind": "phrase",
+  "lemma": "बतौर प्रतिनिधि",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as प्रतिनिधि के रूप में",
+      "to": [
+        "प्रतिनिधि के रूप में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बतौर प्रतिनिधि देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

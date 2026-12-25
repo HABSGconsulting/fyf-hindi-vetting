@@ -1,0 +1,32 @@
+{
+  "id": "aavara",
+  "kind": "word",
+  "lemma": "आवारा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as घुमक्कड़",
+      "to": [
+        "घुमक्कड़",
+        "निराश्रित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नगर में आवारा पशु बढ़ गए हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

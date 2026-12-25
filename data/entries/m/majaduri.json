@@ -1,0 +1,35 @@
+{
+  "id": "majaduri",
+  "kind": "word",
+  "lemma": "मजदूरी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पारिश्रमिक",
+      "to": [
+        "पारिश्रमिक",
+        "श्रम-मूल्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मजदूरी बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "poshida",
+  "kind": "word",
+  "lemma": "पोशीदा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as गुप्त",
+      "to": [
+        "गुप्त",
+        "अप्रकट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पोशीदा शुल्क खोजें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

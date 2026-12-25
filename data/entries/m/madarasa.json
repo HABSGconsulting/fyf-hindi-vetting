@@ -1,0 +1,35 @@
+{
+  "id": "madarasa",
+  "kind": "word",
+  "lemma": "मदरसा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पाठशाला",
+      "to": [
+        "पाठशाला"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ मदरसा देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

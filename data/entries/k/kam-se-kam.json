@@ -1,0 +1,29 @@
+{
+  "id": "kam-se-kam",
+  "kind": "phrase",
+  "lemma": "कम से कम",
+  "origin": "mixed",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "minimum",
+      "pos": "adverb",
+      "meaning": "at least",
+      "to": [
+        "न्यूनतम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कम से कम सौ रुपये बचाएँ।",
+      "sense": "minimum"
+    }
+  ],
+  "counterexamples": [
+    "कम जोखिम वाली योजना चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

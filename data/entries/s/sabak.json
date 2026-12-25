@@ -1,0 +1,37 @@
+{
+  "id": "sabak",
+  "kind": "word",
+  "lemma": "सबक",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पाठ",
+      "to": [
+        "पाठ",
+        "सीख"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गिरावट से सबक लें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "विपणि लालची को पाठ पढ़ाना जानती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

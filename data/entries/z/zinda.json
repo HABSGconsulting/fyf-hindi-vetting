@@ -1,0 +1,32 @@
+{
+  "id": "zinda",
+  "kind": "word",
+  "lemma": "ज़िंदा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as जीवित",
+      "to": [
+        "जीवित",
+        "सजीव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुरानी आदत अभी ज़िंदा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

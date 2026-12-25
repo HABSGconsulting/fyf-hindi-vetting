@@ -1,0 +1,29 @@
+{
+  "id": "sirf",
+  "kind": "word",
+  "lemma": "सिर्फ़",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "only",
+      "pos": "adverb",
+      "meaning": "only",
+      "to": [
+        "केवल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सिर्फ़ एक पुस्तक लें।",
+      "sense": "only"
+    }
+  ],
+  "counterexamples": [
+    "केवल एक पुस्तक लें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

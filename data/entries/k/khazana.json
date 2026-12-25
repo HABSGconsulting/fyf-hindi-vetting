@@ -1,0 +1,34 @@
+{
+  "id": "khazana",
+  "kind": "word",
+  "lemma": "ख़ज़ाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कोष",
+      "to": [
+        "कोष",
+        "भंडार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सरकारी ख़ज़ाना भरा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

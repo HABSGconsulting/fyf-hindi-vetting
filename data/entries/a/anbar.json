@@ -1,0 +1,36 @@
+{
+  "id": "anbar",
+  "kind": "word",
+  "lemma": "अंबार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ढेर",
+      "to": [
+        "ढेर",
+        "पुंज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "काग़ज़ों का अंबार लगा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

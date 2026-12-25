@@ -1,0 +1,46 @@
+{
+  "id": "afasos",
+  "kind": "word",
+  "lemma": "अफ़सोस",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खेद",
+      "to": [
+        "खेद",
+        "पछतावा"
+      ],
+      "not_within": [
+        "अफ़सोस करना",
+        "अफ़सोस करता",
+        "अफ़सोस करती",
+        "अफ़सोस करते",
+        "अफ़सोस किया",
+        "अफ़सोस करें",
+        "अफ़सोस करो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे निर्णय पर अफ़सोस है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बाद में अफ़सोस करना व्यर्थ है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

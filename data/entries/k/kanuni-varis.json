@@ -1,0 +1,41 @@
+{
+  "id": "kanuni-varis",
+  "kind": "phrase",
+  "lemma": "कानूनी वारिस",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विधिक उत्तराधिकारी",
+      "to": [
+        "विधिक उत्तराधिकारी"
+      ],
+      "english_gloss": {
+        "text": "Legal Heir",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "कानूनी वारिस को राशि मिलती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वारिस का नाम दर्ज कराएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

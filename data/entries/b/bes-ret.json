@@ -1,0 +1,40 @@
+{
+  "id": "bes-ret",
+  "kind": "phrase",
+  "lemma": "बेस रेट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आधार दर",
+      "to": [
+        "आधार दर"
+      ],
+      "english_gloss": {
+        "text": "Base Rate",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेस रेट से ऋण महँगा हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कर का बेस बढ़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

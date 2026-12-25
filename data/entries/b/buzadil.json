@@ -1,0 +1,32 @@
+{
+  "id": "buzadil",
+  "kind": "word",
+  "lemma": "बुज़दिल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कायर",
+      "to": [
+        "कायर",
+        "डरपोक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे बुज़दिल कहना अन्याय होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "hifazat",
+  "kind": "word",
+  "lemma": "हिफ़ाज़त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुरक्षा",
+      "to": [
+        "सुरक्षा",
+        "रक्षा"
+      ],
+      "not_within": [
+        "हिफ़ाज़त करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह आपकी हिफ़ाज़त के लिए है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपने गुप्त अंक की हिफ़ाज़त करना सीखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "aazad",
+  "kind": "word",
+  "lemma": "आज़ाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वतंत्र",
+      "to": [
+        "स्वतंत्र",
+        "स्वाधीन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह कर्ज़ से आज़ाद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

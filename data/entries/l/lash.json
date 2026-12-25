@@ -1,0 +1,39 @@
+{
+  "id": "lash",
+  "kind": "word",
+  "lemma": "लाश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शव",
+      "to": [
+        "शव"
+      ],
+      "not_within": [
+        "ज़िंदा लाश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नदी से एक लाश निकाली गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह थककर ज़िंदा लाश बन गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

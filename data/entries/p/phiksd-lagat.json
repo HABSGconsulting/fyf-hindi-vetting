@@ -1,0 +1,38 @@
+{
+  "id": "phiksd-lagat",
+  "kind": "phrase",
+  "lemma": "फिक्स्ड लागत",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as नियत लागत",
+      "to": [
+        "नियत लागत"
+      ],
+      "english_gloss": {
+        "text": "Fixed Cost",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ फिक्स्ड लागत देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "id": "gair-zaruri",
+  "kind": "prefix_compound",
+  "lemma": "गैर-ज़रूरी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "unneeded",
+      "pos": "adjective",
+      "meaning": "unnecessary",
+      "to": [
+        "अनावश्यक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गैर-ज़रूरी व्यय घटाएँ।",
+      "sense": "unneeded"
+    },
+    {
+      "text": "गैरज़रूरी व्यय घटाएँ।",
+      "sense": "unneeded"
+    }
+  ],
+  "counterexamples": [
+    "अनावश्यक व्यय घटाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

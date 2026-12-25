@@ -1,0 +1,33 @@
+{
+  "id": "gumashuda",
+  "kind": "word",
+  "lemma": "गुमशुदा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as खोया हुआ",
+      "to": [
+        "खोया हुआ",
+        "लुप्त",
+        "अज्ञात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गुमशुदा बच्चे की सूचना दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

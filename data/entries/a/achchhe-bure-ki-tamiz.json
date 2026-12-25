@@ -1,0 +1,37 @@
+{
+  "id": "achchhe-bure-ki-tamiz",
+  "kind": "phrase",
+  "lemma": "अच्छे-बुरे की तमीज़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भले-बुरे का विवेक",
+      "to": [
+        "भले-बुरे का विवेक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चे को अच्छे-बुरे की तमीज़ सिखाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बच्चों को बोलने की तमीज़ सिखाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

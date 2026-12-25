@@ -1,0 +1,36 @@
+{
+  "id": "hikamat",
+  "kind": "word",
+  "lemma": "हिकमत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as युक्ति",
+      "to": [
+        "युक्ति",
+        "चतुराई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने हिकमत से झगड़ा सुलझाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

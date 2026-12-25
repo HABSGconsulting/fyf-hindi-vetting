@@ -1,0 +1,33 @@
+{
+  "id": "masala-sulajhana",
+  "kind": "phrase",
+  "lemma": "मसला सुलझाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विवाद निपटाना",
+      "to": [
+        "विवाद निपटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पंचायत ने मसला सुलझाना चाहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मसला सुलझा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

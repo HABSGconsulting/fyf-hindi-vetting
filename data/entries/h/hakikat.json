@@ -1,0 +1,36 @@
+{
+  "id": "hakikat",
+  "kind": "word",
+  "lemma": "हकीकत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सच्चाई",
+      "to": [
+        "सच्चाई",
+        "यथार्थ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दावे की हकीकत जानें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

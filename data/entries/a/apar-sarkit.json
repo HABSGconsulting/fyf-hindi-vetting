@@ -1,0 +1,39 @@
+{
+  "id": "apar-sarkit",
+  "kind": "phrase",
+  "lemma": "अपर सर्किट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ऊपरी मूल्य-सीमा",
+      "to": [
+        "ऊपरी मूल्य-सीमा"
+      ],
+      "english_gloss": {
+        "text": "Upper Circuit",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंश में अपर सर्किट लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

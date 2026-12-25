@@ -1,0 +1,36 @@
+{
+  "id": "bulnd",
+  "kind": "word",
+  "lemma": "बुलंद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as ऊँचा",
+      "to": [
+        "ऊँचा"
+      ],
+      "not_within": [
+        "हौसले बुलंद"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने बुलंद स्वर में घोषणा की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "जीत से दल के हौसले बुलंद हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

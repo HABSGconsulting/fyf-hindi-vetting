@@ -1,0 +1,37 @@
+{
+  "id": "sust",
+  "kind": "word",
+  "lemma": "सुस्त",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as मंद",
+      "to": [
+        "मंद",
+        "शिथिल"
+      ],
+      "not_within": [
+        "सुस्त पड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "माँग सुस्त रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "त्योहार के पश्चात माँग का सुस्त पड़ना स्वाभाविक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

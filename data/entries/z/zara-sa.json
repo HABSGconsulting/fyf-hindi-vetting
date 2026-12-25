@@ -1,0 +1,33 @@
+{
+  "id": "zara-sa",
+  "kind": "phrase",
+  "lemma": "ज़रा सा",
+  "origin": "mixed",
+  "paradigm": "adj_marked",
+  "forms_override": {
+    "m_pl": "ज़रा से",
+    "f": "ज़रा सी"
+  },
+  "senses": [
+    {
+      "id": "small",
+      "pos": "adjective",
+      "meaning": "a small",
+      "to": [
+        "थोड़ा सा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़रा सी चूक भारी पड़ती है।",
+      "sense": "small"
+    }
+  ],
+  "counterexamples": [
+    "ज़रा सोचिए।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

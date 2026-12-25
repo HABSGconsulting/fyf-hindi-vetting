@@ -1,0 +1,32 @@
+{
+  "id": "behisab",
+  "kind": "word",
+  "lemma": "बेहिसाब",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as असीमित",
+      "to": [
+        "असीमित",
+        "अगणित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बेहिसाब खर्च न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

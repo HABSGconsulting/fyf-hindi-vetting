@@ -1,0 +1,36 @@
+{
+  "id": "badakismati",
+  "kind": "word",
+  "lemma": "बदकिस्मती",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दुर्भाग्य",
+      "to": [
+        "दुर्भाग्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बदकिस्मती से हानि हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

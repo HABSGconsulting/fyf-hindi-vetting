@@ -1,0 +1,42 @@
+{
+  "id": "shatarnj-ka-vazir",
+  "kind": "phrase",
+  "lemma": "शतरंज का वज़ीर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चतुरंग का मंत्री",
+      "to": [
+        "चतुरंग का मंत्री"
+      ],
+      "english_gloss": {
+        "text": "Queen",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "शतरंज का वज़ीर सबसे बलवान मोहरा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वज़ीर ने परामर्श दिया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

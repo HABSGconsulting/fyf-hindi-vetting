@@ -1,0 +1,37 @@
+{
+  "id": "alamat",
+  "kind": "word",
+  "lemma": "अलामत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as लक्षण",
+      "to": [
+        "लक्षण",
+        "चिह्न"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह मंदी की अलामत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

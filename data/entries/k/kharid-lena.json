@@ -1,0 +1,53 @@
+{
+  "id": "kharid-lena",
+  "kind": "phrase",
+  "lemma": "ख़रीद लेना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "ख़रीद लेना",
+    "x_kvekih": "ख़रीद लेने",
+    "hab_m": "ख़रीद लेता",
+    "hab_f": "ख़रीद लेती",
+    "hab_pl": "ख़रीद लेते",
+    "past_m": "ख़रीद लिया",
+    "past_f": "ख़रीद ली",
+    "past_pl": "ख़रीद लिए",
+    "x_pqwneu": "ख़रीद लीं",
+    "sub": "ख़रीद लें",
+    "imp_fam": "ख़रीद लो",
+    "x_ihbvoi": "ख़रीद लेगा",
+    "x_ligzjo": "ख़रीद लेगी",
+    "x_vlpihh": "ख़रीद लेंगे",
+    "x_kxrbma": "ख़रीद लेंगी",
+    "x_yjoodd": "ख़रीद लेकर",
+    "x_fynfqy": "ख़रीद ले"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as क्रय कर लेना",
+      "to": [
+        "क्रय कर लेना",
+        "मोल ले लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घबराकर कुछ भी ख़रीद लेना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सोना ख़रीदना महँगा पड़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

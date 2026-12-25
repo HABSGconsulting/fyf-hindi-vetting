@@ -1,0 +1,38 @@
+{
+  "id": "kontaikt",
+  "kind": "word",
+  "lemma": "कॉन्टैक्ट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संपर्क",
+      "to": [
+        "संपर्क"
+      ],
+      "english_gloss": {
+        "text": "Contact",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपना कॉन्टैक्ट बदलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "andaruni",
+  "kind": "word",
+  "lemma": "अंदरूनी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as भीतरी",
+      "to": [
+        "भीतरी",
+        "आंतरिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंदरूनी जानकारी से सौदा अपराध है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

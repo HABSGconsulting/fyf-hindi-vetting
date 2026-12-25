@@ -1,0 +1,41 @@
+{
+  "id": "los-evarshan",
+  "kind": "phrase",
+  "lemma": "लॉस एवर्शन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हानि का डर",
+      "to": [
+        "हानि का डर"
+      ],
+      "english_gloss": {
+        "text": "Loss aversion",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ लॉस एवर्शन देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "id": "vapas-mangana",
+  "kind": "phrase",
+  "lemma": "वापस माँगना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस माँगना",
+    "x_sscptm": "वापस माँगने",
+    "hab_m": "वापस माँगता",
+    "hab_f": "वापस माँगती",
+    "hab_pl": "वापस माँगते",
+    "past_m": "वापस माँगा",
+    "past_f": "वापस माँगी",
+    "past_pl": "वापस माँगे",
+    "x_qlctwr": "वापस माँगीं",
+    "sub": "वापस माँगें",
+    "imp_fam": "वापस माँगो",
+    "x_bblxqn": "वापस माँगेगा",
+    "x_fvmimf": "वापस माँगेगी",
+    "x_sjokyc": "वापस माँगेंगे",
+    "x_nfvwkr": "वापस माँगेंगी",
+    "x_uhvwcn": "वापस माँगकर",
+    "x_nhclhh": "वापस माँग"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः माँगना",
+      "to": [
+        "पुनः माँगना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ग्राहक अपनी नकदी वापस माँग सकते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

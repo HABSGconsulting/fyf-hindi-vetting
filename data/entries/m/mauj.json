@@ -1,0 +1,40 @@
+{
+  "id": "mauj",
+  "kind": "word",
+  "lemma": "मौज",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आनंद",
+      "to": [
+        "आनंद"
+      ],
+      "not_within": [
+        "नदी की मौज",
+        "सागर की मौज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छुट्टी में बच्चों की मौज रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सागर की मौज किनारे से टकराई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

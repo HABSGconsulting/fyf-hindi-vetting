@@ -1,0 +1,32 @@
+{
+  "id": "inake-muqabale",
+  "kind": "phrase",
+  "lemma": "इनके मुक़ाबले",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as इनकी तुलना में",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: इनकी तुलना में"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ इनके मुक़ाबले देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

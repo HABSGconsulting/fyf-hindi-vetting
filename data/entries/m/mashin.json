@@ -1,0 +1,39 @@
+{
+  "id": "mashin",
+  "kind": "word",
+  "lemma": "मशीन",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as यंत्र",
+      "to": [
+        "यंत्र"
+      ],
+      "english_gloss": {
+        "text": "Machine",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मशीन से नकदी निकाली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

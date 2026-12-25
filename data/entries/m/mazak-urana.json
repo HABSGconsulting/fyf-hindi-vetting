@@ -1,0 +1,33 @@
+{
+  "id": "mazak-urana",
+  "kind": "phrase",
+  "lemma": "मज़ाक उड़ाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उपहास करना",
+      "to": [
+        "उपहास करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी की हानि का मज़ाक उड़ाना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कर्ज़ मज़ाक नहीं है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

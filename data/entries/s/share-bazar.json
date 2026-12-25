@@ -1,0 +1,36 @@
+{
+  "id": "share-bazar",
+  "kind": "phrase",
+  "lemma": "शेयर बाज़ार",
+  "origin": "mixed",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "market",
+      "pos": "noun",
+      "meaning": "stock market",
+      "to": [
+        "अंश विपणि",
+        "प्रतिभूति विपणि"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Stock Market",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "शेयर बाज़ार में जोखिम है।",
+      "sense": "market"
+    }
+  ],
+  "counterexamples": [
+    "उसने दो शेयर लिए।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

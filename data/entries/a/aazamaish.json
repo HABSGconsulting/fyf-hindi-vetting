@@ -1,0 +1,36 @@
+{
+  "id": "aazamaish",
+  "kind": "word",
+  "lemma": "आज़माइश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परीक्षण",
+      "to": [
+        "परीक्षण",
+        "परख"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नई विधि की आज़माइश जारी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

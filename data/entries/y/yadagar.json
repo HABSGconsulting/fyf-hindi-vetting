@@ -1,0 +1,32 @@
+{
+  "id": "yadagar",
+  "kind": "word",
+  "lemma": "यादगार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्मरणीय",
+      "to": [
+        "स्मरणीय",
+        "अविस्मरणीय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह यात्रा यादगार रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

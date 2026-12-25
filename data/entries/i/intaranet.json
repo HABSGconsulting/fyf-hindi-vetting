@@ -1,0 +1,38 @@
+{
+  "id": "intaranet",
+  "kind": "word",
+  "lemma": "इंटरनेट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंतर्जाल",
+      "to": [
+        "अंतर्जाल"
+      ],
+      "english_gloss": {
+        "text": "Internet",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "इंटरनेट से भुगतान करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

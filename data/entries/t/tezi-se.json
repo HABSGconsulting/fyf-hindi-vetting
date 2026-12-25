@@ -1,0 +1,29 @@
+{
+  "id": "tezi-se",
+  "kind": "phrase",
+  "lemma": "तेज़ी से",
+  "origin": "mixed",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "rapidly",
+      "pos": "adverb",
+      "meaning": "rapidly",
+      "to": [
+        "तीव्रता से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव तेज़ी से बढ़े।",
+      "sense": "rapidly"
+    }
+  ],
+  "counterexamples": [
+    "भाव में तेज़ी आई।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

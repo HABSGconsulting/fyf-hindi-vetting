@@ -1,0 +1,47 @@
+{
+  "id": "jaan-lena",
+  "kind": "phrase",
+  "lemma": "जान लेना",
+  "origin": "mixed",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "जान लेना",
+    "inf_obl": "जान लेने",
+    "past_f": "जान ली"
+  },
+  "senses": [
+    {
+      "id": "kill",
+      "pos": "verb",
+      "meaning": "to kill",
+      "to": [
+        "प्राण लेना"
+      ],
+      "before": [
+        "किसी की",
+        "उसकी",
+        "उनकी",
+        "मेरी",
+        "आपकी",
+        "लोगों की"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "to come to know"
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसी की जान लेना अपराध है।",
+      "sense": "kill"
+    }
+  ],
+  "counterexamples": [
+    "नियम जान लेना आवश्यक है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

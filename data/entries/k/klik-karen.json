@@ -1,0 +1,40 @@
+{
+  "id": "klik-karen",
+  "kind": "phrase",
+  "lemma": "क्लिक करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_nhnbem": "क्लिक करें",
+    "x_vyputs": "क्लिक करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दबाएँ",
+      "to": [
+        "दबाएँ"
+      ],
+      "english_gloss": {
+        "text": "Click",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनजान कड़ी क्लिक करें तो जोखिम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

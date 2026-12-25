@@ -1,0 +1,33 @@
+{
+  "id": "hej-karana",
+  "kind": "phrase",
+  "lemma": "हेज करना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as जोखिम से रक्षा करना",
+      "to": [
+        "जोखिम से रक्षा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किसान भाव को हेज करना चाहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सोना एक हेज है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

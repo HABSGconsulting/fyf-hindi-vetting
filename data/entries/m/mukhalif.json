@@ -1,0 +1,32 @@
+{
+  "id": "mukhalif",
+  "kind": "word",
+  "lemma": "मुख़ालिफ़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as विरोधी",
+      "to": [
+        "विरोधी",
+        "प्रतिकूल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुख़ालिफ़ दल ने आपत्ति की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "pahalu",
+  "kind": "word",
+  "lemma": "पहलू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "m",
+  "variants": [
+    "पहलु"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पक्ष",
+      "to": [
+        "पक्ष",
+        "आयाम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जोखिम का यह पहलू देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

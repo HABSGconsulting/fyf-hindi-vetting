@@ -1,0 +1,48 @@
+{
+  "id": "brokar",
+  "kind": "word",
+  "lemma": "ब्रोकर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "ब्रोकर्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मध्यस्थ",
+      "to": [
+        "मध्यस्थ"
+      ],
+      "english_gloss": {
+        "text": "Broker",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "रियल एस्टेट ब्रोकर"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "ब्रोकर शुल्क लेता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रियल एस्टेट ब्रोकर ने शुल्क माँगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

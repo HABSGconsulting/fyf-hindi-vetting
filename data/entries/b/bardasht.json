@@ -1,0 +1,36 @@
+{
+  "id": "bardasht",
+  "kind": "word",
+  "lemma": "बर्दाश्त",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सहन",
+      "to": [
+        "सहन",
+        "झेलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कितनी गिरावट बर्दाश्त कर सकते हैं?",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

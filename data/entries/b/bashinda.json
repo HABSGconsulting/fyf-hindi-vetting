@@ -1,0 +1,35 @@
+{
+  "id": "bashinda",
+  "kind": "word",
+  "lemma": "बाशिंदा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निवासी",
+      "to": [
+        "निवासी",
+        "वासी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गाँव का हर बाशिंदा जानता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

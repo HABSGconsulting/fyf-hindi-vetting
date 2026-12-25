@@ -1,0 +1,35 @@
+{
+  "id": "tanaza",
+  "kind": "word",
+  "lemma": "तनाज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विवाद",
+      "to": [
+        "विवाद",
+        "झगड़ा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़मीन का तनाज़ा वर्षों चला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

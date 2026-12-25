@@ -1,0 +1,33 @@
+{
+  "id": "hausala-barhana",
+  "kind": "phrase",
+  "lemma": "हौसला बढ़ाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उत्साह बढ़ाना",
+      "to": [
+        "उत्साह बढ़ाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पहली बचत हौसला बढ़ाना जानती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "छोटी बचत हौसला देती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

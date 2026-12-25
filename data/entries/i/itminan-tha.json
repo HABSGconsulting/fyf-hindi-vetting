@@ -1,0 +1,35 @@
+{
+  "id": "itminan-tha",
+  "kind": "phrase",
+  "lemma": "इत्मीनान था",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आश्वस्ति थी",
+      "to": [
+        "आश्वस्ति थी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ इत्मीनान था देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

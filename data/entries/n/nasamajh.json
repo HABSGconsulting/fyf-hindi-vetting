@@ -1,0 +1,41 @@
+{
+  "id": "nasamajh",
+  "kind": "word",
+  "lemma": "नासमझ",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अविवेकी",
+      "to": [
+        "अविवेकी",
+        "अज्ञानी"
+      ],
+      "not_within": [
+        "नासमझ बच्चा",
+        "नासमझ बच्चे",
+        "नासमझ बच्चों",
+        "नासमझ बच्ची",
+        "नासमझ बालक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नासमझ निवेशक जल्दी ठगा जाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नासमझ बच्चा रोने लगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

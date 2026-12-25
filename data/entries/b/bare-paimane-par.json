@@ -1,0 +1,34 @@
+{
+  "id": "bare-paimane-par",
+  "kind": "phrase",
+  "lemma": "बड़े पैमाने पर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as व्यापक स्तर पर",
+      "to": [
+        "व्यापक स्तर पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बड़े पैमाने पर उत्पादन सस्ता पड़ता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सफलता का पैमाना क्या है?"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

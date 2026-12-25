@@ -1,0 +1,38 @@
+{
+  "id": "kolam",
+  "kind": "word",
+  "lemma": "कॉलम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as स्तंभ",
+      "to": [
+        "स्तंभ"
+      ],
+      "english_gloss": {
+        "text": "Column",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "राशि वाले कॉलम को जोड़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

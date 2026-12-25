@@ -1,0 +1,34 @@
+{
+  "id": "misal-ke-taur-par",
+  "kind": "phrase",
+  "lemma": "मिसाल के तौर पर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as उदाहरण के लिए",
+      "to": [
+        "उदाहरण के लिए"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मिसाल के तौर पर किराया देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एक मिसाल से बात समझिए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

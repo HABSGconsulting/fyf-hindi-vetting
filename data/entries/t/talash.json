@@ -1,0 +1,40 @@
+{
+  "id": "talash",
+  "kind": "word",
+  "lemma": "तलाश",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खोज",
+      "to": [
+        "खोज",
+        "अन्वेषण"
+      ],
+      "not_within": [
+        "की तलाश में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सस्ते ऋण की तलाश है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह काम की तलाश में है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

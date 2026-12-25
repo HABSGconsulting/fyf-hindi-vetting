@@ -1,0 +1,36 @@
+{
+  "id": "khalal",
+  "kind": "word",
+  "lemma": "खलल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बाधा",
+      "to": [
+        "बाधा",
+        "विघ्न"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "काम में खलल पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

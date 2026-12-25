@@ -1,0 +1,32 @@
+{
+  "id": "havi",
+  "kind": "word",
+  "lemma": "हावी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रबल",
+      "to": [
+        "प्रबल",
+        "भारी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विपणि पर भय हावी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

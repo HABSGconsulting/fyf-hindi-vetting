@@ -1,0 +1,37 @@
+{
+  "id": "tabiyat-khush",
+  "kind": "phrase",
+  "lemma": "तबीयत ख़ुश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मन प्रसन्न",
+      "to": [
+        "मन प्रसन्न"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह दृश्य देखकर तबीयत ख़ुश हो गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दादी की तबीयत ठीक नहीं है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "bamushkil",
+  "kind": "word",
+  "lemma": "बमुश्किल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as बस",
+      "to": [
+        "बस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बमुश्किल देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

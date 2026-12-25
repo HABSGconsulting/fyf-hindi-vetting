@@ -1,0 +1,33 @@
+{
+  "id": "salah-lena",
+  "kind": "phrase",
+  "lemma": "सलाह लेना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परामर्श लेना",
+      "to": [
+        "परामर्श लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बड़ा निवेश करने से पहले सलाह लेना अच्छा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसी की सलाह पर आँख मूँदकर न चलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "sarvar",
+  "kind": "word",
+  "lemma": "सर्वर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सेवक-संगणक",
+      "to": [
+        "सेवक-संगणक"
+      ],
+      "english_gloss": {
+        "text": "Server",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक का सर्वर बंद था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

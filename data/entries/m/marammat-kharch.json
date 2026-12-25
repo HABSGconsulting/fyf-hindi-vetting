@@ -1,0 +1,40 @@
+{
+  "id": "marammat-kharch",
+  "kind": "phrase",
+  "lemma": "मरम्मत खर्च",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुरक्षण व्यय",
+      "to": [
+        "अनुरक्षण व्यय"
+      ],
+      "english_gloss": {
+        "text": "Repair Expense",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मरम्मत खर्च लेखे में लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "छत की मरम्मत कराएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "ke-khilaph",
+  "kind": "phrase",
+  "lemma": "के खिलाफ",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के विरुद्ध",
+      "to": [
+        "के विरुद्ध",
+        "के प्रतिकूल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई के खिलाफ निवेश ढाल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

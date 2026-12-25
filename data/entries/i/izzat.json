@@ -1,0 +1,41 @@
+{
+  "id": "izzat",
+  "kind": "word",
+  "lemma": "इज़्ज़त",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सम्मान",
+      "to": [
+        "सम्मान",
+        "मान"
+      ],
+      "not_within": [
+        "इज़्ज़त करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पैसे से अधिक इज़्ज़त कमाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ग्राहक की इज़्ज़त करना सीखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kirayedar",
+  "kind": "word",
+  "lemma": "किरायेदार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भाटकधारी",
+      "to": [
+        "भाटकधारी",
+        "पट्टाधारी"
+      ],
+      "not_within": [
+        "किरायेदार सत्यापन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "किरायेदार ने अनुबंध पढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मकान देने से पहले किरायेदार सत्यापन कराएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

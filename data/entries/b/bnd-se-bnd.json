@@ -1,0 +1,36 @@
+{
+  "id": "bnd-se-bnd",
+  "kind": "phrase",
+  "lemma": "बंद से बंद",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समापन से समापन",
+      "to": [
+        "समापन से समापन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बंद से बंद देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

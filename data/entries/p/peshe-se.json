@@ -1,0 +1,36 @@
+{
+  "id": "peshe-se",
+  "kind": "phrase",
+  "lemma": "पेशे से",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यवसाय से",
+      "to": [
+        "व्यवसाय से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह पेशे से शिक्षक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपका पेशा क्या है?"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

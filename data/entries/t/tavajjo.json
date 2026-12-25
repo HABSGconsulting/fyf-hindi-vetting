@@ -1,0 +1,38 @@
+{
+  "id": "tavajjo",
+  "kind": "word",
+  "lemma": "तवज्जो",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "variants": [
+    "तवज्जोें",
+    "तवज्जोों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ध्यान",
+      "to": [
+        "ध्यान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "छोटे शुल्क पर तवज्जो दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

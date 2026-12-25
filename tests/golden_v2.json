@@ -1,0 +1,1808 @@
+{
+  "about": "What 'v2 is correct' means. `text` names a piece of the source as written; `nth` picks one occurrence (must_flag: default 1; must_not_flag: default all). must_flag needs a finding on exactly that span; must_not_flag allows no finding that touches it. `result` is the text after every must_flag suggestion is applied, without glosses. All sentences are written for this file.",
+  "fixtures": {
+    "disabled_long_beside_error": {
+      "entries": [
+        {
+          "id": "short",
+          "kind": "word",
+          "lemma": "पेड़",
+          "origin": "persian",
+          "paradigm": "m_unmarked",
+          "gender": "m",
+          "senses": [
+            {
+              "id": "a",
+              "pos": "noun",
+              "meaning": "test word",
+              "to": [
+                "वृक्ष"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "text": "पेड़ देखें।",
+              "sense": "a"
+            }
+          ],
+          "counterexamples": [],
+          "review": {
+            "status": "approved",
+            "by": "fixture",
+            "on": "2026-12-25",
+            "gender_checked": true,
+            "senses_checked": true
+          }
+        },
+        {
+          "id": "long",
+          "kind": "phrase",
+          "lemma": "बड़ा पेड़",
+          "origin": "persian",
+          "paradigm": "m_unmarked",
+          "gender": "m",
+          "senses": [
+            {
+              "id": "a",
+              "pos": "noun",
+              "meaning": "test phrase",
+              "to": [
+                "वृक्ष"
+              ]
+            }
+          ],
+          "examples": [
+            {
+              "text": "बड़ा पेड़ देखें।",
+              "sense": "a"
+            }
+          ],
+          "counterexamples": [],
+          "review": {
+            "status": "unreviewed"
+          }
+        }
+      ],
+      "targets": {
+        "वृक्ष": {
+          "paradigm": "m_unmarked",
+          "gender": "m"
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "id": "f1-chandi",
+      "area": "F1 ending guesses",
+      "text": "चाँदी का भाव और चांदी के सिक्के।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "चाँदी"
+        },
+        {
+          "text": "चांदी"
+        }
+      ]
+    },
+    {
+      "id": "f1-sala",
+      "area": "F1 ending guesses",
+      "text": "उसका साला आया, साली नहीं आई, साले भी नहीं।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "साला"
+        },
+        {
+          "text": "साली"
+        },
+        {
+          "text": "साले"
+        }
+      ]
+    },
+    {
+      "id": "f1-vadi",
+      "area": "F1 ending guesses",
+      "text": "वादी ने न्यायालय में कहा। पर्वत की वादी सुंदर है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "वादी"
+        }
+      ]
+    },
+    {
+      "id": "f1-real-forms",
+      "area": "F1 ending guesses",
+      "text": "दो साल पहले का वादा, कई सालों के वादे।",
+      "must_flag": [
+        {
+          "text": "साल",
+          "entry": "saal",
+          "suggestion": "वर्ष"
+        },
+        {
+          "text": "वादा",
+          "entry": "vada",
+          "suggestion": "वचन"
+        },
+        {
+          "text": "सालों",
+          "entry": "saal",
+          "suggestion": "वर्षों"
+        },
+        {
+          "text": "वादे",
+          "entry": "vada",
+          "suggestion": "वचन"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f2-jama",
+      "area": "F2 names and titles",
+      "text": "जामा मस्जिद पुरानी है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "जामा मस्जिद"
+        }
+      ]
+    },
+    {
+      "id": "f2-khusro",
+      "area": "F2 names and titles",
+      "text": "अमीर खुसरो और अमीर ख़ुसरो एक ही कवि हैं।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "अमीर खुसरो"
+        },
+        {
+          "text": "अमीर ख़ुसरो"
+        }
+      ]
+    },
+    {
+      "id": "f2-noor-jahan",
+      "area": "F2 names and titles",
+      "text": "नूर जहाँ का नाम इतिहास में है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "नूर जहाँ"
+        }
+      ]
+    },
+    {
+      "id": "f2-rais-khan",
+      "area": "F2 names and titles",
+      "text": "रईस ख़ान सितार बजाते थे।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "रईस ख़ान"
+        }
+      ]
+    },
+    {
+      "id": "f2-sood-family",
+      "area": "F2 names and titles",
+      "text": "सूद परिवार ने भवन बनवाया।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "सूद परिवार"
+        }
+      ]
+    },
+    {
+      "id": "f2-rai-bahadur",
+      "area": "F2 names and titles",
+      "text": "राय बहादुर की उपाधि मिली।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "राय बहादुर"
+        }
+      ]
+    },
+    {
+      "id": "f2-rbi",
+      "area": "F2 names and titles",
+      "text": "भारतीय रिज़र्व बैंक ने दर घोषित की। भारतीय रिजर्व बैंक ने भी।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "भारतीय रिज़र्व बैंक"
+        },
+        {
+          "text": "भारतीय रिजर्व बैंक"
+        }
+      ]
+    },
+    {
+      "id": "f2-companies-act",
+      "area": "F2 names and titles",
+      "text": "कंपनी अधिनियम की धारा पढ़ें।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "कंपनी अधिनियम"
+        }
+      ]
+    },
+    {
+      "id": "f2-english-plural-in-a-name",
+      "area": "F2 names and titles",
+      "text": "इंडियन बैंक्स एसोसिएशन और एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "इंडियन बैंक्स एसोसिएशन"
+        },
+        {
+          "text": "एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया"
+        }
+      ]
+    },
+    {
+      "id": "f2-dalal-street",
+      "area": "F2 names and titles",
+      "text": "दलाल स्ट्रीट में हलचल रही।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "दलाल स्ट्रीट"
+        }
+      ]
+    },
+    {
+      "id": "f2-outside-the-name",
+      "area": "F2 names and titles",
+      "text": "अमीर लोग जामा पहनकर बैंक गए, फिर भारतीय रिज़र्व बैंक गए।",
+      "must_flag": [
+        {
+          "text": "अमीर",
+          "entry": "amir"
+        },
+        {
+          "text": "जामा",
+          "entry": "jama"
+        },
+        {
+          "text": "बैंक",
+          "nth": 1,
+          "entry": "bank"
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "भारतीय रिज़र्व बैंक"
+        }
+      ]
+    },
+    {
+      "id": "f2-name-does-not-cross-a-sentence",
+      "area": "F2 names and titles",
+      "text": "वह आदमी अमीर। खुसरो कवि थे।",
+      "must_flag": [
+        {
+          "text": "अमीर",
+          "entry": "amir"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-magar-crocodile",
+      "area": "F3 Indic homographs",
+      "text": "मगर ने जल में गोता लगाया। नदी में मगर रहते हैं।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "मगर"
+        }
+      ]
+    },
+    {
+      "id": "f3-magar-but",
+      "area": "F3 Indic homographs",
+      "text": "लाभ बढ़ा, मगर जोखिम भी बढ़ा।",
+      "must_flag": [
+        {
+          "text": "मगर",
+          "entry": "magar",
+          "suggestion": "किंतु"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-shak-samvat",
+      "area": "F3 Indic homographs",
+      "text": "शक संवत भारत का राष्ट्रीय पंचांग है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "शक"
+        }
+      ]
+    },
+    {
+      "id": "f3-shak-doubt",
+      "area": "F3 Indic homographs",
+      "text": "मुझे उस पर शक है।",
+      "must_flag": [
+        {
+          "text": "शक",
+          "entry": "shak",
+          "suggestion": "संदेह"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-jara-maran",
+      "area": "F3 Indic homographs",
+      "text": "जरा-मरण से मुक्ति की बात ग्रंथों में है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "जरा"
+        }
+      ]
+    },
+    {
+      "id": "f3-zara",
+      "area": "F3 Indic homographs",
+      "text": "ज़रा सोचिए।",
+      "must_flag": [
+        {
+          "text": "ज़रा",
+          "entry": "zara",
+          "suggestion": "तनिक"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-agar-wood",
+      "area": "F3 Indic homographs",
+      "text": "अगर की लकड़ी सुगंधित होती है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "अगर"
+        }
+      ]
+    },
+    {
+      "id": "f3-agar-if",
+      "area": "F3 Indic homographs",
+      "text": "अगर आय रुके तो निधि काम आए।",
+      "must_flag": [
+        {
+          "text": "अगर",
+          "entry": "agar",
+          "suggestion": "यदि"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-sal-tree",
+      "area": "F3 Indic homographs",
+      "text": "साल का पेड़ ऊँचा होता है। साल के वन घने हैं।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "साल"
+        }
+      ]
+    },
+    {
+      "id": "f3-saal-old-tree",
+      "area": "F3 Indic homographs",
+      "text": "यह सौ साल का पेड़ है।",
+      "must_flag": [
+        {
+          "text": "साल",
+          "entry": "saal",
+          "suggestion": "वर्ष"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-aam-tree",
+      "area": "F3 Indic homographs",
+      "text": "आम का पेड़ फलों से लदा है। पका आम मीठा है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "आम"
+        }
+      ]
+    },
+    {
+      "id": "f3-aam-common",
+      "area": "F3 Indic homographs",
+      "text": "आम निवेशक घबरा जाता है।",
+      "must_flag": [
+        {
+          "text": "आम",
+          "entry": "aam",
+          "suggestion": "साधारण"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-jaan-know",
+      "area": "F3 Indic homographs",
+      "text": "निवेश से पहले नियम जान लेना आवश्यक है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "जान"
+        }
+      ]
+    },
+    {
+      "id": "f3-jaan-life",
+      "area": "F3 Indic homographs",
+      "text": "दुर्घटना में उसकी जान बची।",
+      "must_flag": [
+        {
+          "text": "जान",
+          "entry": "jaan"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-tej-radiance",
+      "area": "F3 Indic homographs",
+      "text": "सूर्य का तेज अपार है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "तेज"
+        }
+      ]
+    },
+    {
+      "id": "f3-tez-fast",
+      "area": "F3 Indic homographs",
+      "text": "गिरावट तेज़ रही।",
+      "must_flag": [
+        {
+          "text": "तेज़",
+          "entry": "tez",
+          "suggestion": "तीव्र"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-mad-pride",
+      "area": "F3 Indic homographs",
+      "text": "वह धन के मद में चूर था।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "मद"
+        }
+      ]
+    },
+    {
+      "id": "f3-mad-account-head",
+      "area": "F3 Indic homographs",
+      "text": "यह व्यय किस मद में गया?",
+      "must_flag": [
+        {
+          "text": "मद",
+          "entry": "mad",
+          "suggestion": "शीर्ष"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-halka-light",
+      "area": "F3 Indic homographs",
+      "text": "हलका भोजन करें। हल्का रंग चुनें।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "हलका"
+        },
+        {
+          "text": "हल्का"
+        }
+      ]
+    },
+    {
+      "id": "f3-halqa-circle",
+      "area": "F3 Indic homographs",
+      "text": "पटवारी का हलक़ा बड़ा है।",
+      "must_flag": [
+        {
+          "text": "हलक़ा",
+          "entry": "halqa",
+          "suggestion": "क्षेत्र"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-badla-changed",
+      "area": "F3 Indic homographs",
+      "text": "इस माह का आँकड़ा बदला।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "बदला"
+        }
+      ]
+    },
+    {
+      "id": "f3-badla-revenge",
+      "area": "F3 Indic homographs",
+      "text": "उसने बदला लेने की ठानी। वह बदला लेना चाहता है।",
+      "must_flag": [
+        {
+          "text": "बदला",
+          "nth": 1,
+          "entry": "badla",
+          "suggestion": "प्रतिशोध"
+        },
+        {
+          "text": "बदला",
+          "nth": 2,
+          "entry": "badla",
+          "suggestion": "प्रतिशोध"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-bina-without",
+      "area": "F3 Indic homographs",
+      "text": "बिना देखे हस्ताक्षर न करें।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "बिना"
+        }
+      ]
+    },
+    {
+      "id": "f3-bina-basis",
+      "area": "F3 Indic homographs",
+      "text": "इस बिना पर माँग अस्वीकार हुई।",
+      "must_flag": [
+        {
+          "text": "इस बिना पर",
+          "entry": "is-bina-par",
+          "suggestion": "इस आधार पर"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f3-jata-hai",
+      "area": "F3 Indic homographs",
+      "text": "धन बढ़ जाता है, जाती है, जाते हैं।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "जाता"
+        },
+        {
+          "text": "जाती"
+        },
+        {
+          "text": "जाते"
+        }
+      ]
+    },
+    {
+      "id": "f4-plurals",
+      "area": "F4-F6 plurals and spelling",
+      "text": "गलतियाँ, खुशियाँ, दिलों, वजहों, मददों।",
+      "must_flag": [
+        {
+          "text": "गलतियाँ",
+          "entry": "galti",
+          "suggestion": "भूलें"
+        },
+        {
+          "text": "खुशियाँ",
+          "entry": "khushi"
+        },
+        {
+          "text": "दिलों",
+          "entry": "dil",
+          "suggestion": "हृदयों"
+        },
+        {
+          "text": "वजहों",
+          "entry": "vajah",
+          "suggestion": "कारणों"
+        },
+        {
+          "text": "मददों",
+          "entry": "madad",
+          "suggestion": "सहायताओं"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f4-plural-with-anusvara",
+      "area": "F4-F6 plurals and spelling",
+      "text": "कई गलतियां हुईं, ग़लतियों से सीखें।",
+      "must_flag": [
+        {
+          "text": "गलतियां",
+          "entry": "galti",
+          "suggestion": "भूलें"
+        },
+        {
+          "text": "ग़लतियों",
+          "entry": "galti",
+          "suggestion": "भूलों"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f5-half-nasal",
+      "area": "F4-F6 plurals and spelling",
+      "text": "इन्तज़ार, इंतज़ार और इंतजार।",
+      "must_flag": [
+        {
+          "text": "इन्तज़ार",
+          "entry": "intezar"
+        },
+        {
+          "text": "इंतज़ार",
+          "entry": "intezar"
+        },
+        {
+          "text": "इंतजार",
+          "entry": "intezar"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f5-half-nasal-pure-word",
+      "area": "F4-F6 plurals and spelling",
+      "text": "सम्बन्ध, संबंध, अन्त और अंत।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "सम्बन्ध"
+        },
+        {
+          "text": "संबंध"
+        },
+        {
+          "text": "अन्त"
+        },
+        {
+          "text": "अंत"
+        }
+      ]
+    },
+    {
+      "id": "f6-invisible-characters",
+      "area": "F4-F6 plurals and spelling",
+      "text": "इंत‍ज़ार, इंत‌ज़ार और इंत­ज़ार।",
+      "must_flag": [
+        {
+          "text": "इंत‍ज़ार",
+          "entry": "intezar"
+        },
+        {
+          "text": "इंत‌ज़ार",
+          "entry": "intezar"
+        },
+        {
+          "text": "इंत­ज़ार",
+          "entry": "intezar"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f6-chandrabindu-loanword",
+      "area": "F4-F6 plurals and spelling",
+      "text": "हालाँकि वर्षा हुई, हालांकि धूप भी निकली।",
+      "must_flag": [
+        {
+          "text": "हालाँकि",
+          "entry": "halanki",
+          "suggestion": "यद्यपि"
+        },
+        {
+          "text": "हालांकि",
+          "entry": "halanki",
+          "suggestion": "यद्यपि"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f6-chandrabindu-plural-of-a-loanword",
+      "area": "F4-F6 plurals and spelling",
+      "text": "ग़लतियाँ सुधारें, ग़लतियां न दोहराएँ।",
+      "must_flag": [
+        {
+          "text": "ग़लतियाँ",
+          "entry": "galti",
+          "suggestion": "भूलें"
+        },
+        {
+          "text": "ग़लतियां",
+          "entry": "galti",
+          "suggestion": "भूलें"
+        }
+      ],
+      "must_not_flag": [],
+      "same_word": [
+        "ग़लतियाँ",
+        "ग़लतियां"
+      ]
+    },
+    {
+      "id": "f4-english-plurals",
+      "area": "F4-F6 plurals and spelling",
+      "text": "ये फंड्स और फ़ंड्स बढ़े। शेयर्स बिके। कई बैंक्स में लेखे हैं। म्यूचुअल फंड्स चुनें।",
+      "must_flag": [
+        {
+          "text": "फंड्स",
+          "nth": 1,
+          "entry": "fund",
+          "suggestion": "निधियाँ (Fund)"
+        },
+        {
+          "text": "फ़ंड्स",
+          "entry": "fund",
+          "suggestion": "निधियाँ"
+        },
+        {
+          "text": "शेयर्स",
+          "entry": "share",
+          "suggestion": "अंश (Share)"
+        },
+        {
+          "text": "बैंक्स",
+          "entry": "bank",
+          "suggestion": "अधिकोषों (Bank)"
+        },
+        {
+          "text": "म्यूचुअल फंड्स",
+          "entry": "mutual-fund",
+          "suggestion": "पारस्परिक निधियाँ (Mutual Fund)"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f6-mahanga-is-one-indic-word",
+      "area": "F4-F6 plurals and spelling",
+      "text": "महँगा और महंगा एक ही शब्द है।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "महँगा"
+        },
+        {
+          "text": "महंगा"
+        }
+      ],
+      "same_word": [
+        "महँगा",
+        "महंगा"
+      ]
+    },
+    {
+      "id": "f6-hans-is-two-words",
+      "area": "F4-F6 plurals and spelling",
+      "text": "हंस जल में है। वह हँस पड़ा।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "हंस"
+        },
+        {
+          "text": "हँस"
+        }
+      ],
+      "different_words": [
+        "हंस",
+        "हँस"
+      ]
+    },
+    {
+      "id": "f7-bavajood",
+      "area": "F7 suggestions",
+      "text": "वर्षा के बावजूद मेला लगा।",
+      "must_flag": [
+        {
+          "text": "बावजूद",
+          "entry": "bavajood",
+          "suggestion": "होते हुए भी"
+        }
+      ],
+      "must_not_flag": [],
+      "result": "वर्षा के होते हुए भी मेला लगा।"
+    },
+    {
+      "id": "f7-bavajood-bhi",
+      "area": "F7 suggestions",
+      "text": "वर्षा के बावजूद भी मेला लगा।",
+      "must_flag": [
+        {
+          "text": "बावजूद भी",
+          "entry": "bavajood"
+        }
+      ],
+      "must_not_flag": [],
+      "result": "वर्षा के होते हुए भी मेला लगा।"
+    },
+    {
+      "id": "f7-iske-bavajood",
+      "area": "F7 suggestions",
+      "text": "इसके बावजूद मेला लगा।",
+      "must_flag": [
+        {
+          "text": "बावजूद",
+          "entry": "bavajood"
+        }
+      ],
+      "must_not_flag": [],
+      "result": "इसके होते हुए भी मेला लगा।"
+    },
+    {
+      "id": "f7-alava",
+      "area": "F7 suggestions",
+      "text": "शुल्क के अलावा कर भी लगेगा।",
+      "must_flag": [
+        {
+          "text": "अलावा",
+          "entry": "alava"
+        }
+      ],
+      "must_not_flag": [],
+      "result": "शुल्क के अतिरिक्त कर भी लगेगा।"
+    },
+    {
+      "id": "f7-iske-alava",
+      "area": "F7 suggestions",
+      "text": "इसके अलावा कर भी लगेगा।",
+      "must_flag": [
+        {
+          "text": "अलावा",
+          "entry": "alava"
+        }
+      ],
+      "must_not_flag": [],
+      "result": "इसके अतिरिक्त कर भी लगेगा।"
+    },
+    {
+      "id": "f7-negation-is-kept",
+      "area": "F7 suggestions",
+      "text": "शुल्क कम नहीं करें।",
+      "must_flag": [
+        {
+          "text": "कम नहीं करें",
+          "entry": "kam-karna"
+        }
+      ],
+      "must_not_flag": [],
+      "result": "शुल्क नहीं घटाएँ।"
+    },
+    {
+      "id": "f8-mera-intezar",
+      "area": "F8 agreement",
+      "text": "मेरा इंतज़ार लंबा रहा।",
+      "must_flag": [
+        {
+          "text": "इंतज़ार",
+          "entry": "intezar",
+          "agreement": true
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f8-bada-bazar",
+      "area": "F8 agreement",
+      "text": "यह बड़ा बाज़ार है।",
+      "must_flag": [
+        {
+          "text": "बाज़ार",
+          "entry": "bazar",
+          "agreement": true
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f8-compound-head",
+      "area": "F8 agreement",
+      "text": "सटीक बाज़ार मूल्य बताएँ।",
+      "must_flag": [
+        {
+          "text": "बाज़ार",
+          "entry": "bazar",
+          "agreement": false
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f8-genitive-after",
+      "area": "F8 agreement",
+      "text": "बाज़ार के उतार-चढ़ाव से न डरें।",
+      "must_flag": [
+        {
+          "text": "बाज़ार",
+          "entry": "bazar",
+          "agreement": false
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f8-pure-text",
+      "area": "F8 agreement",
+      "text": "विपणि के उतार-चढ़ाव से न डरें।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "विपणि के उतार-चढ़ाव"
+        }
+      ]
+    },
+    {
+      "id": "f8-same-gender",
+      "area": "F8 agreement",
+      "text": "मेरी किताब नई है।",
+      "must_flag": [
+        {
+          "text": "किताब",
+          "entry": "kitab",
+          "suggestion": "पुस्तक",
+          "agreement": false
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-longest-wins",
+      "area": "F9 precedence and first mention",
+      "text": "शेयर बाज़ार गिरा।",
+      "must_flag": [
+        {
+          "text": "शेयर बाज़ार",
+          "entry": "share-bazar"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-disabled-long-entry",
+      "area": "F9 precedence and first mention",
+      "overrides": {
+        "share-bazar": "off"
+      },
+      "text": "शेयर बाज़ार गिरा।",
+      "must_flag": [
+        {
+          "text": "शेयर",
+          "entry": "share"
+        },
+        {
+          "text": "बाज़ार",
+          "entry": "bazar"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-disabled-long-entry-beside-an-error",
+      "area": "F9 precedence and first mention",
+      "fixture": "disabled_long_beside_error",
+      "overrides": {
+        "long": "off"
+      },
+      "text": "बड़ा पेड़ गिरा।",
+      "must_flag": [
+        {
+          "text": "पेड़",
+          "entry": "short",
+          "level": "error"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-severity-never-decides",
+      "area": "F9 precedence and first mention",
+      "fixture": "disabled_long_beside_error",
+      "text": "बड़ा पेड़ गिरा।",
+      "must_flag": [
+        {
+          "text": "बड़ा पेड़",
+          "entry": "long",
+          "level": "warning"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-gloss-once",
+      "area": "F9 precedence and first mention",
+      "text": "बाज़ार गिरा। फिर बाज़ार चढ़ा। बाज़ारों में शांति है।",
+      "must_flag": [
+        {
+          "text": "बाज़ार",
+          "nth": 1,
+          "entry": "bazar",
+          "suggestion": "विपणि (Market)"
+        },
+        {
+          "text": "बाज़ार",
+          "nth": 2,
+          "entry": "bazar",
+          "suggestion": "विपणि"
+        },
+        {
+          "text": "बाज़ारों",
+          "entry": "bazar",
+          "suggestion": "विपणियों"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-gloss-english-term",
+      "area": "F9 precedence and first mention",
+      "text": "फंड चुनें। फंड बदलें।",
+      "must_flag": [
+        {
+          "text": "फंड",
+          "nth": 1,
+          "entry": "fund",
+          "suggestion": "निधि (Fund)"
+        },
+        {
+          "text": "फंड",
+          "nth": 2,
+          "entry": "fund",
+          "suggestion": "निधि"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-gloss-rare-hindi",
+      "area": "F9 precedence and first mention",
+      "text": "बंदूक़ रखी थी। बंदूक़ पुरानी थी।",
+      "must_flag": [
+        {
+          "text": "बंदूक़",
+          "nth": 1,
+          "entry": "bandook",
+          "suggestion": "आग्नेयास्त्र (Gun)"
+        },
+        {
+          "text": "बंदूक़",
+          "nth": 2,
+          "entry": "bandook",
+          "suggestion": "आग्नेयास्त्र"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-gloss-already-in-text",
+      "area": "F9 precedence and first mention",
+      "text": "बाज़ार (Market) गिरा।",
+      "must_flag": [
+        {
+          "text": "बाज़ार",
+          "entry": "bazar",
+          "suggestion": "विपणि"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f9-english-in-brackets",
+      "area": "F9 precedence and first mention",
+      "text": "व्यवस्थित निवेश योजना (SIP) चुनें। SIP अच्छी है।",
+      "must_flag": [
+        {
+          "text": "SIP",
+          "nth": 2,
+          "entry": "sip"
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "SIP",
+          "nth": 1
+        }
+      ]
+    },
+    {
+      "id": "f10-yaml-front-matter",
+      "area": "F10-F14 documents",
+      "text": "---\ntitle: साल\n---\nसाल",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 8
+        },
+        {
+          "text": "साल",
+          "nth": 2,
+          "line": 4,
+          "column": 1
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f10-yaml-front-matter-bom",
+      "area": "F10-F14 documents",
+      "text": "﻿---\r\ntitle: साल\r\n---\r\nहर साल",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 8
+        },
+        {
+          "text": "साल",
+          "nth": 2,
+          "line": 4,
+          "column": 4
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f10-unclosed-front-matter",
+      "area": "F10-F14 documents",
+      "text": "---\ntitle: ठीक\n\nहर साल बचत करें।",
+      "must_flag": [
+        {
+          "text": "साल",
+          "line": 4
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f10-rule-line-is-not-front-matter",
+      "area": "F10-F14 documents",
+      "text": "---\n\nहर साल बचत करें।\n\n---\n\nठीक।",
+      "must_flag": [
+        {
+          "text": "साल",
+          "line": 3
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f10-toml-front-matter",
+      "area": "F10-F14 documents",
+      "text": "+++\ntitle = \"साल\"\n+++\nसाल",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 10
+        },
+        {
+          "text": "साल",
+          "nth": 2,
+          "line": 4,
+          "column": 1
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f10-yaml-readable-fields-only",
+      "area": "F10-F14 documents",
+      "text": "---\ntitle: \"हर साल\"\nslug: साल\nurl: /साल/\ndescription: >-\n  पहला\n  साल\ntags: [साल]\ncategories:\n  - साल\nimage: साल.png\nlinkTitle: साल\nsubtitle: साल\nsummary: साल\naliases:\n  - /साल/\nlayout: साल\ndate: साल\n---\nठीक",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 12
+        },
+        {
+          "text": "साल",
+          "nth": 4,
+          "line": 7,
+          "column": 3
+        },
+        {
+          "text": "साल",
+          "nth": 8,
+          "line": 12,
+          "column": 12
+        },
+        {
+          "text": "साल",
+          "nth": 9,
+          "line": 13,
+          "column": 11
+        },
+        {
+          "text": "साल",
+          "nth": 10,
+          "line": 14,
+          "column": 10
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 2
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        },
+        {
+          "text": "साल",
+          "nth": 5
+        },
+        {
+          "text": "साल",
+          "nth": 6
+        },
+        {
+          "text": "साल",
+          "nth": 7
+        },
+        {
+          "text": "साल",
+          "nth": 11
+        },
+        {
+          "text": "साल",
+          "nth": 12
+        },
+        {
+          "text": "साल",
+          "nth": 13
+        }
+      ]
+    },
+    {
+      "id": "f10-toml-readable-fields-only",
+      "area": "F10-F14 documents",
+      "text": "+++\ntitle = 'हर साल'\nslug = \"साल\"\nurl = \"/साल/\"\ndescription = \"\"\"\nपहला\nसाल\"\"\"\ntags = [\"साल\"]\nlinkTitle = \"साल\"\naliases = [\n  \"साल\",\n]\n[params]\nsubtitle = \"साल\"\nimage = \"साल\"\n+++\nठीक",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 13
+        },
+        {
+          "text": "साल",
+          "nth": 4,
+          "line": 7,
+          "column": 1
+        },
+        {
+          "text": "साल",
+          "nth": 6,
+          "line": 9,
+          "column": 14
+        },
+        {
+          "text": "साल",
+          "nth": 8,
+          "line": 14,
+          "column": 13
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 2
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        },
+        {
+          "text": "साल",
+          "nth": 5
+        },
+        {
+          "text": "साल",
+          "nth": 7
+        },
+        {
+          "text": "साल",
+          "nth": 9
+        }
+      ]
+    },
+    {
+      "id": "f10-unclosed-toml",
+      "area": "F10-F14 documents",
+      "text": "+++\nहर साल बचत करें।",
+      "must_flag": [
+        {
+          "text": "साल"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f11-code",
+      "area": "F10-F14 documents",
+      "text": "`साल` और ``बाज़ार ` साल``\n\n```\nसाल\n```\n\n~~~text\nसाल\n~~~\n\nहर साल",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 5,
+          "line": 11
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 1
+        },
+        {
+          "text": "साल",
+          "nth": 2
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        },
+        {
+          "text": "साल",
+          "nth": 4
+        },
+        {
+          "text": "बाज़ार"
+        }
+      ]
+    },
+    {
+      "id": "f11-unclosed-fence",
+      "area": "F10-F14 documents",
+      "text": "```\nहर साल",
+      "must_flag": [
+        {
+          "text": "साल"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f12-links",
+      "area": "F10-F14 documents",
+      "text": "[पाठ](../साल/a.md) [पाठ](#साल) [पाठ](/साल/) [पाठ](https://example.com/साल_(क)) ![चित्र](साल.png \"साल\") https://example.com/साल <https://example.com/साल>\n\n[पाठ][साल]\n\n[साल]: https://example.com/साल",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "साल"
+        }
+      ]
+    },
+    {
+      "id": "f12-link-text-is-checked",
+      "area": "F10-F14 documents",
+      "text": "[हर साल](../a.md)",
+      "must_flag": [
+        {
+          "text": "साल"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f13-html",
+      "area": "F10-F14 documents",
+      "text": "<a title=\"साल\" href=\"/साल\">ठीक</a> <!-- साल\nसाल --> <script>var साल;</script> <b>साल</b>",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 6
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 1
+        },
+        {
+          "text": "साल",
+          "nth": 2
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        },
+        {
+          "text": "साल",
+          "nth": 4
+        },
+        {
+          "text": "साल",
+          "nth": 5
+        }
+      ]
+    },
+    {
+      "id": "f13-html-file",
+      "area": "F10-F14 documents",
+      "format": "html",
+      "text": "<!DOCTYPE html>\n<p class='साल'>हर साल</p>\n<style>.साल{}</style>",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 2,
+          "line": 2
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 1
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        }
+      ]
+    },
+    {
+      "id": "f13-less-than-is-not-a-tag",
+      "area": "F10-F14 documents",
+      "text": "5 < 6, साल और 7 > 3",
+      "must_flag": [
+        {
+          "text": "साल"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f13-entities",
+      "area": "F10-F14 documents",
+      "text": "हर &#2360;&#x93E;&#2354; और इंत&zwj;ज़ार&nbsp;करें",
+      "must_flag": [
+        {
+          "text": "&#2360;&#x93E;&#2354;",
+          "entry": "saal"
+        },
+        {
+          "text": "इंत&zwj;ज़ार",
+          "entry": "intezar"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f13-json",
+      "area": "F10-F14 documents",
+      "format": "json",
+      "text": "{\n  \"साल\": \"ठीक\",\n  \"a\": [\"हर साल\", \"\\u0938\\u093e\\u0932\\n\"]\n}",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 2,
+          "entry": "saal",
+          "line": 3
+        },
+        {
+          "text": "\\u0938\\u093e\\u0932",
+          "entry": "saal",
+          "line": 3
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 1
+        }
+      ]
+    },
+    {
+      "id": "f13-json-values-are-separate",
+      "area": "F10-F14 documents",
+      "format": "json",
+      "text": "[\"शेयर\", \"बाज़ार\"]",
+      "must_flag": [
+        {
+          "text": "शेयर",
+          "entry": "share"
+        },
+        {
+          "text": "बाज़ार",
+          "entry": "bazar"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f13-yaml",
+      "area": "F10-F14 documents",
+      "format": "yaml",
+      "text": "# साल\nसाल: \"हर \\u0938\\u093e\\u0932\"  # साल\nb: 'हर साल'\nc: |\n  हर साल # साल\nd: साल\n",
+      "must_flag": [
+        {
+          "text": "\\u0938\\u093e\\u0932",
+          "entry": "saal",
+          "line": 2
+        },
+        {
+          "text": "साल",
+          "nth": 4,
+          "line": 3
+        },
+        {
+          "text": "साल",
+          "nth": 5,
+          "line": 5
+        },
+        {
+          "text": "साल",
+          "nth": 6,
+          "line": 5
+        },
+        {
+          "text": "साल",
+          "nth": 7,
+          "line": 6
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 1
+        },
+        {
+          "text": "साल",
+          "nth": 2
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        }
+      ]
+    },
+    {
+      "id": "f14-waiver-same-line",
+      "area": "F10-F14 documents",
+      "text": "हर साल <!-- hindi-ok: साल -->\nहर साल",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 3,
+          "line": 2
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 1
+        },
+        {
+          "text": "साल",
+          "nth": 2
+        }
+      ]
+    },
+    {
+      "id": "f14-waiver-next-line",
+      "area": "F10-F14 documents",
+      "text": "<!-- hindi-ok: साल, बाज़ार -->\nहर साल बाज़ार\nहर साल",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 3,
+          "line": 3
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 1
+        },
+        {
+          "text": "साल",
+          "nth": 2
+        },
+        {
+          "text": "बाज़ार"
+        }
+      ]
+    },
+    {
+      "id": "f14-waiver-covers-every-rule",
+      "area": "F10-F14 documents",
+      "text": "फंड, बंदूक़, शेयर बाज़ार, सालों <!-- hindi-ok: फंड, बंदूक, शेयर बाज़ार, साल -->",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "फंड"
+        },
+        {
+          "text": "बंदूक़"
+        },
+        {
+          "text": "शेयर बाज़ार"
+        },
+        {
+          "text": "सालों"
+        }
+      ]
+    },
+    {
+      "id": "f14-waiver-names-only-its-word",
+      "area": "F10-F14 documents",
+      "text": "साल और किताब <!-- hindi-ok: साल -->",
+      "must_flag": [
+        {
+          "text": "किताब"
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल"
+        }
+      ]
+    },
+    {
+      "id": "clean-pure-hindi",
+      "area": "Pure Hindi",
+      "text": "परंतु प्रवृत्ति बदलती है, अपितु पूर्णतः नहीं। संज्ञानात्मक और विवेकपूर्ण निर्णय लें।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "परंतु"
+        },
+        {
+          "text": "प्रवृत्ति"
+        },
+        {
+          "text": "अपितु"
+        },
+        {
+          "text": "पूर्णतः"
+        },
+        {
+          "text": "संज्ञानात्मक"
+        },
+        {
+          "text": "विवेकपूर्ण"
+        }
+      ]
+    },
+    {
+      "id": "clean-paragraph",
+      "area": "Pure Hindi",
+      "text": "प्रत्येक माह आय का एक भाग अलग रखें। व्यय का लेखा लिखें और ऋण समय पर चुकाएँ।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "प्रत्येक माह आय का एक भाग अलग रखें। व्यय का लेखा लिखें और ऋण समय पर चुकाएँ।"
+        }
+      ]
+    },
+    {
+      "id": "clean-chand-is-indic",
+      "area": "Pure Hindi",
+      "text": "चाँद निकला, चांद डूबा।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "चाँद"
+        },
+        {
+          "text": "चांद"
+        }
+      ]
+    },
+    {
+      "id": "gloss-front-matter-does-not-consume-body",
+      "area": "Glosses",
+      "text": "---\ndescription: फंड चुनें\n---\nहर फंड अलग है।",
+      "must_flag": [
+        {
+          "text": "फंड",
+          "nth": 1,
+          "suggestion": "निधि (Fund)"
+        },
+        {
+          "text": "फंड",
+          "nth": 2,
+          "suggestion": "निधि (Fund)"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "gloss-front-matter-then-body-once",
+      "area": "Glosses",
+      "text": "---\ntitle: फंड (Fund)\n---\nफंड देखें। फंड चुनें।",
+      "must_flag": [
+        {
+          "text": "फंड",
+          "nth": 2,
+          "suggestion": "निधि (Fund)"
+        },
+        {
+          "text": "फंड",
+          "nth": 3,
+          "suggestion": "निधि"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "attribute-alt-text-is-read",
+      "area": "Markup",
+      "text": "<img src=\"/a/फंड.svg\" alt=\"फंड चुनें\" loading=\"lazy\">",
+      "must_flag": [
+        {
+          "text": "फंड",
+          "nth": 2,
+          "suggestion": "निधि (Fund)"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "attribute-alt-does-not-take-the-gloss",
+      "area": "Glosses",
+      "text": "<img alt=\"फंड चुनें\">\n\nहर फंड अलग है।",
+      "must_flag": [
+        {
+          "text": "फंड",
+          "nth": 1,
+          "suggestion": "निधि"
+        },
+        {
+          "text": "फंड",
+          "nth": 2,
+          "suggestion": "निधि (Fund)"
+        }
+      ],
+      "must_not_flag": []
+    }
+  ]
+}

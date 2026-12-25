@@ -1,0 +1,40 @@
+{
+  "id": "zid",
+  "kind": "word",
+  "lemma": "ज़िद",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हठ",
+      "to": [
+        "हठ",
+        "आग्रह"
+      ],
+      "not_within": [
+        "ज़िद करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़िद में अंश न थामें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बच्चा खिलौने की ज़िद करना नहीं छोड़ता।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

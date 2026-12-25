@@ -1,0 +1,33 @@
+{
+  "id": "surag-lagana",
+  "kind": "phrase",
+  "lemma": "सुराग़ लगाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पता लगाना",
+      "to": [
+        "पता लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुलिस सुराग़ लगाना चाहती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठग का सुराग़ मिला।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

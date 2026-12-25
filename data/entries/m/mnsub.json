@@ -1,0 +1,32 @@
+{
+  "id": "mnsub",
+  "kind": "word",
+  "lemma": "मंसूब",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as संबद्ध",
+      "to": [
+        "संबद्ध",
+        "जुड़ा हुआ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह कथन उनसे मंसूब है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "auzar",
+  "kind": "word",
+  "lemma": "औज़ार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपकरण",
+      "to": [
+        "उपकरण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बढ़ई अपने औज़ार साथ लाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

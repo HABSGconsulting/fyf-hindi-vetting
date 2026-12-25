@@ -1,0 +1,37 @@
+{
+  "id": "khamosh",
+  "kind": "word",
+  "lemma": "ख़ामोश",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as शांत",
+      "to": [
+        "शांत",
+        "मौन"
+      ],
+      "not_within": [
+        "ख़ामोश रहना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी इस पर ख़ामोश है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सेबी ख़ामोश रहना नहीं चाहता।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

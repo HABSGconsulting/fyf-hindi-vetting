@@ -1,0 +1,36 @@
+{
+  "id": "guzarish",
+  "kind": "word",
+  "lemma": "गुज़ारिश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निवेदन",
+      "to": [
+        "निवेदन",
+        "अनुरोध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपसे गुज़ारिश है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

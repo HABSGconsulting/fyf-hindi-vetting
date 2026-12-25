@@ -1,0 +1,35 @@
+{
+  "id": "matalab",
+  "kind": "word",
+  "lemma": "मतलब",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अर्थ",
+      "to": [
+        "अर्थ",
+        "आशय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस शब्द का मतलब समझें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

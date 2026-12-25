@@ -1,0 +1,36 @@
+{
+  "id": "bnd-star",
+  "kind": "phrase",
+  "lemma": "बंद स्तर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समापन स्तर",
+      "to": [
+        "समापन स्तर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बंद स्तर देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कारखाना बंद है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

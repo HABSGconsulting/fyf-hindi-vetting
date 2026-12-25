@@ -1,0 +1,43 @@
+{
+  "id": "ishyu-primiyam",
+  "kind": "phrase",
+  "lemma": "इश्यू प्रीमियम",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अधिमूल्य",
+      "to": [
+        "अधिमूल्य"
+      ],
+      "english_gloss": {
+        "text": "Share Premium",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "पर"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ इश्यू प्रीमियम देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

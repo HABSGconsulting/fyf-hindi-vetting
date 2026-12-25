@@ -1,0 +1,40 @@
+{
+  "id": "sabr",
+  "kind": "word",
+  "lemma": "सब्र",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as धैर्य",
+      "to": [
+        "धैर्य",
+        "धीरज"
+      ],
+      "not_within": [
+        "सब्र का बाँध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सब्र रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेशकों के सब्र का बाँध टूटा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

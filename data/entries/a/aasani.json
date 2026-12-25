@@ -1,0 +1,40 @@
+{
+  "id": "aasani",
+  "kind": "word",
+  "lemma": "आसानी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सरलता",
+      "to": [
+        "सरलता",
+        "सुगमता"
+      ],
+      "not_within": [
+        "आसानी से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऐप से काम में आसानी हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पैसा आसानी से निकल जाता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

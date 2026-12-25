@@ -1,0 +1,32 @@
+{
+  "id": "nihayat",
+  "kind": "word",
+  "lemma": "निहायत",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as अत्यंत",
+      "to": [
+        "अत्यंत",
+        "बहुत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह काम निहायत आवश्यक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "tej-raftar",
+  "kind": "phrase",
+  "lemma": "तेज रफ़्तार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तीव्र गति",
+      "to": [
+        "तीव्र गति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तेज रफ़्तार से दुर्घटना होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गिरावट तेज रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

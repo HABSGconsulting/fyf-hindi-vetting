@@ -1,0 +1,40 @@
+{
+  "id": "ziemapi",
+  "kind": "word",
+  "lemma": "ज़ीएमपी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनौपचारिक विपणि अधिमूल्य",
+      "to": [
+        "अनौपचारिक विपणि अधिमूल्य"
+      ],
+      "english_gloss": {
+        "text": "Grey Market Premium",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़ीएमपी पर भरोसा न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

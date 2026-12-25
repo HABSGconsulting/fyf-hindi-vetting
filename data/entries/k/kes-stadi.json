@@ -1,0 +1,40 @@
+{
+  "id": "kes-stadi",
+  "kind": "phrase",
+  "lemma": "केस स्टडी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रकरण-अध्ययन",
+      "to": [
+        "प्रकरण-अध्ययन"
+      ],
+      "english_gloss": {
+        "text": "Case Study",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक केस स्टडी पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

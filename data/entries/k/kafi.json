@@ -1,0 +1,40 @@
+{
+  "id": "kafi",
+  "kind": "word",
+  "lemma": "काफ़ी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पर्याप्त",
+      "to": [
+        "पर्याप्त",
+        "यथेष्ट"
+      ],
+      "not_within": [
+        "काफ़ी अधिक",
+        "काफ़ी ज़्यादा",
+        "काफ़ी कम",
+        "काफ़ी हद तक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इतनी बचत काफ़ी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस वर्ष का व्यय काफ़ी अधिक रहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

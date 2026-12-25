@@ -1,0 +1,40 @@
+{
+  "id": "telivizan",
+  "kind": "word",
+  "lemma": "टेलीविज़न",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दूरदर्शन",
+      "to": [
+        "दूरदर्शन"
+      ],
+      "english_gloss": {
+        "text": "Television",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "टेलीविज़न पर विज्ञापन आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

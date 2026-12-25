@@ -1,0 +1,43 @@
+{
+  "id": "fikr",
+  "kind": "word",
+  "lemma": "फ़िक्र",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चिंता",
+      "to": [
+        "चिंता"
+      ],
+      "not_within": [
+        "फ़िक्र करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भविष्य की फ़िक्र बचत से घटती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रोज़ भाव की फ़िक्र करना बेकार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

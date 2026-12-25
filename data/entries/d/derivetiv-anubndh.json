@@ -1,0 +1,40 @@
+{
+  "id": "derivetiv-anubndh",
+  "kind": "phrase",
+  "lemma": "डेरिवेटिव अनुबंध",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्युत्पन्न अनुबंध",
+      "to": [
+        "व्युत्पन्न अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Derivative",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "डेरिवेटिव अनुबंध जोखिम से भरा हो सकता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

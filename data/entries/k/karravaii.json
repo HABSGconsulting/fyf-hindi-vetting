@@ -1,0 +1,73 @@
+{
+  "id": "karravaii",
+  "kind": "word",
+  "lemma": "कार्रवाई",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कार्यवाही",
+      "to": [
+        "कार्यवाही"
+      ],
+      "not_within": [
+        "कानूनी कार्रवाई"
+      ],
+      "not_earlier": [
+        "सेबी",
+        "आरबीआई",
+        "विभाग",
+        "प्रवर्तन",
+        "नियामक",
+        "पुलिस"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as प्रवर्तन क्रिया",
+      "to": [
+        "प्रवर्तन क्रिया",
+        "विधिक प्रक्रिया"
+      ],
+      "not_within": [
+        "कानूनी कार्रवाई"
+      ],
+      "earlier": [
+        "सेबी",
+        "आरबीआई",
+        "विभाग",
+        "प्रवर्तन",
+        "नियामक",
+        "पुलिस"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सदन की कार्रवाई स्थगित हुई।",
+      "sense": "s1"
+    },
+    {
+      "text": "सेबी ने कंपनी पर कार्रवाई की।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [
+    "बैंक कानूनी कार्रवाई कर सकता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

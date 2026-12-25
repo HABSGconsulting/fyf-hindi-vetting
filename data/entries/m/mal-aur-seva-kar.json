@@ -1,0 +1,46 @@
+{
+  "id": "mal-aur-seva-kar",
+  "kind": "phrase",
+  "lemma": "माल और सेवा कर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वस्तु एवं सेवा कर",
+      "to": [
+        "वस्तु एवं सेवा कर"
+      ],
+      "english_gloss": {
+        "text": "GST",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "माल और सेवा कर हर बिल पर लगता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कच्चा माल महँगा हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

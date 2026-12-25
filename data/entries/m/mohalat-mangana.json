@@ -1,0 +1,34 @@
+{
+  "id": "mohalat-mangana",
+  "kind": "phrase",
+  "lemma": "मोहलत माँगना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अतिरिक्त समय माँगना",
+      "to": [
+        "अतिरिक्त समय माँगना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक से मोहलत माँगना ठीक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भुगतान की मोहलत मिली।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

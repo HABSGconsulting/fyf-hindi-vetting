@@ -1,0 +1,41 @@
+{
+  "id": "guman",
+  "kind": "word",
+  "lemma": "गुमान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभिमान",
+      "to": [
+        "अभिमान",
+        "घमंड"
+      ],
+      "not_within": [
+        "गुमान भी",
+        "गुमान तक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे अपने धन पर गुमान है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे गुमान भी न था।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

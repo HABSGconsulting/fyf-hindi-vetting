@@ -1,0 +1,36 @@
+{
+  "id": "sardi",
+  "kind": "word",
+  "lemma": "सर्दी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शीत",
+      "to": [
+        "शीत",
+        "जाड़ा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सर्दी में खर्च घटता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

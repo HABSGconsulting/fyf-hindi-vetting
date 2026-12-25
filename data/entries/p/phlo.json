@@ -1,0 +1,41 @@
+{
+  "id": "phlo",
+  "kind": "word",
+  "lemma": "फ्लो",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "फ्लोों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रवाह",
+      "to": [
+        "प्रवाह"
+      ],
+      "english_gloss": {
+        "text": "Flow",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "निधि में पैसे का फ्लो बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

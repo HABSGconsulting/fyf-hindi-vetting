@@ -1,0 +1,44 @@
+{
+  "id": "bima-knpani",
+  "kind": "phrase",
+  "lemma": "बीमा कंपनी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुरक्षा-अनुबंध संस्थान",
+      "to": [
+        "सुरक्षा-अनुबंध संस्थान"
+      ],
+      "english_gloss": {
+        "text": "Insurance Company",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बीमा कंपनी दावा चुकाती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी ने परिणाम घोषित किए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

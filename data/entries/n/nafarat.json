@@ -1,0 +1,40 @@
+{
+  "id": "nafarat",
+  "kind": "word",
+  "lemma": "नफ़रत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as घृणा",
+      "to": [
+        "घृणा",
+        "द्वेष"
+      ],
+      "not_within": [
+        "नफ़रत करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नफ़रत से बचें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कर्ज़ से नफ़रत करना हल नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

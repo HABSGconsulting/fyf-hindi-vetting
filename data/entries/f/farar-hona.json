@@ -1,0 +1,41 @@
+{
+  "id": "farar-hona",
+  "kind": "phrase",
+  "lemma": "फ़रार होना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "फ़रार होना",
+    "x_jduxif": "फ़रार हो गया",
+    "x_afczog": "फ़रार हो गई",
+    "x_bxtfut": "फ़रार हो गए",
+    "past_m": "फ़रार हुआ",
+    "past_pl": "फ़रार हुए"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पलायन करना",
+      "to": [
+        "पलायन करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आरोपी फ़रार हो गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आरोपी तीन दिन से फ़रार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

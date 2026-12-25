@@ -1,0 +1,40 @@
+{
+  "id": "painik-seling",
+  "kind": "phrase",
+  "lemma": "पैनिक सेलिंग",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as घबराहट में बिकवाली",
+      "to": [
+        "घबराहट में बिकवाली"
+      ],
+      "english_gloss": {
+        "text": "Panic selling",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ पैनिक सेलिंग देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_finance_glossary",
+      "from_register",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

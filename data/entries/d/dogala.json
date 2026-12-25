@@ -1,0 +1,32 @@
+{
+  "id": "dogala",
+  "kind": "word",
+  "lemma": "दोग़ला",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as दोमुँहा",
+      "to": [
+        "दोमुँहा",
+        "कपटी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दोग़ले व्यवहार से भरोसा टूटता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

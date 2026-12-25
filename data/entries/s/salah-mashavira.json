@@ -1,0 +1,36 @@
+{
+  "id": "salah-mashavira",
+  "kind": "phrase",
+  "lemma": "सलाह मशविरा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विचार-विमर्श",
+      "to": [
+        "विचार-विमर्श"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "परिवार से सलाह मशविरा करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किसी की सलाह पर आँख मूँदकर न चलें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

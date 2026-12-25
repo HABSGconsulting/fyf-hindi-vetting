@@ -1,0 +1,37 @@
+{
+  "id": "pahara",
+  "kind": "word",
+  "lemma": "पहरा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चौकसी",
+      "to": [
+        "चौकसी",
+        "रखवाली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रात भर द्वार पर पहरा रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

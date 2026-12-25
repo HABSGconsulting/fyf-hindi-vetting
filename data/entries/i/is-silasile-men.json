@@ -1,0 +1,32 @@
+{
+  "id": "is-silasile-men",
+  "kind": "phrase",
+  "lemma": "इस सिलसिले में",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as इस संबंध में",
+      "to": [
+        "इस संबंध में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ इस सिलसिले में देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

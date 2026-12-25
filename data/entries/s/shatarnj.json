@@ -1,0 +1,39 @@
+{
+  "id": "shatarnj",
+  "kind": "word",
+  "lemma": "शतरंज",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चतुरंग",
+      "to": [
+        "चतुरंग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेश शतरंज की तरह है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

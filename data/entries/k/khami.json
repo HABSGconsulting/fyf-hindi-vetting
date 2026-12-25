@@ -1,0 +1,35 @@
+{
+  "id": "khami",
+  "kind": "word",
+  "lemma": "ख़ामी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as त्रुटि",
+      "to": [
+        "त्रुटि",
+        "दोष"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस योजना में एक ख़ामी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

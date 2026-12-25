@@ -1,0 +1,40 @@
+{
+  "id": "apani-dyuti",
+  "kind": "phrase",
+  "lemma": "अपनी ड्यूटी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अपना कर्तव्य",
+      "to": [
+        "अपना कर्तव्य"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "उसने अपनी ड्यूटी पूरी की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आयात पर ड्यूटी लगती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

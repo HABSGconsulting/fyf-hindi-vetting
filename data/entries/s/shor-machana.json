@@ -1,0 +1,44 @@
+{
+  "id": "shor-machana",
+  "kind": "phrase",
+  "lemma": "शोर मचाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "शोर मचाना",
+    "hab_m": "शोर मचाता",
+    "hab_f": "शोर मचाती",
+    "hab_pl": "शोर मचाते",
+    "past_m": "शोर मचाया",
+    "past_f": "शोर मचाई",
+    "sub": "शोर मचाएँ",
+    "imp_fam": "शोर मचाओ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as कोलाहल करना",
+      "to": [
+        "कोलाहल करना",
+        "उधम मचाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठग शोर मचाना जानते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बाज़ार के शोर पर ध्यान न दें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

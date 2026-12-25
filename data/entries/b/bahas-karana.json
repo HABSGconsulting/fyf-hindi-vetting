@@ -1,0 +1,44 @@
+{
+  "id": "bahas-karana",
+  "kind": "phrase",
+  "lemma": "बहस करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "बहस करना",
+    "hab_m": "बहस करता",
+    "hab_f": "बहस करती",
+    "hab_pl": "बहस करते",
+    "past_m": "बहस किया",
+    "past_pl": "बहस किए",
+    "sub": "बहस करें",
+    "imp_fam": "बहस करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as वाद-विवाद करना",
+      "to": [
+        "वाद-विवाद करना",
+        "विवाद करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एजेंट से बहस करना व्यर्थ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "इस पर लंबी बहस हुई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

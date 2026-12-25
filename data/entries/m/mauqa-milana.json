@@ -1,0 +1,44 @@
+{
+  "id": "mauqa-milana",
+  "kind": "phrase",
+  "lemma": "मौक़ा मिलना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मौक़ा मिलना",
+    "hab_m": "मौक़ा मिलता",
+    "hab_f": "मौक़ा मिलती",
+    "hab_pl": "मौक़ा मिलते",
+    "past_m": "मौक़ा मिला",
+    "past_f": "मौक़ा मिली",
+    "past_pl": "मौक़ा मिले",
+    "sub": "मौक़ा मिलें",
+    "imp_fam": "मौक़ा मिलो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अवसर मिलना",
+      "to": [
+        "अवसर मिलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सस्ते भाव पर ख़रीद का मौक़ा मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश का मौक़ा आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

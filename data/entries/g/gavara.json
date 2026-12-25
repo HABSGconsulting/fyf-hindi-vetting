@@ -1,0 +1,32 @@
+{
+  "id": "gavara",
+  "kind": "word",
+  "lemma": "गवारा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as स्वीकार्य",
+      "to": [
+        "स्वीकार्य",
+        "सह्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह अपमान उसे गवारा न था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

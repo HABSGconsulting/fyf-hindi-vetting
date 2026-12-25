@@ -1,0 +1,34 @@
+{
+  "id": "tariqe-se",
+  "kind": "phrase",
+  "lemma": "तरीक़े से",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as ढंग से",
+      "to": [
+        "ढंग से",
+        "रीति से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सही तरीक़े से निवेश करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बचत का सही तरीक़ा सीखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

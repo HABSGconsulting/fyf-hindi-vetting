@@ -1,0 +1,37 @@
+{
+  "id": "hoshiyar",
+  "kind": "word",
+  "lemma": "होशियार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as चतुर",
+      "to": [
+        "चतुर",
+        "सावधान"
+      ],
+      "not_within": [
+        "होशियार रहें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "होशियार निवेशक तुलना करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठगों से होशियार रहें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

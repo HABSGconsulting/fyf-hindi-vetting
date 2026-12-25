@@ -1,0 +1,35 @@
+{
+  "id": "badalati-paristhitiyan",
+  "kind": "phrase",
+  "lemma": "बदलती परिस्थितियाँ",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "variants": [
+    "बदलती परिस्थितियों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as परिवर्तित होती परिस्थितियाँ",
+      "to": [
+        "परिवर्तित होती परिस्थितियाँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बदलती परिस्थितियाँ योजना माँगती हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

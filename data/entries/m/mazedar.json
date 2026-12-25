@@ -1,0 +1,32 @@
+{
+  "id": "mazedar",
+  "kind": "word",
+  "lemma": "मज़ेदार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as रोचक",
+      "to": [
+        "रोचक",
+        "आनंददायक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कहानी मज़ेदार है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

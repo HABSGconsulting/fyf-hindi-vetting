@@ -1,0 +1,34 @@
+{
+  "id": "nasha-mukti",
+  "kind": "phrase",
+  "lemma": "नशा मुक्ति",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्यसन मुक्ति",
+      "to": [
+        "व्यसन मुक्ति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ नशा मुक्ति देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "kanuni-notis",
+  "kind": "phrase",
+  "lemma": "कानूनी नोटिस",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विधिक सूचना-पत्र",
+      "to": [
+        "विधिक सूचना-पत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वसूली के लिए कानूनी नोटिस भेजा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह कानूनी अधिकार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

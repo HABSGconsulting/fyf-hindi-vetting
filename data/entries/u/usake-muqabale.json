@@ -1,0 +1,32 @@
+{
+  "id": "usake-muqabale",
+  "kind": "phrase",
+  "lemma": "उसके मुक़ाबले",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as उसकी तुलना में",
+      "to": [],
+      "advice": "सुझाव हाथ से जाँचें: उसकी तुलना में"
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ उसके मुक़ाबले देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

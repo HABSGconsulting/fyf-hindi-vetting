@@ -1,0 +1,35 @@
+{
+  "id": "ke-dayare-men",
+  "kind": "phrase",
+  "lemma": "के दायरे में",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as की परिधि में",
+      "to": [
+        "की परिधि में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह आय कर के दायरे में आती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

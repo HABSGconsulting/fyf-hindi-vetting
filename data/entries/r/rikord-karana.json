@@ -1,0 +1,34 @@
+{
+  "id": "rikord-karana",
+  "kind": "phrase",
+  "lemma": "रिकॉर्ड करना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as ध्वनि अथवा चित्र अंकित करना",
+      "to": [
+        "ध्वनि अथवा चित्र अंकित करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सुरक्षा के लिए कॉल रिकॉर्ड करना आम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लेन-देन का रिकॉर्ड रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

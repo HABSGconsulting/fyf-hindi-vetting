@@ -1,0 +1,35 @@
+{
+  "id": "qatil",
+  "kind": "word",
+  "lemma": "क़ातिल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हत्यारा",
+      "to": [
+        "हत्यारा",
+        "घातक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई बचत की क़ातिल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

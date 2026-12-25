@@ -1,0 +1,43 @@
+{
+  "id": "jarnal",
+  "kind": "word",
+  "lemma": "जर्नल",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दैनिक बही",
+      "to": [
+        "दैनिक बही",
+        "दैनिकी"
+      ],
+      "english_gloss": {
+        "text": "Journal",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "जर्नल में प्रविष्टि करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

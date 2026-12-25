@@ -1,0 +1,51 @@
+{
+  "id": "vapas-bulana",
+  "kind": "phrase",
+  "lemma": "वापस बुलाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस बुलाना",
+    "x_hznmdv": "वापस बुलाने",
+    "hab_m": "वापस बुलाता",
+    "hab_f": "वापस बुलाती",
+    "hab_pl": "वापस बुलाते",
+    "past_m": "वापस बुलाया",
+    "past_f": "वापस बुलाई",
+    "past_pl": "वापस बुलाए",
+    "x_yycbfz": "वापस बुलाईं",
+    "sub": "वापस बुलाएँ",
+    "imp_fam": "वापस बुलाओ",
+    "x_tbqfay": "वापस बुलाएगा",
+    "x_benjqr": "वापस बुलाएगी",
+    "x_sofibv": "वापस बुलाएँगे",
+    "x_dlxthu": "वापस बुलाएँगी",
+    "x_gmpmjk": "वापस बुलाकर",
+    "x_ywghmx": "वापस बुला"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः बुलाना",
+      "to": [
+        "पुनः बुलाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी ने उत्पाद वापस बुलाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

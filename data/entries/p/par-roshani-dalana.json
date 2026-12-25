@@ -1,0 +1,40 @@
+{
+  "id": "par-roshani-dalana",
+  "kind": "phrase",
+  "lemma": "पर रोशनी डालना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "पर रोशनी डालना",
+    "hab_m": "पर रोशनी डालता",
+    "hab_f": "पर रोशनी डालती",
+    "hab_pl": "पर रोशनी डालते",
+    "sub": "पर रोशनी डालें"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पर प्रकाश डालना",
+      "to": [
+        "पर प्रकाश डालना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह रिपोर्ट ऋण की स्थिति पर रोशनी डालती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कमरे में रोशनी कम है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

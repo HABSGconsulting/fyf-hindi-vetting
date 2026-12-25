@@ -1,0 +1,32 @@
+{
+  "id": "behatar",
+  "kind": "word",
+  "lemma": "बेहतर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अधिक अच्छा",
+      "to": [
+        "अधिक अच्छा",
+        "उत्तम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह विकल्प बेहतर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

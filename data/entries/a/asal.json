@@ -1,0 +1,66 @@
+{
+  "id": "asal",
+  "kind": "word",
+  "lemma": "असल",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मूलधन",
+      "to": [
+        "मूलधन",
+        "मूल राशि"
+      ],
+      "after": [
+        "और",
+        "व",
+        "राशि",
+        "रकम"
+      ],
+      "not_within": [
+        "असल में"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "adjective",
+      "meaning": "adjective, as वास्तविक",
+      "to": [
+        "वास्तविक",
+        "सच्चा"
+      ],
+      "not_after": [
+        "और",
+        "व",
+        "राशि",
+        "रकम"
+      ],
+      "not_within": [
+        "असल में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "असल और ब्याज दोनों चुकाए।",
+      "sense": "s1"
+    },
+    {
+      "text": "असल बात कुछ और है।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "multi_sense"
+    ]
+  }
+}

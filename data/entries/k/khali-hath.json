@@ -1,0 +1,34 @@
+{
+  "id": "khali-hath",
+  "kind": "phrase",
+  "lemma": "ख़ाली हाथ",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as रीते हाथ",
+      "to": [
+        "रीते हाथ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह ख़ाली हाथ लौटा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बटुआ ख़ाली है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "kami",
+  "kind": "word",
+  "lemma": "कमी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as न्यूनता",
+      "to": [
+        "न्यूनता",
+        "अभाव"
+      ],
+      "not_within": [
+        "कमी करना",
+        "कमी पूरी करना",
+        "की कमी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस वर्ष वर्षा में कमी रही।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च में कमी करना कठिन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

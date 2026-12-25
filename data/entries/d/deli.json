@@ -1,0 +1,36 @@
+{
+  "id": "deli",
+  "kind": "word",
+  "lemma": "डेली",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as दैनिक",
+      "to": [
+        "दैनिक"
+      ],
+      "english_gloss": {
+        "text": "Daily",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "डेली भाव न देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "id": "kauntar",
+  "kind": "word",
+  "lemma": "काउंटर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पटल",
+      "to": [
+        "पटल"
+      ],
+      "english_gloss": {
+        "text": "Counter",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "ओवर द काउंटर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक के काउंटर पर पूछें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह अनुबंध ओवर द काउंटर होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

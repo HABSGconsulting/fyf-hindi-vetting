@@ -1,0 +1,40 @@
+{
+  "id": "portapholiyo-mainejar",
+  "kind": "phrase",
+  "lemma": "पोर्टफोलियो मैनेजर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निवेश-संग्रह प्रबंधक",
+      "to": [
+        "निवेश-संग्रह प्रबंधक"
+      ],
+      "english_gloss": {
+        "text": "Portfolio Manager",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "पोर्टफोलियो मैनेजर शुल्क लेता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अपना पोर्टफोलियो जाँचें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

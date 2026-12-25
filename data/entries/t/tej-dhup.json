@@ -1,0 +1,38 @@
+{
+  "id": "tej-dhup",
+  "kind": "phrase",
+  "lemma": "तेज धूप",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as प्रखर धूप",
+      "to": [
+        "प्रखर धूप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "तेज धूप में न निकलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गिरावट तेज रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

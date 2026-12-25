@@ -1,0 +1,36 @@
+{
+  "id": "skul-fis",
+  "kind": "phrase",
+  "lemma": "स्कूल फ़ीस",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विद्यालय शुल्क",
+      "to": [
+        "विद्यालय शुल्क"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "स्कूल फ़ीस के लिए बचत करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सालाना फ़ीस देखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

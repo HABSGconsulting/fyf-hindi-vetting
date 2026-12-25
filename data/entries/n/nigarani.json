@@ -1,0 +1,41 @@
+{
+  "id": "nigarani",
+  "kind": "word",
+  "lemma": "निगरानी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पर्यवेक्षण",
+      "to": [
+        "पर्यवेक्षण",
+        "देखरेख"
+      ],
+      "not_within": [
+        "निगरानी सूची"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खातों की निगरानी रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अंश को निगरानी सूची में रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

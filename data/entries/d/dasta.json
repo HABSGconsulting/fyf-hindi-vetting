@@ -1,0 +1,44 @@
+{
+  "id": "dasta",
+  "kind": "word",
+  "lemma": "दस्ता",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as टुकड़ी",
+      "to": [
+        "टुकड़ी",
+        "दल"
+      ],
+      "not_before": [
+        "कुल्हाड़ी का"
+      ],
+      "not_within": [
+        "कुल्हाड़ी का दस्ता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुलिस का दस्ता मौके पर पहुँचा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कुल्हाड़ी का दस्ता टूट गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

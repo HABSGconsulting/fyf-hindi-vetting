@@ -1,0 +1,94 @@
+{
+  "id": "polisi",
+  "kind": "word",
+  "lemma": "पॉलिसी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as नीति",
+      "to": [
+        "नीति"
+      ],
+      "english_gloss": {
+        "text": "Policy",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "मौद्रिक पॉलिसी",
+        "राजकोषीय पॉलिसी",
+        "बीमा पॉलिसी",
+        "बीमा पॉलिसियों"
+      ],
+      "earlier": [
+        "सरकार",
+        "सरकारी",
+        "आर्थिक",
+        "औद्योगिक",
+        "विदेश",
+        "व्यापार"
+      ],
+      "not_earlier": [
+        "बीमा",
+        "बीमे",
+        "टर्म",
+        "क्लेम",
+        "प्रीमियम",
+        "बीमाधारक"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "noun",
+      "meaning": "noun, as सुरक्षा-अनुबंध पत्र",
+      "to": [
+        "सुरक्षा-अनुबंध पत्र"
+      ],
+      "english_gloss": {
+        "text": "Insurance Policy",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "मौद्रिक पॉलिसी",
+        "राजकोषीय पॉलिसी",
+        "बीमा पॉलिसी"
+      ],
+      "earlier": [
+        "बीमा",
+        "बीमे",
+        "टर्म",
+        "क्लेम",
+        "प्रीमियम",
+        "बीमाधारक"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "सरकार की नई पॉलिसी आई।",
+      "sense": "s1"
+    },
+    {
+      "text": "बीमा लेकर पॉलिसी सँभालें।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "multi_sense",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "id": "muaavaza-dena",
+  "kind": "phrase",
+  "lemma": "मुआवज़ा देना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मुआवज़ा देना",
+    "hab_m": "मुआवज़ा देता",
+    "hab_f": "मुआवज़ा देती",
+    "hab_pl": "मुआवज़ा देते",
+    "past_m": "मुआवज़ा दिया",
+    "past_f": "मुआवज़ा दी",
+    "past_pl": "मुआवज़ा दिए",
+    "sub": "मुआवज़ा दें",
+    "imp_fam": "मुआवज़ा दो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as क्षतिपूर्ति देना",
+      "to": [
+        "क्षतिपूर्ति देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी को मुआवज़ा देना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भूमि का मुआवज़ा मिला।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

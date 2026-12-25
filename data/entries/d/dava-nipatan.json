@@ -1,0 +1,40 @@
+{
+  "id": "dava-nipatan",
+  "kind": "phrase",
+  "lemma": "दावा निपटान",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अध्यर्थन निपटान",
+      "to": [
+        "अध्यर्थन निपटान"
+      ],
+      "english_gloss": {
+        "text": "Claim Settlement",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "दावा निपटान में समय लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमा दावा समय पर करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

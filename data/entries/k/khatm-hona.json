@@ -1,0 +1,45 @@
+{
+  "id": "khatm-hona",
+  "kind": "phrase",
+  "lemma": "ख़त्म होना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "ख़त्म होना",
+    "hab_m": "ख़त्म होता",
+    "hab_f": "ख़त्म होती",
+    "hab_pl": "ख़त्म होते",
+    "past_m": "ख़त्म हुआ",
+    "past_f": "ख़त्म हुई",
+    "past_pl": "ख़त्म हुए",
+    "sub": "ख़त्म हों",
+    "imp_fam": "ख़त्म हो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as समाप्त होना",
+      "to": [
+        "समाप्त होना",
+        "चुक जाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपात निधि ख़त्म हो गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "योजना की अवधि ख़त्म।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "khidamat",
+  "kind": "word",
+  "lemma": "ख़िदमत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सेवा",
+      "to": [
+        "सेवा",
+        "टहल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उन्होंने बरसों गाँव की ख़िदमत की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

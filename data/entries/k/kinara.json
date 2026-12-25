@@ -1,0 +1,40 @@
+{
+  "id": "kinara",
+  "kind": "word",
+  "lemma": "किनारा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as तट",
+      "to": [
+        "तट",
+        "छोर"
+      ],
+      "not_within": [
+        "किनारा करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नदी का किनारा सुंदर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने जोखिम से किनारा करना चुना।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

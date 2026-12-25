@@ -1,0 +1,38 @@
+{
+  "id": "eksachenj",
+  "kind": "word",
+  "lemma": "एक्सचेंज",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विनिमय-केंद्र",
+      "to": [
+        "विनिमय-केंद्र"
+      ],
+      "english_gloss": {
+        "text": "Exchange",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक्सचेंज बंद था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "prashn-pepar",
+  "kind": "phrase",
+  "lemma": "प्रश्न पेपर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रश्न-पत्र",
+      "to": [
+        "प्रश्न-पत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "परीक्षा का प्रश्न पेपर कठिन था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पेपर सँभालकर रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

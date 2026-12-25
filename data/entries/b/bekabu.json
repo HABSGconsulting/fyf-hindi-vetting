@@ -1,0 +1,32 @@
+{
+  "id": "bekabu",
+  "kind": "word",
+  "lemma": "बेकाबू",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अनियंत्रित",
+      "to": [
+        "अनियंत्रित"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महँगाई बेकाबू हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

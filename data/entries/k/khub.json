@@ -1,0 +1,31 @@
+{
+  "id": "khub",
+  "kind": "word",
+  "lemma": "खूब",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as बहुत",
+      "to": [
+        "बहुत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने खूब बचत की।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

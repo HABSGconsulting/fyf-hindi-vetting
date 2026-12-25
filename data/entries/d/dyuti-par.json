@@ -1,0 +1,39 @@
+{
+  "id": "dyuti-par",
+  "kind": "phrase",
+  "lemma": "ड्यूटी पर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कार्य पर",
+      "to": [
+        "कार्य पर"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "कर्मचारी रात को ड्यूटी पर था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आयात पर ड्यूटी लगती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

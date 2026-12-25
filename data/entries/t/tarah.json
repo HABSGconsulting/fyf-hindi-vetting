@@ -1,0 +1,46 @@
+{
+  "id": "tarah",
+  "kind": "word",
+  "lemma": "तरह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रकार",
+      "to": [
+        "प्रकार"
+      ],
+      "not_within": [
+        "पूरी तरह से",
+        "पूरी तरह",
+        "अच्छी तरह से",
+        "अच्छी तरह",
+        "बुरी तरह से",
+        "बुरी तरह",
+        "की तरह",
+        "तरह तरह के"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दो तरह के खाते होते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शर्तें पूरी तरह पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

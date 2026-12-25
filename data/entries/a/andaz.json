@@ -1,0 +1,40 @@
+{
+  "id": "andaz",
+  "kind": "word",
+  "lemma": "अंदाज़",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as ढंग",
+      "to": [
+        "ढंग",
+        "शैली"
+      ],
+      "not_within": [
+        "अंदाज़ लगाएँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसका समझाने का अंदाज़ सरल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च का अंदाज़ लगाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "onalain",
+  "kind": "word",
+  "lemma": "ऑनलाइन",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अंतर्जाल पर",
+      "to": [
+        "जालस्थ"
+      ],
+      "english_gloss": {
+        "text": "Online",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऑनलाइन भुगतान करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

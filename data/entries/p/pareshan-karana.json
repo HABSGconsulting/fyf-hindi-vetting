@@ -1,0 +1,45 @@
+{
+  "id": "pareshan-karana",
+  "kind": "phrase",
+  "lemma": "परेशान करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "परेशान करना",
+    "hab_m": "परेशान करता",
+    "hab_f": "परेशान करती",
+    "hab_pl": "परेशान करते",
+    "past_m": "परेशान किया",
+    "sub": "परेशान करें",
+    "imp_fam": "परेशान करो",
+    "x_xizedm": "परेशान कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सताना",
+      "to": [
+        "सताना",
+        "व्यथित करना",
+        "क्लेश देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बार-बार परेशान करना उत्पीड़न है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह किश्त से परेशान है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "list-hona",
+  "kind": "phrase",
+  "lemma": "लिस्ट होना",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "लिस्ट होना",
+    "past_pl": "लिस्ट हुए",
+    "past_f": "लिस्ट हुई"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सूचीबद्ध होना",
+      "to": [
+        "सूचीबद्ध होना"
+      ],
+      "english_gloss": {
+        "text": "List",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी के अंश लिस्ट हुए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खर्च की लिस्ट बनाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

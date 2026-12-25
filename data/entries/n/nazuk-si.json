@@ -1,0 +1,32 @@
+{
+  "id": "nazuk-si",
+  "kind": "phrase",
+  "lemma": "नाज़ुक सी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कोमल सी",
+      "to": [
+        "कोमल सी",
+        "सुकुमार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक नाज़ुक सी टहनी टूट गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "himmat-jutana",
+  "kind": "phrase",
+  "lemma": "हिम्मत जुटाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as साहस बटोरना",
+      "to": [
+        "साहस बटोरना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने पूछने की हिम्मत जुटाना सीखा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घाटा मानने की हिम्मत रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

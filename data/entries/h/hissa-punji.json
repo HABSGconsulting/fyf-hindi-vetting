@@ -1,0 +1,35 @@
+{
+  "id": "hissa-punji",
+  "kind": "phrase",
+  "lemma": "हिस्सा पूँजी",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंश-पूँजी",
+      "to": [
+        "अंश-पूँजी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी की हिस्सा पूँजी बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आय का एक हिस्सा बचाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

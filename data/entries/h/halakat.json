@@ -1,0 +1,36 @@
+{
+  "id": "halakat",
+  "kind": "word",
+  "lemma": "हलाकत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विनाश",
+      "to": [
+        "विनाश",
+        "संहार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "युद्ध से भारी हलाकत हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

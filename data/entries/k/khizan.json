@@ -1,0 +1,39 @@
+{
+  "id": "khizan",
+  "kind": "word",
+  "lemma": "ख़िज़ाँ",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "variants": [
+    "ख़िज़ाँें",
+    "ख़िज़ाँों"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पतझड़",
+      "to": [
+        "पतझड़"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ख़िज़ाँ में पत्ते झड़ जाते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

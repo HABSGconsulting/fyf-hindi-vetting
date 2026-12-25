@@ -1,0 +1,34 @@
+{
+  "id": "talim-dena",
+  "kind": "phrase",
+  "lemma": "तालीम देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as शिक्षा देना",
+      "to": [
+        "शिक्षा देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बच्चों को बचत की तालीम देना अच्छा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बच्चों की तालीम के लिए बचाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

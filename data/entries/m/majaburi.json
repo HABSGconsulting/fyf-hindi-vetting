@@ -1,0 +1,36 @@
+{
+  "id": "majaburi",
+  "kind": "word",
+  "lemma": "मजबूरी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विवशता",
+      "to": [
+        "विवशता",
+        "बाध्यता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मजबूरी में सोना बेचा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

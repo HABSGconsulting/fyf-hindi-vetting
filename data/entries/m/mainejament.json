@@ -1,0 +1,38 @@
+{
+  "id": "mainejament",
+  "kind": "word",
+  "lemma": "मैनेजमेंट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रबंधन",
+      "to": [
+        "प्रबंधन"
+      ],
+      "english_gloss": {
+        "text": "Management",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "धन का मैनेजमेंट सीखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

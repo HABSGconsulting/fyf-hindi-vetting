@@ -1,0 +1,42 @@
+{
+  "id": "dimait-khata",
+  "kind": "phrase",
+  "lemma": "डीमैट खाता",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभौतिक खाता",
+      "to": [
+        "अभौतिक खाता"
+      ],
+      "english_gloss": {
+        "text": "Demat Account",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "डीमैट खाता खोलें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अंश डीमैट रूप में रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

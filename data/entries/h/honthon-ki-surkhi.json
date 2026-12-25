@@ -1,0 +1,34 @@
+{
+  "id": "honthon-ki-surkhi",
+  "kind": "phrase",
+  "lemma": "होंठों की सुर्ख़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as होंठों की लाली",
+      "to": [
+        "होंठों की लाली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कविता में होंठों की सुर्ख़ी का वर्णन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

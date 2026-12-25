@@ -1,0 +1,40 @@
+{
+  "id": "intrade",
+  "kind": "word",
+  "lemma": "इंट्राडे",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उसी दिन का व्यापार",
+      "to": [
+        "उसी दिन का व्यापार",
+        "दिन के भीतर"
+      ],
+      "english_gloss": {
+        "text": "Intraday",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "इंट्राडे में हानि होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

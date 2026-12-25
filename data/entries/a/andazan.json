@@ -1,0 +1,37 @@
+{
+  "id": "andazan",
+  "kind": "word",
+  "lemma": "अंदाज़न",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अनुमानतः",
+      "to": [
+        "अनुमानतः",
+        "लगभग"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंदाज़न पाँच साल लगेंगे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसका समझाने का अंदाज़ सरल है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

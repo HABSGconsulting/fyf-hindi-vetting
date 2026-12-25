@@ -1,0 +1,50 @@
+{
+  "id": "shart",
+  "kind": "word",
+  "lemma": "शर्त",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रतिबंध",
+      "to": [
+        "प्रतिबंध",
+        "अनुबंध-नियम"
+      ],
+      "not_within": [
+        "शर्त लगाना",
+        "शर्त लगाता",
+        "शर्त लगाती",
+        "शर्त लगाते",
+        "शर्त लगाया",
+        "शर्त लगाई",
+        "शर्त लगाए",
+        "शर्त लगाएँ",
+        "शर्त लगाओ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "योजना की शर्त पढ़ें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने शर्त लगाई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

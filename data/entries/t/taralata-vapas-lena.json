@@ -1,0 +1,53 @@
+{
+  "id": "taralata-vapas-lena",
+  "kind": "phrase",
+  "lemma": "तरलता वापस लेना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "तरलता वापस लेना",
+    "x_yowcfu": "तरलता वापस लेने",
+    "hab_m": "तरलता वापस लेता",
+    "hab_f": "तरलता वापस लेती",
+    "hab_pl": "तरलता वापस लेते",
+    "past_m": "तरलता वापस लिया",
+    "past_f": "तरलता वापस ली",
+    "past_pl": "तरलता वापस लिए",
+    "x_jdbxmh": "तरलता वापस लीं",
+    "sub": "तरलता वापस लें",
+    "imp_fam": "तरलता वापस लो",
+    "x_xyoayc": "तरलता वापस लेगा",
+    "x_hzvugl": "तरलता वापस लेगी",
+    "x_hsgbfc": "तरलता वापस लेंगे",
+    "x_wzkysh": "तरलता वापस लेंगी",
+    "x_nxhvqw": "तरलता वापस लेकर",
+    "x_gjjsrn": "तरलता वापस ले"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as तरलता निकालना",
+      "to": [
+        "तरलता निकालना",
+        "तरलता समेटना",
+        "तरलता अवशोषण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "नीति का उद्देश्य तरलता वापस लेना है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

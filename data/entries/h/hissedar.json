@@ -1,0 +1,37 @@
+{
+  "id": "hissedar",
+  "kind": "word",
+  "lemma": "हिस्सेदार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अंशधारक",
+      "to": [
+        "अंशधारक",
+        "सहस्वामी",
+        "भागी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर हिस्सेदार को लाभ मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

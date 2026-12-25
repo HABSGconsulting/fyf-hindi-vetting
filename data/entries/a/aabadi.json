@@ -1,0 +1,40 @@
+{
+  "id": "aabadi",
+  "kind": "word",
+  "lemma": "आबादी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as जनसंख्या",
+      "to": [
+        "जनसंख्या",
+        "बसावट"
+      ],
+      "not_within": [
+        "आबादी भूमि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "देश की आबादी बढ़ी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आबादी भूमि पर खेती नहीं होती।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

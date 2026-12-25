@@ -1,0 +1,50 @@
+{
+  "id": "vapas-karana",
+  "kind": "phrase",
+  "lemma": "वापस करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस करना",
+    "x_tkueqj": "वापस करने",
+    "hab_m": "वापस करता",
+    "hab_f": "वापस करती",
+    "hab_pl": "वापस करते",
+    "past_m": "वापस किया",
+    "past_pl": "वापस किए",
+    "x_wbpvpe": "वापस कीं",
+    "sub": "वापस करें",
+    "imp_fam": "वापस करो",
+    "x_oxigos": "वापस करेगा",
+    "x_ujrodg": "वापस करेगी",
+    "x_bnnuln": "वापस करेंगे",
+    "x_bhdqgk": "वापस करेंगी",
+    "x_qadjtn": "वापस करके",
+    "x_hjwfdf": "वापस कर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लौटाना",
+      "to": [
+        "लौटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक शुल्क वापस करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

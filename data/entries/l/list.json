@@ -1,0 +1,45 @@
+{
+  "id": "list",
+  "kind": "word",
+  "lemma": "लिस्ट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सूची",
+      "to": [
+        "सूची"
+      ],
+      "english_gloss": {
+        "text": "List",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "लिस्ट होना",
+        "लिस्ट हुए",
+        "लिस्ट हुई"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "खर्च की लिस्ट बनाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी के अंश लिस्ट हुए।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

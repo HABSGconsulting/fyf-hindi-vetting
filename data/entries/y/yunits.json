@@ -1,0 +1,40 @@
+{
+  "id": "yunits",
+  "kind": "word",
+  "lemma": "यूनिट्स",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as इकाइयाँ",
+      "to": [
+        "इकाइयाँ",
+        "एकक"
+      ],
+      "english_gloss": {
+        "text": "Units",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "निधि की यूनिट्स मिलती हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

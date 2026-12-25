@@ -1,0 +1,37 @@
+{
+  "id": "nazuk",
+  "kind": "word",
+  "lemma": "नाज़ुक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as संवेदनशील",
+      "to": [
+        "संवेदनशील",
+        "संकटपूर्ण"
+      ],
+      "not_within": [
+        "नाज़ुक सी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह समय नाज़ुक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "एक नाज़ुक सी टहनी टूट गई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

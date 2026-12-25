@@ -1,0 +1,43 @@
+{
+  "id": "inakar-karana",
+  "kind": "phrase",
+  "lemma": "इनकार करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "इनकार करना",
+    "hab_m": "इनकार करता",
+    "hab_f": "इनकार करती",
+    "hab_pl": "इनकार करते",
+    "past_m": "इनकार किया",
+    "past_pl": "इनकार किए",
+    "sub": "इनकार करें",
+    "imp_fam": "इनकार करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as अस्वीकार करना",
+      "to": [
+        "अस्वीकार करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक भुगतान से इनकार करता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमा दावे का इनकार हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

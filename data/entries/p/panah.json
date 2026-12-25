@@ -1,0 +1,46 @@
+{
+  "id": "panah",
+  "kind": "word",
+  "lemma": "पनाह",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शरण",
+      "to": [
+        "शरण",
+        "आश्रय"
+      ],
+      "not_within": [
+        "पनाह माँगना",
+        "पनाह माँगता",
+        "पनाह माँगती",
+        "पनाह माँगते",
+        "पनाह माँगा",
+        "पनाह माँगी",
+        "पनाह माँगें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शरणार्थियों को पनाह मिली।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महँगाई से लोग पनाह माँगते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

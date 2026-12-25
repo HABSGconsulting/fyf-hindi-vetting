@@ -1,0 +1,41 @@
+{
+  "id": "phakir",
+  "kind": "word",
+  "lemma": "फकीर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भिक्षु",
+      "to": [
+        "भिक्षु",
+        "साधु"
+      ],
+      "not_within": [
+        "लकीर का फकीर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एक फकीर द्वार पर आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह लकीर का फकीर है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

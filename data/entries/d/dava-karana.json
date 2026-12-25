@@ -1,0 +1,45 @@
+{
+  "id": "dava-karana",
+  "kind": "phrase",
+  "lemma": "दावा करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "दावा करना",
+    "x_dstwsh": "दावा करने",
+    "hab_m": "दावा करता",
+    "hab_f": "दावा करती",
+    "hab_pl": "दावा करते",
+    "x_usdpnp": "दावा करे",
+    "past_m": "दावा किया"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as कथन करना",
+      "to": [
+        "कथन करना",
+        "कहना",
+        "बताना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विज्ञापन पक्के लाभ का दावा करना चाहता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमा दावा समय पर करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

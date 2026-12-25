@@ -1,0 +1,39 @@
+{
+  "id": "paravana",
+  "kind": "word",
+  "lemma": "परवाना",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आज्ञापत्र",
+      "to": [
+        "आज्ञापत्र",
+        "अनुमति-पत्र"
+      ],
+      "not_within": [
+        "शमा और परवाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे परवाना मिला।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "कविता में शमा और परवाना आते हैं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

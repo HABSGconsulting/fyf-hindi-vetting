@@ -1,0 +1,39 @@
+{
+  "id": "chunav-halaqa",
+  "kind": "phrase",
+  "lemma": "चुनाव हलक़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निर्वाचन क्षेत्र",
+      "to": [
+        "निर्वाचन क्षेत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चुनाव हलक़ा बदल गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

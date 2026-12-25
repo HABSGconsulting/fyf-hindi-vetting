@@ -1,0 +1,34 @@
+{
+  "id": "tasadiq-karana",
+  "kind": "phrase",
+  "lemma": "तसदीक़ करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुष्टि करना",
+      "to": [
+        "पुष्टि करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक को पहचान की तसदीक़ करना होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दस्तावेज़ की तसदीक़ कराएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

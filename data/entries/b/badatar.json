@@ -1,0 +1,33 @@
+{
+  "id": "badatar",
+  "kind": "word",
+  "lemma": "बदतर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as और भी बुरा",
+      "to": [
+        "और भी बुरा",
+        "निकृष्टतर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर्ज़ से हालत बदतर हो गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "v1_conflict"
+    ]
+  }
+}

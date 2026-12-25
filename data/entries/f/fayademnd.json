@@ -1,0 +1,33 @@
+{
+  "id": "fayademnd",
+  "kind": "word",
+  "lemma": "फ़ायदेमंद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as लाभदायक",
+      "to": [
+        "लाभदायक",
+        "हितकर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह योजना फ़ायदेमंद है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "id": "tasadiq",
+  "kind": "word",
+  "lemma": "तसदीक़",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पुष्टि",
+      "to": [
+        "पुष्टि",
+        "सत्यापन"
+      ],
+      "not_within": [
+        "तसदीक़ करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दस्तावेज़ की तसदीक़ कराएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बैंक को पहचान की तसदीक़ करना होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

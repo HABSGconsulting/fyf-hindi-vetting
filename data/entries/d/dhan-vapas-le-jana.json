@@ -1,0 +1,69 @@
+{
+  "id": "dhan-vapas-le-jana",
+  "kind": "phrase",
+  "lemma": "धन वापस ले जाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "धन वापस ले जाना",
+    "x_nuslbv": "धन वापस ले जाने",
+    "hab_m": "धन वापस ले जाता",
+    "hab_f": "धन वापस ले जाती",
+    "hab_pl": "धन वापस ले जाते",
+    "past_m": "धन वापस ले गया",
+    "past_f": "धन वापस ले गई",
+    "past_pl": "धन वापस ले गए",
+    "x_dwosil": "धन वापस ले गईं",
+    "sub": "धन वापस ले जाएँ",
+    "imp_fam": "धन वापस ले जाओ",
+    "x_txbptz": "धन वापस ले जाएगा",
+    "x_nhbdoi": "धन वापस ले जाएगी",
+    "x_feygll": "धन वापस ले जाएँगे",
+    "x_iiuiyo": "धन वापस ले जाएँगी",
+    "x_nabzps": "धन वापस ले जाकर",
+    "x_ljvebf": "धन वापस ले जा",
+    "x_lzezif": "पूँजी वापस ले जाना",
+    "x_hzcfih": "पूँजी वापस ले जाने",
+    "x_bjreqs": "पूँजी वापस ले जाता",
+    "x_matpbl": "पूँजी वापस ले जाती",
+    "x_kvttpw": "पूँजी वापस ले जाते",
+    "x_sxsoud": "पूँजी वापस ले गया",
+    "x_tgvkjl": "पूँजी वापस ले गई",
+    "x_awmcmo": "पूँजी वापस ले गए",
+    "x_trskwe": "पूँजी वापस ले गईं",
+    "x_sgsfwu": "पूँजी वापस ले जाएँ",
+    "x_ehfdsv": "पूँजी वापस ले जाओ",
+    "x_hpvcfl": "पूँजी वापस ले जाएगा",
+    "x_egnqiq": "पूँजी वापस ले जाएगी",
+    "x_yioprr": "पूँजी वापस ले जाएँगे",
+    "x_hlwvef": "पूँजी वापस ले जाएँगी",
+    "x_dnggve": "पूँजी वापस ले जाकर",
+    "x_wzjhln": "पूँजी वापस ले जा"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as धन निकाल ले जाना",
+      "to": [
+        "धन निकाल ले जाना",
+        "धन पुनः ले जाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "निवेशक धन वापस ले जाते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "id": "maikro",
+  "kind": "word",
+  "lemma": "मैक्रो",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as समष्टि",
+      "to": [
+        "समष्टि",
+        "स्थूल"
+      ],
+      "english_gloss": {
+        "text": "Macro",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "मैक्रो आँकड़े देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

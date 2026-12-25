@@ -1,0 +1,32 @@
+{
+  "id": "muqabale",
+  "kind": "word",
+  "lemma": "मुक़ाबले",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as तुलना में",
+      "to": [
+        "तुलना में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ मुक़ाबले देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

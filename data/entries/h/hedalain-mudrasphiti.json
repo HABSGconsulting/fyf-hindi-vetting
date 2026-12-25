@@ -1,0 +1,39 @@
+{
+  "id": "hedalain-mudrasphiti",
+  "kind": "phrase",
+  "lemma": "हेडलाइन मुद्रास्फीति",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समग्र मुद्रास्फीति",
+      "to": [
+        "समग्र मुद्रास्फीति"
+      ],
+      "english_gloss": {
+        "text": "Headline Inflation",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "हेडलाइन मुद्रास्फीति में भोजन और ईंधन भी गिने जाते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

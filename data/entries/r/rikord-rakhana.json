@@ -1,0 +1,36 @@
+{
+  "id": "rikord-rakhana",
+  "kind": "phrase",
+  "lemma": "रिकॉर्ड रखना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अभिलेख रखना",
+      "to": [
+        "अभिलेख रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर भुगतान का रिकॉर्ड रखना चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "लेन-देन का रिकॉर्ड रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

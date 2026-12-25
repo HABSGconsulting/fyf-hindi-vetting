@@ -1,0 +1,39 @@
+{
+  "id": "daraj",
+  "kind": "word",
+  "lemma": "दराज",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as खिसकन-पेटिका",
+      "to": [
+        "खिसकन-पेटिका"
+      ],
+      "not_before": [
+        "उम्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पासबुक दराज में रखी है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ईश्वर उसकी उम्र दराज़ करे।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

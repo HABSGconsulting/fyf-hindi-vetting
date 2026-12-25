@@ -1,0 +1,33 @@
+{
+  "id": "chabi",
+  "kind": "word",
+  "lemma": "चाबी",
+  "origin": "portuguese",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कुंजी",
+      "to": [
+        "कुंजी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लॉकर की चाबी सँभालें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

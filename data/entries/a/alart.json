@@ -1,0 +1,45 @@
+{
+  "id": "alart",
+  "kind": "word",
+  "lemma": "अलर्ट",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चेतावनी",
+      "to": [
+        "चेतावनी",
+        "सूचना"
+      ],
+      "english_gloss": {
+        "text": "Alert",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "रहें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बैंक से अलर्ट आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ठगी से अलर्ट रहें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

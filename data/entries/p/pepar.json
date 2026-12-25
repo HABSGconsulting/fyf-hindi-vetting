@@ -1,0 +1,45 @@
+{
+  "id": "pepar",
+  "kind": "word",
+  "lemma": "पेपर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पत्र",
+      "to": [
+        "पत्र"
+      ],
+      "english_gloss": {
+        "text": "Paper",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "पेपर ट्रेडिंग",
+        "प्रश्न पेपर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पेपर सँभालकर रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पहले पेपर ट्रेडिंग करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

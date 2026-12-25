@@ -1,0 +1,38 @@
+{
+  "id": "oparetar",
+  "kind": "word",
+  "lemma": "ऑपरेटर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as परिचालक",
+      "to": [
+        "परिचालक"
+      ],
+      "english_gloss": {
+        "text": "Operator",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऑपरेटर से पुष्टि करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

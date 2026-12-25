@@ -1,0 +1,40 @@
+{
+  "id": "aitabar",
+  "kind": "word",
+  "lemma": "ऐतबार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विश्वास",
+      "to": [
+        "विश्वास",
+        "भरोसा"
+      ],
+      "not_within": [
+        "ऐतबार करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनजान संदेश पर ऐतबार न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अनजान पर ऐतबार करना ठीक नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

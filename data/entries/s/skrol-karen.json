@@ -1,0 +1,40 @@
+{
+  "id": "skrol-karen",
+  "kind": "phrase",
+  "lemma": "स्क्रॉल करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_jiyvke": "स्क्रॉल करें",
+    "x_yfaodf": "स्क्रॉल करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सरकाएँ",
+      "to": [
+        "सरकाएँ"
+      ],
+      "english_gloss": {
+        "text": "Scroll",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "नीचे स्क्रॉल करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

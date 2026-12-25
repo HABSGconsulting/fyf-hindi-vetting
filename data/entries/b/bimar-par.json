@@ -1,0 +1,34 @@
+{
+  "id": "bimar-par",
+  "kind": "phrase",
+  "lemma": "बीमार पड़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अस्वस्थ हो",
+      "to": [
+        "अस्वस्थ हो",
+        "रोगग्रस्त हो"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह अचानक बीमार पड़ गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह बीमार है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

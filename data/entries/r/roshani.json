@@ -1,0 +1,45 @@
+{
+  "id": "roshani",
+  "kind": "word",
+  "lemma": "रोशनी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रकाश",
+      "to": [
+        "प्रकाश",
+        "उजाला"
+      ],
+      "not_within": [
+        "पर रोशनी डालना",
+        "पर रोशनी डालता",
+        "पर रोशनी डालती",
+        "पर रोशनी डालते",
+        "पर रोशनी डालें"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कमरे में रोशनी कम है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह रिपोर्ट ऋण की स्थिति पर रोशनी डालती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

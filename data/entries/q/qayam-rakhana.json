@@ -1,0 +1,33 @@
+{
+  "id": "qayam-rakhana",
+  "kind": "phrase",
+  "lemma": "क़ायम रखना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बनाए रखना",
+      "to": [
+        "बनाए रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनुशासन क़ायम रखना होगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नियम आज भी क़ायम है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

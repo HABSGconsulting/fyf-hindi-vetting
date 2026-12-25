@@ -1,0 +1,40 @@
+{
+  "id": "dimag",
+  "kind": "word",
+  "lemma": "दिमाग",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मस्तिष्क",
+      "to": [
+        "मस्तिष्क",
+        "बुद्धि"
+      ],
+      "not_within": [
+        "दिमाग लगाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दिमाग शांत रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश में दिमाग लगाना पड़ता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

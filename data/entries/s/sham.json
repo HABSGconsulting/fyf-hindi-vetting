@@ -1,0 +1,46 @@
+{
+  "id": "sham",
+  "kind": "word",
+  "lemma": "शाम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संध्या",
+      "to": [
+        "संध्या",
+        "साँझ"
+      ],
+      "not_within": [
+        "शाम ढलना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शाम को हिसाब लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "शाम ढलना शुरू हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder"
+    ]
+  }
+}

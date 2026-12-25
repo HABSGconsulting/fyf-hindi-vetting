@@ -1,0 +1,41 @@
+{
+  "id": "saya",
+  "kind": "word",
+  "lemma": "साया",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as छाया",
+      "to": [
+        "छाया",
+        "आश्रय"
+      ],
+      "not_within": [
+        "साये में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर्ज़ का साया रहा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "परिवार कर्ज़ के साये में रहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

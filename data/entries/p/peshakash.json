@@ -1,0 +1,40 @@
+{
+  "id": "peshakash",
+  "kind": "word",
+  "lemma": "पेशकश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रस्ताव",
+      "to": [
+        "प्रस्ताव",
+        "अर्पण"
+      ],
+      "not_within": [
+        "पेशकश ठुकराना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी की पेशकश आकर्षक लगी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने पेशकश ठुकराना उचित समझा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

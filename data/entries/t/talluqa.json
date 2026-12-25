@@ -1,0 +1,38 @@
+{
+  "id": "talluqa",
+  "kind": "word",
+  "lemma": "ताल्लुक़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उपखंड",
+      "to": [
+        "उपखंड",
+        "राजस्व-क्षेत्र"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ताल्लुक़ा कार्यालय जाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  },
+  "forms_override": {
+    "pl_obl": null
+  }
+}

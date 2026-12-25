@@ -1,0 +1,32 @@
+{
+  "id": "aksar",
+  "kind": "word",
+  "lemma": "अक्सर",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as प्रायः",
+      "to": [
+        "प्रायः",
+        "बहुधा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लोग अक्सर देर से शुरू करते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

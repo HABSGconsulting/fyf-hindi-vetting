@@ -1,0 +1,45 @@
+{
+  "id": "munafa-kamana",
+  "kind": "phrase",
+  "lemma": "मुनाफ़ा कमाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "मुनाफ़ा कमाना",
+    "hab_m": "मुनाफ़ा कमाता",
+    "hab_f": "मुनाफ़ा कमाती",
+    "hab_pl": "मुनाफ़ा कमाते",
+    "past_m": "मुनाफ़ा कमाया",
+    "past_f": "मुनाफ़ा कमाई",
+    "past_pl": "मुनाफ़ा कमाए",
+    "sub": "मुनाफ़ा कमाएँ",
+    "imp_fam": "मुनाफ़ा कमाओ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लाभ कमाना",
+      "to": [
+        "लाभ कमाना",
+        "लाभ अर्जित करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी ने अच्छा मुनाफ़ा कमाया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुनाफ़ा घट गया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

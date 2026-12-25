@@ -1,0 +1,36 @@
+{
+  "id": "dastavez-lekhak",
+  "kind": "phrase",
+  "lemma": "दस्तावेज़ लेखक",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रलेख लेखक",
+      "to": [
+        "प्रलेख लेखक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दस्तावेज़ लेखक कचहरी के बाहर बैठता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "निवेश से पहले दस्तावेज़ पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "marz",
+  "kind": "word",
+  "lemma": "मर्ज़",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as रोग",
+      "to": [
+        "रोग",
+        "व्याधि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पुराने मर्ज़ का बीमा नहीं मिलता।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

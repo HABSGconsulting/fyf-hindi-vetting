@@ -1,0 +1,34 @@
+{
+  "id": "bari-tadad-men",
+  "kind": "phrase",
+  "lemma": "बड़ी तादाद में",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as बड़ी संख्या में",
+      "to": [
+        "बड़ी संख्या में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लोग बड़ी तादाद में पहुँचे।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आवेदकों की तादाद बढ़ी है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

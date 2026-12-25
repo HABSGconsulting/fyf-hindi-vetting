@@ -1,0 +1,32 @@
+{
+  "id": "haule",
+  "kind": "word",
+  "lemma": "हौले",
+  "origin": "indic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as धीरे",
+      "to": [
+        "धीरे"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ हौले देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

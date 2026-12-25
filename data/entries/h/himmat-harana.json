@@ -1,0 +1,33 @@
+{
+  "id": "himmat-harana",
+  "kind": "phrase",
+  "lemma": "हिम्मत हारना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as साहस खोना",
+      "to": [
+        "साहस खोना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घाटे से हिम्मत हारना ठीक नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "घाटा मानने की हिम्मत रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

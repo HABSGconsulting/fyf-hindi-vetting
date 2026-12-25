@@ -1,0 +1,46 @@
+{
+  "id": "derivetiv",
+  "kind": "word",
+  "lemma": "डेरिवेटिव",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्युत्पन्न अनुबंध",
+      "to": [
+        "व्युत्पन्न अनुबंध"
+      ],
+      "english_gloss": {
+        "text": "Derivative",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "डेरिवेटिव अनुबंध",
+        "डेरिवेटिव अनुबंधों"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "डेरिवेटिव जटिल होते हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "डेरिवेटिव अनुबंध जोखिम से भरा हो सकता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "bad-men",
+  "kind": "phrase",
+  "lemma": "बाद में",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as आगे चलकर",
+      "to": [
+        "आगे चलकर",
+        "तत्पश्चात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह शुल्क बाद में लगेगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

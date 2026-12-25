@@ -1,0 +1,49 @@
+{
+  "id": "bima-dalal",
+  "kind": "phrase",
+  "lemma": "बीमा दलाल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुरक्षा-अनुबंध अभिकर्ता",
+      "to": [
+        "सुरक्षा-अनुबंध अभिकर्ता"
+      ],
+      "english_gloss": {
+        "text": "Insurance Broker",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बीमा दलाल ने योजना बताई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दलाल शुल्क लेता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

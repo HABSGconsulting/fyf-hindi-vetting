@@ -1,0 +1,42 @@
+{
+  "id": "safaii-dena",
+  "kind": "phrase",
+  "lemma": "सफ़ाई देना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "सफ़ाई देना",
+    "hab_m": "सफ़ाई देता",
+    "hab_f": "सफ़ाई देती",
+    "hab_pl": "सफ़ाई देते",
+    "past_m": "सफ़ाई दिया",
+    "past_f": "सफ़ाई दी",
+    "past_pl": "सफ़ाई दिए",
+    "sub": "सफ़ाई दें",
+    "imp_fam": "सफ़ाई दो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as स्पष्टीकरण देना",
+      "to": [
+        "स्पष्टीकरण देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कंपनी ने घाटे पर सफ़ाई दी।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

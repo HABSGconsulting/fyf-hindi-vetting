@@ -1,0 +1,50 @@
+{
+  "id": "vapas-lautana-2",
+  "kind": "phrase",
+  "lemma": "वापस लौटाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "वापस लौटाना",
+    "x_doysba": "वापस लौटाने",
+    "hab_m": "वापस लौटाता",
+    "hab_f": "वापस लौटाती",
+    "hab_pl": "वापस लौटाते",
+    "past_m": "वापस लौटाया",
+    "past_f": "वापस लौटाई",
+    "past_pl": "वापस लौटाए",
+    "x_fqdswi": "वापस लौटाईं",
+    "sub": "वापस लौटाएँ",
+    "imp_fam": "वापस लौटाओ",
+    "x_pgufct": "वापस लौटाएगा",
+    "x_bibioj": "वापस लौटाएगी",
+    "x_ezhzyk": "वापस लौटाएँगे",
+    "x_kjxjum": "वापस लौटाएँगी",
+    "x_nrndte": "वापस लौटाकर"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as लौटाना",
+      "to": [
+        "लौटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "राशि वापस लौटाने का वचन है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

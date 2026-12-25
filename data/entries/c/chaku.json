@@ -1,0 +1,35 @@
+{
+  "id": "chaku",
+  "kind": "word",
+  "lemma": "चाकू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as छुरी",
+      "to": [
+        "छुरी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "चाकू तेज़ है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

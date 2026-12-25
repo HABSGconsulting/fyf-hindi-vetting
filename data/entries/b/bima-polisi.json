@@ -1,0 +1,40 @@
+{
+  "id": "bima-polisi",
+  "kind": "phrase",
+  "lemma": "बीमा पॉलिसी",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सुरक्षा-अनुबंध पत्र",
+      "to": [
+        "सुरक्षा-अनुबंध पत्र"
+      ],
+      "english_gloss": {
+        "text": "Insurance Policy",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "हर परिवार के पास बीमा पॉलिसी होनी चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

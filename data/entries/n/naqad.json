@@ -1,0 +1,39 @@
+{
+  "id": "naqad",
+  "kind": "word",
+  "lemma": "नक़द",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as रोकड़",
+      "to": [
+        "रोकड़"
+      ],
+      "not_within": [
+        "नक़द भुगतान",
+        "नक़द कराना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "₹2,000 नक़द रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "दुकान पर नक़द भुगतान करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

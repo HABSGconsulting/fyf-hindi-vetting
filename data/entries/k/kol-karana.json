@@ -1,0 +1,37 @@
+{
+  "id": "kol-karana",
+  "kind": "phrase",
+  "lemma": "कॉल करना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as दूरभाष करना",
+      "to": [
+        "दूरभाष करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सहायता के लिए कॉल करना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अनजान कॉल पर भरोसा न करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

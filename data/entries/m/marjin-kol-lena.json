@@ -1,0 +1,37 @@
+{
+  "id": "marjin-kol-lena",
+  "kind": "phrase",
+  "lemma": "मार्जिन कॉल लेना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अतिरिक्त अग्रिम-धन भरना",
+      "to": [
+        "अतिरिक्त अग्रिम-धन भरना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने मार्जिन कॉल लेना टाल दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "अनजान कॉल पर भरोसा न करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

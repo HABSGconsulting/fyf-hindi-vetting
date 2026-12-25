@@ -1,0 +1,32 @@
+{
+  "id": "mazalum",
+  "kind": "word",
+  "lemma": "मज़लूम",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पीड़ित",
+      "to": [
+        "पीड़ित",
+        "सताया हुआ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मज़लूम को न्याय मिलना चाहिए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

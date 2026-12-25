@@ -1,0 +1,38 @@
+{
+  "id": "tanahaii",
+  "kind": "word",
+  "lemma": "तनहाई",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "तनहाइयाँ"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as एकांत",
+      "to": [
+        "एकांत",
+        "अकेलापन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह तनहाई में लिखता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

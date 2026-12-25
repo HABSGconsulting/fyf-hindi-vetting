@@ -1,0 +1,33 @@
+{
+  "id": "yaqin-dilana",
+  "kind": "phrase",
+  "lemma": "यक़ीन दिलाना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as विश्वास दिलाना",
+      "to": [
+        "विश्वास दिलाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "एजेंट यक़ीन दिलाना चाहता था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुझे यक़ीन है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

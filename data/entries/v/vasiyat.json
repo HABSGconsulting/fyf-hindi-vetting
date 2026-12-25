@@ -1,0 +1,42 @@
+{
+  "id": "vasiyat",
+  "kind": "word",
+  "lemma": "वसीयत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as इच्छापत्र",
+      "to": [
+        "इच्छापत्र",
+        "रिक्थ-पत्र"
+      ],
+      "not_within": [
+        "वसीयत लिखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वसीयत समय पर लिखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "समय रहते वसीयत लिखना अच्छा है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

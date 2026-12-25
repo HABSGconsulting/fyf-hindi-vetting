@@ -1,0 +1,39 @@
+{
+  "id": "shikar",
+  "kind": "word",
+  "lemma": "शिकार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आखेट",
+      "to": [
+        "आखेट"
+      ],
+      "not_within": [
+        "का शिकार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "राजा शिकार पर गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वह ठगी का शिकार हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

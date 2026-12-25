@@ -1,0 +1,32 @@
+{
+  "id": "laparavah",
+  "kind": "word",
+  "lemma": "लापरवाह",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as असावधान",
+      "to": [
+        "असावधान",
+        "अचेत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "लापरवाह निवेशक हानि उठाता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

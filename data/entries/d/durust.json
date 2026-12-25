@@ -1,0 +1,32 @@
+{
+  "id": "durust",
+  "kind": "word",
+  "lemma": "दुरुस्त",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as ठीक",
+      "to": [
+        "ठीक",
+        "शुद्ध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हिसाब दुरुस्त है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

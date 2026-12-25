@@ -1,0 +1,37 @@
+{
+  "id": "giraftar",
+  "kind": "word",
+  "lemma": "गिरफ़्तार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as बंदी",
+      "to": [
+        "बंदी"
+      ],
+      "not_within": [
+        "गिरफ़्तार करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ठग गिरफ़्तार हुआ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पुलिस ने ठग को गिरफ़्तार करना चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

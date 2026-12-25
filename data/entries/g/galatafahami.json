@@ -1,0 +1,35 @@
+{
+  "id": "galatafahami",
+  "kind": "word",
+  "lemma": "ग़लतफ़हमी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as भ्रांति",
+      "to": [
+        "भ्रांति",
+        "भ्रम"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "शर्तें न पढ़ने से ग़लतफ़हमी होती है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

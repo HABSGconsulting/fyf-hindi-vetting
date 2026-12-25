@@ -1,0 +1,31 @@
+{
+  "id": "arzoo",
+  "kind": "word",
+  "lemma": "आरज़ू",
+  "origin": "persian",
+  "paradigm": "u_shortening",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "wish",
+      "pos": "noun",
+      "meaning": "wish",
+      "to": [
+        "अभिलाषा",
+        "इच्छा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसकी आरज़ुओं का अंत नहीं।",
+      "sense": "wish"
+    }
+  ],
+  "counterexamples": [
+    "उसकी अभिलाषाओं का अंत नहीं।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

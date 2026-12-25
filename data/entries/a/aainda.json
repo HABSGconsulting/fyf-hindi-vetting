@@ -1,0 +1,37 @@
+{
+  "id": "aainda",
+  "kind": "word",
+  "lemma": "आइंदा",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as आगे से",
+      "to": [
+        "आगे से",
+        "भविष्य में"
+      ],
+      "not_within": [
+        "आइंदा से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आइंदा ऐसी भूल न हो।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आइंदा से समय पर आएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

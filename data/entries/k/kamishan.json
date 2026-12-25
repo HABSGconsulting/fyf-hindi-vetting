@@ -1,0 +1,54 @@
+{
+  "id": "kamishan",
+  "kind": "word",
+  "lemma": "कमीशन",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "variants": [
+    "कमीशन्स"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आढ़त",
+      "to": [
+        "आढ़त"
+      ],
+      "english_gloss": {
+        "text": "Commission",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "वेतन कमीशन",
+        "चुनाव कमीशन",
+        "वित्त कमीशन",
+        "विधि कमीशन",
+        "महिला कमीशन",
+        "योजना कमीशन"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "बिक्री पर कमीशन कटता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "वेतन कमीशन की रिपोर्ट आई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "gov_check",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

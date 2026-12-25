@@ -1,0 +1,37 @@
+{
+  "id": "zinda-lash",
+  "kind": "phrase",
+  "lemma": "ज़िंदा लाश",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as चलता-फिरता शव",
+      "to": [
+        "चलता-फिरता शव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह थककर ज़िंदा लाश बन गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "नदी से एक लाश निकाली गई।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

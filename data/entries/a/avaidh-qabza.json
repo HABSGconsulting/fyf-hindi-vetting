@@ -1,0 +1,36 @@
+{
+  "id": "avaidh-qabza",
+  "kind": "phrase",
+  "lemma": "अवैध क़ब्ज़ा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अवैध आधिपत्य",
+      "to": [
+        "अवैध आधिपत्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भूमि पर अवैध क़ब्ज़ा हटाया गया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मकान पर बैंक का क़ब्ज़ा हुआ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

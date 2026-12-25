@@ -1,0 +1,31 @@
+{
+  "id": "kamatar-pratiphal",
+  "kind": "phrase",
+  "lemma": "कमतर प्रतिफल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as न्यूनतर प्रतिफल",
+      "to": [
+        "न्यूनतर प्रतिफल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इस निधि ने कमतर प्रतिफल दिया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

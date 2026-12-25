@@ -1,0 +1,40 @@
+{
+  "id": "intazam",
+  "kind": "word",
+  "lemma": "इंतज़ाम",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as प्रबंध",
+      "to": [
+        "प्रबंध",
+        "व्यवस्था"
+      ],
+      "not_within": [
+        "इंतज़ाम करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपात राशि का इंतज़ाम पहले से हो।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपात धन का इंतज़ाम करना पहले आता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

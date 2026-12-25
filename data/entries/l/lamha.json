@@ -1,0 +1,40 @@
+{
+  "id": "lamha",
+  "kind": "word",
+  "lemma": "लम्हा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "लमहा"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as क्षण",
+      "to": [
+        "क्षण",
+        "पल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह ख़ुशी का लम्हा था।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

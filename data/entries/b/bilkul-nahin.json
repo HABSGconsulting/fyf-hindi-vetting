@@ -1,0 +1,32 @@
+{
+  "id": "bilkul-nahin",
+  "kind": "phrase",
+  "lemma": "बिल्कुल नहीं",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as कदापि नहीं",
+      "to": [
+        "कदापि नहीं"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुझे यह शर्त बिल्कुल नहीं भाती।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

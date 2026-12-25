@@ -1,0 +1,45 @@
+{
+  "id": "qarz-lena",
+  "kind": "phrase",
+  "lemma": "क़र्ज़ लेना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "क़र्ज़ लेना",
+    "hab_m": "क़र्ज़ लेता",
+    "hab_f": "क़र्ज़ लेती",
+    "hab_pl": "क़र्ज़ लेते",
+    "past_m": "क़र्ज़ लिया",
+    "past_f": "क़र्ज़ ली",
+    "past_pl": "क़र्ज़ लिए",
+    "sub": "क़र्ज़ लें",
+    "imp_fam": "क़र्ज़ लो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as ऋण लेना",
+      "to": [
+        "ऋण लेना",
+        "उधार लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "घर के लिए क़र्ज़ लेना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "महँगा क़र्ज़ पहले चुकाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

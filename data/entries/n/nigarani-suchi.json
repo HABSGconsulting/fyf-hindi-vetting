@@ -1,0 +1,39 @@
+{
+  "id": "nigarani-suchi",
+  "kind": "phrase",
+  "lemma": "निगरानी सूची",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as पर्यवेक्षण सूची",
+      "to": [
+        "पर्यवेक्षण सूची"
+      ],
+      "english_gloss": {
+        "text": "Watchlist",
+        "rule": "rare_hindi"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंश को निगरानी सूची में रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "खातों की निगरानी रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

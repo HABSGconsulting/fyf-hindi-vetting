@@ -1,0 +1,39 @@
+{
+  "id": "halafanama",
+  "kind": "word",
+  "lemma": "हलफ़नामा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शपथ-पत्र",
+      "to": [
+        "शपथ-पत्र"
+      ],
+      "not_within": [
+        "हलफ़नामा देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हलफ़नामा जमा करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आवेदक को हलफ़नामा देना होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

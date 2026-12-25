@@ -1,0 +1,37 @@
+{
+  "id": "sada",
+  "kind": "word",
+  "lemma": "सादा",
+  "origin": "persian",
+  "paradigm": "adj_marked",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as सरल",
+      "to": [
+        "सरल",
+        "साधारण"
+      ],
+      "not_after": [
+        "भोजन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "सादा नियम अपनाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "सादा भोजन करें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

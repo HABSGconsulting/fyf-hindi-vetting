@@ -1,0 +1,37 @@
+{
+  "id": "zabani",
+  "kind": "word",
+  "lemma": "ज़बानी",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as मौखिक",
+      "to": [
+        "मौखिक",
+        "कंठस्थ"
+      ],
+      "not_within": [
+        "ज़बानी याद"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "केवल ज़बानी वादे पर धन न दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसे पूरी कविता ज़बानी याद है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

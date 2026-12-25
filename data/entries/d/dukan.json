@@ -1,0 +1,37 @@
+{
+  "id": "dukan",
+  "kind": "word",
+  "lemma": "दुकान",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as हट्टी",
+      "to": [
+        "हट्टी",
+        "विक्रय-केंद्र",
+        "पण्यशाला"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मोहल्ले की दुकान पर उधार चलता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

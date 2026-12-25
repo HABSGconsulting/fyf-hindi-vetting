@@ -1,0 +1,34 @@
+{
+  "id": "quvvat",
+  "kind": "word",
+  "lemma": "क़ुव्वत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शक्ति",
+      "to": [
+        "शक्ति",
+        "बल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसमें सच कहने की क़ुव्वत है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

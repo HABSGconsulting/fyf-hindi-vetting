@@ -1,0 +1,39 @@
+{
+  "id": "kam-hona",
+  "kind": "phrase",
+  "lemma": "कम होना",
+  "origin": "mixed",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "कम होना",
+    "inf_obl": "कम होने",
+    "hab_m": "कम होता",
+    "hab_f": "कम होती",
+    "hab_pl": "कम होते",
+    "past_m": "कम हुआ",
+    "past_f": "कम हुई",
+    "past_pl": "कम हुए"
+  },
+  "senses": [
+    {
+      "id": "decrease",
+      "pos": "verb",
+      "meaning": "to become less",
+      "to": [
+        "घटना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जोखिम कम हुआ।",
+      "sense": "decrease"
+    }
+  ],
+  "counterexamples": [
+    "कम जोखिम वाली योजना चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

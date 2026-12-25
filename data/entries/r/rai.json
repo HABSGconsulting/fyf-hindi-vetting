@@ -1,0 +1,30 @@
+{
+  "id": "rai",
+  "kind": "word",
+  "lemma": "राय",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "opinion",
+      "pos": "noun",
+      "meaning": "opinion",
+      "to": [
+        "मत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "विशेषज्ञ की राय लें।",
+      "sense": "opinion"
+    }
+  ],
+  "counterexamples": [
+    "राय बहादुर की उपाधि मिली।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

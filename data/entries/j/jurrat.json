@@ -1,0 +1,36 @@
+{
+  "id": "jurrat",
+  "kind": "word",
+  "lemma": "जुर्रत",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as साहस",
+      "to": [
+        "साहस",
+        "धृष्टता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "झूठ बोलने की जुर्रत न करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

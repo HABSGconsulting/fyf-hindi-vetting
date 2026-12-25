@@ -1,0 +1,42 @@
+{
+  "id": "smol",
+  "kind": "word",
+  "lemma": "स्मॉल",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as लघु",
+      "to": [
+        "लघु",
+        "छोटा"
+      ],
+      "english_gloss": {
+        "text": "Small",
+        "rule": "english_term"
+      },
+      "not_within": [
+        "स्मॉल कैप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "स्मॉल बचत योजनाएँ सुरक्षित हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "स्मॉल कैप निधि चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

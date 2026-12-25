@@ -1,0 +1,32 @@
+{
+  "id": "saf-inakar",
+  "kind": "phrase",
+  "lemma": "साफ़ इनकार",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as स्पष्ट अस्वीकार",
+      "to": [
+        "स्पष्ट अस्वीकार"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ साफ़ इनकार देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

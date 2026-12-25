@@ -1,0 +1,50 @@
+{
+  "id": "badal-jana",
+  "kind": "phrase",
+  "lemma": "बदल जाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "बदल जाना",
+    "x_nsgwbh": "बदल जाने",
+    "hab_m": "बदल जाता",
+    "hab_f": "बदल जाती",
+    "hab_pl": "बदल जाते",
+    "past_m": "बदल गया",
+    "past_f": "बदल गई",
+    "past_pl": "बदल गए",
+    "x_embjym": "बदल गईं",
+    "sub": "बदल जाएँ",
+    "imp_fam": "बदल जाओ",
+    "x_olerct": "बदल जाएगा",
+    "x_xdpvmb": "बदल जाएगी",
+    "x_bbvyec": "बदल जाएँगे",
+    "x_olkdam": "बदल जाएँगी"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as परिवर्तित हो जाना",
+      "to": [
+        "परिवर्तित हो जाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ब्याज दर बदल गई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "awaiting_ruling",
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

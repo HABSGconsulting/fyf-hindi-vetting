@@ -1,0 +1,34 @@
+{
+  "id": "dhanavapasi",
+  "kind": "word",
+  "lemma": "धनवापसी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "refund",
+      "to": [
+        "प्रतिदाय",
+        "प्रतिदान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ धनवापसी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified"
+    ]
+  }
+}

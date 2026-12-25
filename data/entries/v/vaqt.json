@@ -1,0 +1,40 @@
+{
+  "id": "vaqt",
+  "kind": "word",
+  "lemma": "वक़्त",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as समय",
+      "to": [
+        "समय",
+        "काल"
+      ],
+      "not_within": [
+        "वक़्त पर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वक़्त बदल चुका है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "किश्त वक़्त पर भरें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

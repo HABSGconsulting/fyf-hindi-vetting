@@ -1,0 +1,46 @@
+{
+  "id": "aadat-dalana",
+  "kind": "phrase",
+  "lemma": "आदत डालना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "आदत डालना",
+    "hab_m": "आदत डालता",
+    "hab_f": "आदत डालती",
+    "hab_pl": "आदत डालते",
+    "past_m": "आदत डाला",
+    "past_f": "आदत डाली",
+    "past_pl": "आदत डाले",
+    "sub": "आदत डालें",
+    "imp_fam": "आदत डालो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as बान डालना",
+      "to": [
+        "बान डालना",
+        "अभ्यास करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत की आदत डालें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बुरी आदत छोड़ें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

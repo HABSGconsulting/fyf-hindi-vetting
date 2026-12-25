@@ -1,0 +1,37 @@
+{
+  "id": "thimaitik",
+  "kind": "word",
+  "lemma": "थीमैटिक",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as विषय-आधारित",
+      "to": [
+        "विषय-आधारित",
+        "विषयगत"
+      ],
+      "english_gloss": {
+        "text": "Thematic",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "थीमैटिक निधि में जोखिम अधिक है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

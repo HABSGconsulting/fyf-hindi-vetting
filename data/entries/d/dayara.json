@@ -1,0 +1,42 @@
+{
+  "id": "dayara",
+  "kind": "word",
+  "lemma": "दायरा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सीमा",
+      "to": [
+        "सीमा",
+        "परिधि"
+      ],
+      "not_within": [
+        "के दायरे में",
+        "के दायरे से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर का दायरा बढ़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह आय कर के दायरे में आती है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

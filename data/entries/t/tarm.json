@@ -1,0 +1,49 @@
+{
+  "id": "tarm",
+  "kind": "word",
+  "lemma": "टर्म",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as अवधि",
+      "to": [
+        "अवधि",
+        "काल"
+      ],
+      "english_gloss": {
+        "text": "Term",
+        "rule": "english_term"
+      },
+      "not_after": [
+        "इंश्योरेंसों",
+        "इंश्योरेंस"
+      ],
+      "not_within": [
+        "टर्म लोन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण का टर्म पाँच साल है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "टर्म इंश्योरेंस सस्ता होता है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "keep_as_is_lifted",
+      "meaning_placeholder"
+    ]
+  }
+}

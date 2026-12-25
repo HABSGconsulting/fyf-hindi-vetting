@@ -1,0 +1,32 @@
+{
+  "id": "muqarrar",
+  "kind": "word",
+  "lemma": "मुक़र्रर",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निर्धारित",
+      "to": [
+        "निर्धारित",
+        "नियत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान की मुक़र्रर तिथि निकट है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

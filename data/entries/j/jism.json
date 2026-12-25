@@ -1,0 +1,35 @@
+{
+  "id": "jism",
+  "kind": "word",
+  "lemma": "जिस्म",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as शरीर",
+      "to": [
+        "शरीर",
+        "देह"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "जिस्म को आराम दें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

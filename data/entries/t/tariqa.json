@@ -1,0 +1,31 @@
+{
+  "id": "tariqa",
+  "kind": "word",
+  "lemma": "तरीक़ा",
+  "origin": "arabic",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "method",
+      "pos": "noun",
+      "meaning": "method",
+      "to": [
+        "ढंग",
+        "विधि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बचत का सरल तरीक़ा अपनाएँ।",
+      "sense": "method"
+    }
+  ],
+  "counterexamples": [
+    "बचत की सरल विधि अपनाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

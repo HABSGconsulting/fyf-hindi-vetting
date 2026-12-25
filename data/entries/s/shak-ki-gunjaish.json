@@ -1,0 +1,42 @@
+{
+  "id": "shak-ki-gunjaish",
+  "kind": "phrase",
+  "lemma": "शक की गुंजाइश",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as संदेह की संभावना",
+      "to": [
+        "संदेह की संभावना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "इसमें शक की गुंजाइश नहीं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "मुझे उस पर शक है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

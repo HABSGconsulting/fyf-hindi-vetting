@@ -1,0 +1,43 @@
+{
+  "id": "shart-lagana",
+  "kind": "phrase",
+  "lemma": "शर्त लगाना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "शर्त लगाना",
+    "hab_m": "शर्त लगाता",
+    "hab_f": "शर्त लगाती",
+    "hab_pl": "शर्त लगाते",
+    "past_m": "शर्त लगाया",
+    "past_f": "शर्त लगाई",
+    "past_pl": "शर्त लगाए",
+    "sub": "शर्त लगाएँ",
+    "imp_fam": "शर्त लगाओ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दाँव लगाना",
+      "to": [
+        "दाँव लगाना",
+        "होड़ करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाज़ार गिरने पर शर्त लगाना जोखिम भरा है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

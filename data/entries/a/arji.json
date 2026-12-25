@@ -1,0 +1,40 @@
+{
+  "id": "arji",
+  "kind": "word",
+  "lemma": "अर्जी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as आवेदन-पत्र",
+      "to": [
+        "आवेदन-पत्र",
+        "प्रार्थना-पत्र"
+      ],
+      "not_within": [
+        "अर्जी देना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अर्जी जमा करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "ऋण के लिए अर्जी देना होगा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

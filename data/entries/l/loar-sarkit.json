@@ -1,0 +1,39 @@
+{
+  "id": "loar-sarkit",
+  "kind": "phrase",
+  "lemma": "लोअर सर्किट",
+  "origin": "english",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निचली मूल्य-सीमा",
+      "to": [
+        "निचली मूल्य-सीमा"
+      ],
+      "english_gloss": {
+        "text": "Lower Circuit",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "अंश में लोअर सर्किट लगा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

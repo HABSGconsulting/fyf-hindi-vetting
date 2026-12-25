@@ -1,0 +1,37 @@
+{
+  "id": "ofalain",
+  "kind": "word",
+  "lemma": "ऑफ़लाइन",
+  "origin": "english",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अंतर्जाल के बिना",
+      "to": [
+        "अंतर्जाल के बिना"
+      ],
+      "english_gloss": {
+        "text": "Offline",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "भुगतान ऑफ़लाइन भी होता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "keep_as_is_lifted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

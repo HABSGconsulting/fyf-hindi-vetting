@@ -1,0 +1,32 @@
+{
+  "id": "bataur-adhyaksh",
+  "kind": "phrase",
+  "lemma": "बतौर अध्यक्ष",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as अध्यक्ष के रूप में",
+      "to": [
+        "अध्यक्ष के रूप में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह बतौर अध्यक्ष आए।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

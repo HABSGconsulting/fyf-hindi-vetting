@@ -1,0 +1,33 @@
+{
+  "id": "naqad-karana",
+  "kind": "phrase",
+  "lemma": "नक़द कराना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as भुनाना",
+      "to": [
+        "भुनाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "धनादेश को नक़द कराना पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "₹2,000 नक़द रखें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

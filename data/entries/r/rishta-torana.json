@@ -1,0 +1,33 @@
+{
+  "id": "rishta-torana",
+  "kind": "phrase",
+  "lemma": "रिश्ता तोड़ना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as संबंध तोड़ना",
+      "to": [
+        "संबंध तोड़ना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर्ज़ पर रिश्ता तोड़ना महँगा पड़ा।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "पैसे से रिश्ता समझें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "riset-karen",
+  "kind": "phrase",
+  "lemma": "रीसेट करें",
+  "origin": "english",
+  "paradigm": "invariable",
+  "forms_override": {
+    "x_vlrjtj": "रीसेट करें",
+    "x_ayvjfc": "रीसेट करना"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as पुनः निर्धारित करें",
+      "to": [
+        "पुनः निर्धारित करें"
+      ],
+      "english_gloss": {
+        "text": "Reset",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "examples": [
+    {
+      "text": "पासवर्ड रीसेट करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "javabi",
+  "kind": "word",
+  "lemma": "जवाबी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as उत्तर-रूप",
+      "to": [
+        "उत्तर-रूप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ जवाबी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "meaning_placeholder"
+    ]
+  }
+}

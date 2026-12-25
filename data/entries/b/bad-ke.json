@@ -1,0 +1,49 @@
+{
+  "id": "bad-ke",
+  "kind": "phrase",
+  "lemma": "बाद के",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "variants": [
+    "बाद की",
+    "बाद का"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as आगे के",
+      "to": [
+        "आगे के"
+      ],
+      "not_before": [
+        "के",
+        "इसके",
+        "उसके",
+        "जिसके",
+        "इनके",
+        "उनके",
+        "आपके",
+        "हमारे",
+        "मेरे"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाद के अध्याय कठिन हैं।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "भुगतान के बाद रसीद लें।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

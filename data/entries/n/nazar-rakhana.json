@@ -1,0 +1,44 @@
+{
+  "id": "nazar-rakhana",
+  "kind": "phrase",
+  "lemma": "नज़र रखना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "नज़र रखना",
+    "hab_m": "नज़र रखता",
+    "hab_f": "नज़र रखती",
+    "hab_pl": "नज़र रखते",
+    "past_m": "नज़र रखा",
+    "past_f": "नज़र रखी",
+    "past_pl": "नज़र रखे",
+    "sub": "नज़र रखें",
+    "imp_fam": "नज़र रखो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as दृष्टि रखना",
+      "to": [
+        "दृष्टि रखना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अपने खर्च पर नज़र रखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "विवरण में नया शुल्क नज़र आया।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

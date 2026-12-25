@@ -1,0 +1,34 @@
+{
+  "id": "ke-mamale-men",
+  "kind": "phrase",
+  "lemma": "के मामले में",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as के विषय में",
+      "to": [
+        "के विषय में",
+        "के संबंध में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कर के मामले में जानकार से पूछें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "यह पैसे का मामला है।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "zimmedari",
+  "kind": "word",
+  "lemma": "ज़िम्मेदारी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as उत्तरदायित्व",
+      "to": [
+        "उत्तरदायित्व",
+        "दायित्व"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "परिवार की ज़िम्मेदारी निभाएँ।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

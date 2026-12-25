@@ -1,0 +1,47 @@
+{
+  "id": "bima-karana",
+  "kind": "phrase",
+  "lemma": "बीमा कराना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "बीमा कराना",
+    "hab_m": "बीमा कराता",
+    "hab_f": "बीमा कराती",
+    "hab_pl": "बीमा कराते",
+    "past_m": "बीमा कराया",
+    "past_f": "बीमा कराई",
+    "past_pl": "बीमा कराए",
+    "sub": "बीमा कराएँ",
+    "imp_fam": "बीमा कराओ"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as सुरक्षा-अनुबंध कराना",
+      "to": [
+        "सुरक्षा-अनुबंध कराना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "हर वाहन का बीमा कराना अनिवार्य है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "बीमा समय पर नया कराएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

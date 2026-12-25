@@ -1,0 +1,33 @@
+{
+  "id": "intazam-karana",
+  "kind": "phrase",
+  "lemma": "इंतज़ाम करना",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as प्रबंध करना",
+      "to": [
+        "प्रबंध करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपात धन का इंतज़ाम करना पहले आता है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "आपात राशि का इंतज़ाम पहले से हो।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

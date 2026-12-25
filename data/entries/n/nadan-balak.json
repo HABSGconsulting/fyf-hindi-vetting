@@ -1,0 +1,31 @@
+{
+  "id": "nadan-balak",
+  "kind": "phrase",
+  "lemma": "नादान बालक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as अबोध बालक",
+      "to": [
+        "अबोध बालक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ नादान बालक देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

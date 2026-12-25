@@ -1,0 +1,56 @@
+{
+  "id": "mohar",
+  "kind": "word",
+  "lemma": "मोहर",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as मुद्रा",
+      "to": [
+        "मुद्रा",
+        "राजमुद्रा"
+      ],
+      "not_within": [
+        "मोहर लगाना",
+        "मुहर लगाना",
+        "मोहर लगाता",
+        "मुहर लगाता",
+        "मोहर लगाती",
+        "मुहर लगाती",
+        "मोहर लगाते",
+        "मुहर लगाते",
+        "मोहर लगाया",
+        "मुहर लगाया",
+        "मोहर लगाई",
+        "मुहर लगाई",
+        "मोहर लगाए",
+        "मुहर लगाए",
+        "मोहर लगाएँ",
+        "मुहर लगाएँ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दस्तावेज़ पर सरकारी मोहर है।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "रसीद पर मोहर लगाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

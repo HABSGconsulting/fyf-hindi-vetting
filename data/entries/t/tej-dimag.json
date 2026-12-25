@@ -1,0 +1,38 @@
+{
+  "id": "tej-dimag",
+  "kind": "phrase",
+  "lemma": "तेज दिमाग",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "protected_senses": [
+    {
+      "meaning": "an Indic word is spelled the same"
+    }
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as कुशाग्र बुद्धि",
+      "to": [
+        "कुशाग्र बुद्धि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसका तेज दिमाग काम आया।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "गिरावट तेज रही।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "adhir",
+  "kind": "word",
+  "lemma": "अधीर",
+  "origin": "indic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "stiff": true,
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as व्याकुल",
+      "to": [
+        "व्याकुल"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ अधीर देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "from_register",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

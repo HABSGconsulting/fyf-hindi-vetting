@@ -1,0 +1,44 @@
+{
+  "id": "istemal-karana",
+  "kind": "phrase",
+  "lemma": "इस्तेमाल करना",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "इस्तेमाल करना",
+    "hab_m": "इस्तेमाल करता",
+    "hab_f": "इस्तेमाल करती",
+    "hab_pl": "इस्तेमाल करते",
+    "past_m": "इस्तेमाल किया",
+    "past_pl": "इस्तेमाल किए",
+    "sub": "इस्तेमाल करें",
+    "imp_fam": "इस्तेमाल करो"
+  },
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "verb",
+      "meaning": "verb, as उपयोग करना",
+      "to": [
+        "उपयोग करना",
+        "काम में लेना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आपात निधि का इस्तेमाल करें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "क्रेडिट का इस्तेमाल बढ़ा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}

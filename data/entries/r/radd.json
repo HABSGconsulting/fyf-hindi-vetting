@@ -1,0 +1,37 @@
+{
+  "id": "radd",
+  "kind": "word",
+  "lemma": "रद्द",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as निरस्त",
+      "to": [
+        "निरस्त",
+        "अमान्य"
+      ],
+      "not_within": [
+        "रद्द करना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पॉलिसी रद्द हुई।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [
+    "उसने पॉलिसी रद्द करना चाहा।"
+  ],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder"
+    ]
+  }
+}
