@@ -1,0 +1,36 @@
+{
+  "id": "samany-dilivari",
+  "kind": "phrase",
+  "lemma": "सामान्य डिलीवरी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as सामान्य प्रसव",
+      "to": [
+        "सामान्य प्रसव"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ सामान्य डिलीवरी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

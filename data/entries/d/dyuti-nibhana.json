@@ -1,0 +1,40 @@
+{
+  "id": "dyuti-nibhana",
+  "kind": "phrase",
+  "lemma": "ड्यूटी निभाना",
+  "origin": "english",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "variants": [
+    "ड्यूटी निभाई"
+  ],
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कर्तव्य निभाना",
+      "to": [
+        "कर्तव्य निभाना"
+      ]
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ ड्यूटी निभाना देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

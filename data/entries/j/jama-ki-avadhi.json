@@ -1,0 +1,34 @@
+{
+  "id": "jama-ki-avadhi",
+  "kind": "phrase",
+  "lemma": "जमा की अवधि",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as निक्षेप की अवधि",
+      "to": [
+        "निक्षेप की अवधि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ जमा की अवधि देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

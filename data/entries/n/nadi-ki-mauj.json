@@ -5,9 +5,6 @@
   "origin": "persian",
   "paradigm": "m_unmarked",
   "gender": "m",
-  "variants": [
-    "सागर की मौज"
-  ],
   "senses": [
     {
       "id": "s1",
@@ -20,7 +17,7 @@
   ],
   "examples": [
     {
-      "text": "सागर की मौज किनारे से टकराई।",
+      "text": "यहाँ नदी की मौज देखें।",
       "sense": "s1"
     }
   ],

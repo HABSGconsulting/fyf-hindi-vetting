@@ -35,6 +35,7 @@
   "review": {
     "status": "unreviewed",
     "flags": [
+      "awaiting_ruling",
       "converted",
       "gender_change",
       "gender_guessed",

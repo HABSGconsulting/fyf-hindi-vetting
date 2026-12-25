@@ -1,0 +1,32 @@
+{
+  "id": "hamare-bad",
+  "kind": "phrase",
+  "lemma": "हमारे बाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as हमारे पश्चात",
+      "to": [
+        "हमारे पश्चात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ हमारे बाद देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

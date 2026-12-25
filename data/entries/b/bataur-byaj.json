@@ -1,27 +1,22 @@
 {
-  "id": "dil-se",
+  "id": "bataur-byaj",
   "kind": "phrase",
-  "lemma": "दिल से",
+  "lemma": "बतौर ब्याज",
   "origin": "persian",
   "paradigm": "invariable",
-  "protected_senses": [
-    {
-      "meaning": "an Indic word is spelled the same"
-    }
-  ],
   "senses": [
     {
       "id": "s1",
-      "pos": "adverb",
-      "meaning": "adverb, as हृदय से",
+      "pos": "conjunction",
+      "meaning": "conjunction, as ब्याज के रूप में",
       "to": [
-        "हृदय से"
+        "ब्याज के रूप में"
       ]
     }
   ],
   "examples": [
     {
-      "text": "हम आपका दिल से स्वागत करते हैं।",
+      "text": "यहाँ बतौर ब्याज देखें।",
       "sense": "s1"
     }
   ],

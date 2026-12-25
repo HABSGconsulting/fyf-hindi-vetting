@@ -41,6 +41,7 @@
   "review": {
     "status": "unreviewed",
     "flags": [
+      "awaiting_ruling",
       "converted",
       "meaning_placeholder",
       "needs_review"

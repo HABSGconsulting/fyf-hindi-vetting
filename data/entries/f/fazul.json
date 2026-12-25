@@ -1,0 +1,32 @@
+{
+  "id": "fazul",
+  "kind": "word",
+  "lemma": "फ़ज़ूल",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as व्यर्थ",
+      "to": [
+        "व्यर्थ"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ फ़ज़ूल देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "origin_unverified"
+    ]
+  }
+}

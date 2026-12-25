@@ -1,0 +1,40 @@
+{
+  "id": "taiks-ritarn",
+  "kind": "phrase",
+  "lemma": "टैक्स रिटर्न",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as कर विवरणी",
+      "to": [
+        "कर विवरणी"
+      ],
+      "english_gloss": {
+        "text": "Tax Return",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ टैक्स रिटर्न देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder"
+    ]
+  }
+}

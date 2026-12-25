@@ -29,6 +29,7 @@
   "review": {
     "status": "unreviewed",
     "flags": [
+      "awaiting_ruling",
       "converted",
       "gender_unverified",
       "meaning_placeholder",

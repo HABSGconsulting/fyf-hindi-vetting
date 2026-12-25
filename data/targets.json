@@ -430,10 +430,6 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
-  "अधिकोष खाता": {
-    "paradigm": "m_marked",
-    "gender": "m"
-  },
   "अधिग्रहण": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -640,6 +636,9 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "अनुमान तक": {
+    "paradigm": "invariable"
+  },
   "अनुमान भी": {
     "paradigm": "f_i",
     "gender": "f"
@@ -806,6 +805,9 @@
   },
   "अबोध बच्चा": {
     "paradigm": "adj_marked"
+  },
+  "अबोध बालक": {
+    "paradigm": "invariable"
   },
   "अभाव": {
     "paradigm": "m_unmarked",
@@ -1179,9 +1181,6 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
-  "अहित करना": {
-    "paradigm": "invariable"
-  },
   "आँकड़े": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -1430,6 +1429,9 @@
     "paradigm": "invariable"
   },
   "आप": {
+    "paradigm": "invariable"
+  },
+  "आपके पश्चात": {
     "paradigm": "invariable"
   },
   "आपत्ति": {
@@ -1719,6 +1721,10 @@
     "paradigm": "f_i",
     "gender": "f"
   },
+  "आश्वस्ति थी": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
   "आश्वस्ति हुई": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -1807,6 +1813,9 @@
   "इत्यादि": {
     "paradigm": "invariable"
   },
+  "इनके पश्चात": {
+    "paradigm": "invariable"
+  },
   "इस आधार पर": {
     "paradigm": "invariable",
     "forms_override": {
@@ -1818,6 +1827,9 @@
   "इस बीच": {
     "paradigm": "m_unmarked",
     "gender": "m"
+  },
+  "इस संबंध में": {
+    "paradigm": "invariable"
   },
   "इस समय": {
     "paradigm": "invariable"
@@ -2026,6 +2038,9 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "उदाहरण के रूप में": {
+    "paradigm": "invariable"
+  },
   "उदाहरण के लिए": {
     "paradigm": "invariable"
   },
@@ -2069,6 +2084,9 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "उनके पश्चात": {
+    "paradigm": "invariable"
+  },
   "उन्नति": {
     "paradigm": "f_i",
     "gender": "f"
@@ -2107,6 +2125,10 @@
   "उपज": {
     "paradigm": "f_unmarked",
     "gender": "f"
+  },
+  "उपज सुरक्षा-अनुबंध": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
   },
   "उपज सुरक्षा-अनुबंध कराना": {
     "paradigm": "m_marked",
@@ -2225,6 +2247,12 @@
   "उष्ण": {
     "paradigm": "invariable"
   },
+  "उस संबंध में": {
+    "paradigm": "invariable"
+  },
+  "उसके पश्चात": {
+    "paradigm": "invariable"
+  },
   "उसी दिन का व्यापार": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -2323,8 +2351,7 @@
       "hab_f": "एकत्र करती",
       "hab_pl": "एकत्र करते",
       "x_tqteqz": "एकत्र कर",
-      "imp_fam": "एकत्र करो",
-      "past_f": "एकत्र की"
+      "imp_fam": "एकत्र करो"
     }
   },
   "एकमुश्त राशि": {
@@ -2421,6 +2448,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "कठिनाइयाँ": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "कठिनाई": {
     "paradigm": "f_i",
     "gender": "f"
@@ -2510,12 +2541,20 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "कर विवरणी": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
   "कर-बचत हेतु हानि अथवा लाभ अंकित करना": {
     "paradigm": "m_marked",
     "gender": "m"
   },
   "कर्तव्य": {
     "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "कर्तव्य निभाना": {
+    "paradigm": "m_marked",
     "gender": "m"
   },
   "कर्मचारी": {
@@ -2691,6 +2730,9 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "किसके पश्चात": {
+    "paradigm": "invariable"
+  },
   "किसान": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -2714,6 +2756,9 @@
     "paradigm": "invariable"
   },
   "की परिधि में": {
+    "paradigm": "invariable"
+  },
+  "की परिधि से": {
     "paradigm": "invariable"
   },
   "की भाँति": {
@@ -3094,20 +3139,6 @@
     "paradigm": "f_i",
     "gender": "f"
   },
-  "क्षति पहुँचाना": {
-    "paradigm": "invariable",
-    "forms_override": {
-      "inf": "क्षति पहुँचाना",
-      "hab_m": "क्षति पहुँचाता",
-      "hab_f": "क्षति पहुँचाती",
-      "hab_pl": "क्षति पहुँचाते",
-      "past_m": "क्षति पहुँचाया",
-      "past_f": "क्षति पहुँचाई",
-      "past_pl": "क्षति पहुँचाए",
-      "sub": "क्षति पहुँचाएँ",
-      "imp_fam": "क्षति पहुँचाओ"
-    }
-  },
   "क्षतिग्रस्त होना": {
     "paradigm": "invariable"
   },
@@ -3320,6 +3351,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "गाँव का हाट": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "गिनती": {
     "paradigm": "f_i",
     "gender": "f"
@@ -3451,6 +3486,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "घर का रेखाचित्र": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "घाटा भरना": {
     "paradigm": "m_marked",
     "gender": "m"
@@ -3547,6 +3586,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "चमत्कार कर": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "चयनित": {
     "paradigm": "invariable"
   },
@@ -3560,6 +3603,10 @@
   },
   "चल पड़ा": {
     "paradigm": "adj_marked"
+  },
+  "चल प्रतिफल": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
   },
   "चलचित्र": {
     "paradigm": "m_unmarked",
@@ -3899,6 +3946,18 @@
   "जन्मजात": {
     "paradigm": "invariable"
   },
+  "जर्जर घर": {
+    "paradigm": "invariable"
+  },
+  "जर्जर भवन": {
+    "paradigm": "invariable"
+  },
+  "जर्जर सड़क": {
+    "paradigm": "invariable"
+  },
+  "जर्जर सेतु": {
+    "paradigm": "invariable"
+  },
   "जर्जर स्थिति": {
     "paradigm": "invariable"
   },
@@ -3962,8 +4021,15 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "जिसके पश्चात": {
+    "paradigm": "invariable"
+  },
   "जिससे": {
     "paradigm": "invariable"
+  },
+  "जीएसटी विवरणी": {
+    "paradigm": "f_i",
+    "gender": "f"
   },
   "जीत": {
     "paradigm": "m_unmarked",
@@ -4347,6 +4413,9 @@
   "तुच्छ": {
     "paradigm": "invariable"
   },
+  "तुम्हारे पश्चात": {
+    "paradigm": "invariable"
+  },
   "तुरंत": {
     "paradigm": "invariable"
   },
@@ -4400,6 +4469,9 @@
   "थैली": {
     "paradigm": "f_i",
     "gender": "f"
+  },
+  "थोड़ा समय": {
+    "paradigm": "invariable"
   },
   "थोड़ा सा": {
     "paradigm": "adj_marked",
@@ -5138,6 +5210,18 @@
   "निक्षेप करना": {
     "paradigm": "invariable"
   },
+  "निक्षेप की अवधि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "निक्षेप की दर": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "निक्षेप की राशि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
   "निक्षेप की सीमा": {
     "paradigm": "f_unmarked",
     "gender": "f"
@@ -5151,6 +5235,9 @@
     "gender": "m"
   },
   "नित्य": {
+    "paradigm": "invariable"
+  },
+  "निदेशक के रूप में": {
     "paradigm": "invariable"
   },
   "निधन": {
@@ -5202,6 +5289,15 @@
     "paradigm": "invariable"
   },
   "नियत": {
+    "paradigm": "invariable"
+  },
+  "नियत आय": {
+    "paradigm": "invariable"
+  },
+  "नियत तिथि": {
+    "paradigm": "invariable"
+  },
+  "नियत लागत": {
     "paradigm": "invariable"
   },
   "नियत शुल्क": {
@@ -5371,6 +5467,10 @@
   "निर्मित वस्तु": {
     "paradigm": "invariable"
   },
+  "निर्वाचन आयोग": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "निर्वाचन क्षेत्र": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -5442,6 +5542,10 @@
       "imp_fam": "निश्चित करो"
     }
   },
+  "निश्चित व्यय के भीतर": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "निषिद्ध": {
     "paradigm": "invariable"
   },
@@ -5484,6 +5588,10 @@
     "paradigm": "invariable"
   },
   "नेतृत्व सँभाला": {
+    "paradigm": "m_marked",
+    "gender": "m"
+  },
+  "नेतृत्व सौंपा": {
     "paradigm": "m_marked",
     "gender": "m"
   },
@@ -5595,6 +5703,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "पच": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "पचाना": {
     "paradigm": "m_marked",
     "gender": "m"
@@ -5631,6 +5743,14 @@
     "gender": "m"
   },
   "पटाखों का प्रदर्शन": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "पटाखों का प्रदर्शन देखा": {
+    "paradigm": "m_marked",
+    "gender": "m"
+  },
+  "पटाखों का प्रदर्शन हुआ": {
     "paradigm": "m_unmarked",
     "gender": "m"
   },
@@ -6577,6 +6697,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "पूर्ति हो": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "पूर्व": {
     "paradigm": "invariable"
   },
@@ -6607,6 +6731,10 @@
   },
   "पैदल सैनिक": {
     "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "पैसे की लिप्सा": {
+    "paradigm": "m_marked",
     "gender": "m"
   },
   "पोत": {
@@ -6759,6 +6887,9 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "प्रतिनिधि के रूप में": {
+    "paradigm": "invariable"
+  },
   "प्रतिपुष्टि": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -6766,6 +6897,9 @@
   "प्रतिफल": {
     "paradigm": "m_unmarked",
     "gender": "m"
+  },
+  "प्रतिफलस्वरूप": {
+    "paradigm": "invariable"
   },
   "प्रतिबंध": {
     "paradigm": "m_unmarked",
@@ -6839,18 +6973,7 @@
     "gender": "f"
   },
   "प्रतीक्षा करना": {
-    "paradigm": "invariable",
-    "forms_override": {
-      "inf": "प्रतीक्षा करना",
-      "hab_m": "प्रतीक्षा करता",
-      "hab_f": "प्रतीक्षा करती",
-      "hab_pl": "प्रतीक्षा करते",
-      "past_m": "प्रतीक्षा किया",
-      "past_f": "प्रतीक्षा की",
-      "past_pl": "प्रतीक्षा किए",
-      "sub": "प्रतीक्षा करें",
-      "imp_fam": "प्रतीक्षा करो"
-    }
+    "paradigm": "invariable"
   },
   "प्रतीक्षा-सूची में": {
     "paradigm": "invariable"
@@ -6923,6 +7046,10 @@
     "gender": "m"
   },
   "प्रभार सँभाला": {
+    "paradigm": "m_marked",
+    "gender": "m"
+  },
+  "प्रभार सौंपा": {
     "paradigm": "m_marked",
     "gender": "m"
   },
@@ -7368,6 +7495,10 @@
     "paradigm": "f_i",
     "gender": "f"
   },
+  "बही मूल्य": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "बहुत": {
     "paradigm": "invariable"
   },
@@ -7377,6 +7508,13 @@
   "बहुत ऊँचा होना": {
     "paradigm": "m_marked",
     "gender": "m"
+  },
+  "बहुत ताप": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "बहुत थोड़ा": {
+    "paradigm": "invariable"
   },
   "बहुत रात गए": {
     "paradigm": "invariable"
@@ -7398,9 +7536,6 @@
     "paradigm": "f_unmarked",
     "gender": "f"
   },
-  "बाट जोहना": {
-    "paradigm": "invariable"
-  },
   "बाढ़": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -7418,6 +7553,10 @@
     "gender": "m"
   },
   "बातचीत": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "बातचीत का चरण": {
     "paradigm": "m_unmarked",
     "gender": "m"
   },
@@ -7499,6 +7638,9 @@
   "बुरा": {
     "paradigm": "adj_marked"
   },
+  "बुरे ढंग से": {
+    "paradigm": "invariable"
+  },
   "बुलबुला": {
     "paradigm": "m_marked",
     "gender": "m"
@@ -7535,6 +7677,9 @@
   "ब्याज": {
     "paradigm": "m_unmarked",
     "gender": "m"
+  },
+  "ब्याज के रूप में": {
+    "paradigm": "invariable"
   },
   "ब्याज दर": {
     "paradigm": "f_unmarked",
@@ -7725,6 +7870,10 @@
   },
   "भार उठाना": {
     "paradigm": "invariable"
+  },
+  "भार ढुलाई": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
   },
   "भार-गाड़ी": {
     "paradigm": "f_i",
@@ -7921,6 +8070,10 @@
     "paradigm": "f_i",
     "gender": "f"
   },
+  "मछली हाट": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "मत": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -8010,6 +8163,10 @@
   "महामंत्री": {
     "paradigm": "f_i",
     "gender": "f"
+  },
+  "महिला आयोग": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
   },
   "महोदय": {
     "paradigm": "m_unmarked",
@@ -8211,6 +8368,9 @@
   "में परिवर्तन": {
     "paradigm": "invariable"
   },
+  "मेरे पश्चात": {
+    "paradigm": "invariable"
+  },
   "मैल": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -8289,6 +8449,10 @@
     "paradigm": "m_marked",
     "gender": "m"
   },
+  "यह निश्चित नहीं": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "यातायात": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -8338,6 +8502,10 @@
     "paradigm": "f_unmarked",
     "gender": "f"
   },
+  "योजना आयोग": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "रक्त": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -8383,6 +8551,10 @@
   "राजकोष विपत्र": {
     "paradigm": "m_unmarked",
     "gender": "m"
+  },
+  "राजकोषीय नीति": {
+    "paradigm": "f_i",
+    "gender": "f"
   },
   "राजमुद्रा": {
     "paradigm": "m_marked",
@@ -8567,6 +8739,12 @@
     "paradigm": "f_i",
     "gender": "f"
   },
+  "रोगी को": {
+    "paradigm": "invariable"
+  },
+  "रोगी ने": {
+    "paradigm": "invariable"
+  },
   "रोचक": {
     "paradigm": "invariable"
   },
@@ -8644,20 +8822,6 @@
   "लाभ अर्जित करना": {
     "paradigm": "invariable"
   },
-  "लाभ उठाना": {
-    "paradigm": "invariable",
-    "forms_override": {
-      "inf": "लाभ उठाना",
-      "hab_m": "लाभ उठाता",
-      "hab_f": "लाभ उठाती",
-      "hab_pl": "लाभ उठाते",
-      "past_m": "लाभ उठाया",
-      "past_f": "लाभ उठाई",
-      "past_pl": "लाभ उठाए",
-      "sub": "लाभ उठाएँ",
-      "imp_fam": "लाभ उठाओ"
-    }
-  },
   "लाभ कमाना": {
     "paradigm": "invariable",
     "forms_override": {
@@ -8678,6 +8842,10 @@
   },
   "लाभ का अवसर छोड़": {
     "paradigm": "invariable"
+  },
+  "लाभ की लिप्सा": {
+    "paradigm": "m_marked",
+    "gender": "m"
   },
   "लाभ बेचने और हानि थामने की प्रवृत्ति": {
     "paradigm": "f_i",
@@ -9055,6 +9223,10 @@
   },
   "वाद लड़ना": {
     "paradigm": "invariable"
+  },
+  "वाद-प्रकरणों": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
   },
   "वाद-विवाद": {
     "paradigm": "m_unmarked",
@@ -9657,6 +9829,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "व्यसन मुक्ति": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
   "व्यस्त": {
     "paradigm": "invariable"
   },
@@ -9696,6 +9872,9 @@
     "gender": "m"
   },
   "व्यावसायिक": {
+    "paradigm": "invariable"
+  },
+  "व्यावसायिक वर्ष": {
     "paradigm": "invariable"
   },
   "व्यावसायिक वातावरण": {
@@ -9801,9 +9980,17 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "शाक का हाट": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "शाक मंडी": {
     "paradigm": "f_i",
     "gender": "f"
+  },
+  "शाक हाट": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
   },
   "शालीनता": {
     "paradigm": "f_unmarked",
@@ -9904,6 +10091,9 @@
   "शुल्क": {
     "paradigm": "m_unmarked",
     "gender": "m"
+  },
+  "शुल्क के रूप में": {
+    "paradigm": "invariable"
   },
   "शुल्क-नाका": {
     "paradigm": "m_marked",
@@ -10069,9 +10259,6 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
-  "संदेह करना": {
-    "paradigm": "invariable"
-  },
   "संदेह की संभावना": {
     "paradigm": "m_marked",
     "gender": "m"
@@ -10173,6 +10360,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "सकल-अंतर": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "सक्रिय होना": {
     "paradigm": "invariable",
     "forms_override": {
@@ -10240,6 +10431,10 @@
     "paradigm": "f_unmarked",
     "gender": "f"
   },
+  "सत्ता की लिप्सा": {
+    "paradigm": "m_marked",
+    "gender": "m"
+  },
   "सत्यनिष्ठ": {
     "paradigm": "invariable"
   },
@@ -10250,6 +10445,9 @@
   "सत्यापन": {
     "paradigm": "m_unmarked",
     "gender": "m"
+  },
+  "सदस्य के रूप में": {
+    "paradigm": "invariable"
   },
   "सदस्यता छोड़ें": {
     "paradigm": "invariable",
@@ -10408,7 +10606,15 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "समापन भाव": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "समापन मूल्य": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "समापन से समापन": {
     "paradigm": "m_unmarked",
     "gender": "m"
   },
@@ -10583,20 +10789,6 @@
     "paradigm": "f_unmarked",
     "gender": "f"
   },
-  "सहायता करना": {
-    "paradigm": "invariable",
-    "forms_override": {
-      "inf": "सहायता करना",
-      "hab_m": "सहायता करता",
-      "hab_f": "सहायता करती",
-      "hab_pl": "सहायता करते",
-      "past_m": "सहायता किया",
-      "past_f": "सहायता की",
-      "past_pl": "सहायता किए",
-      "sub": "सहायता करें",
-      "imp_fam": "सहायता करो"
-    }
-  },
   "सहायता-पटल": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -10642,6 +10834,10 @@
   "साखी": {
     "paradigm": "f_i",
     "gender": "f"
+  },
+  "सागर की लहर": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
   },
   "साझा": {
     "paradigm": "adj_marked"
@@ -10714,6 +10910,10 @@
     "paradigm": "invariable"
   },
   "सामान्य आय-व्ययक": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "सामान्य प्रसव": {
     "paradigm": "m_unmarked",
     "gender": "m"
   },
@@ -11084,6 +11284,9 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
+  "स्थानांतरण पर": {
+    "paradigm": "invariable"
+  },
   "स्थानीय": {
     "paradigm": "invariable"
   },
@@ -11100,6 +11303,9 @@
   "स्थिति": {
     "paradigm": "m_unmarked",
     "gender": "m"
+  },
+  "स्थिति जर्जर": {
+    "paradigm": "invariable"
   },
   "स्थिर": {
     "paradigm": "invariable"
@@ -11120,6 +11326,9 @@
     "gender": "m"
   },
   "स्पष्ट": {
+    "paradigm": "invariable"
+  },
+  "स्पष्ट अस्वीकार": {
     "paradigm": "invariable"
   },
   "स्पष्ट अस्वीकार किया": {
@@ -11291,6 +11500,10 @@
       "imp_fam": "स्वीकार करो"
     }
   },
+  "स्वीकारोक्ति": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
   "स्वीकार्य": {
     "paradigm": "invariable"
   },
@@ -11351,6 +11564,9 @@
     "paradigm": "m_marked",
     "gender": "m"
   },
+  "हमारे पश्चात": {
+    "paradigm": "invariable"
+  },
   "हर पग पर": {
     "paradigm": "invariable"
   },
@@ -11395,9 +11611,6 @@
   "हाट": {
     "paradigm": "m_unmarked",
     "gender": "m"
-  },
-  "हाथ बँटाना": {
-    "paradigm": "invariable"
   },
   "हाथ से किया जाने वाला": {
     "paradigm": "adj_marked"
@@ -11469,9 +11682,6 @@
   "हृदय": {
     "paradigm": "m_unmarked",
     "gender": "m"
-  },
-  "हृदय से": {
-    "paradigm": "invariable"
   },
   "हृदयाघात": {
     "paradigm": "m_unmarked",

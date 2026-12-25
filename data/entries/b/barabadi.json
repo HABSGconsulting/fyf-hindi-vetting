@@ -1,0 +1,38 @@
+{
+  "id": "barabadi",
+  "kind": "word",
+  "lemma": "बरबादी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as विनाश",
+      "to": [
+        "विनाश"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बरबादी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "inflection_gap",
+      "meaning_placeholder",
+      "needs_review",
+      "origin_unverified"
+    ]
+  }
+}

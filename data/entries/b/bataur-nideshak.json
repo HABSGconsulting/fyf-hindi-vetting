@@ -1,0 +1,32 @@
+{
+  "id": "bataur-nideshak",
+  "kind": "phrase",
+  "lemma": "बतौर निदेशक",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as निदेशक के रूप में",
+      "to": [
+        "निदेशक के रूप में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बतौर निदेशक देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

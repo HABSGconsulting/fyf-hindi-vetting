@@ -5,9 +5,6 @@
   "origin": "english",
   "paradigm": "m_unmarked",
   "gender": "m",
-  "variants": [
-    "इसकी गारंटी नहीं"
-  ],
   "senses": [
     {
       "id": "s1",
@@ -21,7 +18,7 @@
   "gov_glossary_note": "pending_manual_check",
   "examples": [
     {
-      "text": "कल वर्षा होगी, इसकी गारंटी नहीं।",
+      "text": "यहाँ कोई गारंटी नहीं देखें।",
       "sense": "s1"
     }
   ],

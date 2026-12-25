@@ -1,0 +1,32 @@
+{
+  "id": "usake-bad",
+  "kind": "phrase",
+  "lemma": "उसके बाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as उसके पश्चात",
+      "to": [
+        "उसके पश्चात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ उसके बाद देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

@@ -5,9 +5,6 @@
   "origin": "english",
   "paradigm": "m_unmarked",
   "gender": "m",
-  "variants": [
-    "सामान्य डिलीवरी"
-  ],
   "senses": [
     {
       "id": "s1",
@@ -20,7 +17,7 @@
   ],
   "examples": [
     {
-      "text": "अस्पताल में सामान्य डिलीवरी हुई।",
+      "text": "यहाँ डिलीवरी के बाद माँ देखें।",
       "sense": "s1"
     }
   ],

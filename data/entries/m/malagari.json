@@ -5,9 +5,6 @@
   "origin": "arabic",
   "paradigm": "f_i",
   "gender": "f",
-  "variants": [
-    "माल ढुलाई"
-  ],
   "protected_senses": [
     {
       "meaning": "an Indic word is spelled the same"
@@ -26,7 +23,7 @@
   ],
   "examples": [
     {
-      "text": "माल ढुलाई महँगी हुई।",
+      "text": "यहाँ मालगाड़ी देखें।",
       "sense": "s1"
     }
   ],

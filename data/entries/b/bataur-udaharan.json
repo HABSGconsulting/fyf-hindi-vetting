@@ -1,0 +1,32 @@
+{
+  "id": "bataur-udaharan",
+  "kind": "phrase",
+  "lemma": "बतौर उदाहरण",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "conjunction",
+      "meaning": "conjunction, as उदाहरण के रूप में",
+      "to": [
+        "उदाहरण के रूप में"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बतौर उदाहरण देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

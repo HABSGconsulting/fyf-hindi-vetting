@@ -5,9 +5,6 @@
   "origin": "arabic",
   "paradigm": "m_unmarked",
   "gender": "m",
-  "variants": [
-    "इक़बालिया बयान"
-  ],
   "senses": [
     {
       "id": "s1",
@@ -20,7 +17,7 @@
   ],
   "examples": [
     {
-      "text": "आरोपी का इक़बालिया बयान अदालत में पढ़ा गया।",
+      "text": "यहाँ इक़बाल-ए-जुर्म देखें।",
       "sense": "s1"
     }
   ],

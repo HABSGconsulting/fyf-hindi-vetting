@@ -1,0 +1,35 @@
+{
+  "id": "qabiliyat-2",
+  "kind": "word",
+  "lemma": "क़ाबिलीयत",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as योग्यता",
+      "to": [
+        "योग्यता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ क़ाबिलीयत देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

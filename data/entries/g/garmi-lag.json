@@ -5,9 +5,6 @@
   "origin": "persian",
   "paradigm": "m_unmarked",
   "gender": "m",
-  "variants": [
-    "बहुत गर्मी"
-  ],
   "senses": [
     {
       "id": "s1",
@@ -20,7 +17,7 @@
   ],
   "examples": [
     {
-      "text": "आज दोपहर बहुत गर्मी है।",
+      "text": "यहाँ गर्मी लग देखें।",
       "sense": "s1"
     }
   ],

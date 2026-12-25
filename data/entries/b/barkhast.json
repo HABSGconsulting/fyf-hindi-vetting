@@ -1,0 +1,61 @@
+{
+  "id": "barkhast",
+  "kind": "word",
+  "lemma": "बर्ख़ास्त",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adjective",
+      "meaning": "adjective, as पदच्युत",
+      "to": [
+        "पदच्युत"
+      ],
+      "not_earlier": [
+        "याचिका",
+        "अपील",
+        "मुक़दमा",
+        "वाद",
+        "अर्ज़ी",
+        "आवेदन"
+      ]
+    },
+    {
+      "id": "s2",
+      "pos": "adjective",
+      "meaning": "adjective, as निरस्त",
+      "to": [
+        "निरस्त"
+      ],
+      "earlier": [
+        "याचिका",
+        "अपील",
+        "मुक़दमा",
+        "वाद",
+        "अर्ज़ी",
+        "आवेदन"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बर्ख़ास्त देखें।",
+      "sense": "s1"
+    },
+    {
+      "text": "याचिका यहाँ बर्ख़ास्त देखें।",
+      "sense": "s2"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "multi_sense",
+      "origin_unverified"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "badale-men",
+  "kind": "phrase",
+  "lemma": "बदले में",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as प्रतिफलस्वरूप",
+      "to": [
+        "प्रतिफलस्वरूप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बदले में देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

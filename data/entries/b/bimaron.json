@@ -5,10 +5,6 @@
   "origin": "persian",
   "paradigm": "m_unmarked",
   "gender": "m",
-  "variants": [
-    "बीमार को",
-    "बीमार ने"
-  ],
   "senses": [
     {
       "id": "s1",
@@ -21,7 +17,7 @@
   ],
   "examples": [
     {
-      "text": "बीमार को दवा दें।",
+      "text": "यहाँ बीमारों देखें।",
       "sense": "s1"
     }
   ],

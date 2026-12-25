@@ -1,0 +1,46 @@
+{
+  "id": "muqadamon",
+  "kind": "word",
+  "lemma": "मुक़दमों",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as वाद-प्रकरणों",
+      "to": [
+        "वाद-प्रकरणों"
+      ],
+      "not_within": [
+        "मुक़दमा दायर करना",
+        "मुक़दमा लड़ना"
+      ],
+      "not_earlier": [
+        "हत्या",
+        "चोरी",
+        "आपराधिक",
+        "फ़ौजदारी",
+        "पुलिस",
+        "धोखाधड़ी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ मुक़दमों देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder"
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "bahut-garmi",
+  "kind": "phrase",
+  "lemma": "बहुत गर्मी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as बहुत ताप",
+      "to": [
+        "बहुत ताप"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बहुत गर्मी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_change",
+      "gender_guessed",
+      "gender_unverified",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

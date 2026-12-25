@@ -1,41 +1,43 @@
 {
-  "id": "baink-khata",
+  "id": "ansh-primiyam",
   "kind": "phrase",
-  "lemma": "बैंक खाता",
+  "lemma": "अंश प्रीमियम",
   "origin": "english",
-  "paradigm": "m_marked",
+  "paradigm": "m_unmarked",
   "gender": "m",
   "senses": [
     {
       "id": "s1",
       "pos": "noun",
-      "meaning": "noun, as अधिकोष खाता",
+      "meaning": "noun, as अधिमूल्य",
       "to": [
-        "अधिकोष खाता"
+        "अधिमूल्य"
       ],
       "english_gloss": {
-        "text": "Bank Account",
+        "text": "Share Premium",
         "rule": "english_term"
-      }
+      },
+      "not_after": [
+        "पर"
+      ]
     }
   ],
   "gov_glossary_note": "pending_manual_check",
   "examples": [
     {
-      "text": "बैंक खाता खोलें।",
+      "text": "यहाँ अंश प्रीमियम देखें।",
       "sense": "s1"
     }
   ],
-  "counterexamples": [
-    "बैंक में खाता खोलें।"
-  ],
+  "counterexamples": [],
   "review": {
     "status": "unreviewed",
     "flags": [
       "converted",
       "gender_unverified",
       "gov_check",
-      "meaning_placeholder"
+      "meaning_placeholder",
+      "needs_review"
     ]
   }
 }

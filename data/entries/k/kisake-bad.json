@@ -1,0 +1,32 @@
+{
+  "id": "kisake-bad",
+  "kind": "phrase",
+  "lemma": "किसके बाद",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "postposition",
+      "meaning": "postposition, as किसके पश्चात",
+      "to": [
+        "किसके पश्चात"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ किसके बाद देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

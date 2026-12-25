@@ -1,0 +1,32 @@
+{
+  "id": "buri-tarah-se",
+  "kind": "phrase",
+  "lemma": "बुरी तरह से",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "adverb",
+      "meaning": "adverb, as बुरे ढंग से",
+      "to": [
+        "बुरे ढंग से"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यहाँ बुरी तरह से देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}

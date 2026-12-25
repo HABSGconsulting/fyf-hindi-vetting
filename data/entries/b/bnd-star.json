@@ -5,10 +5,6 @@
   "origin": "persian",
   "paradigm": "m_unmarked",
   "gender": "m",
-  "variants": [
-    "बंद भाव",
-    "बंद से बंद"
-  ],
   "senses": [
     {
       "id": "s1",
@@ -21,7 +17,7 @@
   ],
   "examples": [
     {
-      "text": "अंश का बंद भाव देखें।",
+      "text": "यहाँ बंद स्तर देखें।",
       "sense": "s1"
     }
   ],
@@ -33,7 +29,6 @@
     "flags": [
       "converted",
       "gender_unverified",
-      "keep_as_is_lifted",
       "meaning_placeholder",
       "needs_review"
     ]

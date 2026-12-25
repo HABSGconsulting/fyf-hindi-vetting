@@ -1,0 +1,41 @@
+{
+  "id": "rajakoshiy-polisi",
+  "kind": "phrase",
+  "lemma": "राजकोषीय पॉलिसी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "s1",
+      "pos": "noun",
+      "meaning": "noun, as राजकोषीय नीति",
+      "to": [
+        "राजकोषीय नीति"
+      ],
+      "english_gloss": {
+        "text": "Fiscal Policy",
+        "rule": "english_term"
+      }
+    }
+  ],
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यहाँ राजकोषीय पॉलिसी देखें।",
+      "sense": "s1"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "converted",
+      "gender_guessed",
+      "gender_unverified",
+      "gov_check",
+      "meaning_placeholder",
+      "needs_review"
+    ]
+  }
+}
