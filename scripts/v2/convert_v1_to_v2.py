@@ -490,7 +490,7 @@ class Builder:
         if any(p["stiff"] for p in group):
             entry["origin"] = "indic"
             if source in tables.GOLDEN_CLEAN:
-                self.report.add("stiff word of 1.x switched off: the golden set calls it clean (needs your ruling)", source)
+                self.report.add("stiff word of 1.x switched off: ruled pure Hindi", source)
             else:
                 entry["stiff"] = True
 

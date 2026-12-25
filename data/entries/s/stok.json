@@ -1,0 +1,53 @@
+{
+  "id": "stok",
+  "kind": "word",
+  "lemma": "स्टॉक",
+  "variants": [
+    "स्टॉक्स"
+  ],
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "equity",
+      "pos": "noun",
+      "meaning": "shares of a company",
+      "to": [
+        "अंश",
+        "अंश-पत्र"
+      ]
+    },
+    {
+      "id": "inventory",
+      "pos": "noun",
+      "meaning": "goods held in store",
+      "to": [
+        "भंडार"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Stock",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "उसने दो स्टॉक लिए।",
+      "sense": "equity"
+    },
+    {
+      "text": "गोदाम में स्टॉक कम है।",
+      "sense": "inventory"
+    }
+  ],
+  "counterexamples": [],
+  "review": {
+    "status": "unreviewed",
+    "flags": [
+      "gov_check",
+      "multi_sense"
+    ]
+  }
+}

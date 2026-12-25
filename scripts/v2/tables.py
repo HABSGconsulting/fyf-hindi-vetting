@@ -51,7 +51,7 @@ ENGLISH_PLURALS = frozenset("""स्टॉक लोन रिटर्न ड�
 INDIC_DRAFTS = frozenset("बही-खाता".split())
 # The frozen golden set expects the noun entry on these, not the drafted verb phrase.
 LEFT_TO_SEEDS = frozenset(["इंतज़ार करें"])
-# 1.x calls these stiff; tests/golden_v2.json (the later ruling) says they must not be flagged.
+# 1.x calls these stiff; the maintainer ruled them pure Hindi (2026-12-25), so they are never flagged.
 GOLDEN_CLEAN = frozenset("परंतु अपितु संज्ञानात्मक विवेकपूर्ण".split())
 
 # Draft sentences reworded because a private repository happens to use the same words.

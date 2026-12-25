@@ -27,7 +27,6 @@
     "status": "unreviewed",
     "flags": [
       "converted",
-      "gender_guessed",
       "gender_unverified",
       "meaning_placeholder"
     ]

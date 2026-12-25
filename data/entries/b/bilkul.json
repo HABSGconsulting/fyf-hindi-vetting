@@ -8,10 +8,10 @@
     {
       "id": "s1",
       "pos": "adverb",
-      "meaning": "adverb, as पूर्ण रूप से",
+      "meaning": "completely; entirely",
       "to": [
-        "पूर्ण रूप से",
-        "पूर्णतया"
+        "पूर्णतः",
+        "पूर्ण रूप से"
       ],
       "not_within": [
         "बिल्कुल नहीं"
@@ -28,11 +28,6 @@
     "मुझे बिल्कुल नहीं पता।"
   ],
   "review": {
-    "status": "unreviewed",
-    "flags": [
-      "converted",
-      "meaning_placeholder",
-      "v1_conflict"
-    ]
+    "status": "unreviewed"
   }
 }

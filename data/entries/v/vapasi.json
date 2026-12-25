@@ -7,11 +7,60 @@
   "gender": "f",
   "senses": [
     {
-      "id": "s1",
+      "id": "return",
       "pos": "noun",
-      "meaning": "noun, as प्रतिदान",
+      "meaning": "investment return",
       "to": [
-        "प्रतिदान"
+        "प्रतिफल"
+      ],
+      "before": [
+        "वार्षिक",
+        "औसत",
+        "अनुमानित"
+      ],
+      "not_within": [
+        "धन वापसी",
+        "निवेश पर वापसी",
+        "पर वापसी",
+        "सामान्य स्तर पर वापसी",
+        "स्तर पर वापसी का",
+        "स्तर पर वापसी की",
+        "स्तर पर वापसी के"
+      ]
+    },
+    {
+      "id": "withdrawal",
+      "pos": "noun",
+      "meaning": "money or capital taken out",
+      "to": [
+        "आहरण",
+        "निकासी"
+      ],
+      "before": [
+        "निवेश की",
+        "निधि की",
+        "यूनिटों की",
+        "जमा की",
+        "पूँजी",
+        "निकाले गए धन",
+        "धन"
+      ],
+      "not_within": [
+        "धन वापसी",
+        "निवेश पर वापसी",
+        "पर वापसी",
+        "सामान्य स्तर पर वापसी",
+        "स्तर पर वापसी का",
+        "स्तर पर वापसी की",
+        "स्तर पर वापसी के"
+      ]
+    },
+    {
+      "id": "refund",
+      "pos": "noun",
+      "meaning": "money paid back",
+      "to": [
+        "प्रतिदाय"
       ],
       "before": [
         "कर की",
@@ -34,21 +83,19 @@
       ]
     },
     {
-      "id": "s2",
+      "id": "coming-back",
       "pos": "noun",
-      "meaning": "noun, as निकासी",
+      "meaning": "returning; coming back",
       "to": [
-        "निकासी",
-        "आहरण"
+        "लौटना",
+        "प्रत्यावर्तन"
       ],
       "before": [
-        "निवेश की",
-        "निधि की",
-        "यूनिटों की",
-        "जमा की",
-        "पूँजी",
-        "निकाले गए धन",
-        "धन"
+        "निवेशकों की",
+        "पूँजी की",
+        "विदेश से उसकी",
+        "उनकी",
+        "लोगों की"
       ],
       "not_within": [
         "धन वापसी",
@@ -61,9 +108,9 @@
       ]
     },
     {
-      "id": "s3",
+      "id": "recovery",
       "pos": "noun",
-      "meaning": "noun, as पुनर्प्राप्ति",
+      "meaning": "a market or price recovering",
       "to": [
         "पुनर्प्राप्ति",
         "सुधार"
@@ -89,35 +136,11 @@
       ]
     },
     {
-      "id": "s4",
+      "id": "withdrawal-figures",
       "pos": "noun",
-      "meaning": "noun, as पुनरागमन",
+      "meaning": "withdrawal figures",
       "to": [
-        "पुनरागमन",
-        "प्रत्यावर्तन"
-      ],
-      "before": [
-        "निवेशकों की",
-        "पूँजी की",
-        "विदेश से उसकी",
-        "उनकी",
-        "लोगों की"
-      ],
-      "not_within": [
-        "धन वापसी",
-        "निवेश पर वापसी",
-        "पर वापसी",
-        "सामान्य स्तर पर वापसी",
-        "स्तर पर वापसी का",
-        "स्तर पर वापसी की",
-        "स्तर पर वापसी के"
-      ]
-    },
-    {
-      "id": "s5",
-      "pos": "noun",
-      "meaning": "noun, as निकासी",
-      "to": [
+        "आहरण",
         "निकासी"
       ],
       "after": [
@@ -136,24 +159,28 @@
   ],
   "examples": [
     {
-      "text": "कर की वापसी देर से मिली।",
-      "sense": "s1"
+      "text": "अनुमानित वापसी अच्छी रही।",
+      "sense": "return"
     },
     {
       "text": "निवेश की वापसी पर कर लगता है।",
-      "sense": "s2"
+      "sense": "withdrawal"
     },
     {
-      "text": "बाज़ार की वापसी तेज़ रही।",
-      "sense": "s3"
+      "text": "कर की वापसी देर से मिली।",
+      "sense": "refund"
     },
     {
       "text": "विदेशी निवेशकों की वापसी हुई।",
-      "sense": "s4"
+      "sense": "coming-back"
+    },
+    {
+      "text": "बाज़ार की वापसी तेज़ रही।",
+      "sense": "recovery"
     },
     {
       "text": "मासिक वापसी के आँकड़े देखें।",
-      "sense": "s5"
+      "sense": "withdrawal-figures"
     }
   ],
   "counterexamples": [
@@ -162,13 +189,10 @@
   "review": {
     "status": "unreviewed",
     "flags": [
-      "converted",
       "gender_change",
       "gender_guessed",
       "gender_unverified",
-      "meaning_placeholder",
-      "multi_sense",
-      "needs_review"
+      "multi_sense"
     ]
   }
 }

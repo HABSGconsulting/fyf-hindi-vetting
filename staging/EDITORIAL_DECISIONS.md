@@ -10,7 +10,7 @@ Counts from private repositories are never recorded here; they stay in `.cache/`
 |---|---|---|---|
 | `नक़दी`, `नकद`, `नगद` | Decided | `नकद` and `नगद` share the Arabic root *naqd* with `नक़दी`, so they are never pure-Hindi suggestions. Split by context: `रोकड़` / `रोकड़ राशि`, `रोकड़ प्रवाह`, `तुरंत भुगतान`. | Add the `तुरंत भुगतान` context; add `नगद` to the loanword list. |
 | `बदल`, `बदलना` | Open | Kaikki marks both as Arabic. Verify the link for `बदलना` itself. Separate noun and verb senses: `परिवर्तन`, `प्रतिस्थापन`, `अदला-बदली`, `परिवर्तित होना/करना`. `अदला-बदली` is built on `बदल`, so it needs the same check. | Rule before any ordinary verb is flagged. |
-| `वापसी`, `वापस` | Open | Split by context, not 1:1: `धनवापसी`/`प्रतिदान` (refund, redemption; `धनवापसी` contains `वापसी`, so it cannot be a suggestion), `पुनर्प्राप्ति` (recovery), `पुनरागमन`/`लौटना` (return), `निकासी` (withdrawal). | Rule, then redraft both entries. |
+| `वापसी`, `वापस` | Decided | `वापसी` is split by sense; see "Rulings before Stage 3" (2026-12-25). `वापस` keeps the 2026-12-22 and 2026-12-23 rulings. | None. |
 | `कि`, `या`, `सकता` | Trap to Watch | Kaikki homograph or origin tags collide with core Hindi conjunctions and auxiliaries. | Never draft them as replacements. |
 | `कम` | Trap to Watch | Very common and grammatical; needs the gap tokens `ही`, `भी`, `नहीं`, `तो`. | Review every context before promotion. |
 | `आम` | Trap to Watch | The fruit sense must be protected. | See "Found while checking". |
@@ -227,6 +227,17 @@ Superseded on 2026-12-25 by ruling 5 below: no private count is tracked, in any 
 - Readable front matter fields (`title`, `linkTitle`, `subtitle`, `summary`, `description`) are checked; every other key
   is skipped. The three golden cases that expected `title` to be skipped were changed with this ruling.
 - English plurals in Hindi script (`फंड्स`) are listed as `variants` and are flagged like the word itself.
+
+### Rulings before Stage 3 (2026-12-25)
+- `परंतु`, `अपितु`, `संज्ञानात्मक`, `विवेकपूर्ण` are pure Hindi: confirmed `off` in `profiles/pure.json` (Indic).
+- `स्टॉक` / `स्टॉक्स`: `warning`, never `error` (two senses, SEBI glossary check pending). Shares: `अंश` / `अंश-पत्र`;
+  goods held: `भंडार`. `स्टॉक मार्केट` -> `अंश विपणि (Stock Market)` as a longer match.
+- `वापसी` (Persian, `वापस`): `warning`. Investment return: `प्रतिफल`; withdrawal: `आहरण` / `निकासी`; refund:
+  `प्रतिदाय`; coming back: `लौटना` / `प्रत्यावर्तन`. A market recovery keeps the earlier `पुनर्प्राप्ति`.
+- `बिल्कुल` -> `पूर्णतः` (`पूर्ण रूप से` as alternative).
+- The other nine register-and-draft conflicts keep the v2 choice: `चूँकि` -> `यतः`, `बर्बादी` -> `विनाश`, `गोदाम` ->
+  `भंडार-गृह`, `ईमानदारी` -> `सत्यनिष्ठा`, `बीमार` -> `अस्वस्थ`, `मगर` -> `किंतु`, `इरादा` -> `आशय`, `ज़रा` -> `तनिक`,
+  `क़ब्ज़ा` -> `आधिपत्य`.
 
 ### v2.0 architecture (Decided)
 - Data is JSON, with no new dependencies. No YAML.

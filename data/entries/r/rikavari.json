@@ -37,7 +37,6 @@
     "flags": [
       "converted",
       "gender_change",
-      "gender_guessed",
       "gender_unverified",
       "keep_as_is_lifted",
       "meaning_placeholder"

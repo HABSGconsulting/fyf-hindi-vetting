@@ -9,8 +9,9 @@
     {
       "id": "s1",
       "pos": "noun",
-      "meaning": "noun, as प्रतिदान",
+      "meaning": "refund",
       "to": [
+        "प्रतिदाय",
         "प्रतिदान"
       ]
     }
@@ -25,11 +26,9 @@
   "review": {
     "status": "unreviewed",
     "flags": [
-      "converted",
       "gender_change",
       "gender_guessed",
-      "gender_unverified",
-      "meaning_placeholder"
+      "gender_unverified"
     ]
   }
 }

@@ -135,6 +135,10 @@
     "paradigm": "f_i",
     "gender": "f"
   },
+  "अंश-पत्र": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
   "अंश-पूँजी": {
     "paradigm": "f_i",
     "gender": "f"
@@ -6611,10 +6615,6 @@
       "x_slyyfy": "पुनः ला"
     }
   },
-  "पुनरागमन": {
-    "paradigm": "m_unmarked",
-    "gender": "m"
-  },
   "पुनरुत्थान": {
     "paradigm": "m_unmarked",
     "gender": "m"
@@ -6687,10 +6687,10 @@
     "paradigm": "m_unmarked",
     "gender": "m"
   },
-  "पूर्णतः हटाना": {
+  "पूर्णतः": {
     "paradigm": "invariable"
   },
-  "पूर्णतया": {
+  "पूर्णतः हटाना": {
     "paradigm": "invariable"
   },
   "पूर्ति कर": {
@@ -9003,16 +9003,16 @@
     "paradigm": "invariable",
     "forms_override": {
       "inf": "लौटना",
-      "x_mfibcf": "लौटने",
       "hab_m": "लौटता",
       "hab_f": "लौटती",
       "hab_pl": "लौटते",
       "past_m": "लौटा",
       "past_f": "लौटी",
       "past_pl": "लौटे",
-      "x_lcsoeg": "लौटीं",
       "sub": "लौटें",
       "imp_fam": "लौटो",
+      "x_mfibcf": "लौटने",
+      "x_lcsoeg": "लौटीं",
       "x_qntgzy": "लौटेगा",
       "x_ptcoyy": "लौटेगी",
       "x_drznwl": "लौटेंगे",
