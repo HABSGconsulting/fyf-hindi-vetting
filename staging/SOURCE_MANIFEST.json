@@ -1,0 +1,54 @@
+{
+ "sources": [
+  {
+   "id": "kaikki-hindi",
+   "url": "https://kaikki.org/dictionary/Hindi/kaikki.org-dictionary-Hindi.jsonl",
+   "license": "CC BY-SA and GFDL (Wiktionary)",
+   "checked": "2026-12-22",
+   "bytes": 168373020,
+   "sha256": "f4a417e93e7d494712a974e0ce167d071d01a75898917e194f4ca58ec7817e6c",
+   "status": "reachable"
+  },
+  {
+   "id": "padkosh-seed",
+   "url": "https://raw.githubusercontent.com/is-it-ayush/padkosh/main/data/seed.sql",
+   "license": "terms (c) CSTT, MoE GoI; MIT covers the code only",
+   "note": "OCR-derived: verify spelling; used as a match flag only",
+   "checked": "2026-12-22",
+   "bytes": 27081597,
+   "sha256": "da002573afff37cbc087ef05f431c4674e4c2960cafff5093e1fcb421b56de1f",
+   "status": "reachable"
+  },
+  {
+   "id": "indic-glossaries",
+   "url": "https://github.com/AI4Bharat/Indic-Glossaries",
+   "license": "datasets CC BY 4.0, code MIT",
+   "checked": "2026-12-22",
+   "commit": "99e99bdd6264e98acfcce8ddea04a37c4d5652e5",
+   "commit_date": "2023-01-27",
+   "data_files": [],
+   "status": "reachable"
+  },
+  {
+   "id": "cstt-portal",
+   "url": "https://cstt.education.gov.in/",
+   "checked": "2026-12-22",
+   "status": "blocked",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1035)>"
+  },
+  {
+   "id": "rajbhasha-portal",
+   "url": "https://rajbhasha.gov.in/",
+   "checked": "2026-12-22",
+   "status": "blocked",
+   "error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1035)>"
+  },
+  {
+   "id": "wiktionary",
+   "url": "https://en.wiktionary.org/",
+   "checked": "2026-12-22",
+   "status": "blocked",
+   "error": "HTTPError: HTTP Error 403: Forbidden"
+  }
+ ]
+}

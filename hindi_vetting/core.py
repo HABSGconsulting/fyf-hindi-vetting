@@ -8,7 +8,7 @@ from pathlib import Path
 
 from .schema import folded, rule_forms, validate_register
 
-__version__ = "1.9.1"
+__version__ = "1.10.1"
 
 MODULE_DIR = Path(__file__).resolve().parent
 DEFAULT_REGISTER_PATH = MODULE_DIR / "hindi_register.json"
@@ -386,6 +386,52 @@ def lookup_context_rule(term_en, register=None):
     return rules.get(term_en) or next((v for k, v in rules.items() if k.lower() == term_en.lower()), None)
 
 
+def _main_staged(args):
+    """Draft rules only, never failing the build. The approved register is not consulted."""
+    from . import engine
+    try:
+        rules = engine.load_rules(args.staging_rules)
+    except (OSError, ValueError) as error:
+        print(f"ERROR: cannot load staged rules: {error}", file=sys.stderr)
+        sys.exit(2)
+    found = {}
+    for target in map(Path, args.targets):
+        paths = [target] if target.is_file() else sorted(target.rglob(f"*{args.suffix}"))
+        for path in paths:
+            issues = engine.vet_text(path.read_text(encoding="utf-8"), rules)
+            if issues:
+                found[str(path)] = issues
+    total = sum(len(items) for items in found.values())
+    if args.json:
+        print(json.dumps({"version": __version__, "staged": True, "total": total, "errors": 0, "files": found},
+                         ensure_ascii=False, indent=1))
+        return
+    for filepath, issues in found.items():
+        for issue in issues:
+            notes = f" [{'; '.join(issue['advisories'])}]" if issue["advisories"] else ""
+            print(f"{filepath}:{issue['line']} [staged draft] '{issue['found']}' -> '{issue['suggestion']}'{notes}")
+    print(f"STAGED RULES (advisory): {total} finding(s) from {rules.entries} entries")
+
+
+def _add_lexicon(found, args, local):
+    """Add lexicon warnings beside the register findings, which are never changed or removed."""
+    from . import engine
+    lexicon = engine.load_lexicon(args.lexicon or engine.LEXICON)
+    if not lexicon:
+        return
+    kept = {norm(word) for word in local.get("keep_as_is", [])}
+    for target in map(Path, args.targets):
+        for path in [target] if target.is_file() else sorted(target.rglob(f"*{args.suffix}")):
+            earlier = found.get(str(path), [])
+            taken = {}
+            for issue in earlier:
+                taken.setdefault(issue["line"], []).append(issue.get("found", issue["term"]))
+            added = [issue for issue in engine.lexicon_findings(path.read_text(encoding="utf-8"), lexicon, taken)
+                     if not {norm(issue["found"]), norm(issue["term"])} & kept]
+            if added:
+                found[str(path)] = sorted(earlier + added, key=lambda issue: issue["line"])
+
+
 def main():
     parser = argparse.ArgumentParser(description="Pure Hindi Vetting CLI")
     parser.add_argument("targets", nargs="*", default=["."], help="files and/or directories (default: current directory)")
@@ -397,22 +443,29 @@ def main():
     parser.add_argument("--pending-register", help="draft rule register (default: hindi_register.pending.json beside --register)")
     parser.add_argument("--report-only", action="store_true", help="report error-severity findings without failing the command")
     parser.add_argument("--validate-register", action="store_true", help="validate rule integrity and examples")
+    parser.add_argument("--staging-rules", metavar="PATH", help="opt in: report advisory findings from draft multi-sense batches only")
+    parser.add_argument("--no-lexicon", action="store_true", help="flat register only, as in 1.9")
+    parser.add_argument("--lexicon", metavar="DIR", help="use promoted lexicon files from DIR instead of the packaged ones")
     parser.add_argument(
         "--local-register",
         default=None,
         help=f"repo-specific exceptions (default: ./{LOCAL_REGISTER_NAME} if it exists)",
     )
     args = parser.parse_args()
-    named = [*args.targets, args.local_register, args.pending_register]
+    named = [*args.targets, args.local_register, args.pending_register, args.lexicon]
     missing = [name for name in named if name is not None and not Path(name).exists()]
     if missing:
         for name in missing:
             print(f"ERROR: path not found: {name}", file=sys.stderr)
         sys.exit(2)
+    if args.staging_rules:
+        _main_staged(args)
+        return
     reg = load_register(args.register)
     local_path = Path(args.local_register) if args.local_register else Path(LOCAL_REGISTER_NAME)
-    if local_path.is_file():
-        reg = merge_local(reg, json.loads(local_path.read_text(encoding="utf-8")))
+    local = json.loads(local_path.read_text(encoding="utf-8")) if local_path.is_file() else {}
+    if local:
+        reg = merge_local(reg, local)
     pending_path = Path(args.pending_register) if args.pending_register else Path(args.register).resolve().parent / PENDING_REGISTER_NAME
     if args.include_drafts:
         if pending_path.is_file():
@@ -425,6 +478,13 @@ def main():
         for error in errors:
             print(f"ERROR: {error}", file=sys.stderr)
         print(f"Register validation: {len(errors)} error(s), {len(warnings)} warning(s)")
+        if not args.no_lexicon:
+            from . import engine
+            problems = engine.validate_lexicon(args.lexicon or engine.LEXICON)
+            for error in problems:
+                print(f"ERROR: lexicon {error}", file=sys.stderr)
+            print(f"Lexicon validation: {len(problems)} error(s)")
+            errors = errors + problems
         if errors:
             sys.exit(1)
         if not args.targets or args.targets == ["."]:
@@ -461,6 +521,8 @@ def main():
                 issue["severity"] = "info"
                 issue["status"] = "draft"
                 issue["category"] = "pending"
+    if not args.no_lexicon:
+        _add_lexicon(found, args, local)
     total = sum(len(items) for items in found.values())
     errors = sum(1 for items in found.values() for item in items if item.get("severity") == "error")
     if args.json:

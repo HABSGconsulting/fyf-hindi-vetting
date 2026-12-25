@@ -12,6 +12,8 @@ jobs:
         with: { python-version: '3.12' }
       - run: pip install .
       - run: python -m unittest discover -s tests -v
+      - name: Run function-style tests (unittest does not collect them)
+        run: pip install pytest && python -m pytest -q
       - name: Validate rule register
         run: hindi-vet --validate-register
       - name: CLI smoke test

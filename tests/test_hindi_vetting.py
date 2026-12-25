@@ -71,7 +71,7 @@ class VetTests(unittest.TestCase):
         self.assertNotEqual(norm("ढ़"), norm("ढ"))
 
     def test_hyphenated_parts_are_each_checked(self):
-        for text in ("साल-दर-साल", "साल-भर", "कर्ज़-मुक्त", "ज़्यादा-से-ज़्यादा", "गैर-बैंकिंग", "गैर-वित्तीय"):
+        for text in ("साल-दर-साल", "साल-भर", "कर्ज़-मुक्त", "ज़्यादा-से-ज़्यादा", "गैर-वित्तीय"):
             self.assertTrue(terms(text), text)
 
     def test_explicit_prefix_rules_match_only_listed_compounds(self):
@@ -339,10 +339,10 @@ class CompoundTests(unittest.TestCase):
         for text, suggestion in expected.items():
             self.assertEqual([s for _, s in found(text)], [suggestion], text)
 
-    def test_gair_banking_warns_without_the_bare_suggestion(self):
-        findings = h.vet_text("गैर-बैंकिंग वित्तीय कंपनी", REG)
-        self.assertEqual([f["severity"] for f in findings], ["warn"])
-        self.assertNotIn("पराए", [f["suggestion"] for f in findings])
+    def test_gair_banking_is_allowed_as_written(self):
+        for text in ("गैर-बैंकिंग वित्तीय कंपनी", "गैर बैंकिंग सेवा"):
+            self.assertNotIn("पराए", [f["suggestion"] for f in h.vet_text(text, REG)])
+            self.assertEqual([f for f in h.vet_text(text, REG) if "बैंकिंग" in f["found"] or f["found"] == "गैर"], [])
 
 
 class LocalRegisterTests(unittest.TestCase):

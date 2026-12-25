@@ -1,0 +1,1543 @@
+[
+ {
+  "lemma": "अनइंस्टॉल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अनइंस्टॉल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "अनइंस्टॉल करें",
+      "हटाएँ (Uninstall)"
+     ],
+     [
+      "अनइंस्टॉल करना",
+      "हटाना (Uninstall)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "संदिग्ध ऐप अनइंस्टॉल करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "अनसब्सक्राइब",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अनसब्सक्राइब.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "अनसब्सक्राइब करें",
+      "सदस्यता छोड़ें (Unsubscribe)"
+     ],
+     [
+      "अनसब्सक्राइब करना",
+      "सदस्यता छोड़ना (Unsubscribe)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विज्ञापन संदेश अनसब्सक्राइब करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "अल्गोरिदम",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अल्गोरिदम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अल्गोरिदम",
+      "कलन-विधि (Algorithm)"
+     ],
+     [
+      "ऐल्गोरिदम",
+      "कलन-विधि (Algorithm)"
+     ],
+     [
+      "अल्गोरिदमों",
+      "कलन-विधियों (Algorithm)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "अल्गोरिदम सौदे करता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [
+   "ऐल्गोरिदम"
+  ],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "आर्काइव",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "आर्काइव.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आर्काइव",
+      "अभिलेखागार (Archive)"
+     ],
+     [
+      "आर्काइवों",
+      "अभिलेखागारों (Archive)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुराने संदेश आर्काइव में हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "इंटरनेट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "इंटरनेट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इंटरनेट",
+      "अंतर्जाल (Internet)"
+     ],
+     [
+      "इंटरनेटों",
+      "अंतर्जालों (Internet)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इंटरनेट से भुगतान करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "इंटरफ़ेस",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "इंटरफ़ेस.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इंटरफ़ेस",
+      "अंतरापृष्ठ (Interface)"
+     ],
+     [
+      "इंटरफ़ेसों",
+      "अंतरापृष्ठों (Interface)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इंटरफ़ेस सरल है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "इनपुट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "इनपुट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इनपुट",
+      "निविष्टि (Input)"
+     ],
+     [
+      "इनपुटों",
+      "निविष्टियों (Input)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "सही इनपुट भरें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "इन्स्टॉल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "इन्स्टॉल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "इन्स्टॉल करें",
+      "स्थापित करें (Install)"
+     ],
+     [
+      "इन्स्टॉल करना",
+      "स्थापित करना (Install)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आधिकारिक ऐप ही इन्स्टॉल करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ईमेल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ईमेल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ईमेल",
+      "विद्युत-पत्र (Email)"
+     ],
+     [
+      "ईमेलें",
+      "विद्युत-पत्र (Email)"
+     ],
+     [
+      "ईमेलों",
+      "विद्युत-पत्रों (Email)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "ईमेल जाँचें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ऑफ़लाइन",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ऑफ़लाइन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ऑफ़लाइन",
+      "अंतर्जाल के बिना (Offline)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "भुगतान ऑफ़लाइन भी होता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कीबोर्ड",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कीबोर्ड.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कीबोर्ड",
+      "कुंजीपटल (Keyboard)"
+     ],
+     [
+      "कीबोर्डों",
+      "कुंजीपटलों (Keyboard)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कीबोर्ड ढककर पिन भरें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कॉन्टैक्ट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कॉन्टैक्ट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कॉन्टैक्ट",
+      "संपर्क (Contact)"
+     ],
+     [
+      "कॉन्टैक्टों",
+      "संपर्कों (Contact)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अपना कॉन्टैक्ट बदलें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "क्लिक",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "क्लिक.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "क्लिक करें",
+      "दबाएँ (Click)"
+     ],
+     [
+      "क्लिक करना",
+      "दबाना (Click)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अनजान कड़ी क्लिक करें तो जोखिम है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "टाइमर",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "टाइमर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टाइमर",
+      "समय-गणक (Timer)"
+     ],
+     [
+      "टाइमरों",
+      "समय-गणकों (Timer)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "टाइमर चालू है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "टेक्स्ट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "टेक्स्ट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टेक्स्ट",
+      "पाठ (Text)"
+     ],
+     [
+      "टेक्स्टों",
+      "पाठों (Text)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "संदेश का टेक्स्ट पढ़ें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "टेम्प्लेट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "टेम्प्लेट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "टेम्प्लेट",
+      "साँचा (Template)"
+     ],
+     [
+      "टेम्प्लेटों",
+      "साँचों (Template)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पत्र का टेम्प्लेट लें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नोटिफिकेशन",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नोटिफिकेशन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नोटिफिकेशन",
+      "सूचना (Notification)"
+     ],
+     [
+      "नोटिफिकेशनों",
+      "सूचनाओं (Notification)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बैंक का नोटिफिकेशन आया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "प्लेटफॉर्म",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "प्लेटफॉर्म.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "प्लेटफॉर्म",
+      "मंच (Platform)"
+     ],
+     [
+      "प्लेटफॉर्मों",
+      "मंचों (Platform)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेश का प्लेटफॉर्म चुनें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फ़िल्टर",
+  "origin": "en",
+  "homograph": true,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फ़िल्टर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "फ़िल्टर करना",
+      "फ़िल्टर करें",
+      "फ़िल्टर किया"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फ़िल्टर",
+      "छननी (Filter)"
+     ],
+     [
+      "फ़िल्टरों",
+      "छननियों (Filter)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "सूची पर फ़िल्टर लगाएँ।"
+    ],
+    "counterexamples": [
+     "सूची को नाम से फ़िल्टर करें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "फ़िल्टर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "फ़िल्टर करना",
+      "छाँटना"
+     ],
+     [
+      "फ़िल्टर करें",
+      "छाँटें"
+     ],
+     [
+      "फ़िल्टर किया",
+      "छाँटा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सूची को नाम से फ़िल्टर करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फ़ोन",
+  "origin": "en",
+  "homograph": true,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फ़ोन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "फ़ोन करना",
+      "फ़ोन करने",
+      "फ़ोन करता",
+      "फ़ोन करती",
+      "फ़ोन करते",
+      "फ़ोन किया",
+      "फ़ोन की",
+      "फ़ोन किए",
+      "फ़ोन कीं",
+      "फ़ोन करें",
+      "फ़ोन करो",
+      "फ़ोन करेगा",
+      "फ़ोन करेगी",
+      "फ़ोन करेंगे",
+      "फ़ोन करेंगी",
+      "फ़ोन करके",
+      "फ़ोन कर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फ़ोन",
+      "दूरभाष (Phone)"
+     ],
+     [
+      "फ़ोनों",
+      "दूरभाषों (Phone)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "फ़ोन पर पिन न बताएँ।"
+    ],
+    "counterexamples": [
+     "ठग बैंक बनकर फ़ोन करना जानते हैं।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "फ़ोन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "फ़ोन करना",
+      "दूरभाष पर बात करना"
+     ],
+     [
+      "फ़ोन करने",
+      "दूरभाष पर बात करने"
+     ],
+     [
+      "फ़ोन करता",
+      "दूरभाष पर बात करता"
+     ],
+     [
+      "फ़ोन करती",
+      "दूरभाष पर बात करती"
+     ],
+     [
+      "फ़ोन करते",
+      "दूरभाष पर बात करते"
+     ],
+     [
+      "फ़ोन किया",
+      "दूरभाष पर बात किया"
+     ],
+     [
+      "फ़ोन की",
+      "दूरभाष पर बात की"
+     ],
+     [
+      "फ़ोन किए",
+      "दूरभाष पर बात किए"
+     ],
+     [
+      "फ़ोन कीं",
+      "दूरभाष पर बात कीं"
+     ],
+     [
+      "फ़ोन करें",
+      "दूरभाष पर बात करें"
+     ],
+     [
+      "फ़ोन करो",
+      "दूरभाष पर बात करो"
+     ],
+     [
+      "फ़ोन करेगा",
+      "दूरभाष पर बात करेगा"
+     ],
+     [
+      "फ़ोन करेगी",
+      "दूरभाष पर बात करेगी"
+     ],
+     [
+      "फ़ोन करेंगे",
+      "दूरभाष पर बात करेंगे"
+     ],
+     [
+      "फ़ोन करेंगी",
+      "दूरभाष पर बात करेंगी"
+     ],
+     [
+      "फ़ोन करके",
+      "दूरभाष पर बात करके"
+     ],
+     [
+      "फ़ोन कर",
+      "दूरभाष पर बात कर"
+     ]
+    ],
+    "alternatives": [
+     "संपर्क करना"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "ठग बैंक बनकर फ़ोन करना जानते हैं।"
+    ],
+    "counterexamples": [
+     "फ़ोन पर पिन न बताएँ।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बटन",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बटन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बटन",
+      "घुंडी (Button)"
+     ],
+     [
+      "बटनों",
+      "घुंडियों (Button)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "भुगतान बटन दबाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बायोमेट्रिक",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बायोमेट्रिक.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "बायोमेट्रिक",
+      "जैवमितीय (Biometric)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बायोमेट्रिक पहचान लगाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मैसेज",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मैसेज.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मैसेज",
+      "संदेश (Message)"
+     ],
+     [
+      "मैसेजों",
+      "संदेशों (Message)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ठगी वाला मैसेज हटाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रीसेट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रीसेट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रीसेट करें",
+      "पुनः निर्धारित करें (Reset)"
+     ],
+     [
+      "रीसेट करना",
+      "पुनः निर्धारित करना (Reset)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पासवर्ड रीसेट करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "लैपटॉप",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "लैपटॉप.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लैपटॉप",
+      "गोद-संगणक (Laptop)"
+     ],
+     [
+      "लैपटॉपों",
+      "गोद-संगणकों (Laptop)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "लैपटॉप पर खाता न छोड़ें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वाई-फाई",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वाई-फाई.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वाई-फाई",
+      "बेतार अंतर्जाल (Wi-Fi)"
+     ],
+     [
+      "वाई-फाइयों",
+      "बेतार अंतर्जालों (Wi-Fi)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "खुले वाई-फाई पर भुगतान न करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "विंडो",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "विंडो.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "विंडो",
+      "खिड़की (Window)"
+     ],
+     [
+      "विंडोें",
+      "खिड़कियाँ (Window)"
+     ],
+     [
+      "विंडोों",
+      "खिड़कियों (Window)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "नई विंडो खुली।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वीडियो",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वीडियो.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वीडियो",
+      "चलचित्र (Video)"
+     ],
+     [
+      "वीडियोों",
+      "चलचित्रों (Video)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वीडियो देखकर न ख़रीदें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वेबसाइट",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वेबसाइट.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वेबसाइट",
+      "जालस्थल (Website)"
+     ],
+     [
+      "वेबसाइटें",
+      "जालस्थल (Website)"
+     ],
+     [
+      "वेबसाइटों",
+      "जालस्थलों (Website)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "सही वेबसाइट खोलें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ }
+]

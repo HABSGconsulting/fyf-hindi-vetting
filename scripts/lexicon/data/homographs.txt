@@ -1,0 +1,2 @@
+# Loanwords spelled like a common Indic word. The engine never offers them without their trigger.
+hom: जान आम मद

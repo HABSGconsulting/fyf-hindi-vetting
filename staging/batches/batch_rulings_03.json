@@ -1,0 +1,164 @@
+[
+ {
+  "lemma": "मुहावरा",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मुहावरा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मुहावरा",
+      "वाग्धारा (Idiom)"
+     ],
+     [
+      "मुहावरे",
+      "वाग्धाराएँ (Idiom)"
+     ],
+     [
+      "मुहावरों",
+      "वाग्धाराओं (Idiom)"
+     ]
+    ],
+    "alternatives": [
+     "रूढ़ वाक्यांश"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "इस मुहावरे का अर्थ और प्रयोग लिखिए।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बंदूक़",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "general"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बंदूक़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बंदूक़",
+      "आग्नेयास्त्र (Gun)"
+     ],
+     [
+      "बंदूक़ें",
+      "आग्नेयास्त्र (Gun)"
+     ],
+     [
+      "बंदूक़ों",
+      "आग्नेयास्त्रों (Gun)"
+     ]
+    ],
+    "alternatives": [
+     "अग्निअस्त्र",
+     "नालास्त्र",
+     "शस्त्र"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "संग्रहालय में एक पुरानी बंदूक़ रखी थी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: बंदूक़",
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कमीज़",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कमीज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कमीज़",
+      "ऊपरी वस्त्र (Shirt)"
+     ],
+     [
+      "कमीज़ें",
+      "ऊपरी वस्त्र (Shirt)"
+     ],
+     [
+      "कमीज़ों",
+      "ऊपरी वस्त्रों (Shirt)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "उसने नई कमीज़ पहनी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ }
+]

@@ -1,0 +1,154 @@
+[
+ {
+  "where": "urdu_to_hindi",
+  "source": "**Fixed Deposit**",
+  "suggestion": "फिक्स्ड डिपॉजिट",
+  "token": "फिक्स्ड",
+  "matches": "फिक्स्ड",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "**Fixed Deposit**",
+  "suggestion": "फिक्स्ड डिपॉजिट",
+  "token": "डिपॉजिट",
+  "matches": "डिपॉजिट",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "**Recurring Deposit**",
+  "suggestion": "रेकरिंग डिपॉजिट",
+  "token": "रेकरिंग",
+  "matches": "रेकरिंग",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "**Recurring Deposit**",
+  "suggestion": "रेकरिंग डिपॉजिट",
+  "token": "डिपॉजिट",
+  "matches": "डिपॉजिट",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "बिल्कुल",
+  "suggestion": "पूरी तरह",
+  "token": "तरह",
+  "matches": "तरह",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "चश्मा",
+  "suggestion": "ऐनक",
+  "token": "ऐनक",
+  "matches": "ऐनक",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "रोज़मर्रा",
+  "suggestion": "रोज़ की",
+  "token": "रोज",
+  "matches": "रोज",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "तब्दील",
+  "suggestion": "बदल",
+  "token": "बदल",
+  "matches": "बदल",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "अक़लमंदी",
+  "suggestion": "समझदारी",
+  "token": "समझदारी",
+  "matches": "समझदारी",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "कदर",
+  "suggestion": "इस हद तक",
+  "token": "हद",
+  "matches": "हद",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "कैद",
+  "suggestion": "बंद",
+  "token": "बंद",
+  "matches": "बंद",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "फुर्सत",
+  "suggestion": "खाली समय",
+  "token": "खाली",
+  "matches": "खाली",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "बदतर",
+  "suggestion": "और खराब",
+  "token": "खराब",
+  "matches": "खराब",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "ख़ामी",
+  "suggestion": "कमी",
+  "token": "कमी",
+  "matches": "कमी",
+  "how": "as written"
+ },
+ {
+  "where": "urdu_to_hindi",
+  "source": "बावजूद",
+  "suggestion": "के होते हुए भी / के बाद भी",
+  "token": "बाद",
+  "matches": "बाद",
+  "how": "as written"
+ },
+ {
+  "where": "stiff_academic",
+  "source": "संज्ञानात्मक",
+  "suggestion": "मन की (उलझन / आदत)",
+  "token": "आदत",
+  "matches": "आदत",
+  "how": "as written"
+ },
+ {
+  "where": "stiff_academic",
+  "source": "विवेकपूर्ण",
+  "suggestion": "समझदारी भरा",
+  "token": "समझदारी",
+  "matches": "समझदारी",
+  "how": "as written"
+ },
+ {
+  "where": "stiff_academic",
+  "source": "प्रवृत्ति",
+  "suggestion": "आदत / झुकाव",
+  "token": "आदत",
+  "matches": "आदत",
+  "how": "as written"
+ },
+ {
+  "where": "stiff_academic",
+  "source": "पूर्णतः",
+  "suggestion": "पूरी तरह",
+  "token": "तरह",
+  "matches": "तरह",
+  "how": "as written"
+ }
+]

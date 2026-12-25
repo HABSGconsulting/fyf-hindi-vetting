@@ -20,9 +20,35 @@ This policy is settled. Audience: Hindi-medium readers and students in Uttar Pra
 6. **Staged rollout.** `keep_as_is` stays intact during the v1.9.0 regression fix only. It is not a permanent
    exemption; the audit below is the migration list. Newly flagged words may ship as `warn` first.
 
+## One rule for `(English)` in brackets (maintainer ruling, 2026-12-23)
+
+A replacement shows an English word in brackets at its first mention in a file, in two cases only:
+
+1. An English technical, finance, accounting or taxation term: `अधिकोष (Bank)`, `व्यवस्थित निवेश योजना (SIP)`.
+2. A pure-Hindi word so unfamiliar that a Hindi-medium student might pause: `अग्निअस्त्र (Gun)`,
+   `स्थानक (Station)`. The full set is `staging/rare_word_glosses.tsv`.
+
+Familiar pure words (`पुस्तक`, `ऋण`, `विश्वास`, `समय`, `अधिक`) never carry one. No Urdu or Persian word is printed
+in brackets. The bracket is shown once per file, and the engine never flags it.
+
+## Documented exceptions (maintainer ruling, 2026-12-22)
+
+These override rule 3. They are not flagged and may appear in a suggestion. The list the tools read is
+`scripts/lexicon/data/exceptions.txt`; removing a word there ends its exception.
+
+| Word | Why it stays | Stricter option |
+|---|---|---|
+| जनवरी | Gregorian month name used by GoI and NCERT | none set |
+| हज़ार | standard GoI and RBI number word | सहस्र (formal) |
+| चाय, कॉफ़ी, सेब, प्याज़, अचार | everyday food words | none set |
+| अलमारी, शर्ट | everyday household and clothing words | none set |
+| रडार, माउस | technical names, written रडार (Radar), माउस (Mouse) where the English term is meant | none set |
+
+कमीज़ is replaced by `ऊपरी वस्त्र (Shirt)`, never by bare शर्ट, कुर्ता or अंगरखा. The live कमीज़ → शर्ट rule is deleted on promotion.
+
 ## Open items for v1.10
 
-- **गैर- compounds.** No preserve rule exists. Settled compounds have their own rules; गैर-बैंकिंग is a warning;
+- **गैर- compounds.** No preserve rule exists. Settled compounds have their own rules; गैर-बैंकिंग stays as written (the live register still warns until cutover);
   any other compound still flags bare गैर with a suggestion (पराए) that does not work as a prefix. Align with official Government of India Hindi terminology, and treat an exact
   statutory Act or regulator title quoted verbatim separately from ordinary prose.
 - **दराज.** The old suggestions were removed (घर्रा was wrong, दराज़ changed nothing). It is not allowed; it needs a

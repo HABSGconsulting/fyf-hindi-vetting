@@ -1,0 +1,1998 @@
+[
+ {
+  "lemma": "आफ़त",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "आफ़त.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "आफ़त मोल लेना",
+      "आफ़त मोल ली"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आफ़त",
+      "विपत्ति"
+     ],
+     [
+      "आफ़तें",
+      "विपत्तियाँ"
+     ],
+     [
+      "आफ़तों",
+      "विपत्तियों"
+     ]
+    ],
+    "alternatives": [
+     "संकट"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "गाँव पर आफ़त आ पड़ी।"
+    ],
+    "counterexamples": [
+     "बिना पढ़े हस्ताक्षर करके उसने आफ़त मोल ली।"
+    ]
+   },
+   {
+    "id": "आफ़त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "आफ़त मोल लेना",
+      "संकट मोल लेना"
+     ],
+     [
+      "आफ़त मोल ली",
+      "संकट मोल लिया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिना पढ़े हस्ताक्षर करके उसने आफ़त मोल ली।"
+    ],
+    "counterexamples": [
+     "गाँव पर आफ़त आ पड़ी।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "आइंदा",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "आइंदा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "आइंदा से"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "आइंदा",
+      "आगे से"
+     ]
+    ],
+    "alternatives": [
+     "भविष्य में"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "आइंदा ऐसी भूल न हो।"
+    ],
+    "counterexamples": [
+     "आइंदा से समय पर आएँ।"
+    ]
+   },
+   {
+    "id": "आइंदा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "आइंदा से",
+      "आगे से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आइंदा से समय पर आएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "इत्मीनान",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "इत्मीनान.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "इत्मीनान हुआ",
+      "इत्मीनान था",
+      "इत्मीनान से"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इत्मीनान",
+      "आश्वस्ति"
+     ]
+    ],
+    "alternatives": [
+     "निश्चिंतता"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "उसके चेहरे पर इत्मीनान दिखा।"
+    ],
+    "counterexamples": [
+     "इत्मीनान से पढ़ें।"
+    ]
+   },
+   {
+    "id": "इत्मीनान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इत्मीनान हुआ",
+      "आश्वस्ति हुई"
+     ],
+     [
+      "इत्मीनान था",
+      "आश्वस्ति थी"
+     ]
+    ],
+    "alternatives": [
+     "निश्चिंतता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उत्तर सुनकर उसे इत्मीनान हुआ।"
+    ],
+    "counterexamples": [
+     "इत्मीनान से पढ़ें।"
+    ]
+   },
+   {
+    "id": "इत्मीनान.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "इत्मीनान से",
+      "धैर्यपूर्वक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इत्मीनान से पढ़ें।"
+    ],
+    "counterexamples": [
+     "उत्तर सुनकर उसे इत्मीनान हुआ।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "इसरार",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "इसरार.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इसरार",
+      "आग्रह"
+     ],
+     [
+      "इसरारों",
+      "आग्रहों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उनके इसरार पर वह रुक गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "promotion_wave": "deferred"
+ },
+ {
+  "lemma": "एहसान",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "एहसान.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "एहसान जताना",
+      "एहसान जताता",
+      "एहसान जताते"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "एहसान",
+      "उपकार"
+     ],
+     [
+      "एहसानों",
+      "उपकारों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मैं आपका एहसान याद रखूँगा।"
+    ],
+    "counterexamples": [
+     "मदद करके एहसान जताना अच्छा नहीं।"
+    ]
+   },
+   {
+    "id": "एहसान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "एहसान जताना",
+      "उपकार गिनाना"
+     ],
+     [
+      "एहसान जताता",
+      "उपकार गिनाता"
+     ],
+     [
+      "एहसान जताते",
+      "उपकार गिनाते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मदद करके एहसान जताना अच्छा नहीं।"
+    ],
+    "counterexamples": [
+     "मैं आपका एहसान याद रखूँगा।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ऐब",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ऐब.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ऐब",
+      "दोष"
+     ],
+     [
+      "ऐबों",
+      "दोषों"
+     ]
+    ],
+    "alternatives": [
+     "अवगुण"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "हर योजना में कोई ऐब निकालना ठीक नहीं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कसरत",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कसरत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कसरत",
+      "व्यायाम"
+     ],
+     [
+      "कसरतें",
+      "व्यायाम"
+     ],
+     [
+      "कसरतों",
+      "व्यायामों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "सुबह की कसरत लाभकारी है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़्वाब",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़्वाब.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "ख़्वाब में भी"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़्वाब",
+      "स्वप्न"
+     ],
+     [
+      "ख़्वाबों",
+      "स्वप्नों"
+     ]
+    ],
+    "alternatives": [
+     "सपना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसका ख़्वाब अपना घर बनाना है।"
+    ],
+    "counterexamples": [
+     "मैंने ख़्वाब में भी ऐसा नहीं सोचा था।"
+    ]
+   },
+   {
+    "id": "ख़्वाब.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "ख़्वाब में भी",
+      "कल्पना में भी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मैंने ख़्वाब में भी ऐसा नहीं सोचा था।"
+    ],
+    "counterexamples": [
+     "उसका ख़्वाब अपना घर बनाना है।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "गंदा",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "गंदा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "गंदा",
+      "मैला"
+     ],
+     [
+      "गंदे",
+      "मैले"
+     ],
+     [
+      "गंदी",
+      "मैली"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "तालाब का पानी गंदा है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ग़लतफ़हमी",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ग़लतफ़हमी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ग़लतफ़हमी",
+      "भ्रांति"
+     ],
+     [
+      "ग़लतफ़हमियाँ",
+      "भ्रांतियाँ"
+     ],
+     [
+      "ग़लतफ़हमियों",
+      "भ्रांतियों"
+     ]
+    ],
+    "alternatives": [
+     "भ्रम"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "शर्तें न पढ़ने से ग़लतफ़हमी होती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ग़ुरूर",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ग़ुरूर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ग़ुरूर",
+      "घमंड"
+     ],
+     [
+      "ग़ुरूरों",
+      "घमंडों"
+     ]
+    ],
+    "alternatives": [
+     "अहंकार"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सफलता पर ग़ुरूर न करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "promotion_wave": "deferred"
+ },
+ {
+  "lemma": "तकरार",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तकरार.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तकरार",
+      "कहा-सुनी"
+     ]
+    ],
+    "alternatives": [
+     "विवाद"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पड़ोसियों में तकरार हो गई।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "inflection_gap": "gender unknown: कहा-सुनी"
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तबीयत",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तबीयत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "तबीयत ख़राब",
+      "तबीयत ख़ुश"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तबीयत",
+      "स्वास्थ्य"
+     ],
+     [
+      "तबीयतें",
+      "स्वास्थ्य"
+     ],
+     [
+      "तबीयतों",
+      "स्वास्थ्यों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "दादी की तबीयत ठीक नहीं है।"
+    ],
+    "counterexamples": [
+     "यह दृश्य देखकर तबीयत ख़ुश हो गई।"
+    ]
+   },
+   {
+    "id": "तबीयत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तबीयत ख़राब",
+      "अस्वस्थ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आज मेरी तबीयत ख़राब है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "तबीयत.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तबीयत ख़ुश",
+      "मन प्रसन्न"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह दृश्य देखकर तबीयत ख़ुश हो गई।"
+    ],
+    "counterexamples": [
+     "दादी की तबीयत ठीक नहीं है।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तमीज़",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तमीज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "अच्छे-बुरे की तमीज़",
+      "अच्छे बुरे की तमीज़"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तमीज़",
+      "शिष्टाचार"
+     ],
+     [
+      "तमीज़ें",
+      "शिष्टाचार"
+     ],
+     [
+      "तमीज़ों",
+      "शिष्टाचारों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बच्चों को बोलने की तमीज़ सिखाएँ।"
+    ],
+    "counterexamples": [
+     "बच्चे को अच्छे-बुरे की तमीज़ सिखाएँ।"
+    ]
+   },
+   {
+    "id": "तमीज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अच्छे-बुरे की तमीज़",
+      "भले-बुरे का विवेक"
+     ],
+     [
+      "अच्छे बुरे की तमीज़",
+      "भले-बुरे का विवेक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बच्चे को अच्छे-बुरे की तमीज़ सिखाएँ।"
+    ],
+    "counterexamples": [
+     "बच्चों को बोलने की तमीज़ सिखाएँ।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तरकीब",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तरकीब.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तरकीब",
+      "युक्ति"
+     ],
+     [
+      "तरकीबें",
+      "युक्तियाँ"
+     ],
+     [
+      "तरकीबों",
+      "युक्तियों"
+     ]
+    ],
+    "alternatives": [
+     "उपाय"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसने समय बचाने की तरकीब निकाली।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तसव्वुर",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तसव्वुर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तसव्वुर",
+      "कल्पना"
+     ],
+     [
+      "तसव्वुरों",
+      "कल्पनाओं"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बिना बिजली के जीवन का तसव्वुर कठिन है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "promotion_wave": "deferred"
+ },
+ {
+  "lemma": "बुज़ुर्ग",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बुज़ुर्ग.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "बुज़ुर्ग",
+      "वृद्ध"
+     ]
+    ],
+    "alternatives": [
+     "बड़े-बूढ़े"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बुज़ुर्ग नागरिकों को अधिक ब्याज मिलता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बुलंद",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बुलंद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "हौसले बुलंद"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "बुलंद",
+      "ऊँचा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "उसने बुलंद स्वर में घोषणा की।"
+    ],
+    "counterexamples": [
+     "जीत से दल के हौसले बुलंद हैं।"
+    ]
+   },
+   {
+    "id": "बुलंद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "हौसले बुलंद",
+      "मनोबल ऊँचा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "जीत से दल के हौसले बुलंद हैं।"
+    ],
+    "counterexamples": [
+     "उसने बुलंद स्वर में घोषणा की।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मददगार",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मददगार.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मददगार",
+      "सहायक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह तालिका बहुत मददगार है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मासूम",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मासूम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "मासूम बच्चा",
+      "मासूम बच्चे",
+      "मासूम बच्चों",
+      "मासूम बच्ची",
+      "मासूम बालक"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मासूम",
+      "निर्दोष"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अदालत ने माना कि वह मासूम है।"
+    ],
+    "counterexamples": [
+     "मासूम बच्चा सो गया।"
+    ]
+   },
+   {
+    "id": "मासूम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मासूम बच्चा",
+      "अबोध बच्चा"
+     ],
+     [
+      "मासूम बच्चे",
+      "अबोध बच्चे"
+     ],
+     [
+      "मासूम बच्चों",
+      "अबोध बच्चों"
+     ],
+     [
+      "मासूम बच्ची",
+      "अबोध बच्ची"
+     ],
+     [
+      "मासूम बालक",
+      "अबोध बालक"
+     ]
+    ],
+    "alternatives": [
+     "भोला"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "मासूम बच्चा सो गया।"
+    ],
+    "counterexamples": [
+     "अदालत ने माना कि वह मासूम है।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मज़हबी",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मज़हबी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मज़हबी",
+      "धार्मिक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह मज़हबी अवसर नहीं है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मनहूस",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मनहूस.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मनहूस",
+      "अशुभ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किसी दिन को मनहूस मानना ठीक नहीं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "महफ़िल",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "महफ़िल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "महफ़िल",
+      "गोष्ठी"
+     ],
+     [
+      "महफ़िलें",
+      "गोष्ठियाँ"
+     ]
+    ],
+    "alternatives": [
+     "समारोह"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "शाम को संगीत की महफ़िल जमी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मज़ा",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मज़ा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "मज़ा चखाना",
+      "मज़ा चखाया",
+      "मज़ा किरकिरा"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मज़ा",
+      "आनंद"
+     ],
+     [
+      "मज़े",
+      "आनंद"
+     ],
+     [
+      "मज़ों",
+      "आनंदों"
+     ]
+    ],
+    "alternatives": [
+     "रस"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पहाड़ की यात्रा में बड़ा मज़ा आया।"
+    ],
+    "counterexamples": [
+     "सेना ने शत्रु को मज़ा चखाया।"
+    ]
+   },
+   {
+    "id": "मज़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मज़ा चखाना",
+      "पाठ पढ़ाना"
+     ],
+     [
+      "मज़ा चखाया",
+      "पाठ पढ़ाया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सेना ने शत्रु को मज़ा चखाया।"
+    ],
+    "counterexamples": [
+     "पहाड़ की यात्रा में बड़ा मज़ा आया।"
+    ]
+   },
+   {
+    "id": "मज़ा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मज़ा किरकिरा",
+      "आनंद फीका"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वर्षा ने खेल का मज़ा किरकिरा कर दिया।"
+    ],
+    "counterexamples": [
+     "पहाड़ की यात्रा में बड़ा मज़ा आया।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रंजिश",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रंजिश.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रंजिश",
+      "वैर"
+     ],
+     [
+      "रंजिशें",
+      "वैर"
+     ],
+     [
+      "रंजिशों",
+      "वैरों"
+     ]
+    ],
+    "alternatives": [
+     "मनमुटाव"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "पुरानी रंजिश से झगड़ा हुआ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "promotion_wave": "deferred"
+ },
+ {
+  "lemma": "लाश",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "लाश.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "ज़िंदा लाश"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लाश",
+      "शव"
+     ],
+     [
+      "लाशें",
+      "शव"
+     ],
+     [
+      "लाशों",
+      "शवों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "नदी से एक लाश निकाली गई।"
+    ],
+    "counterexamples": [
+     "वह थककर ज़िंदा लाश बन गया।"
+    ]
+   },
+   {
+    "id": "लाश.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ज़िंदा लाश",
+      "चलता-फिरता शव"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "वह थककर ज़िंदा लाश बन गया।"
+    ],
+    "counterexamples": [
+     "नदी से एक लाश निकाली गई।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "शख़्स",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "शख़्स.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शख़्स",
+      "व्यक्ति"
+     ],
+     [
+      "शख़्सों",
+      "व्यक्तियों"
+     ]
+    ],
+    "alternatives": [
+     "जन"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "वह शख़्स कौन था?"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सतह",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सतह.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "सतह पर आना",
+      "सतह पर आया",
+      "सतह पर आई"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सतह",
+      "तल"
+     ],
+     [
+      "सतहें",
+      "तल"
+     ],
+     [
+      "सतहों",
+      "तलों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "पानी की सतह पर तेल तैरता है।"
+    ],
+    "counterexamples": [
+     "जाँच के बाद सच सतह पर आया।"
+    ]
+   },
+   {
+    "id": "सतह.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सतह पर आना",
+      "उजागर होना"
+     ],
+     [
+      "सतह पर आया",
+      "उजागर हुआ"
+     ],
+     [
+      "सतह पर आई",
+      "उजागर हुई"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "जाँच के बाद सच सतह पर आया।"
+    ],
+    "counterexamples": [
+     "पानी की सतह पर तेल तैरता है।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सलूक",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सलूक.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सलूक",
+      "व्यवहार"
+     ],
+     [
+      "सलूकों",
+      "व्यवहारों"
+     ]
+    ],
+    "alternatives": [
+     "बर्ताव"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सबके साथ अच्छा सलूक करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "परवरिश",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "everyday",
+   "administration"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "परवरिश.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "परवरिश",
+      "पालन-पोषण"
+     ],
+     [
+      "परवरिशें",
+      "पालन-पोषण"
+     ],
+     [
+      "परवरिशों",
+      "पालन-पोषणों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "बच्चे की परवरिश में धैर्य लगता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ }
+]

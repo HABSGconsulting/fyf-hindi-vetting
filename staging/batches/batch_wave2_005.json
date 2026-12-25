@@ -1,0 +1,2389 @@
+[
+ {
+  "lemma": "बदल",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बदल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "आया",
+      "आई",
+      "हुआ",
+      "हुए",
+      "हुई",
+      "से",
+      "का",
+      "की"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "में बदल",
+      "में परिवर्तन"
+     ]
+    ],
+    "alternatives": [
+     "परिवर्तन"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "नीति में बदल आया।"
+    ],
+    "counterexamples": [
+     "इस दवा का बदल उपलब्ध है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "का बदल",
+      "का विकल्प"
+     ]
+    ],
+    "alternatives": [
+     "प्रतिस्थापन"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "इस दवा का बदल उपलब्ध है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "बदल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ],
+     "not_within": [
+      "के बदले में",
+      "के बदले",
+      "बदले में",
+      "बदलने लगा",
+      "बदलने लगी",
+      "बदलने लगे",
+      "बदलती परिस्थितियाँ",
+      "बदलती परिस्थितियों"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलना",
+      "परिवर्तित करना"
+     ],
+     [
+      "बदलने",
+      "परिवर्तित करने"
+     ],
+     [
+      "बदलता",
+      "परिवर्तित करता"
+     ],
+     [
+      "बदलती",
+      "परिवर्तित करती"
+     ],
+     [
+      "बदलते",
+      "परिवर्तित करते"
+     ],
+     [
+      "बदली",
+      "परिवर्तित की"
+     ],
+     [
+      "बदले",
+      "परिवर्तित किए"
+     ],
+     [
+      "बदलीं",
+      "परिवर्तित कीं"
+     ],
+     [
+      "बदलें",
+      "परिवर्तित करें"
+     ],
+     [
+      "बदलो",
+      "परिवर्तित करो"
+     ],
+     [
+      "बदलेगा",
+      "परिवर्तित करेगा"
+     ],
+     [
+      "बदलेगी",
+      "परिवर्तित करेगी"
+     ],
+     [
+      "बदलेंगे",
+      "परिवर्तित करेंगे"
+     ],
+     [
+      "बदलेंगी",
+      "परिवर्तित करेंगी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक ब्याज की शर्त को बदलता है।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "में",
+      "में कैसे"
+     ],
+     "not_within": [
+      "के बदले में",
+      "के बदले",
+      "बदले में",
+      "बदलने लगा",
+      "बदलने लगी",
+      "बदलने लगे",
+      "बदलती परिस्थितियाँ",
+      "बदलती परिस्थितियों"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलना",
+      "परिवर्तित करना"
+     ],
+     [
+      "बदलने",
+      "परिवर्तित करने"
+     ],
+     [
+      "बदलता",
+      "परिवर्तित करता"
+     ],
+     [
+      "बदलती",
+      "परिवर्तित करती"
+     ],
+     [
+      "बदलते",
+      "परिवर्तित करते"
+     ],
+     [
+      "बदली",
+      "परिवर्तित की"
+     ],
+     [
+      "बदले",
+      "परिवर्तित किए"
+     ],
+     [
+      "बदलीं",
+      "परिवर्तित कीं"
+     ],
+     [
+      "बदलें",
+      "परिवर्तित करें"
+     ],
+     [
+      "बदलो",
+      "परिवर्तित करो"
+     ],
+     [
+      "बदलेगा",
+      "परिवर्तित करेगा"
+     ],
+     [
+      "बदलेगी",
+      "परिवर्तित करेगी"
+     ],
+     [
+      "बदलेंगे",
+      "परिवर्तित करेंगे"
+     ],
+     [
+      "बदलेंगी",
+      "परिवर्तित करेंगी"
+     ]
+    ],
+    "alternatives": [
+     "रूपांतरित करना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "रूप में बदलना सीखें।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "भाव",
+      "दर",
+      "दरें",
+      "समय",
+      "स्थिति",
+      "मौसम",
+      "साथ"
+     ],
+     "not_earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ],
+     "not_prev_any": [
+      "में"
+     ],
+     "not_within": [
+      "के बदले में",
+      "के बदले",
+      "बदले में",
+      "बदलने लगा",
+      "बदलने लगी",
+      "बदलने लगे",
+      "बदलती परिस्थितियाँ",
+      "बदलती परिस्थितियों"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलना",
+      "परिवर्तित होना"
+     ],
+     [
+      "बदलने",
+      "परिवर्तित होने"
+     ],
+     [
+      "बदलता",
+      "परिवर्तित होता"
+     ],
+     [
+      "बदलती",
+      "परिवर्तित होती"
+     ],
+     [
+      "बदलते",
+      "परिवर्तित होते"
+     ],
+     [
+      "बदली",
+      "परिवर्तित हुई"
+     ],
+     [
+      "बदले",
+      "परिवर्तित हुए"
+     ],
+     [
+      "बदलीं",
+      "परिवर्तित हुईं"
+     ],
+     [
+      "बदलें",
+      "परिवर्तित हों"
+     ],
+     [
+      "बदलो",
+      "परिवर्तित हो"
+     ],
+     [
+      "बदलेगा",
+      "परिवर्तित होगा"
+     ],
+     [
+      "बदलेगी",
+      "परिवर्तित होगी"
+     ],
+     [
+      "बदलेंगे",
+      "परिवर्तित होंगे"
+     ],
+     [
+      "बदलेंगी",
+      "परिवर्तित होंगी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "समय के साथ भाव बदलते हैं।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "क्या",
+      "कैसे"
+     ],
+     "not_earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ],
+     "not_within": [
+      "के बदले में",
+      "के बदले",
+      "बदले में"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदली",
+      "परिवर्तित हुई"
+     ],
+     [
+      "बदले",
+      "परिवर्तित हुए"
+     ],
+     [
+      "बदलीं",
+      "परिवर्तित हुईं"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "योजनाओं के क्या बदले।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.7",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदल देना",
+      "परिवर्तित कर देना"
+     ],
+     [
+      "बदल देने",
+      "परिवर्तित कर देने"
+     ],
+     [
+      "बदल देता",
+      "परिवर्तित कर देता"
+     ],
+     [
+      "बदल देती",
+      "परिवर्तित कर देती"
+     ],
+     [
+      "बदल देते",
+      "परिवर्तित कर देते"
+     ],
+     [
+      "बदल दिया",
+      "परिवर्तित कर दिया"
+     ],
+     [
+      "बदल दी",
+      "परिवर्तित कर दी"
+     ],
+     [
+      "बदल दिए",
+      "परिवर्तित कर दिए"
+     ],
+     [
+      "बदल दीं",
+      "परिवर्तित कर दीं"
+     ],
+     [
+      "बदल दें",
+      "परिवर्तित कर दें"
+     ],
+     [
+      "बदल दो",
+      "परिवर्तित कर दो"
+     ],
+     [
+      "बदल देगा",
+      "परिवर्तित कर देगा"
+     ],
+     [
+      "बदल देगी",
+      "परिवर्तित कर देगी"
+     ],
+     [
+      "बदल देंगे",
+      "परिवर्तित कर देंगे"
+     ],
+     [
+      "बदल देंगी",
+      "परिवर्तित कर देंगी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने नियम बदल दिया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "बदल.8",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदल जाना",
+      "परिवर्तित हो जाना"
+     ],
+     [
+      "बदल जाने",
+      "परिवर्तित हो जाने"
+     ],
+     [
+      "बदल जाता",
+      "परिवर्तित हो जाता"
+     ],
+     [
+      "बदल जाती",
+      "परिवर्तित हो जाती"
+     ],
+     [
+      "बदल जाते",
+      "परिवर्तित हो जाते"
+     ],
+     [
+      "बदल गया",
+      "परिवर्तित हो गया"
+     ],
+     [
+      "बदल गई",
+      "परिवर्तित हो गई"
+     ],
+     [
+      "बदल गए",
+      "परिवर्तित हो गए"
+     ],
+     [
+      "बदल गईं",
+      "परिवर्तित हो गईं"
+     ],
+     [
+      "बदल जाएँ",
+      "परिवर्तित हो जाएँ"
+     ],
+     [
+      "बदल जाओ",
+      "परिवर्तित हो जाओ"
+     ],
+     [
+      "बदल जाएगा",
+      "परिवर्तित हो जाएगा"
+     ],
+     [
+      "बदल जाएगी",
+      "परिवर्तित हो जाएगी"
+     ],
+     [
+      "बदल जाएँगे",
+      "परिवर्तित हो जाएँगे"
+     ],
+     [
+      "बदल जाएँगी",
+      "परिवर्तित हो जाएँगी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ब्याज दर बदल गई।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "बदल.9",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदल सकता",
+      "परिवर्तित कर सकता"
+     ],
+     [
+      "बदल सकती",
+      "परिवर्तित कर सकती"
+     ],
+     [
+      "बदल सकते",
+      "परिवर्तित कर सकते"
+     ],
+     [
+      "बदल रहा",
+      "परिवर्तित कर रहा"
+     ],
+     [
+      "बदल रही",
+      "परिवर्तित कर रही"
+     ],
+     [
+      "बदल रहे",
+      "परिवर्तित कर रहे"
+     ],
+     [
+      "बदल चुका",
+      "परिवर्तित कर चुका"
+     ],
+     [
+      "बदल चुकी",
+      "परिवर्तित कर चुकी"
+     ],
+     [
+      "बदल चुके",
+      "परिवर्तित कर चुके"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आप इसे बदल सकते हैं।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.10",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "दर",
+      "दरें",
+      "भाव",
+      "स्थिति",
+      "समय",
+      "मौसम"
+     ],
+     "not_earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदल सकता",
+      "परिवर्तित हो सकता"
+     ],
+     [
+      "बदल सकती",
+      "परिवर्तित हो सकती"
+     ],
+     [
+      "बदल सकते",
+      "परिवर्तित हो सकते"
+     ],
+     [
+      "बदल रहा",
+      "परिवर्तित हो रहा"
+     ],
+     [
+      "बदल रही",
+      "परिवर्तित हो रही"
+     ],
+     [
+      "बदल रहे",
+      "परिवर्तित हो रहे"
+     ],
+     [
+      "बदल चुका",
+      "परिवर्तित हो चुका"
+     ],
+     [
+      "बदल चुकी",
+      "परिवर्तित हो चुकी"
+     ],
+     [
+      "बदल चुके",
+      "परिवर्तित हो चुके"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ब्याज दर बदल सकती है।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.11",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "के बदले में",
+      "के स्थान पर"
+     ],
+     [
+      "के बदले",
+      "के स्थान पर"
+     ],
+     [
+      "बदले में",
+      "प्रतिफलस्वरूप"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पैसे के बदले में रसीद लें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "बदल.12",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलने लगा",
+      "परिवर्तित होने लगा"
+     ],
+     [
+      "बदलने लगी",
+      "परिवर्तित होने लगी"
+     ],
+     [
+      "बदलने लगे",
+      "परिवर्तित होने लगे"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शाम होते ही मौसम बदलने लगा।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.13",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलने लगा",
+      "परिवर्तित करने लगा"
+     ],
+     [
+      "बदलने लगी",
+      "परिवर्तित करने लगी"
+     ],
+     [
+      "बदलने लगे",
+      "परिवर्तित करने लगे"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वे हर बात को बदलने लगे।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.14",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "अपना",
+      "अपनी"
+     ],
+     "not_within": [
+      "बदलने लगा",
+      "बदलने लगी",
+      "बदलने लगे",
+      "बदलती परिस्थितियाँ",
+      "बदलती परिस्थितियों"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलता",
+      "परिवर्तित करता"
+     ],
+     [
+      "बदलती",
+      "परिवर्तित करती"
+     ],
+     [
+      "बदलते",
+      "परिवर्तित करते"
+     ],
+     [
+      "बदलने",
+      "परिवर्तित करने"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने अपना पता बदला नहीं, वह अपना काम बदलता रहा।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.15",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "नाम",
+      "ऐप",
+      "नौकरी"
+     ],
+     "not_within": [
+      "बदलने लगा",
+      "बदलने लगी",
+      "बदलने लगे",
+      "बदलती परिस्थितियाँ",
+      "बदलती परिस्थितियों"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलने",
+      "परिवर्तित करने"
+     ],
+     [
+      "बदलता",
+      "परिवर्तित करता"
+     ],
+     [
+      "बदलती",
+      "परिवर्तित करती"
+     ],
+     [
+      "बदलते",
+      "परिवर्तित करते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "केवल नाम बदलने से गुण नहीं बढ़ते।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.16",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "यील्ड",
+      "स्तर",
+      "संख्या",
+      "लागत",
+      "मान्यताएँ",
+      "आदतें",
+      "धीरे"
+     ],
+     "not_earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें",
+      "अपना",
+      "अपनी"
+     ],
+     "not_within": [
+      "बदलने लगा",
+      "बदलने लगी",
+      "बदलने लगे",
+      "बदलती परिस्थितियाँ",
+      "बदलती परिस्थितियों"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलता",
+      "परिवर्तित होता"
+     ],
+     [
+      "बदलती",
+      "परिवर्तित होती"
+     ],
+     [
+      "बदलते",
+      "परिवर्तित होते"
+     ],
+     [
+      "बदलने",
+      "परिवर्तित होने"
+     ],
+     [
+      "बदलेगा",
+      "परिवर्तित होगा"
+     ],
+     [
+      "बदलेगी",
+      "परिवर्तित होगी"
+     ],
+     [
+      "बदलें",
+      "परिवर्तित हों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यील्ड बदलने पर मूल्य हिलता है।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.17",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "क्यों"
+     ],
+     "not_earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें",
+      "अपना",
+      "अपनी",
+      "आप",
+      "वे",
+      "हम"
+     ],
+     "not_within": [
+      "बदलती परिस्थितियाँ",
+      "बदलती परिस्थितियों"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदलता",
+      "परिवर्तित होता"
+     ],
+     [
+      "बदलती",
+      "परिवर्तित होती"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "परिणाम क्यों बदलता है, यह समझें।"
+    ],
+    "counterexamples": [
+     "नीति में बदल आया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदल.18",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "बदलती परिस्थितियाँ",
+      "परिवर्तित होती परिस्थितियाँ"
+     ],
+     [
+      "बदलती परिस्थितियों",
+      "परिवर्तित होती परिस्थितियों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बदलती परिस्थितियाँ योजना माँगती हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मायने",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मायने.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "के मायने",
+      "का अर्थ"
+     ]
+    ],
+    "alternatives": [
+     "का आशय"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "इस आँकड़े के मायने समझें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "मायने.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मायने रखना",
+      "महत्त्व रखना"
+     ],
+     [
+      "मायने रखता",
+      "महत्त्व रखता"
+     ],
+     [
+      "मायने रखती",
+      "महत्त्व रखती"
+     ],
+     [
+      "मायने रखते",
+      "महत्त्व रखते"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर रुपया मायने रखता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सुर्ख़ी",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सुर्ख़ी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "होंठों की सुर्ख़ी"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सुर्ख़ी",
+      "शीर्षक"
+     ],
+     [
+      "सुर्ख़ियाँ",
+      "शीर्षक"
+     ],
+     [
+      "सुर्ख़ियों",
+      "शीर्षकों"
+     ]
+    ],
+    "alternatives": [
+     "शीर्ष-पंक्ति"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "अख़बार की सुर्ख़ी पढ़ी।"
+    ],
+    "counterexamples": [
+     "कविता में होंठों की सुर्ख़ी का वर्णन है।"
+    ]
+   },
+   {
+    "id": "सुर्ख़ी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "होंठों की सुर्ख़ी",
+      "होंठों की लाली"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कविता में होंठों की सुर्ख़ी का वर्णन है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मना",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मना.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "मना करना",
+      "मना किया",
+      "मना कर"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मना",
+      "निषिद्ध"
+     ]
+    ],
+    "alternatives": [
+     "वर्जित"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "यहाँ धूम्रपान मना है।"
+    ],
+    "counterexamples": [
+     "उसने ऋण देने से मना किया।"
+    ]
+   },
+   {
+    "id": "मना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मना करना",
+      "अस्वीकार करना"
+     ],
+     [
+      "मना किया",
+      "अस्वीकार किया"
+     ],
+     [
+      "मना कर",
+      "अस्वीकार कर"
+     ]
+    ],
+    "alternatives": [
+     "निषेध करना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसने ऋण देने से मना किया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "जानी",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "जानी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जानी दुश्मन",
+      "प्राणघातक शत्रु"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई बचत की जानी दुश्मन है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "जानी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जानी नुकसान",
+      "प्राण-हानि"
+     ]
+    ],
+    "alternatives": [
+     "जनहानि"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "बाढ़ में जानी नुकसान नहीं हुआ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मसाला",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मसाला.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "खबर का मसाला",
+      "मसाला फिल्म"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मसाला",
+      "व्यंजन-द्रव्य"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सब्जी में मसाला डालें।"
+    ],
+    "counterexamples": [
+     "अखबार को खबर का मसाला मिला।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "मसाला.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "खबर का मसाला",
+      "समाचार की सामग्री"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "अखबार को खबर का मसाला मिला।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "मसाला.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "मसाला फिल्म",
+      "लोकरंजक चलचित्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "वह एक मसाला फिल्म थी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सवार",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सवार.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "दोपहिया सवार",
+      "धुन सवार होना"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "सवार",
+      "आरूढ़"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह घोड़े पर सवार है।"
+    ],
+    "counterexamples": [
+     "दोपहिया सवार ने शिरस्त्राण पहना।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "सवार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दोपहिया सवार",
+      "दोपहिया चालक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दोपहिया सवार ने शिरस्त्राण पहना।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "सवार.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "धुन सवार होना",
+      "लगन लग जाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसे धन की धुन सवार होना ठीक नहीं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कमतर",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कमतर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "कमतर प्रतिफल"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "कमतर",
+      "न्यूनतर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किसी को कमतर न समझें।"
+    ],
+    "counterexamples": [
+     "इस निधि ने कमतर प्रतिफल दिया।"
+    ]
+   },
+   {
+    "id": "कमतर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "कमतर प्रतिफल",
+      "न्यूनतर प्रतिफल"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस निधि ने कमतर प्रतिफल दिया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "क़ाबिज़",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "क़ाबिज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "पद पर क़ाबिज़"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "क़ाबिज़",
+      "अधिकार में लिए हुए"
+     ]
+    ],
+    "alternatives": [
+     "आधिपत्य वाला"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "वह भूमि पर क़ाबिज़ है।"
+    ],
+    "counterexamples": [
+     "वह वर्षों से पद पर क़ाबिज़ है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "क़ाबिज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "पद पर क़ाबिज़",
+      "पद पर आसीन"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह वर्षों से पद पर क़ाबिज़ है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "जहाज़",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "जहाज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "हवाई जहाज़"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जहाज़",
+      "पोत"
+     ],
+     [
+      "जहाज़ों",
+      "पोतों"
+     ]
+    ],
+    "alternatives": [
+     "जलयान"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "माल जहाज़ से आया।"
+    ],
+    "counterexamples": [
+     "हवाई जहाज़ समय पर उड़ा।"
+    ]
+   },
+   {
+    "id": "जहाज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हवाई जहाज़",
+      "वायुयान"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "हवाई जहाज़ समय पर उड़ा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तराज़ू",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तराज़ू.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तराज़ू",
+      "तुला"
+     ],
+     [
+      "तराज़ुओं",
+      "तुलाओं"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "तराज़ू पर सोना तौलें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "देर",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "देर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "देर से",
+      "देर तक",
+      "देर रात"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "देर",
+      "विलंब"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "भुगतान में देर हुई।"
+    ],
+    "counterexamples": [
+     "किश्त देर से भरी गई।"
+    ]
+   },
+   {
+    "id": "देर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "देर से",
+      "विलंब से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किश्त देर से भरी गई।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "देर.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "देर तक",
+      "लंबे समय तक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह देर तक काम करता रहा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "देर.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "देर रात",
+      "बहुत रात गए"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "संदेश देर रात आया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "दोबारा",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "दोबारा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "दोबारा",
+      "पुनः"
+     ]
+    ],
+    "alternatives": [
+     "फिर से"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "आवेदन दोबारा भेजें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फ़िलहाल",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फ़िलहाल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "फ़िलहाल",
+      "अभी"
+     ]
+    ],
+    "alternatives": [
+     "इस समय"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "फ़िलहाल दर स्थिर है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बारिश",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बारिश.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "पैसों की बारिश"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बारिश",
+      "वर्षा"
+     ],
+     [
+      "बारिशें",
+      "वर्षाएँ"
+     ],
+     [
+      "बारिशों",
+      "वर्षाओं"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस वर्ष अच्छी बारिश हुई।"
+    ],
+    "counterexamples": [
+     "विज्ञापन पैसों की बारिश का सपना दिखाते हैं।"
+    ]
+   },
+   {
+    "id": "बारिश.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पैसों की बारिश",
+      "धन-वर्षा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विज्ञापन पैसों की बारिश का सपना दिखाते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "शहरी",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "शहरी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "शहरी लोग"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "शहरी",
+      "नगरीय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शहरी माँग बढ़ी।"
+    ],
+    "counterexamples": [
+     "शहरी लोग अधिक खर्च करते हैं।"
+    ]
+   },
+   {
+    "id": "शहरी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शहरी लोग",
+      "नगरवासी"
+     ]
+    ],
+    "alternatives": [
+     "नागरिक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "शहरी लोग अधिक खर्च करते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "हलक़ा",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "हलक़ा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "चुनाव हलक़ा"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "हलक़ा",
+      "क्षेत्र"
+     ],
+     [
+      "हलक़े",
+      "क्षेत्र"
+     ],
+     [
+      "हलक़ों",
+      "क्षेत्रों"
+     ]
+    ],
+    "alternatives": [
+     "मंडल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पटवारी का हलक़ा बड़ा है।"
+    ],
+    "counterexamples": [
+     "चुनाव हलक़ा बदल गया।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "हलक़ा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "चुनाव हलक़ा",
+      "निर्वाचन क्षेत्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "चुनाव हलक़ा बदल गया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  },
+  "indic_homograph": true
+ }
+]

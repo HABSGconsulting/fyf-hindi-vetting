@@ -1,0 +1,153 @@
+[
+ {
+  "batch": "batch_001b_keep_as_is.json",
+  "sense": "ख़रीदना.1",
+  "forms": [
+   "कर",
+   "सकता",
+   "सकती",
+   "सकते",
+   "रहा",
+   "रही",
+   "रहे",
+   "चुका",
+   "चुकी",
+   "चुके"
+  ]
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed.json",
+  "sense": "सलाहकार.1",
+  "forms": [
+   "परामर्शदाताओं"
+  ]
+ },
+ {
+  "batch": "batch_004.json",
+  "sense": "आमदनी.1",
+  "forms": [
+   "आयें"
+  ]
+ },
+ {
+  "batch": "batch_007.json",
+  "sense": "शक्ल.1",
+  "forms": [
+   "शक्लें"
+  ]
+ },
+ {
+  "batch": "batch_008.json",
+  "sense": "वसीयत.1",
+  "forms": [
+   "वसीयतें"
+  ]
+ },
+ {
+  "batch": "batch_008.json",
+  "sense": "आईना.1",
+  "forms": [
+   "आइना"
+  ]
+ },
+ {
+  "batch": "batch_009.json",
+  "sense": "बर्बादी.1",
+  "forms": [
+   "बरबादी"
+  ]
+ },
+ {
+  "batch": "batch_013.json",
+  "sense": "मौत.1",
+  "forms": [
+   "मृत्युें",
+   "मृत्युों"
+  ]
+ },
+ {
+  "batch": "batch_016.json",
+  "sense": "हवा.1",
+  "forms": [
+   "वायुें",
+   "वायुों"
+  ]
+ },
+ {
+  "batch": "batch_compounds_and_legal_admin.json",
+  "sense": "वकील.1",
+  "forms": [
+   "अधिवक्तों"
+  ]
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "वकालत.1",
+  "forms": [
+   "वकालतें"
+  ]
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "sense": "दुआ.1",
+  "forms": [
+   "दुआें",
+   "दुआों"
+  ]
+ },
+ {
+  "batch": "batch_wave2_016.json",
+  "sense": "कारवाँ.1",
+  "forms": [
+   "कारवाँों"
+  ]
+ },
+ {
+  "batch": "batch_wave2_016.json",
+  "sense": "ख़िज़ाँ.1",
+  "forms": [
+   "खिजाँें",
+   "खिजाँों"
+  ]
+ },
+ {
+  "batch": "batch_wave2_016.json",
+  "sense": "रिआया.1",
+  "forms": [
+   "रिआयाएँ",
+   "रिआयाओं"
+  ]
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "sense": "उम्र.1",
+  "forms": [
+   "आयुें",
+   "आयुों"
+  ]
+ },
+ {
+  "batch": "batch_wave2_020.json",
+  "sense": "गुफ़्तगू.1",
+  "forms": [
+   "गुफ्तगूें",
+   "गुफ्तगूों"
+  ]
+ },
+ {
+  "batch": "batch_wave2_022.json",
+  "sense": "आरज़ू.1",
+  "forms": [
+   "आरजूें",
+   "आरजूों"
+  ]
+ },
+ {
+  "batch": "batch_wave2_022.json",
+  "sense": "जुस्तजू.1",
+  "forms": [
+   "जुस्तजूें",
+   "जुस्तजूों"
+  ]
+ }
+]

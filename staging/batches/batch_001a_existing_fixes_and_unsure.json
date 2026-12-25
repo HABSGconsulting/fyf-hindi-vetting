@@ -1,0 +1,1027 @@
+[
+ {
+  "lemma": "Fixed Deposit",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "Fixed Deposit.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फिक्स्ड डिपॉजिट",
+      "सावधि निक्षेप (Fixed Deposit)"
+     ],
+     [
+      "फिक्स्ड डिपॉजिटों",
+      "सावधि निक्षेपों (Fixed Deposit)"
+     ],
+     [
+      "फिक्स्ड डिपॉज़िट",
+      "सावधि निक्षेप (Fixed Deposit)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक में फिक्स्ड डिपॉजिट पर ब्याज मिलता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
+ },
+ {
+  "lemma": "Recurring Deposit",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "Recurring Deposit.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रेकरिंग डिपॉजिट",
+      "आवर्ती निक्षेप (Recurring Deposit)"
+     ],
+     [
+      "रेकरिंग डिपॉजिटों",
+      "आवर्ती निक्षेपों (Recurring Deposit)"
+     ],
+     [
+      "रिकरिंग डिपॉज़िट",
+      "आवर्ती निक्षेप (Recurring Deposit)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर महीने रेकरिंग डिपॉजिट में ₹500 डालें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
+ },
+ {
+  "lemma": "तब्दील",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तब्दील.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "तब्दील",
+      "परिवर्तित"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अंश नकदी में तब्दील हो गए।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बही-खाता",
+  "origin": "unverified",
+  "homograph": false,
+  "domain": [
+   "finance"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बही-खाता.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बही-खाता",
+      "लेखा-पुस्तिका"
+     ],
+     [
+      "बहीखाता",
+      "लेखा-पुस्तिका"
+     ],
+     [
+      "बही-खाते",
+      "लेखा-पुस्तिकाएँ"
+     ],
+     [
+      "बही-खातों",
+      "लेखा-पुस्तिकाओं"
+     ]
+    ],
+    "alternatives": [
+     "खाता-बही"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "दुकान का बही-खाता देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [
+   "बहीखाता"
+  ],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बिल्कुल",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बिल्कुल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "बिल्कुल नहीं"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "बिल्कुल",
+      "पूर्ण रूप से"
+     ]
+    ],
+    "alternatives": [
+     "पूर्णतया"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यह बात बिल्कुल ठीक है।"
+    ],
+    "counterexamples": [
+     "मुझे बिल्कुल नहीं पता।"
+    ]
+   },
+   {
+    "id": "बिल्कुल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "बिल्कुल नहीं",
+      "कदापि नहीं"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मुझे यह शर्त बिल्कुल नहीं भाती।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "चश्मा",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "चश्मा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "बहता",
+      "से देखना",
+      "से देखता",
+      "से देखती",
+      "से देखते",
+      "से देखा",
+      "से देखें"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "चश्मा",
+      "उपनेत्र (Spectacles)"
+     ],
+     [
+      "चश्मे",
+      "उपनेत्र (Spectacles)"
+     ],
+     [
+      "चश्मों",
+      "उपनेत्रों (Spectacles)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मेरा चश्मा टूट गया।"
+    ],
+    "counterexamples": [
+     "पहाड़ से चश्मा बहता है।"
+    ],
+    "needs_review": true,
+    "block_notes": {
+     "बहता": "other meaning, see counterexample: पहाड़ से चश्मा बहता है।",
+     "से देखना": "figurative: a way of looking at things, not spectacles",
+     "से देखता": "figurative: a way of looking at things, not spectacles",
+     "से देखती": "figurative: a way of looking at things, not spectacles",
+     "से देखते": "figurative: a way of looking at things, not spectacles",
+     "से देखा": "figurative: a way of looking at things, not spectacles",
+     "से देखें": "figurative: a way of looking at things, not spectacles"
+    }
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रोज़मर्रा",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रोज़मर्रा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "रोज़मर्रा",
+      "दैनिक"
+     ],
+     [
+      "रोज़मर्रे",
+      "दैनिक"
+     ],
+     [
+      "रोज़मर्री",
+      "दैनिक"
+     ]
+    ],
+    "alternatives": [
+     "प्रतिदिन का"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "रोज़मर्रा के खर्च लिख लें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "अक़लमंदी",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अक़लमंदी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अक़लमंदी",
+      "बुद्धिमानी"
+     ],
+     [
+      "अक़लमंदियाँ",
+      "बुद्धिमानियाँ"
+     ],
+     [
+      "अक़लमंदियों",
+      "बुद्धिमानियों"
+     ]
+    ],
+    "alternatives": [
+     "विवेक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "आपात निधि रखना अक़लमंदी है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कदर",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कदर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इस कदर",
+      "इतना"
+     ]
+    ],
+    "alternatives": [
+     "इस सीमा तक"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "भाव इस कदर गिरे कि लोग घबरा गए।"
+    ],
+    "counterexamples": [
+     "उन्हें समय की कदर है।"
+    ]
+   },
+   {
+    "id": "कदर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "इस कदर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कदर",
+      "सम्मान"
+     ],
+     [
+      "क़द्र",
+      "सम्मान"
+     ]
+    ],
+    "alternatives": [
+     "आदर",
+     "महत्त्व"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "उन्हें समय की कदर है।"
+    ],
+    "counterexamples": [
+     "भाव इस कदर गिरे।"
+    ]
+   }
+  ],
+  "variants": [
+   "क़द्र"
+  ],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कैद",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कैद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "की"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कैद",
+      "कारावास"
+     ],
+     [
+      "कैदें",
+      "कारावास"
+     ],
+     [
+      "कैदों",
+      "कारावासों"
+     ]
+    ],
+    "alternatives": [
+     "बंदीगृह"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "उसे दो साल की कैद हुई।"
+    ],
+    "counterexamples": [
+     "पैसा पाँच साल के लिए कैद रहता है।"
+    ]
+   },
+   {
+    "id": "कैद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_prev_any": [
+      "की"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "कैद",
+      "बँधा"
+     ]
+    ],
+    "alternatives": [
+     "अवरुद्ध"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "पैसा पाँच साल के लिए कैद रहता है।"
+    ],
+    "counterexamples": [
+     "उसे दो साल की कैद हुई।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "फुर्सत",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "फुर्सत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "फुर्सत",
+      "अवकाश"
+     ],
+     [
+      "फुर्सतें",
+      "अवकाश"
+     ],
+     [
+      "फुर्सतों",
+      "अवकाशों"
+     ]
+    ],
+    "alternatives": [
+     "अवसर"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "फुर्सत में अपना बजट देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बदतर",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बदतर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "बदतर",
+      "और भी बुरा"
+     ]
+    ],
+    "alternatives": [
+     "निकृष्टतर"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "कर्ज़ से हालत बदतर हो गई।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़ामी",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़ामी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़ामी",
+      "त्रुटि"
+     ],
+     [
+      "ख़ामियाँ",
+      "त्रुटियाँ"
+     ],
+     [
+      "ख़ामियों",
+      "त्रुटियों"
+     ]
+    ],
+    "alternatives": [
+     "दोष"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "इस योजना में एक ख़ामी है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बावजूद",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बावजूद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "के बावजूद",
+      "के होते हुए भी"
+     ]
+    ],
+    "alternatives": [
+     "के उपरांत भी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई के बावजूद बचत बढ़ी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "संज्ञानात्मक",
+  "origin": "sa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "संज्ञानात्मक.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "संज्ञानात्मक",
+      "मन की"
+     ]
+    ],
+    "alternatives": [
+     "बोध संबंधी"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "यह संज्ञानात्मक भूल है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "विवेकपूर्ण",
+  "origin": "sa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "विवेकपूर्ण.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "विवेकपूर्ण",
+      "सूझ-बूझ भरा"
+     ]
+    ],
+    "alternatives": [
+     "विचारपूर्ण"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "यह विवेकपूर्ण निर्णय है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तिजोरी",
+  "origin": "unverified",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तिजोरी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तिजोरी",
+      "कोष-पेटी"
+     ],
+     [
+      "तिजोरियाँ",
+      "कोष-पेटियाँ"
+     ],
+     [
+      "तिजोरियों",
+      "कोष-पेटियों"
+     ]
+    ],
+    "alternatives": [
+     "धन-पेटी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "गहने तिजोरी में रखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मलबा",
+  "origin": "unverified",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मलबा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मलबा",
+      "भग्नावशेष"
+     ],
+     [
+      "मलबे",
+      "भग्नावशेष"
+     ],
+     [
+      "मलबों",
+      "भग्नावशेषों"
+     ]
+    ],
+    "alternatives": [
+     "टूट-फूट का ढेर"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सड़क पर मलबा पड़ा है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ }
+]

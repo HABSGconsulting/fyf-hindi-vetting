@@ -1,0 +1,370 @@
+{
+ "note": "Without Kaikki data, verdicts rest on etymology_cache.json and unverified editorial word lists.",
+ "kaikki_used": true,
+ "checked_words": [
+  {
+   "word": "खराब",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "कमी",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "खाली",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "रोज़",
+   "verdict": "loan",
+   "origin": "fa",
+   "evidence": "editorial-unverified",
+   "etymology_verified": false
+  },
+  {
+   "word": "बंद",
+   "verdict": "loan",
+   "origin": "fa",
+   "evidence": "editorial-unverified",
+   "etymology_verified": false
+  },
+  {
+   "word": "ऐनक",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "आदत",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "तरह",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "हद",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "शर्ट",
+   "verdict": "loan",
+   "origin": "en",
+   "evidence": "editorial-unverified",
+   "etymology_verified": false
+  },
+  {
+   "word": "घटिया",
+   "verdict": "indic",
+   "origin": "inc",
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "कारोबारियाँ",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "मौसमियों",
+   "verdict": "loan",
+   "origin": "fa-cls",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "किराना",
+   "verdict": "indic",
+   "origin": "pra",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "तिजोरी",
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "दिवालिया",
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "बही-खाता",
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "बहीखाता",
+   "verdict": "indic",
+   "origin": "inc",
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "बारात",
+   "verdict": "indic",
+   "origin": "inc",
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "मलबा",
+   "verdict": "unknown",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "रूपी",
+   "verdict": "indic",
+   "origin": "inc",
+   "evidence": "editorial-unverified",
+   "etymology_verified": false,
+   "needs_review": true
+  },
+  {
+   "word": "सहारा",
+   "verdict": "indic",
+   "origin": "pra",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  },
+  {
+   "word": "साख",
+   "verdict": "indic",
+   "origin": "pra-sau",
+   "evidence": "kaikki",
+   "etymology_verified": true
+  }
+ ],
+ "loanword_suggestions": [
+  {
+   "section": "urdu_to_hindi",
+   "source": "**Fixed Deposit**",
+   "replacement": "फिक्स्ड डिपॉजिट",
+   "loanwords": [
+    "डिपॉजिट",
+    "फिक्स्ड"
+   ],
+   "evidence": [
+    "editorial-unverified",
+    "keep-audit"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "**Recurring Deposit**",
+   "replacement": "रेकरिंग डिपॉजिट",
+   "loanwords": [
+    "डिपॉजिट",
+    "रेकरिंग"
+   ],
+   "evidence": [
+    "editorial-unverified"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "बिल्कुल",
+   "replacement": "पूरी तरह",
+   "loanwords": [
+    "तरह"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "चश्मा",
+   "replacement": "ऐनक",
+   "loanwords": [
+    "ऐनक"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "रोज़मर्रा",
+   "replacement": "रोज़ की",
+   "loanwords": [
+    "रोज"
+   ],
+   "evidence": [
+    "editorial-unverified"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "तब्दील",
+   "replacement": "बदल",
+   "loanwords": [
+    "बदल"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "अक़लमंदी",
+   "replacement": "समझदारी",
+   "loanwords": [
+    "समझदारी"
+   ],
+   "evidence": [
+    "editorial-unverified"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "कदर",
+   "replacement": "इस हद तक",
+   "loanwords": [
+    "हद"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "कमीज़",
+   "replacement": "शर्ट",
+   "loanwords": [
+    "शर्ट"
+   ],
+   "evidence": [
+    "editorial-unverified"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "कैद",
+   "replacement": "बंद",
+   "loanwords": [
+    "बंद"
+   ],
+   "evidence": [
+    "editorial-unverified"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "फुर्सत",
+   "replacement": "खाली समय",
+   "loanwords": [
+    "खाली"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "बदतर",
+   "replacement": "और खराब",
+   "loanwords": [
+    "खराब"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "ख़ामी",
+   "replacement": "कमी",
+   "loanwords": [
+    "कमी"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "urdu_to_hindi",
+   "source": "बावजूद",
+   "replacement": "के होते हुए भी / के बाद भी",
+   "loanwords": [
+    "बाद"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "stiff_academic",
+   "source": "संज्ञानात्मक",
+   "replacement": "मन की (उलझन / आदत)",
+   "loanwords": [
+    "आदत"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "stiff_academic",
+   "source": "विवेकपूर्ण",
+   "replacement": "समझदारी भरा",
+   "loanwords": [
+    "समझदारी"
+   ],
+   "evidence": [
+    "editorial-unverified"
+   ]
+  },
+  {
+   "section": "stiff_academic",
+   "source": "प्रवृत्ति",
+   "replacement": "आदत / झुकाव",
+   "loanwords": [
+    "आदत"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  },
+  {
+   "section": "stiff_academic",
+   "source": "पूर्णतः",
+   "replacement": "पूरी तरह",
+   "loanwords": [
+    "तरह"
+   ],
+   "evidence": [
+    "kaikki"
+   ]
+  }
+ ]
+}

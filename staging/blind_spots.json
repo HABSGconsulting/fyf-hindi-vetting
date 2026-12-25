@@ -1,0 +1,818 @@
+[
+ {
+  "batch": "batch_001a_existing_fixes_and_unsure.json",
+  "sense": "चश्मा.1",
+  "side": "before",
+  "words": [
+   "बहता"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: पहाड़ से चश्मा बहता है।"
+ },
+ {
+  "batch": "batch_001a_existing_fixes_and_unsure.json",
+  "sense": "चश्मा.1",
+  "side": "before",
+  "words": [
+   "से देखना",
+   "से देखता",
+   "से देखती",
+   "से देखते",
+   "से देखा",
+   "से देखें"
+  ],
+  "postposition": false,
+  "note": "figurative: a way of looking at things, not spectacles"
+ },
+ {
+  "batch": "batch_001b_keep_as_is.json",
+  "sense": "आवाज़.1",
+  "side": "before",
+  "words": [
+   "उठाएँ"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: गलत शुल्क पर आवाज़ उठाएँ।"
+ },
+ {
+  "batch": "batch_001b_keep_as_is.json",
+  "sense": "कुर्सी.1",
+  "side": "before",
+  "words": [
+   "बचाने"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: वह कुर्सी बचाने में लगा रहा।"
+ },
+ {
+  "batch": "batch_001b_keep_as_is.json",
+  "sense": "बहाना.1",
+  "side": "after",
+  "words": [
+   "पसीना"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: खून पसीना बहाना पड़ता है।"
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed.json",
+  "sense": "सरकार.1",
+  "side": "after",
+  "words": [
+   "जी"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: जी सरकार, अभी आया।"
+ },
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed.json",
+  "sense": "सौदा.1",
+  "side": "before",
+  "words": [
+   "सुलफ"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: दुकान से सौदा सुलफ ले आओ।"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "आम.1",
+  "side": "before",
+  "words": [
+   "का"
+  ],
+  "postposition": true,
+  "note": "fruit: आम का पेड़, आम का अचार"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "आम.1",
+  "side": "before",
+  "words": [
+   "के"
+  ],
+  "postposition": true,
+  "note": "fruit: आम के भाव"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "आम.1",
+  "side": "after",
+  "words": [
+   "पका"
+  ],
+  "postposition": false,
+  "note": "fruit"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "आम.1",
+  "side": "after",
+  "words": [
+   "पके"
+  ],
+  "postposition": false,
+  "note": "fruit"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "आम.1",
+  "side": "after",
+  "words": [
+   "मीठा",
+   "मीठे"
+  ],
+  "postposition": false,
+  "note": "fruit"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "आम.1",
+  "side": "after",
+  "words": [
+   "कच्चा",
+   "कच्चे"
+  ],
+  "postposition": false,
+  "note": "fruit"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "क़लम.1",
+  "side": "before",
+  "words": [
+   "लगाएँ"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: गुलाब की क़लम लगाएँ।"
+ },
+ {
+  "batch": "batch_002_ambiguous_and_prefixes.json",
+  "sense": "दराज.1",
+  "side": "after",
+  "words": [
+   "उम्र"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: ईश्वर उसकी उम्र दराज़ करे।"
+ },
+ {
+  "batch": "batch_003.json",
+  "sense": "साल.1",
+  "side": "before",
+  "words": [
+   "वृक्ष"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: साल वृक्ष की लकड़ी मज़बूत होती है।"
+ },
+ {
+  "batch": "batch_003.json",
+  "sense": "अमीर.1",
+  "side": "before",
+  "words": [
+   "खुसरो",
+   "ख़ुसरो"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: अमीर खुसरो कवि थे।"
+ },
+ {
+  "batch": "batch_003.json",
+  "sense": "गरीब.1",
+  "side": "before",
+  "words": [
+   "रथ"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: गरीब रथ रेलगाड़ी समय पर आई।"
+ },
+ {
+  "batch": "batch_003.json",
+  "sense": "ज़मीन.1",
+  "side": "before",
+  "words": [
+   "आसमान"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: दोनों में ज़मीन आसमान का अंतर है।"
+ },
+ {
+  "batch": "batch_003.json",
+  "sense": "जवाब.1",
+  "side": "before",
+  "words": [
+   "दे"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: उसके धैर्य ने जवाब दे दिया।"
+ },
+ {
+  "batch": "batch_004.json",
+  "sense": "हासिल.1",
+  "side": "before",
+  "words": [
+   "लिखना"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: जोड़ में हासिल लिखना न भूलें।"
+ },
+ {
+  "batch": "batch_005.json",
+  "sense": "ख़याल.1",
+  "side": "before",
+  "words": [
+   "गायन"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: उन्होंने ख़याल गायन सीखा।"
+ },
+ {
+  "batch": "batch_006.json",
+  "sense": "मगर.1",
+  "side": "before",
+  "words": [
+   "ने"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: मगर ने जल में गोता लगाया।"
+ },
+ {
+  "batch": "batch_006.json",
+  "sense": "हफ़्ता.1",
+  "side": "before",
+  "words": [
+   "वसूली"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: गुंडे हफ़्ता वसूली करते हैं।"
+ },
+ {
+  "batch": "batch_006.json",
+  "sense": "राय.1",
+  "side": "before",
+  "words": [
+   "साहब"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: राय साहब गाँव के मुखिया थे।"
+ },
+ {
+  "batch": "batch_007.json",
+  "sense": "सादा.1",
+  "side": "before",
+  "words": [
+   "भोजन"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: सादा भोजन करें।"
+ },
+ {
+  "batch": "batch_007.json",
+  "sense": "दौर.1",
+  "side": "after",
+  "words": [
+   "अगले"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: बातचीत का अगले दौर में निर्णय होगा।"
+ },
+ {
+  "batch": "batch_007.json",
+  "sense": "असली.1",
+  "side": "before",
+  "words": [
+   "घी"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: यह असली घी है।"
+ },
+ {
+  "batch": "batch_008.json",
+  "sense": "कमाल.1",
+  "side": "before",
+  "words": [
+   "अमरोही"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: कमाल अमरोही निर्देशक थे।"
+ },
+ {
+  "batch": "batch_008.json",
+  "sense": "करिश्मा.1",
+  "side": "before",
+  "words": [
+   "कपूर"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: करिश्मा कपूर अभिनेत्री हैं।"
+ },
+ {
+  "batch": "batch_016.json",
+  "sense": "दलाल.1",
+  "side": "before",
+  "words": [
+   "स्ट्रीट"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: दलाल स्ट्रीट में हलचल रही।"
+ },
+ {
+  "batch": "batch_017.json",
+  "sense": "जान.1",
+  "side": "within",
+  "words": [
+   "जान लेना"
+  ],
+  "postposition": false,
+  "note": "Indic \"come to know\"; the Persian \"kill\" sense needs a possessor before it"
+ },
+ {
+  "batch": "batch_017.json",
+  "sense": "तेज.1",
+  "side": "after",
+  "words": [
+   "सूर्य का",
+   "सूरज का",
+   "सूर्य के"
+  ],
+  "postposition": false,
+  "note": "radiance, the Sanskrit word तेज"
+ },
+ {
+  "batch": "batch_017.json",
+  "sense": "तेज.1",
+  "side": "after",
+  "words": [
+   "मुख का",
+   "मुख पर",
+   "मुख के"
+  ],
+  "postposition": false,
+  "note": "radiance, the Sanskrit word तेज"
+ },
+ {
+  "batch": "batch_017.json",
+  "sense": "तेज.1",
+  "side": "after",
+  "words": [
+   "चेहरे का",
+   "चेहरे पर"
+  ],
+  "postposition": false,
+  "note": "radiance, the Sanskrit word तेज"
+ },
+ {
+  "batch": "batch_017.json",
+  "sense": "तेज.1",
+  "side": "after",
+  "words": [
+   "तप का"
+  ],
+  "postposition": false,
+  "note": "radiance, the Sanskrit word तेज"
+ },
+ {
+  "batch": "batch_017.json",
+  "sense": "तेज.1",
+  "side": "after",
+  "words": [
+   "ब्रह्मचर्य का"
+  ],
+  "postposition": false,
+  "note": "radiance, the Sanskrit word तेज"
+ },
+ {
+  "batch": "batch_english_02.json",
+  "sense": "इन्स्ट्रूमेंट.1",
+  "side": "before",
+  "words": [
+   "पैनल"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: इन्स्ट्रूमेंट पैनल टूट गया।"
+ },
+ {
+  "batch": "batch_english_02.json",
+  "sense": "ऑपरेटिंग.1",
+  "side": "before",
+  "words": [
+   "सिस्टम"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: फ़ोन का ऑपरेटिंग सिस्टम बदलें।"
+ },
+ {
+  "batch": "batch_english_02.json",
+  "sense": "गेंस.1",
+  "side": "after",
+  "words": [
+   "कैपिटल"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: कैपिटल गेंस पर कर लगता है।"
+ },
+ {
+  "batch": "batch_english_02.json",
+  "sense": "गेन.1",
+  "side": "after",
+  "words": [
+   "कैपिटल"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: कैपिटल गेन पर कर लगता है।"
+ },
+ {
+  "batch": "batch_english_02.json",
+  "sense": "ट्रांसफर.1",
+  "side": "before",
+  "words": [
+   "ऑर्डर"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: उनका ट्रांसफर ऑर्डर आया।"
+ },
+ {
+  "batch": "batch_english_02.json",
+  "sense": "बास्केट.1",
+  "side": "before",
+  "words": [
+   "बॉल"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: बास्केट बॉल खेलें।"
+ },
+ {
+  "batch": "batch_english_02.json",
+  "sense": "मर्चेंट.1",
+  "side": "before",
+  "words": [
+   "नेवी"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: वह मर्चेंट नेवी में है।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "सिस्टमैटिक.1",
+  "side": "before",
+  "words": [
+   "इन्वेस्टमेंट प्लान"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: सिस्टमैटिक इन्वेस्टमेंट प्लान एक योजना का नाम है।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "अपडेट.1",
+  "side": "before",
+  "words": [
+   "करें"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: अपना केवाईसी अपडेट करें।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "आर्डर.1",
+  "side": "after",
+  "words": [
+   "एंड"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: लॉ एंड आर्डर बिगड़ गया।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "स्टेटस.1",
+  "side": "before",
+  "words": [
+   "सिंबल"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: महँगी गाड़ी स्टेटस सिंबल है।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "फीडबैक.1",
+  "side": "before",
+  "words": [
+   "लूप"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: फीडबैक लूप भय बढ़ाता है।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "मैनुअल.1",
+  "side": "before",
+  "words": [
+   "पढ़ें"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: मशीन का मैनुअल पढ़ें।"
+ },
+ {
+  "batch": "batch_english_03.json",
+  "sense": "ट्रिगर.1",
+  "side": "after",
+  "words": [
+   "बंदूक का"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: बंदूक का ट्रिगर न दबाएँ।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "ऑप्शन.1",
+  "side": "after",
+  "words": [
+   "दूसरा"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: कोई दूसरा ऑप्शन चुनें।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "सपोर्ट.1",
+  "side": "after",
+  "words": [
+   "ग्राहक"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: ग्राहक सपोर्ट से बात करें।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "करेक्शन.1",
+  "side": "before",
+  "words": [
+   "विंडो"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: आवेदन की करेक्शन विंडो खुली है।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "क्रैश.1",
+  "side": "after",
+  "words": [
+   "ऐप"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: कल ऐप क्रैश हो गया।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "रैली.1",
+  "side": "after",
+  "words": [
+   "चुनावी"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: शहर में चुनावी रैली हुई।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "रिकवरी.1",
+  "side": "before",
+  "words": [
+   "एजेंट"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: बैंक ने रिकवरी एजेंट भेजा।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "वॉल्यूम.1",
+  "side": "before",
+  "words": [
+   "घटाएँ"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: टीवी का वॉल्यूम घटाएँ।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "सेक्टर.1",
+  "side": "before",
+  "words": [
+   "#NUM"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: वह सेक्टर 15 में रहता है।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "चार्ज.1",
+  "side": "before",
+  "words": [
+   "करें"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: रात को फ़ोन चार्ज करें।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "कस्टम.1",
+  "side": "before",
+  "words": [
+   "रिपोर्ट"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: अपनी कस्टम रिपोर्ट बनाएँ।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "बजट.1",
+  "side": "before",
+  "words": [
+   "फ़ोन"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: यह एक बजट फ़ोन है।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "एंट्री.1",
+  "side": "after",
+  "words": [
+   "नो"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: इस गली में नो एंट्री है।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "गोल्ड.1",
+  "side": "before",
+  "words": [
+   "मेडल"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: उसने गोल्ड मेडल जीता।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "रिकॉर्ड.1",
+  "side": "before",
+  "words": [
+   "ऊँचाई"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: अंश रिकॉर्ड ऊँचाई पर पहुँचे।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "अलर्ट.1",
+  "side": "before",
+  "words": [
+   "रहें"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: ठगी से अलर्ट रहें।"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "sense": "लिंक.1",
+  "side": "before",
+  "words": [
+   "करें"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: आधार को खाते से लिंक करें।"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "sense": "अल्फ़ा.1",
+  "side": "before",
+  "words": [
+   "टेस्टिंग"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: ऐप की अल्फ़ा टेस्टिंग चल रही है।"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "sense": "सर्किट.1",
+  "side": "before",
+  "words": [
+   "हाउस"
+  ],
+  "postposition": false,
+  "note": "other meaning, see counterexample: मंत्री सर्किट हाउस में रुके।"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी करना"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी करता"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी करती"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी करते"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी किया"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी की"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी किए"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी करें"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "sense": "जारी.1",
+  "side": "within",
+  "words": [
+   "जारी करो"
+  ],
+  "postposition": false,
+  "note": "the verb senses report it; with no cue the engine offers both"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "sense": "दामन.1",
+  "side": "before",
+  "words": [
+   "बचाना",
+   "बचाया",
+   "बचाकर",
+   "बचाएँ"
+  ],
+  "postposition": false,
+  "note": "figurative: reputation, आँचल does not fit"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "sense": "दामन.1",
+  "side": "before",
+  "words": [
+   "पर दाग"
+  ],
+  "postposition": false,
+  "note": "figurative: reputation, आँचल does not fit"
+ }
+]

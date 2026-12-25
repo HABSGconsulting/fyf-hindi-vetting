@@ -1,0 +1,534 @@
+[
+ {
+  "lemma": "सर्वर",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सर्वर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सर्वर",
+      "सेवक-संगणक (Server)"
+     ],
+     [
+      "सर्वरों",
+      "सेवक-संगणकों (Server)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक का सर्वर बंद था।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सेटअप",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सेटअप.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सेटअप",
+      "आरंभिक व्यवस्था (Setup)"
+     ],
+     [
+      "सेटअपों",
+      "आरंभिक व्यवस्थाओं (Setup)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "खाते का सेटअप करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "स्क्रीन",
+  "origin": "en",
+  "homograph": true,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "स्क्रीन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "स्क्रीन करना",
+      "स्क्रीन टाइम"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्क्रीन",
+      "पटल (Screen)"
+     ],
+     [
+      "स्क्रीनें",
+      "पटल (Screen)"
+     ],
+     [
+      "स्क्रीनों",
+      "पटलों (Screen)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "स्क्रीन साझा न करें।"
+    ],
+    "counterexamples": [
+     "निवेशक अंश स्क्रीन करना सीखें।"
+    ]
+   },
+   {
+    "id": "स्क्रीन.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्क्रीन करना",
+      "छाँटना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेशक अंश स्क्रीन करना सीखें।"
+    ],
+    "counterexamples": [
+     "स्क्रीन साझा न करें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "स्क्रीन.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्क्रीन टाइम",
+      "पटल-समय (Screen Time)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बच्चों का स्क्रीन टाइम घटाएँ।"
+    ],
+    "counterexamples": [
+     "स्क्रीन साझा न करें।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "स्क्रॉल",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "स्क्रॉल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "स्क्रॉल करें",
+      "सरकाएँ (Scroll)"
+     ],
+     [
+      "स्क्रॉल करना",
+      "सरकाना (Scroll)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "नीचे स्क्रॉल करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "स्मार्टफोन",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "स्मार्टफोन.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्मार्टफोन",
+      "चतुर दूरभाष (Smartphone)"
+     ],
+     [
+      "स्मार्टफोनों",
+      "चतुर दूरभाषों (Smartphone)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "स्मार्टफोन से भुगतान करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "स्वाइप",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "स्वाइप.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "स्वाइप करें",
+      "सरकाएँ (Swipe)"
+     ],
+     [
+      "स्वाइप करना",
+      "सरकाना (Swipe)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कार्ड स्वाइप करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "हाइड",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "हाइड.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "हाइड करें",
+      "छिपाएँ (Hide)"
+     ],
+     [
+      "हाइड करना",
+      "छिपाना (Hide)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शेष राशि हाइड करें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सोशल मीडिया",
+  "origin": "unverified",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सोशल मीडिया.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सोशल मीडिया",
+      "सामाजिक जनसंचार (Social Media)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सोशल मीडिया की सलाह परखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "व्हाइटबोर्ड",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "व्हाइटबोर्ड.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "व्हाइटबोर्ड",
+      "श्वेत-पट (Whiteboard)"
+     ],
+     [
+      "व्हाइटबोर्डों",
+      "श्वेत-पटों (Whiteboard)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "व्हाइटबोर्ड पर समझाया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सिस्टम",
+  "origin": "en",
+  "homograph": false,
+  "domain": [
+   "ui_tech"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सिस्टम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सिस्टम",
+      "तंत्र (System)"
+     ],
+     [
+      "सिस्टमों",
+      "तंत्रों (System)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक का सिस्टम बंद है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ }
+]
