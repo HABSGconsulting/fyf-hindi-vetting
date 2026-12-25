@@ -121,6 +121,22 @@ INLINE_TAGS = frozenset("a abbr b bdi bdo cite del dfn em font i ins mark q s sm
 ENTITY = re.compile(r"&(?:#[0-9]{1,7}|#[xX][0-9A-Fa-f]{1,6}|[A-Za-z][A-Za-z0-9]{1,31});")
 
 
+# Attributes whose value a reader sees or hears. `data-hi` holds the Hindi text of a page with a language switch.
+READABLE = frozenset(("alt", "aria-label", "placeholder", "data-hi"))  # not title: the golden set leaves it
+ATTRIBUTE = re.compile(r"""([^\s"'<>/=]+)\s*=\s*(?:"([^"]*)"|'([^']*)')""")
+
+
+def _attributes(buffer):
+    """The reader-visible attribute values of the tags in `buffer`, each on its own."""
+    values = []
+    for tag in TAG.finditer(buffer.text):
+        for match in ATTRIBUTE.finditer(buffer.text, *tag.span()):
+            if match.group(1).lower() in READABLE:
+                value = buffer.slice(*match.span(2 if match.group(2) is not None else 3))
+                values.append(value.sub(URL, " ").sub(ENTITY, _entity))
+    return values
+
+
 def _tag(match):
     # The browser shows बा<b>ज़ार</b> as one word, so an inline tag leaves nothing behind.
     return "" if match.group(1) and match.group(1).lower() in INLINE_TAGS else BREAK
@@ -373,9 +389,11 @@ def read(source, format="markdown", extra_fields=()):
         parts = _json(whole) if format == "json" else _yaml(whole)
         # A value may itself hold inline Markdown or HTML.
         whole = _code(_join(parts))
-    buffer = _prose(whole, format)
+    buffer, attributes = _prose(whole, format)
     if values:
-        buffer = _join([_prose(_code(value), format) for value in values] + [buffer])
+        buffer = _join([_prose(_code(value), format)[0] for value in values] + [buffer])
+    if attributes:  # after the body, so that alt text never takes a first mention's gloss from it
+        buffer = _join([buffer] + attributes)
     return Document(_tokens(buffer, line_starts), waivers, source, line_starts, body)
 
 
@@ -383,7 +401,7 @@ def _prose(buffer, format):
     buffer = buffer.sub(COMMENT, " ").sub(RAW_ELEMENT, _blank).sub(SHORTCODE, " ")
     if format != "html":
         buffer = _markdown(buffer)
-    return buffer.sub(TAG, _tag).sub(URL, " ").sub(ENTITY, _entity)
+    return buffer.sub(TAG, _tag).sub(URL, " ").sub(ENTITY, _entity), _attributes(buffer)
 
 
 BRACKETS = re.compile(r"[()]|\n[ \t]*\n|" + BREAK)

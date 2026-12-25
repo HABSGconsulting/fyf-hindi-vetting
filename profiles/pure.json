@@ -4,6 +4,13 @@
   "rules": [
     {
       "when": {
+        "awaiting_ruling": true
+      },
+      "level": "off",
+      "because": "the maintainer has not ruled on whether to flag this word"
+    },
+    {
+      "when": {
         "stiff": true
       },
       "level": "warning",

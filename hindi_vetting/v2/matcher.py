@@ -212,7 +212,7 @@ class Checker:
                 run = []
             if token:
                 run.append(token)
-        return findings
+        return sorted(findings, key=lambda f: (f["line"], f["column"]))  # attribute values are read last
 
     # ------------------------------------------------------------ reporting
 

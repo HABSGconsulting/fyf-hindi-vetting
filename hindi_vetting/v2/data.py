@@ -83,7 +83,8 @@ def ceiling(entry):
 def _holds(when, entry):
     facts = {"origin": entry["origin"], "kind": entry["kind"], "review": entry["review"]["status"],
              "gov_glossary_note": entry.get("gov_glossary_note")}
-    flags = {"homograph": is_homograph(entry), "multi_sense": len(entry["senses"]) > 1, "stiff": entry.get("stiff", False)}
+    flags = {"homograph": is_homograph(entry), "multi_sense": len(entry["senses"]) > 1, "stiff": entry.get("stiff", False),
+             "awaiting_ruling": "awaiting_ruling" in entry["review"].get("flags", ())}
     return all(flags[key] == wanted if key in flags else facts[key] in wanted for key, wanted in when.items())
 
 

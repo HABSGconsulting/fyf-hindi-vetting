@@ -361,7 +361,7 @@ class CommandLine(unittest.TestCase):
 
     def test_explain(self):
         _, out, _ = run("--explain", "सालों")
-        self.assertIn("rule 4 of profile pure: warning", out)
+        self.assertIn("rule 5 of profile pure: warning", out)
         self.assertIn("level: warning", out)
         self.assertIn("no entry", run("--explain", "नदी")[1])
         self.assertIn("only with its nukta", run("--explain", "तेज")[1])
@@ -437,6 +437,15 @@ class Converted(unittest.TestCase):
         self.assertEqual(finding["suggestion"], "")
         self.assertIn("के स्थान पर", " ".join(finding["advisories"]))
         self.assertEqual(vet_text("पुलिस ने मौक़े पर जाँच की")[0]["suggestion"], "घटनास्थल पर")
+
+
+class Attributes(unittest.TestCase):
+    def test_reader_visible_attributes_only(self):
+        source = '<p alt="एक" title="दो" data-hi=\'तीन\' class="चार" aria-label="पाँच&amp;छह">सात</p>'
+        page = document.read(source, "html")
+        self.assertEqual([t.text for t in page.tokens], ["सात", "एक", "तीन", "पाँच", "छह"])
+        for token in page.tokens:
+            self.assertEqual(source[token.start:token.end], token.text)
 
 
 class Legacy(unittest.TestCase):
