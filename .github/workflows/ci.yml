@@ -3,6 +3,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_call:
+permissions:
+  contents: read
 jobs:
   test:
     runs-on: ubuntu-latest
@@ -20,3 +23,9 @@ jobs:
         run: |
           printf 'हर साल निवेश\n' > /tmp/bad.hi.md
           if hindi-vet /tmp/bad.hi.md; then echo "expected a finding"; exit 1; fi
+  # Runs the reusable workflow itself, installing from the commit under test.
+  reusable:
+    uses: ./.github/workflows/vet.yml
+    with:
+      paths: 'tests/data/**/clean.hi.md'
+      all_files: true

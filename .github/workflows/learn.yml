@@ -1,11 +1,10 @@
 name: Learn new words
 
-# Weekly: scan the Hindi text of every consumer repo, look up the origin of words the register has
+# Manual: scan the Hindi text of every consumer repo, look up the origin of words the register has
 # never seen (Wiktionary), and open a pull request listing Persian/Arabic/Urdu/Turkic ones.
 # Reviewing that PR (add a Hindi suggestion, or keep=true) is the only manual step.
+# Scheduled runs are paused while the learner is redesigned.
 on:
-  schedule:
-    - cron: '30 4 * * 1'   # Monday 10:00 IST
   workflow_dispatch:
 
 permissions:
@@ -77,4 +76,4 @@ jobs:
             - delete the entry if Wiktionary got it wrong.
 
             Then run `hindi-learn promote` (or leave entries untouched: they only produce warnings, never failures).
-            Merging this PR publishes a new release automatically and repos on `@v1` pick it up.
+            Merging this PR publishes a new release. The floating `v1` tag moves only when it is promoted by hand.

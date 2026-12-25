@@ -1007,71 +1007,71 @@ Fixed Deposit, Recurring Deposit, तब्दील, बही-खाता, �
 | batch_wave2_022 | आरज़ू.1 | आरजूें, आरजूों |
 | batch_wave2_022 | जुस्तजू.1 | जुस्तजूें, जुस्तजूों |
 
-## 5. English terms and CSTT (OCR text: check spelling)
+## 5. English terms and CSTT (matches only; look the term up in the source)
 ### With a commerce, economics, accountancy, administration or political-science hit (61)
-| Term | English | CSTT leads |
-|---|---|---|
-| अकाउंटेंट | accountant | [administration] लेखापाल; [administration] कनिष्ठ लेखापाल |
-| आर्काइव | archive | [administration] शासकीय आलेखागार; [information-technology] पुरालेख |
-| आर्डर | order | [administration] आदेश क्रम; [linguistics] क्रम |
-| इंजीनियर | engineer | [administration] भभियंता; [administration] इंजीनियर; [administration] अभियंता |
-| इंटरेस्ट | interest | [commerce] ग्रंतर्गु बद ब्याज; [commerce] सूद; [commerce] ब्याज |
-| इंडिकेटर | indicator | [administration] सकेतक; [administration] सूचक; [archives] सकेतक |
-| इंसेंटिव | incentive | [administration] प्रोत्साहन; [administration] प्रेरणा; [commerce] प्रोत्साहन |
-| इकोनॉमिक्स | economics | [economics] अर्थशास्त्र अर्थतंत्न; [mathematics] अर्थशास्त्र |
-| इक्विटी | equity | [commerce] ईक्विटी साम्या; [economics] ईक्विटी साम्या |
-| इन्स्टॉल | install | [administration] पदारूढ़ करना; [administration] संस्थापित करना |
-| इन्स्ट्रूमेंट | instrument | [administration] लिखत; [administration] प्रपत्न; [chemistry] यंत्र |
-| इश्यू | issue | [administration] वाद-पद; [administration] प्रश्‍न |
-| एंसिलरी | ancillary | [political-science] ग्रानुषंगिक लेपत्न; [humanities] अनुषंगी; [humanities] आनुषंगिक |
-| एक्जीक्यूट | execute | [administration] निष्पादन करना कार्यान्वयन करना फांसी देना; [computer-science] निष्पादन |
-| एक्सचेंज | exchange | [administration] केंद्र; [chemistry] विनिमय; [physics] विनिमय |
-| एस्टीमेट | estimate | [administration] की आकलन; [administration] प्राक्कलन (vb.) आंकना; [administration] कूतना |
-| ऑडिट | audit | [accountancy] लेखापरीक्षा |
-| ऑप्शन | option | [administration] विकल्प; [computer-science] विकल्प; [linguistics] विकल्प |
-| कंपनी | company | [commerce] कंपनी |
-| कमीशन | commission | [administration] आयोग; [commerce] लोटाऊ कमीशन; [accountancy] भूल विकर्म-दोष |
-| कमेटियाँ | committee | [administration] समिति |
-| कैपिटुलेशन | capitulation | [political-science] आत्मसमपंण; [history] आत्मसमपंण |
-| कॉल | call | [accountancy] मांग; [computer-science] आह्वान; [education] उपस्थिति लेना |
-| गारंटी | guarantee | [administration] प्रत्याभूति; [administration] गारन्टी |
-| गुड्स | goods | [commerce] माल; [commerce] पण्य; [commerce] वस्तु |
-| गेम | game | [administration] खल्‌; [geography] आखेट; [geography] शिकार |
-| चार्ज | charge | [administration] प्रभार; [administration] खर्च; [commerce] प्रथम प्रभार |
-| चार्ट | chart | [administration] चार्ट; [computer-science] संचित्र; [space-science] चार्ट |
-| चार्ट्स | charts | [administration] चार्ट; [computer-science] संचित्र; [information-technology] संचित्र |
-| जर्नल | journal | [accountancy] नकल बही; [accountancy] जनल; [computer-science] यथारूप |
-| ट्रांसफर | transfer | [economics] अनिवार्यं स्थानांतरण; [economics] बदली; [chemistry] स्थानांतरण |
-| ड्यूटी | duty | [administration] ड्यूटी |
-| ड्राफ्ट | draft | [administration] प्रारूप; [administration] मसौदा; [humanities] संविधि मसौदा |
-| प्लेटफॉर्म | platform | [political-science] मंच; [geography] वेदी; [geography] प्लेटफार्म |
-| फंड | fund | [administration] निधि; [economics] निधि |
-| फ्री | free | [administration] मुक्त; [administration] निर्वाध; [linguistics] मुक्त |
-| बजट | budget | [administration] दोहूरान पुराद न्ती क्‌ पुनरीक्षण करता; [administration] परिशोधित प्रू पुतरीक्षित री वन जट; [administration] संशोधित आय व्यक |
-| बैरियर | barrier | [political-science] रोक; [political-science] नाका बैरिस्टर; [geology] रोध |
-| बैलेंस शीट | balance sheet | [commerce] तुलनपत्र; [commerce] वित्तीय स्थिति-विवरंण; [commerce] पक्का चिट्ठा |
-| बोनस | bonus | [commerce] बोनस |
-| ब्रोकर | broker | [commerce] दलाल |
-| ब्लू-चिप | blue chip | [commerce] ब्लू चिप |
-| मर्चेंट | merchant | [commerce] वणिक्‌; [commerce] व्यापारी; [commerce] सोदाग |
-| मार्केटिंग | marketing | [commerce] विपणन; [commerce] क्रय-विक्रय; [economics] विपणन |
-| मैनुअल | manual | [accountancy] शारीरिक |
-| मैनेजमेंट | management | [political-science] सहभागी प्रबंध; [computer-science] प्रबंध; [computer-science] प्रबंध विज्ञान भैन्चेस्टर कूटलेखन अनिवार्य गूढ़लेखी सत्र |
-| मैनेजर | manager | [administration] प्रबंधक; [administration] मैनेजर; [administration] व्यवस्थापक |
-| मॉडल्स | models | [commerce] प्रतिरूप; [commerce] मॉडल; [architecture] प्रतिरूप |
-| यूनिट्स | units | [administration] एकक; [administration] इकाई; [humanities] एकक |
-| रेश्यो | ratio | [economics] अनुपात; [chemistry] अनुपात; [physics] अनुपात |
-| रैली | rally | [political-science] रैली संमिलन |
-| लाइन | line | [commerce] व्यवसाय; [commerce] धंधा; [communications] निजी तार |
-| लिंक | link | [administration] कड़ी; [chemistry] बंध; [chemistry] कडी |
-| लेजर | ledger | [accountancy] जमा खाता |
-| वॉल्यूम | volume | [administration] भायतन परिमाण; [administration] माता; [botany] आयतन |
-| सर्कुलर | circular | [administration] गएती चिट्ठी; [linguistics] कालानुक्रम; [linguistics] कालक्रम चक्रिल |
-| सर्जरी | surgery | [administration] रूपविघायी दृश्यावली प्लास्टिक शल्य- चिकित्सा; [home-science] शल्यकर्म; [home-science] शल्यविज्ञान |
-| सिस्टम | system | [political-science] पद्धति; [political-science] प्रणालौ प्रथा व्यवस्था; [political-science] तंत्र |
-| स्कूल | school | [political-science] महानगर-राजनीति मेटरनिख राजनय विचारधारा; [humanities] विद्यालय सहायता; [education] सर्वेजनीन विद्यालय |
-| स्केल | scale | [accountancy] समरूप समय-मान; [accountancy] एकरूप समय-मान; [physics] मापनी |
-| स्टेटस | status | [administration] हेसियत; [administration] स्थिति; [computer-science] अवस्थिति |
+| Term | English |
+|---|---|
+| अकाउंटेंट | accountant |
+| आर्काइव | archive |
+| आर्डर | order |
+| इंजीनियर | engineer |
+| इंटरेस्ट | interest |
+| इंडिकेटर | indicator |
+| इंसेंटिव | incentive |
+| इकोनॉमिक्स | economics |
+| इक्विटी | equity |
+| इन्स्टॉल | install |
+| इन्स्ट्रूमेंट | instrument |
+| इश्यू | issue |
+| एंसिलरी | ancillary |
+| एक्जीक्यूट | execute |
+| एक्सचेंज | exchange |
+| एस्टीमेट | estimate |
+| ऑडिट | audit |
+| ऑप्शन | option |
+| कंपनी | company |
+| कमीशन | commission |
+| कमेटियाँ | committee |
+| कैपिटुलेशन | capitulation |
+| कॉल | call |
+| गारंटी | guarantee |
+| गुड्स | goods |
+| गेम | game |
+| चार्ज | charge |
+| चार्ट | chart |
+| चार्ट्स | charts |
+| जर्नल | journal |
+| ट्रांसफर | transfer |
+| ड्यूटी | duty |
+| ड्राफ्ट | draft |
+| प्लेटफॉर्म | platform |
+| फंड | fund |
+| फ्री | free |
+| बजट | budget |
+| बैरियर | barrier |
+| बैलेंस शीट | balance sheet |
+| बोनस | bonus |
+| ब्रोकर | broker |
+| ब्लू-चिप | blue chip |
+| मर्चेंट | merchant |
+| मार्केटिंग | marketing |
+| मैनुअल | manual |
+| मैनेजमेंट | management |
+| मैनेजर | manager |
+| मॉडल्स | models |
+| यूनिट्स | units |
+| रेश्यो | ratio |
+| रैली | rally |
+| लाइन | line |
+| लिंक | link |
+| लेजर | ledger |
+| वॉल्यूम | volume |
+| सर्कुलर | circular |
+| सर्जरी | surgery |
+| सिस्टम | system |
+| स्कूल | school |
+| स्केल | scale |
+| स्टेटस | status |
 
 ### Only from unrelated subjects (123): do not rely on the CSTT word
 अंडरलाइंग, अनसब्सक्राइब, अपडेट, अलर्ट, इंटरनेट, इंटरफ़ेस, इंडेक्स, इनपुट, इल्यूजन, इवेंट, एंट्री, ऑक्सीजन, ऑपरेटर, ऑपरेटिंग, कीबोर्ड, केस, कॉकपिट, कॉन्टैक्ट, क्रैश, क्लिक, गार्डन, गेंस, गेन, गैप, ग्राफ़िक्स, ग्रोथ, ज़ोन, टर्म, टाइमर, टाइमिंग, टिप, टेक्सटाइल, टेक्स्ट, टेम्प्लेट, टेलीविज़न, टेस्ट, ट्रिगर, ट्रिप, ट्रेडर, ट्रेडर्स, ट्रैफिक, डिजिटल, डीमैट, डेरिवेटिव, थीमैटिक, नोटिफिकेशन, परफेक्ट, पार्टी, पासवर्ड, पी/ई रेश्यो, पेपर, पॉज़, पोजीशन, पोर्टफोलियो, प्रमोटर, फ़िल्टर, फ़्रीक्वेंसी, फाइलिंग, फार्मा, फिक्स्ड, फीलिंग, फॉर्मूला, फ्यूचर्स, फ्लो, बाउंड्री, बास्केट, बेस, बैंक, बॉन्ड, ब्रेक, मर्चेंडाइज, मशीन, मार्जिन, मास्क, मैकेनिक, मैक्रो, मैप, मैरिज, म्यूचुअल फंड, रिकवरी, रिकॉर्ड, रियल, रीटेस्ट, रीडिंग, रीसेट, रेगुलेशन, रेजिस्टेंस, रेसिपी, रैंडम, रैशनल, लाइसेंस, लार्ज, लिवर, लिस्ट, लिस्टिंग, लैपटॉप, लॉक, विंडो, वैरिएंस, शेड्यूल, शेयर, सपोर्ट, सबमिट, सर्किट, सर्वर, साइज़िंग, सिस्टमैटिक, सील, सेंटर, सेक्टर, सेटअप, स्क्रीन, स्क्रॉल, स्ट्राइक, स्प्रेडशीट, स्लिपेज, हाइड, हेज, हेजिंग, हेडलाइन, हैंडल, होल्ड, होल्डिंग

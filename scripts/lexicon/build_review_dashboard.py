@@ -30,7 +30,7 @@ def main():
             for text in [t for _, t in sense["replace"]] + sense["alternatives"]:
                 leaks += [(batch, sense["id"], w) for w in tokens(text) if loan_hit(w, loan, indic) and w not in allowed]
     cstt = [r for r in read_json(STAGING / "cstt_crosscheck.json", []) if r["drafted"]]
-    subject = [(r["lemma"], r["english"], "; ".join(r["cstt_ocr"][:3])) for r in cstt if r["subject_match"]]
+    subject = [(r["lemma"], r["english"]) for r in cstt if r["subject_match"]]
     none = [r["lemma"] for r in cstt if r["level"] in ("none", "substring")]
     other = [r["lemma"] for r in cstt if r.get("wrong_subject_risk")]
     senses = [s for _, e in entries for s in e["senses"]]
@@ -67,9 +67,9 @@ glossaries. A missing CSTT match here is not a failed check.
 {table(["Batch", "Lemma", "Sense", "Change"], agreement)}
 ## 4. Generated forms missing from Kaikki's tables ({len(odd)})
 {table(["Batch", "Sense", "Forms"], odd)}
-## 5. English terms and CSTT (OCR text: check spelling)
+## 5. English terms and CSTT (matches only; look the term up in the source)
 ### With a commerce, economics, accountancy, administration or political-science hit ({len(subject)})
-{table(["Term", "English", "CSTT leads"], subject)}
+{table(["Term", "English"], subject)}
 ### Only from unrelated subjects ({len(other)}): do not rely on the CSTT word
 {", ".join(other)}
 

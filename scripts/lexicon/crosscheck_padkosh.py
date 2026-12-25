@@ -91,14 +91,13 @@ def main():
         known, known_good = words(rows), words(good)
         mine = drafted.get(lemma, [])
         results.append({"lemma": lemma, "english": english, "level": level,
-                        "cstt_ocr": list(dict.fromkeys(f"[{s}] {t}" for s, t in rows))[:6]
-                        if level in ("exact", "normalized") else [],
+                        "cstt_hits": len(rows) if level in ("exact", "normalized") else 0,
                         "subject_match": bool(good) and level in ("exact", "normalized"),
                         "general_only": level in ("exact", "normalized") and not good and bool(usable),
                         "wrong_subject_risk": level in ("exact", "normalized") and not usable,
                         "drafted": lemma in drafted,
-                        "draft_matched": [w for w in mine if folded(w) in known],
-                        "draft_matched_in_subject": [w for w in mine if folded(w) in known_good]})
+                        "draft_matched": any(folded(w) in known for w in mine),
+                        "draft_matched_in_subject": any(folded(w) in known_good for w in mine)})
     write_json(STAGING / "cstt_crosscheck.json", results)
     for label, rows in (("drafted", [r for r in results if r["drafted"]]),
                         ("queued", [r for r in results if not r["drafted"]])):

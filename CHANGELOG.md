@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.10.1
+- Fix: `के बावजूद` was rewritten with a doubled `के`.
+- Fix: बेसब्र now suggests a word the checker accepts.
+- Remove dead or mistyped register entries; the deposit terms move to `finance_terms_hi`.
+- Reusable workflow: installs the version it is pinned to, checks renamed files, matches root and top-level files,
+  and asks only for read access.
+- Releases run CI first. The floating `v1` tag is now moved by hand.
+- The learner no longer runs on a schedule while it is redesigned.
+- Staging reports keep match flags only.
+
 ## 1.10.0
 - Context engine (`hindi_vetting/engine.py`) with 550 approved Wave A words in `hindi_vetting/lexicon/`. Lexicon
   findings are warnings only and never fail a run; a word the register reports is left to the register.

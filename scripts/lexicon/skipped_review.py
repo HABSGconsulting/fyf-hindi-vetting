@@ -2,7 +2,7 @@
 """Write staging/SKIPPED_REVIEW.md: skipped words grouped by what they need from the maintainer."""
 import json
 
-from common import STAGING, folded, read_json
+from common import CACHE, STAGING, folded, read_json
 
 RARE = ("इश्क मुहब्बत नूर बोरियत खुशबू तिलिस्म दफन बमुश्किल माحول कत्लेआम चौहद्दी जिल्द बाजीगरी आमादा कुर्बान नामी फतह "
         "बेकरार बेतहाशा सुराख होशोहवास जज़्बा शुबहा सवालात नुक़्ता बेगम तोप बारूद कुली").split()
@@ -14,8 +14,8 @@ def main():
         if not line.startswith("#"):
             word, options, note = line.split("\t")
             proposals[folded(word)] = (word, options, note)
-    hits = {folded(w): v["hits"] for w, v in read_json(STAGING / "corpus_priority.json", {}).get("skipped", {}).items()}
-    hits.update({folded(w): v["hits"] for w, v in read_json(STAGING / "corpus_priority.json", {}).get("queue_wave2", {}).items()
+    hits = {folded(w): v["hits"] for w, v in read_json(CACHE / "corpus_priority.json", {}).get("skipped", {}).items()}
+    hits.update({folded(w): v["hits"] for w, v in read_json(CACHE / "corpus_priority.json", {}).get("queue_wave2", {}).items()
                  if folded(w) in proposals})
     skipped = [json.loads(l) for l in (STAGING / "skipped_low_value.jsonl").read_text(encoding="utf-8").splitlines()]
     everyday, rare, handled, unsorted = {}, [], [], []

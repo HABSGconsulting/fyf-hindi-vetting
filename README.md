@@ -14,10 +14,10 @@ on:
     paths: ['**/*.hi.md']
 jobs:
   hindi:
-    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.9.0
+    uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.10.1
     with:
       paths: 'content/**/*.hi.md'   # where your Hindi files live
-      version: 'v1.9.0'             # keep the same as the tag above
+      version: 'v1.10.1'             # keep the same as the tag above
 ```
 
 Only Hindi files changed in the pull request are checked, so older files do not block new work.
@@ -26,7 +26,7 @@ Pin the tag: a register update reaches a repo only when you change the tag.
 **2. Locally.**
 
 ```bash
-pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@v1.9.0"
+pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@v1.10.1"
 hindi-vet content/guides/my-guide.hi.md        # files or folders
 hindi-vet content --json                       # machine-readable
 ```
@@ -56,7 +56,7 @@ Supported keys: `keep_as_is`, `exact_only` (lists) and `urdu_to_hindi`, `stiff_a
 1. The check flags a word you want to allow (or misses one you want flagged).
 2. Edit `hindi_vetting/hindi_register.json` in a pull request here, add a line to `CHANGELOG.md`, bump `__version__`
    in `hindi_vetting/core.py`.
-3. After merge, tag a release (for example `v1.9.0`). Repos adopt it by changing their pinned tag.
+3. After merge, `release.yml` tags the release. Repos adopt it by changing their pinned tag.
 
 ## How matching works
 
@@ -81,13 +81,13 @@ for compatibility, but still use suffix inference and do not yet carry per-entry
 
 New words are found automatically; a human only reviews them.
 
-1. **Weekly** (`learn.yml`, Mondays) the workflow clones every repo in `consumers.json`, collects Devanagari words the register has
+1. **By hand** (`learn.yml`; scheduled runs are paused) the workflow clones every repo in `consumers.json`, collects Devanagari words the register has
    never seen, looks up their origin on Wiktionary (cached in `etymology_cache.json`, up to 1,500 lookups per run) and records
    Persian/Arabic/Urdu/Turkic ones in `hindi_register.pending.json`, then opens a pull request.
 2. Until reviewed, pending words are shown by `hindi-vet` as **warnings** and never fail a build.
 3. In the pull request, add a `suggestion` (pure Hindi/Sanskrit word) or set `"keep": true`, then run `hindi-learn promote`.
-4. On merge, `release.yml` tags the new version and moves the floating `v1` tag. Repos that call the workflow with `@v1` get the
-   new words with no change on their side.
+4. On merge, `release.yml` runs CI and tags the new version. Repos on `@v1` get it only after someone runs the Release
+   workflow by hand to move `v1`.
 
 Setup (once): add repository secret `HINDI_CORPUS_TOKEN` (fine-grained token, **Contents: read** on the consumer repos) and enable
 *Settings > Actions > General > Allow GitHub Actions to create and approve pull requests*. To add a repo, add it to `consumers.json`.

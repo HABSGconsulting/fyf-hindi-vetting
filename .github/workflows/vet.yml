@@ -4,7 +4,7 @@ name: Vet Hindi (reusable)
 #
 #   jobs:
 #     hindi:
-#       uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1
+#       uses: HABSGconsulting/fyf-hindi-vetting/.github/workflows/vet.yml@v1.10.1
 #       with:
 #         paths: 'content/**/*.hi.md'
 #
@@ -18,13 +18,16 @@ on:
         type: string
         default: '**/*.hi.md'
       version:
-        description: 'Tag of fyf-hindi-vetting to install (match the tag in the uses: line)'
+        description: 'Ref of fyf-hindi-vetting to install. Leave empty to install the same commit as this workflow.'
         type: string
-        default: 'v1'
+        default: ''
       all_files:
         description: 'Vet every matching file instead of only changed ones'
         type: boolean
         default: false
+
+permissions:
+  contents: read
 
 jobs:
   vet:
@@ -35,7 +38,12 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: '3.12' }
       - name: Install the vetting tool
-        run: pip install "git+https://github.com/HABSGconsulting/fyf-hindi-vetting@${{ inputs.version }}"
+        env:
+          REPO: ${{ job.workflow_repository }}
+          REF: ${{ inputs.version || job.workflow_sha }}
+        run: |
+          if [ -z "$REPO" ] || [ -z "$REF" ]; then echo "::error::Cannot tell which version to install; set the 'version' input."; exit 1; fi
+          pip install "git+https://github.com/$REPO@$REF"
       - name: Vet Hindi files
         env:
           PATHS: ${{ inputs.paths }}
@@ -44,12 +52,18 @@ jobs:
           BASE_REF: ${{ github.base_ref }}
         run: |
           read -ra PATHSPECS <<< "$PATHS"
+          # In a plain pathspec "**/" needs at least one folder. Glob magic lets it match none,
+          # so root files (x.hi.md) and direct children (content/x.hi.md) are found.
+          for i in "${!PATHSPECS[@]}"; do
+            spec="${PATHSPECS[$i]}"
+            if [[ "$spec" != :* && "$spec" == *'**/'* ]]; then PATHSPECS[$i]=":(glob)$spec"; fi
+          done
           # -z keeps Hindi and spaced filenames intact; plain output quotes them as \340\244... escapes.
           LIST="$(mktemp)"
           if [ "$ALL_FILES" = "true" ] || [ "$EVENT" != "pull_request" ]; then
             git ls-files -z -- "${PATHSPECS[@]}" > "$LIST"
           else
-            git diff -z --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- "${PATHSPECS[@]}" > "$LIST"
+            git diff -z --name-only --diff-filter=AMR "origin/$BASE_REF...HEAD" -- "${PATHSPECS[@]}" > "$LIST"
           fi
           mapfile -d '' -t FILES < "$LIST"
           if [ "${#FILES[@]}" -eq 0 ]; then echo "No Hindi files to vet."; exit 0; fi

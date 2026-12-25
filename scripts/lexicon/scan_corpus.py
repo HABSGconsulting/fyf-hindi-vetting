@@ -10,7 +10,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import BATCHES, STAGING, folded, read_json, tokens, write_json
+from common import CACHE, BATCHES, STAGING, folded, read_json, tokens, write_json
 from inflect import KAIKKI, adjective, decline, gender_of
 
 
@@ -64,7 +64,7 @@ def main(root):
     def ordered(data):
         return dict(sorted(data.items(), key=lambda item: (-item[1]["hits"], item[0])))
 
-    write_json(STAGING / "corpus_priority.json", {"hindi_files": len(files), "drafted": ordered(drafted),
+    write_json(CACHE / "corpus_priority.json", {"hindi_files": len(files), "drafted": ordered(drafted),
                                                   "queue_wave2": ordered(wave2), "skipped": ordered(skipped)})
     for label, data in (("drafted", drafted), ("wave2", wave2), ("skipped", skipped)):
         print(label, len(data), " ".join(f"{w}:{v['hits']}" for w, v in list(ordered(data).items())[:110]))
