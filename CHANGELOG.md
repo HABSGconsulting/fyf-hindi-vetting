@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.10.2
+- Fix: `की बदौलत` and `के ज़रिए` were rewritten with a doubled `की` or `के`. बदौलत now suggests `कृपा से`,
+  ज़रिए suggests `सहारे`, so the `की` / `के` already in the sentence stays.
+
 ## 1.10.1
 - Fix: `के बावजूद` was rewritten with a doubled `के`.
 - Fix: बेसब्र now suggests a word the checker accepts.

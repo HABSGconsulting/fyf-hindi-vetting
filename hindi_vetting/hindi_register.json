@@ -1,5 +1,5 @@
 {
-  "version": "1.10.1",
+  "version": "1.10.2",
   "description": "Single source of truth for clean, accessible Hindi (tatsam/tadbhava/everyday Hindi) vs Urdu/Persian loanwords and stiff academic Sanskrit, plus contextual word-choice rules and market/finance terminology.",
   "urdu_to_hindi": {
     "साल": "वर्ष",
@@ -150,7 +150,7 @@
     "महसूस": "अनुभव",
     "रोज़ाना": "प्रतिदिन",
     "कारोबारी": "व्यवसायी",
-    "बदौलत": "के कारण",
+    "बदौलत": "कृपा से",
     "मुगालता": "भ्रम",
     "दौर": "समय / काल",
     "शक्ल": "रूप",
@@ -235,7 +235,7 @@
     "इमारत": "भवन",
     "कर्ज़दार": "ऋणी",
     "घटिया": "निकृष्ट",
-    "ज़रिए": "के सहारे",
+    "ज़रिए": "सहारे",
     "ज़हरीला": "विषैला",
     "ज़िम्मेदार": "उत्तरदायी",
     "तस्वीर": "चित्र",
