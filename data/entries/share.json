@@ -2,6 +2,9 @@
   "id": "share",
   "kind": "word",
   "lemma": "शेयर",
+  "variants": [
+    "शेयर्स"
+  ],
   "origin": "english",
   "paradigm": "m_unmarked",
   "gender": "m",
@@ -23,6 +26,10 @@
   "examples": [
     {
       "text": "उसने दो शेयर लिए।",
+      "sense": "share"
+    },
+    {
+      "text": "उसने शेयर्स बेचे।",
       "sense": "share"
     }
   ],

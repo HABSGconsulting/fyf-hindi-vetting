@@ -115,6 +115,29 @@ class Documents(unittest.TestCase):
     def test_yaml_value_with_markup(self):
         self.assertEqual(found('a: "<a title=\'साल\'>ठीक</a> [ठीक](/साल) साल"', format="yaml"), ["साल"])
 
+    def test_front_matter_nesting_and_waivers(self):
+        for block, lines in (
+            ("tags:\n  - title: साल\n  - साल\n", [3]), ("cards:\n- title: साल\n  icon: साल\n- icon: साल\n  title: साल\n", [3, 6]),
+            ("title:\n  - साल\nslug: साल\n", [3]), ("a: {slug: साल, title: साल}\n", [2]), ('"title": साल\nTITLE: साल\n', [2, 3]),
+            ("title: साल # <!-- hindi-ok: साल -->\n", []), ("subtitle_from: साल\ntitles: साल\n", []), ("title: साल\n  साल\nurl: साल", [2, 3]),
+            ("title: `साल` [ठीक](/साल) <b>साल</b>\n", [2]), ("title: ठीक <!--\n", []),
+        ):
+            with self.subTest(block):
+                text = f"---\n{block.rstrip()}\n---\nठीक -->"
+                self.assertEqual([f["line"] for f in vet_text(text)], lines)
+
+    def test_toml_front_matter(self):
+        for block, lines in (
+            ("[[cards]]\ntitle = 'साल'\nslug = 'साल'\n", [3]), ("a = {slug = 'साल', title = 'साल'}", [2]), ("params.title = 'साल' # साल", [2]),
+            ("title = \"\\u0938ाल \\\"साल\\\"\"", [2, 2]), ("title = 'साल", []), ("# title = 'साल'\nx = 1", []),
+            ("title = \'\'\'\nसाल\'\'\'\nurl = \"\"\"साल\"\"\"", [3]), ("date = 2026-12-25\ntitle = 'साल'", [3]),
+        ):
+            with self.subTest(block):
+                self.assertEqual([f["line"] for f in vet_text(f"+++\n{block}\n+++\nठीक")], lines)
+
+    def test_a_title_does_not_join_the_body(self):
+        self.assertEqual(found("---\ntitle: शेयर\n---\nबाज़ार"), ["शेयर", "बाज़ार"])
+
     def test_waiver_inside_code_waives_nothing(self):
         self.assertEqual(found("साल `<!-- hindi-ok: साल -->`"), ["साल"])
 
@@ -146,6 +169,10 @@ class Matching(unittest.TestCase):
                                DATA.targets, []), PURE)
         self.assertEqual(checker.check("सरल तरीक़े से")[0]["suggestion"], "विधि")
         self.assertEqual(checker.check("सरल तरीक़े हैं")[0]["suggestion"], "विधियाँ")
+
+    def test_english_plural(self):
+        self.assertEqual([f["suggestion"] for f in vet_text("कई कंपनीज़ में, कंपनीज ने")], ["समवायों (Company)", "समवायों"])
+        self.assertEqual(found("फंड्सा कंपनीज़ एक्ट"), [])
 
     def test_agreement_needs_a_change_of_gender(self):
         self.assertIn(AGREEMENT, vet_text("मेरा इंतज़ार")[0]["advisories"])

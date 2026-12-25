@@ -238,6 +238,20 @@
       ]
     },
     {
+      "id": "f2-english-plural-in-a-name",
+      "area": "F2 names and titles",
+      "text": "इंडियन बैंक्स एसोसिएशन और एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया।",
+      "must_flag": [],
+      "must_not_flag": [
+        {
+          "text": "इंडियन बैंक्स एसोसिएशन"
+        },
+        {
+          "text": "एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया"
+        }
+      ]
+    },
+    {
       "id": "f2-dalal-street",
       "area": "F2 names and titles",
       "text": "दलाल स्ट्रीट में हलचल रही।",
@@ -728,6 +742,62 @@
       "must_not_flag": []
     },
     {
+      "id": "f6-chandrabindu-plural-of-a-loanword",
+      "area": "F4-F6 plurals and spelling",
+      "text": "ग़लतियाँ सुधारें, ग़लतियां न दोहराएँ।",
+      "must_flag": [
+        {
+          "text": "ग़लतियाँ",
+          "entry": "galti",
+          "suggestion": "भूलें"
+        },
+        {
+          "text": "ग़लतियां",
+          "entry": "galti",
+          "suggestion": "भूलें"
+        }
+      ],
+      "must_not_flag": [],
+      "same_word": [
+        "ग़लतियाँ",
+        "ग़लतियां"
+      ]
+    },
+    {
+      "id": "f4-english-plurals",
+      "area": "F4-F6 plurals and spelling",
+      "text": "ये फंड्स और फ़ंड्स बढ़े। शेयर्स बिके। कई बैंक्स में लेखे हैं। म्यूचुअल फंड्स चुनें।",
+      "must_flag": [
+        {
+          "text": "फंड्स",
+          "nth": 1,
+          "entry": "fund",
+          "suggestion": "निधियाँ (Fund)"
+        },
+        {
+          "text": "फ़ंड्स",
+          "entry": "fund",
+          "suggestion": "निधियाँ"
+        },
+        {
+          "text": "शेयर्स",
+          "entry": "share",
+          "suggestion": "अंश (Share)"
+        },
+        {
+          "text": "बैंक्स",
+          "entry": "bank",
+          "suggestion": "अधिकोषों (Bank)"
+        },
+        {
+          "text": "म्यूचुअल फंड्स",
+          "entry": "mutual-fund",
+          "suggestion": "पारस्परिक निधियाँ (Mutual Fund)"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
       "id": "f6-mahanga-is-one-indic-word",
       "area": "F4-F6 plurals and spelling",
       "text": "महँगा और महंगा एक ही शब्द है।",
@@ -1084,17 +1154,18 @@
       "must_flag": [
         {
           "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 8
+        },
+        {
+          "text": "साल",
           "nth": 2,
           "line": 4,
           "column": 1
         }
       ],
-      "must_not_flag": [
-        {
-          "text": "साल",
-          "nth": 1
-        }
-      ]
+      "must_not_flag": []
     },
     {
       "id": "f10-yaml-front-matter-bom",
@@ -1103,17 +1174,18 @@
       "must_flag": [
         {
           "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 8
+        },
+        {
+          "text": "साल",
           "nth": 2,
           "line": 4,
           "column": 4
         }
       ],
-      "must_not_flag": [
-        {
-          "text": "साल",
-          "nth": 1
-        }
-      ]
+      "must_not_flag": []
     },
     {
       "id": "f10-unclosed-front-matter",
@@ -1146,14 +1218,140 @@
       "must_flag": [
         {
           "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 10
+        },
+        {
+          "text": "साल",
           "nth": 2,
-          "line": 4
+          "line": 4,
+          "column": 1
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "f10-yaml-readable-fields-only",
+      "area": "F10-F14 documents",
+      "text": "---\ntitle: \"हर साल\"\nslug: साल\nurl: /साल/\ndescription: >-\n  पहला\n  साल\ntags: [साल]\ncategories:\n  - साल\nimage: साल.png\nlinkTitle: साल\nsubtitle: साल\nsummary: साल\naliases:\n  - /साल/\nlayout: साल\ndate: साल\n---\nठीक",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 12
+        },
+        {
+          "text": "साल",
+          "nth": 4,
+          "line": 7,
+          "column": 3
+        },
+        {
+          "text": "साल",
+          "nth": 8,
+          "line": 12,
+          "column": 12
+        },
+        {
+          "text": "साल",
+          "nth": 9,
+          "line": 13,
+          "column": 11
+        },
+        {
+          "text": "साल",
+          "nth": 10,
+          "line": 14,
+          "column": 10
         }
       ],
       "must_not_flag": [
         {
           "text": "साल",
-          "nth": 1
+          "nth": 2
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        },
+        {
+          "text": "साल",
+          "nth": 5
+        },
+        {
+          "text": "साल",
+          "nth": 6
+        },
+        {
+          "text": "साल",
+          "nth": 7
+        },
+        {
+          "text": "साल",
+          "nth": 11
+        },
+        {
+          "text": "साल",
+          "nth": 12
+        },
+        {
+          "text": "साल",
+          "nth": 13
+        }
+      ]
+    },
+    {
+      "id": "f10-toml-readable-fields-only",
+      "area": "F10-F14 documents",
+      "text": "+++\ntitle = 'हर साल'\nslug = \"साल\"\nurl = \"/साल/\"\ndescription = \"\"\"\nपहला\nसाल\"\"\"\ntags = [\"साल\"]\nlinkTitle = \"साल\"\naliases = [\n  \"साल\",\n]\n[params]\nsubtitle = \"साल\"\nimage = \"साल\"\n+++\nठीक",
+      "must_flag": [
+        {
+          "text": "साल",
+          "nth": 1,
+          "line": 2,
+          "column": 13
+        },
+        {
+          "text": "साल",
+          "nth": 4,
+          "line": 7,
+          "column": 1
+        },
+        {
+          "text": "साल",
+          "nth": 6,
+          "line": 9,
+          "column": 14
+        },
+        {
+          "text": "साल",
+          "nth": 8,
+          "line": 14,
+          "column": 13
+        }
+      ],
+      "must_not_flag": [
+        {
+          "text": "साल",
+          "nth": 2
+        },
+        {
+          "text": "साल",
+          "nth": 3
+        },
+        {
+          "text": "साल",
+          "nth": 5
+        },
+        {
+          "text": "साल",
+          "nth": 7
+        },
+        {
+          "text": "साल",
+          "nth": 9
         }
       ]
     },

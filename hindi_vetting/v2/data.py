@@ -121,10 +121,23 @@ def lemma_forms(lemma, facts):
                            facts.get("forms_override"))
 
 
+ENGLISH_PLURAL = ("्स", "ज़")  # फंड्स, कंपनीज़
+
+
+def is_english_plural(entry, spelling):
+    """Is this listed variant another listed spelling with the English plural ending?"""
+    others = {entry["lemma"], *entry.get("variants", ())}
+    return entry["origin"] == "english" and any(
+        spelling.endswith(ending) and spelling[:-len(ending)] in others for ending in ENGLISH_PLURAL)
+
+
 def source_forms(entry):
     """[(form, cell)] for the lemma and its variants. A prefix compound is also written open and closed."""
     result = []
     for spelling in (entry["lemma"], *entry.get("variants", ())):
+        if is_english_plural(entry, spelling):  # always plural, and takes no Hindi ending
+            result += [(spelling, "pl_dir"), (spelling, "pl_obl")]
+            continue
         # An override is spelled out for the lemma only; a variant uses the paradigm.
         facts = entry if spelling == entry["lemma"] else {k: v for k, v in entry.items() if k != "forms_override"}
         for cell, form in lemma_forms(spelling, facts).items():

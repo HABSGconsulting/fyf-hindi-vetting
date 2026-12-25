@@ -222,6 +222,12 @@ Superseded on 2026-12-25 by ruling 5 below: no private count is tracked, in any 
 | 6 | CSTT term strings in public files | Decided | Copyrighted term strings stay out of tracked files. Match flags and CSTT match counts only. |
 | 7 | Pull request #5 | Decided | Closed without merging. Its useful finance terms enter the v2 data later, through review. |
 
+### Rulings after stage 1 (2026-12-25)
+- `चाँद` and `महँगा` are Indic (tadbhav) and stay `off` in `profiles/pure.json`.
+- Readable front matter fields (`title`, `linkTitle`, `subtitle`, `summary`, `description`) are checked; every other key
+  is skipped. The three golden cases that expected `title` to be skipped were changed with this ruling.
+- English plurals in Hindi script (`फंड्स`) are listed as `variants` and are flagged like the word itself.
+
 ### v2.0 architecture (Decided)
 - Data is JSON, with no new dependencies. No YAML.
 - Facts live in `data/entries/`; policy (levels) lives in `profiles/pure.json`. `--explain` says why a word got its level.

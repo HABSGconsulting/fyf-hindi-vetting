@@ -2,6 +2,9 @@
   "id": "fund",
   "kind": "word",
   "lemma": "फंड",
+  "variants": [
+    "फंड्स"
+  ],
   "origin": "english",
   "paradigm": "m_unmarked",
   "gender": "m",
@@ -24,6 +27,10 @@
   "examples": [
     {
       "text": "यह फंड पुराना है।",
+      "sense": "fund"
+    },
+    {
+      "text": "ये फंड्स पुराने हैं।",
       "sense": "fund"
     }
   ],

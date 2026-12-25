@@ -2,6 +2,9 @@
   "id": "bank",
   "kind": "word",
   "lemma": "बैंक",
+  "variants": [
+    "बैंक्स"
+  ],
   "origin": "english",
   "paradigm": "m_unmarked",
   "gender": "m",
@@ -23,6 +26,10 @@
   "examples": [
     {
       "text": "बैंक में लेखा खोलें।",
+      "sense": "bank"
+    },
+    {
+      "text": "कई बैंक्स बंद रहे।",
       "sense": "bank"
     }
   ],

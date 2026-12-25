@@ -2,6 +2,9 @@
   "id": "company",
   "kind": "word",
   "lemma": "कंपनी",
+  "variants": [
+    "कंपनीज़"
+  ],
   "origin": "english",
   "paradigm": "f_i",
   "gender": "f",
@@ -23,6 +26,10 @@
   "examples": [
     {
       "text": "कंपनी ने परिणाम घोषित किए।",
+      "sense": "company"
+    },
+    {
+      "text": "कई कंपनीज़ ने भाग लिया।",
       "sense": "company"
     }
   ],

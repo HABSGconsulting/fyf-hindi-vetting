@@ -5,7 +5,19 @@
       "kind": "person"
     },
     {
+      "name": "इंडियन बैंक्स एसोसिएशन",
+      "kind": "institution"
+    },
+    {
+      "name": "एसोसिएशन ऑफ म्यूचुअल फंड्स इन इंडिया",
+      "kind": "institution"
+    },
+    {
       "name": "कंपनी अधिनियम",
+      "kind": "statute"
+    },
+    {
+      "name": "कंपनीज़ एक्ट",
       "kind": "statute"
     },
     {

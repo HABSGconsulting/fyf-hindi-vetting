@@ -72,13 +72,19 @@ FRONT_KEY = {
 }
 
 
+# The fields a reader sees, at any depth. Every other key (slug, url, tags, ...) is not prose. Compared in lower case.
+FRONT_FIELDS = frozenset(("title", "description", "subtitle", "summary", "linktitle"))
+
+
 def _front_matter(buffer):
-    """Only a closed block that looks like metadata is front matter; anything else stays prose."""
+    """(raw block or None, its readable values, the rest). Only a closed block that looks like metadata counts."""
     for fence, pattern in FRONT.items():
         match = pattern.match(buffer.text)
         if match and FRONT_KEY[fence].match(match.group(1)):
-            return buffer.edit([(0, match.end(), BREAK)])
-    return buffer
+            block = buffer.slice(*match.span(1))
+            values = (_yaml if fence == "---" else _toml)(block, FRONT_FIELDS)
+            return block, values, buffer.slice(match.end(), len(buffer.text))
+    return None, [], buffer
 
 
 FENCE = re.compile(r"^ {0,3}(?:>[ \t]?|[-*+][ \t]+|[0-9]+[.)][ \t]+)*[ \t]*(`{3,}|~{3,})([^\r\n]*)", re.M)
@@ -187,9 +193,18 @@ YAML_TAG = re.compile(r"[&!*][^\s,\[\]{}]*")
 QUOTES = re.compile("''")
 
 
-def _yaml(buffer):
-    """A small scanner for the YAML that sites use: maps, lists, quoted, plain, block and flow scalars."""
+def _yaml(buffer, fields=None):
+    """A small scanner for the YAML that sites use: maps, lists, quoted, plain, block and flow scalars.
+
+    With `fields`, only the values of those keys.
+    """
     text, values, at, depth = buffer.text, [], 0, 0
+    keys = []  # (column, name) of the keys around this place, outermost first
+
+    def add(value):
+        if fields is None or (keys and keys[-1][1] in fields):
+            values.append(value)
+
     indent, line_start, begin = 0, True, 0  # indent: column of the last key or dash on this line
     while at < len(text):
         char = text[at]
@@ -206,6 +221,8 @@ def _yaml(buffer):
             continue
         if char in "-?" and text[at + 1:at + 2] in ("", " ", "\t", "\r", "\n"):
             at, indent = at + 1, at - begin
+            while keys and not depth and keys[-1][0] > indent:
+                keys.pop()
             continue
         if text.startswith(("---", "..."), at) and text[at + 3:at + 4] in ("", " ", "\r", "\n") and at == begin:
             at += 3
@@ -219,6 +236,9 @@ def _yaml(buffer):
         key = YAML_KEY.match(text, at)
         if key:
             at, indent = key.end(), at - begin
+            while keys and keys[-1][0] >= indent:
+                keys.pop()
+            keys.append((indent, _key_name(key.group(0)[:-1])))
             continue
         if char in "&!*":
             at = YAML_TAG.match(text, at).end()
@@ -226,21 +246,57 @@ def _yaml(buffer):
         block = YAML_BLOCK.match(text, at) if not depth else None
         if block:
             end = _block_end(text, block.end(), indent)
-            values.append(buffer.slice(block.end(), end))
+            add(buffer.slice(block.end(), end))
             at = end
             continue
         quoted = YAML_DOUBLE.match(text, at) or YAML_SINGLE.match(text, at)
         if quoted:
             value = buffer.slice(*quoted.span(1))
-            values.append(value.sub(ESCAPE, _escape) if char == '"' else value.sub(QUOTES, "'"))
+            add(value.sub(ESCAPE, _escape) if char == '"' else value.sub(QUOTES, "'"))
             at = quoted.end()
             continue
         plain = (YAML_FLOW_PLAIN if depth else YAML_PLAIN).match(text, at)
         end = plain.end() if plain else at + 1
         comment = re.search(r"[ \t]#", text[at:end])
         end = at + comment.start() if comment else end
-        values.append(buffer.slice(at, end))
+        add(buffer.slice(at, end))
         at = max(end, at + 1)
+    return values
+
+
+def _key_name(key):
+    return key.strip().strip("\"'").lower()
+
+
+TOML_KEY = re.compile(r"""(?:[\w-]+|"[^"\r\n]*"|'[^'\r\n]*')(?:[ \t]*\.[ \t]*(?:[\w-]+|"[^"\r\n]*"|'[^'\r\n]*'))*[ \t]*=""")
+TOML_STRING = re.compile("|".join((
+    r'"""(?P<long>(?:[^\\]|\\.)*?)"""',
+    r"'''(?P<long_raw>.*?)'''",
+    r'"(?P<short>(?:[^"\\\r\n]|\\.)*)"',
+    r"'(?P<short_raw>[^'\r\n]*)'",
+)), re.S)
+
+
+def _toml(buffer, fields):
+    """The strings under `fields` in a TOML block."""
+    text, values, at, name = buffer.text, [], 0, ""
+    while at < len(text):
+        if text[at] == "#":
+            at = _line_end(text, at)
+            continue
+        key = TOML_KEY.match(text, at)
+        if key:
+            at, name = key.end(), _key_name(re.split(r"\.", key.group(0)[:-1])[-1])
+            continue
+        string = TOML_STRING.match(text, at)
+        if string:
+            kind = string.lastgroup
+            if name in fields:
+                value = buffer.slice(*string.span(kind))
+                values.append(value if kind.endswith("raw") else value.sub(ESCAPE, _escape))
+            at = string.end()
+            continue
+        at += 1
     return values
 
 
@@ -301,19 +357,26 @@ def read(source, format="markdown"):
     if format not in FORMATS.values():
         raise ValueError(f"unknown format {format!r}")
     line_starts = [0] + [m.end() for m in NEWLINE.finditer(source)]
-    whole = Buffer(source)
+    whole, front, values = Buffer(source), None, []
     if format == "markdown":
-        whole = _code(_front_matter(whole))
-    waivers = _waivers(source, whole, line_starts)
+        front, values, whole = _front_matter(whole)
+        whole = _code(whole)
+    waivers = _waivers(source, _join([front, whole]) if front else whole, line_starts)
     if format in ("json", "yaml"):
         parts = _json(whole) if format == "json" else _yaml(whole)
         # A value may itself hold inline Markdown or HTML.
         whole = _code(_join(parts))
-    buffer = whole.sub(COMMENT, " ").sub(RAW_ELEMENT, _blank).sub(SHORTCODE, " ")
+    buffer = _prose(whole, format)
+    if values:
+        buffer = _join([_prose(_code(value), format) for value in values] + [buffer])
+    return Document(_tokens(buffer, line_starts), waivers, source, line_starts)
+
+
+def _prose(buffer, format):
+    buffer = buffer.sub(COMMENT, " ").sub(RAW_ELEMENT, _blank).sub(SHORTCODE, " ")
     if format != "html":
         buffer = _markdown(buffer)
-    buffer = buffer.sub(TAG, _tag).sub(URL, " ").sub(ENTITY, _entity)
-    return Document(_tokens(buffer, line_starts), waivers, source, line_starts)
+    return buffer.sub(TAG, _tag).sub(URL, " ").sub(ENTITY, _entity)
 
 
 BRACKETS = re.compile(r"[()]|\n[ \t]*\n|" + BREAK)
