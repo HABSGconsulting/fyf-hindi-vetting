@@ -1,0 +1,36 @@
+{
+  "id": "fund",
+  "kind": "word",
+  "lemma": "फंड",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "fund",
+      "pos": "noun",
+      "meaning": "pooled money",
+      "to": [
+        "निधि",
+        "कोष"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Fund",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "यह फंड पुराना है।",
+      "sense": "fund"
+    }
+  ],
+  "counterexamples": [
+    "यह निधि पुरानी है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

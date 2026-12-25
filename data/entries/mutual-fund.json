@@ -1,0 +1,39 @@
+{
+  "id": "mutual-fund",
+  "kind": "phrase",
+  "lemma": "म्यूचुअल फंड",
+  "variants": [
+    "म्यूच्यूअल फंड"
+  ],
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "fund",
+      "pos": "noun",
+      "meaning": "mutual fund",
+      "to": [
+        "पारस्परिक निधि",
+        "साझा निधि"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Mutual Fund",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "म्यूचुअल फंड में जोखिम होता है।",
+      "sense": "fund"
+    }
+  ],
+  "counterexamples": [
+    "यह फंड पुराना है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

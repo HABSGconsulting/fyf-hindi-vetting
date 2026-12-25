@@ -1,0 +1,35 @@
+{
+  "id": "company",
+  "kind": "word",
+  "lemma": "कंपनी",
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "company",
+      "pos": "noun",
+      "meaning": "business company",
+      "to": [
+        "समवाय"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Company",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "कंपनी ने परिणाम घोषित किए।",
+      "sense": "company"
+    }
+  ],
+  "counterexamples": [
+    "कंपनी अधिनियम की धारा पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

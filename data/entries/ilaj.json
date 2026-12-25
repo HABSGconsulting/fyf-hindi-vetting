@@ -1,0 +1,48 @@
+{
+  "id": "ilaj",
+  "kind": "word",
+  "lemma": "इलाज",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "treatment",
+      "pos": "noun",
+      "meaning": "medical treatment",
+      "to": [
+        "उपचार",
+        "चिकित्सा"
+      ]
+    },
+    {
+      "id": "remedy",
+      "pos": "noun",
+      "meaning": "remedy for a problem",
+      "to": [
+        "समाधान"
+      ],
+      "before": [
+        "समस्या का",
+        "समस्याओं का",
+        "कठिनाई का"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "रोग का इलाज लंबा चला।",
+      "sense": "treatment"
+    },
+    {
+      "text": "इस समस्या का इलाज सरल है।",
+      "sense": "remedy"
+    }
+  ],
+  "counterexamples": [
+    "रोग का उपचार लंबा चला।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

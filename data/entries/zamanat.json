@@ -1,0 +1,48 @@
+{
+  "id": "zamanat",
+  "kind": "word",
+  "lemma": "ज़मानत",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "security",
+      "pos": "noun",
+      "meaning": "security for a loan",
+      "to": [
+        "प्रतिभूति"
+      ]
+    },
+    {
+      "id": "bail",
+      "pos": "noun",
+      "meaning": "bail",
+      "to": [
+        "प्रतिबंध-पत्र"
+      ],
+      "after": [
+        "पर रिहा",
+        "पर छूटा",
+        "पर छूटे",
+        "पर मुक्त"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ऋण के लिए ज़मानत माँगी।",
+      "sense": "security"
+    },
+    {
+      "text": "वह ज़मानत पर रिहा हुआ।",
+      "sense": "bail"
+    }
+  ],
+  "counterexamples": [
+    "ऋण के लिए प्रतिभूति माँगी।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

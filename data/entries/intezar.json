@@ -1,0 +1,31 @@
+{
+  "id": "intezar",
+  "kind": "word",
+  "lemma": "इंतज़ार",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "wait",
+      "pos": "noun",
+      "meaning": "waiting",
+      "to": [
+        "प्रतीक्षा",
+        "बाट"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मेरा इंतज़ार लंबा रहा।",
+      "sense": "wait"
+    }
+  ],
+  "counterexamples": [
+    "मेरी प्रतीक्षा लंबी रही।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "zara",
+  "kind": "word",
+  "lemma": "ज़रा",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "strict_nukta": true,
+  "senses": [
+    {
+      "id": "slightly",
+      "pos": "adverb",
+      "meaning": "a little",
+      "to": [
+        "तनिक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "ज़रा सोचिए।",
+      "sense": "slightly"
+    }
+  ],
+  "counterexamples": [
+    "जरा-मरण से मुक्ति मिले।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

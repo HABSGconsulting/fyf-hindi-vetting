@@ -1,0 +1,46 @@
+{
+  "id": "saza",
+  "kind": "word",
+  "lemma": "सज़ा",
+  "origin": "persian",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "forms_override": {
+    "pl_dir": null
+  },
+  "senses": [
+    {
+      "id": "punishment",
+      "pos": "noun",
+      "meaning": "punishment",
+      "to": [
+        "दंड"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "past tense of सजना, to be decorated",
+      "after": [
+        "हुआ",
+        "धजा",
+        "कर",
+        "दिया",
+        "रहा"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे सज़ा मिली।",
+      "sense": "punishment"
+    }
+  ],
+  "counterexamples": [
+    "घर सजा हुआ है।",
+    "परिणामों को क्रम से सजाएँ।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

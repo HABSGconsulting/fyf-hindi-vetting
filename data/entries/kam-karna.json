@@ -1,0 +1,41 @@
+{
+  "id": "kam-karna",
+  "kind": "phrase",
+  "lemma": "कम करना",
+  "origin": "mixed",
+  "paradigm": "invariable",
+  "forms_override": {
+    "inf": "कम करना",
+    "inf_obl": "कम करने",
+    "hab_m": "कम करता",
+    "hab_f": "कम करती",
+    "hab_pl": "कम करते",
+    "imp": "कम करें",
+    "imp_fam": "कम करो",
+    "past_m": "कम किया",
+    "past_pl": "कम किए",
+    "stem": "कम कर"
+  },
+  "senses": [
+    {
+      "id": "reduce",
+      "pos": "verb",
+      "meaning": "to reduce",
+      "to": [
+        "घटाना"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "अनावश्यक व्यय कम करें।",
+      "sense": "reduce"
+    }
+  ],
+  "counterexamples": [
+    "कम जोखिम वाली योजना चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

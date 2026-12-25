@@ -1,0 +1,35 @@
+{
+  "id": "share",
+  "kind": "word",
+  "lemma": "शेयर",
+  "origin": "english",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "share",
+      "pos": "noun",
+      "meaning": "unit of ownership in a company",
+      "to": [
+        "अंश"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "Share",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "उसने दो शेयर लिए।",
+      "sense": "share"
+    }
+  ],
+  "counterexamples": [
+    "शेयर बाज़ार गिरा।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

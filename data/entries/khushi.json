@@ -1,0 +1,31 @@
+{
+  "id": "khushi",
+  "kind": "word",
+  "lemma": "ख़ुशी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "joy",
+      "pos": "noun",
+      "meaning": "joy",
+      "to": [
+        "सुख",
+        "आनंद"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे ख़ुशी मिली।",
+      "sense": "joy"
+    }
+  ],
+  "counterexamples": [
+    "उसे सुख मिला।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

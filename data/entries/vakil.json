@@ -1,0 +1,30 @@
+{
+  "id": "vakil",
+  "kind": "word",
+  "lemma": "वकील",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "lawyer",
+      "pos": "noun",
+      "meaning": "lawyer",
+      "to": [
+        "अधिवक्ता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वकीलों से पूछें।",
+      "sense": "lawyer"
+    }
+  ],
+  "counterexamples": [
+    "अधिवक्ताओं से पूछें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

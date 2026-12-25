@@ -1,0 +1,67 @@
+{
+  "id": "aam",
+  "kind": "word",
+  "lemma": "आम",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "common",
+      "pos": "adjective",
+      "meaning": "common, ordinary",
+      "to": [
+        "साधारण",
+        "सामान्य"
+      ],
+      "after": [
+        "आदमी",
+        "आदमियों",
+        "निवेशक",
+        "निवेशकों",
+        "लोग",
+        "लोगों",
+        "बात",
+        "जनता",
+        "नागरिक",
+        "नागरिकों",
+        "व्यक्ति",
+        "धारणा",
+        "भाषा"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "mango",
+      "after": [
+        "का",
+        "के",
+        "की"
+      ]
+    },
+    {
+      "meaning": "mango",
+      "before": [
+        "पका",
+        "पके",
+        "मीठा",
+        "मीठे",
+        "कच्चा",
+        "कच्चे"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "आम निवेशक घबरा जाता है।",
+      "sense": "common"
+    }
+  ],
+  "counterexamples": [
+    "आम का पेड़ बड़ा है।",
+    "पका आम मीठा है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

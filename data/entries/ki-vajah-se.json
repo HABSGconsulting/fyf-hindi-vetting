@@ -1,0 +1,30 @@
+{
+  "id": "ki-vajah-se",
+  "kind": "phrase",
+  "lemma": "की वजह से",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "because",
+      "pos": "postposition",
+      "meaning": "because of",
+      "to": [
+        "के कारण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वर्षा की वजह से मेला रुका।",
+      "sense": "because"
+    }
+  ],
+  "counterexamples": [
+    "वजह खोजें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

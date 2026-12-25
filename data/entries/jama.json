@@ -1,0 +1,30 @@
+{
+  "id": "jama",
+  "kind": "word",
+  "lemma": "जामा",
+  "origin": "persian",
+  "paradigm": "m_marked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "garment",
+      "pos": "noun",
+      "meaning": "garment, outer cover",
+      "to": [
+        "आवरण"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसने जामा पहना।",
+      "sense": "garment"
+    }
+  ],
+  "counterexamples": [
+    "जामा मस्जिद पुरानी है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

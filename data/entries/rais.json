@@ -1,0 +1,31 @@
+{
+  "id": "rais",
+  "kind": "word",
+  "lemma": "रईस",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "wealthy",
+      "pos": "adjective",
+      "meaning": "wealthy",
+      "to": [
+        "धनी",
+        "धनवान"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वह रईस है।",
+      "sense": "wealthy"
+    }
+  ],
+  "counterexamples": [
+    "रईस ख़ान सितार बजाते थे।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

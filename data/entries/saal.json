@@ -1,0 +1,59 @@
+{
+  "id": "saal",
+  "kind": "word",
+  "lemma": "साल",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "year",
+      "pos": "noun",
+      "meaning": "year",
+      "to": [
+        "वर्ष"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "the sal tree",
+      "after": [
+        "वृक्ष",
+        "का पेड़",
+        "के पेड़",
+        "का वृक्ष",
+        "के वृक्ष",
+        "की लकड़ी",
+        "के वन",
+        "का वन",
+        "के जंगल",
+        "का जंगल",
+        "के पत्ते"
+      ],
+      "not_before": [
+        "#NUM",
+        "कई",
+        "कितने",
+        "हर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "पाँच साल बाद राशि मिलेगी।",
+      "sense": "year"
+    },
+    {
+      "text": "यह सौ साल का पेड़ है।",
+      "sense": "year"
+    }
+  ],
+  "counterexamples": [
+    "साल का पेड़ ऊँचा है।",
+    "साल के वन घने हैं।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

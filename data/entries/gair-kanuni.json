@@ -1,0 +1,30 @@
+{
+  "id": "gair-kanuni",
+  "kind": "prefix_compound",
+  "lemma": "गैर-क़ानूनी",
+  "origin": "arabic",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "illegal",
+      "pos": "adjective",
+      "meaning": "illegal",
+      "to": [
+        "अवैध"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गैर क़ानूनी योजना से बचें।",
+      "sense": "illegal"
+    }
+  ],
+  "counterexamples": [
+    "अवैध योजना से बचें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

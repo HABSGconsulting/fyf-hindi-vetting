@@ -1,0 +1,401 @@
+{
+  "अंश": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "अंश विपणि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "अतिरिक्त": {
+    "paradigm": "invariable"
+  },
+  "अधिकोष": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "अधिवक्ता": {
+    "paradigm": "m_unmarked_a",
+    "gender": "m"
+  },
+  "अनावश्यक": {
+    "paradigm": "invariable"
+  },
+  "अभिलाषा": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "अल्प": {
+    "paradigm": "invariable"
+  },
+  "अवैध": {
+    "paradigm": "invariable"
+  },
+  "अवैध विपणि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "अशासकीय": {
+    "paradigm": "invariable"
+  },
+  "आग्नेयास्त्र": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "आनंद": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "आभा": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "आवरण": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "आवश्यकता": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "आश्वासन": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "इच्छा": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "इस आधार पर": {
+    "paradigm": "invariable",
+    "forms_override": {
+      "near": "इस आधार पर",
+      "far": "उस आधार पर",
+      "which": "किस आधार पर"
+    }
+  },
+  "उछाल": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "उपचार": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "कारण": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "किंतु": {
+    "paradigm": "invariable"
+  },
+  "के कारण": {
+    "paradigm": "invariable"
+  },
+  "के स्थान पर": {
+    "paradigm": "invariable"
+  },
+  "केवल": {
+    "paradigm": "invariable"
+  },
+  "कोष": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "क्षति": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "क्षेत्र": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "घटना": {
+    "paradigm": "invariable",
+    "forms_override": {
+      "inf": "घटना",
+      "inf_obl": "घटने",
+      "hab_m": "घटता",
+      "hab_f": "घटती",
+      "hab_pl": "घटते",
+      "past_m": "घटा",
+      "past_f": "घटी",
+      "past_pl": "घटे"
+    }
+  },
+  "घटाना": {
+    "paradigm": "invariable",
+    "forms_override": {
+      "inf": "घटाना",
+      "inf_obl": "घटाने",
+      "hab_m": "घटाता",
+      "hab_f": "घटाती",
+      "hab_pl": "घटाते",
+      "imp": "घटाएँ",
+      "imp_fam": "घटाओ",
+      "past_m": "घटाया",
+      "past_pl": "घटाए",
+      "stem": "घटा"
+    }
+  },
+  "चंद्रमा": {
+    "paradigm": "m_unmarked_a",
+    "gender": "m",
+    "singular_only": true
+  },
+  "चमक": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "चिकित्सा": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "जगत": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "जाति": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "ढंग": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "तनिक": {
+    "paradigm": "invariable"
+  },
+  "तीव्र": {
+    "paradigm": "invariable"
+  },
+  "तीव्र वृद्धि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "तीव्रता से": {
+    "paradigm": "invariable"
+  },
+  "त्रुटि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "थोड़ा सा": {
+    "paradigm": "adj_marked",
+    "forms_override": {
+      "m_sg": "थोड़ा सा",
+      "m_pl": "थोड़े से",
+      "f": "थोड़ी सी"
+    }
+  },
+  "दंड": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "धनवान": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "धनी": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "निधि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "न्यून": {
+    "paradigm": "invariable"
+  },
+  "न्यूनतम": {
+    "paradigm": "invariable"
+  },
+  "पारस्परिक निधि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "पुस्तक": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "प्रखर": {
+    "paradigm": "invariable"
+  },
+  "प्रतिकार": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "प्रतिबंध-पत्र": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "प्रतिभूति": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "प्रतिभूति विपणि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "प्रतिशोध": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "प्रतीक्षा": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "प्राण": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "प्राण लेना": {
+    "paradigm": "invariable",
+    "forms_override": {
+      "inf": "प्राण लेना",
+      "inf_obl": "प्राण लेने",
+      "past_f": "प्राण लिए"
+    }
+  },
+  "प्रायः": {
+    "paradigm": "invariable"
+  },
+  "बाट": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "ब्याज": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "भूल": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "मंडल": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "मत": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "मन": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "मनुष्य": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "यदि": {
+    "paradigm": "invariable"
+  },
+  "यद्यपि": {
+    "paradigm": "invariable"
+  },
+  "लाभ": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "लेखा-शीर्ष": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "वचन": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "वर्ष": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "विधि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "विपणि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "व्यक्ति": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "व्यवस्थित निवेश योजना": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "शस्त्र": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "शीर्ष": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "संदेह": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "संशय": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "संसार": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "समवाय": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "समाधान": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "सहायता": {
+    "paradigm": "f_unmarked",
+    "gender": "f"
+  },
+  "साझा निधि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "साधारण": {
+    "paradigm": "invariable"
+  },
+  "सामान्य": {
+    "paradigm": "invariable"
+  },
+  "सामान्यतः": {
+    "paradigm": "invariable"
+  },
+  "सुख": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "हाट": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "हानि": {
+    "paradigm": "f_i",
+    "gender": "f"
+  },
+  "हित": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "हृदय": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "हेतु": {
+    "paradigm": "m_unmarked",
+    "gender": "m"
+  },
+  "होते हुए भी": {
+    "paradigm": "invariable"
+  }
+}

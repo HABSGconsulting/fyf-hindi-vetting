@@ -1,0 +1,31 @@
+{
+  "id": "tezi",
+  "kind": "word",
+  "lemma": "तेज़ी",
+  "origin": "persian",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "rise",
+      "pos": "noun",
+      "meaning": "market rise",
+      "to": [
+        "उछाल",
+        "तीव्र वृद्धि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "भाव में तेज़ी आई।",
+      "sense": "rise"
+    }
+  ],
+  "counterexamples": [
+    "भाव तेज़ी से बढ़े।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

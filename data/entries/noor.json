@@ -1,0 +1,32 @@
+{
+  "id": "noor",
+  "kind": "word",
+  "lemma": "नूर",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "light",
+      "pos": "noun",
+      "meaning": "light, glow",
+      "to": [
+        "आभा",
+        "चमक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसके मुख पर नूर है।",
+      "sense": "light"
+    }
+  ],
+  "counterexamples": [
+    "नूर जहाँ का नाम इतिहास में है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "shak",
+  "kind": "word",
+  "lemma": "शक",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "doubt",
+      "pos": "noun",
+      "meaning": "doubt",
+      "to": [
+        "संदेह",
+        "संशय"
+      ]
+    }
+  ],
+  "protected_senses": [
+    {
+      "meaning": "the Shaka people and era",
+      "after": [
+        "संवत",
+        "वंश",
+        "शासक",
+        "शासकों",
+        "राजा",
+        "काल",
+        "जाति"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "मुझे उस पर शक है।",
+      "sense": "doubt"
+    }
+  ],
+  "counterexamples": [
+    "शक संवत राष्ट्रीय पंचांग है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

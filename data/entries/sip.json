@@ -1,0 +1,43 @@
+{
+  "id": "sip",
+  "kind": "word",
+  "lemma": "एसआईपी",
+  "variants": [
+    "SIP"
+  ],
+  "origin": "english",
+  "paradigm": "f_i",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "plan",
+      "pos": "noun",
+      "meaning": "systematic investment plan",
+      "to": [
+        "व्यवस्थित निवेश योजना"
+      ]
+    }
+  ],
+  "english_gloss": {
+    "text": "SIP",
+    "rule": "english_term"
+  },
+  "gov_glossary_note": "pending_manual_check",
+  "examples": [
+    {
+      "text": "एसआईपी हर माह चलती है।",
+      "sense": "plan"
+    },
+    {
+      "text": "SIP हर माह चलती है।",
+      "sense": "plan"
+    }
+  ],
+  "counterexamples": [
+    "व्यवस्थित निवेश योजना (SIP) चुनें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

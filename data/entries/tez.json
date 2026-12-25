@@ -1,0 +1,31 @@
+{
+  "id": "tez",
+  "kind": "word",
+  "lemma": "तेज़",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "strict_nukta": true,
+  "senses": [
+    {
+      "id": "fast",
+      "pos": "adjective",
+      "meaning": "fast, sharp",
+      "to": [
+        "तीव्र",
+        "प्रखर"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गिरावट तेज़ रही।",
+      "sense": "fast"
+    }
+  ],
+  "counterexamples": [
+    "सूर्य का तेज अपार है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

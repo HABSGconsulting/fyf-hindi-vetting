@@ -1,0 +1,30 @@
+{
+  "id": "madad",
+  "kind": "word",
+  "lemma": "मदद",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "help",
+      "pos": "noun",
+      "meaning": "help",
+      "to": [
+        "सहायता"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उसे मदद मिली।",
+      "sense": "help"
+    }
+  ],
+  "counterexamples": [
+    "उसे सहायता मिली।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "id": "aadmi",
+  "kind": "word",
+  "lemma": "आदमी",
+  "origin": "arabic",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "person",
+      "pos": "noun",
+      "meaning": "man, person",
+      "to": [
+        "व्यक्ति",
+        "मनुष्य"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "हर आदमी बचत करे।",
+      "sense": "person"
+    }
+  ],
+  "counterexamples": [
+    "हर व्यक्ति बचत करे।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

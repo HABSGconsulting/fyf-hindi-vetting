@@ -1,0 +1,30 @@
+{
+  "id": "kitab",
+  "kind": "word",
+  "lemma": "किताब",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "book",
+      "pos": "noun",
+      "meaning": "book",
+      "to": [
+        "पुस्तक"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "यह किताब पढ़ें।",
+      "sense": "book"
+    }
+  ],
+  "counterexamples": [
+    "यह पुस्तक पढ़ें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

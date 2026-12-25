@@ -1,0 +1,31 @@
+{
+  "id": "vajah",
+  "kind": "word",
+  "lemma": "वजह",
+  "origin": "arabic",
+  "paradigm": "f_unmarked",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "reason",
+      "pos": "noun",
+      "meaning": "reason",
+      "to": [
+        "कारण",
+        "हेतु"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गिरावट की वजह समझें।",
+      "sense": "reason"
+    }
+  ],
+  "counterexamples": [
+    "वर्षा की वजह से मेला रुका।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "bavajood",
+  "kind": "word",
+  "lemma": "बावजूद",
+  "variants": [
+    "बावजूद भी"
+  ],
+  "origin": "persian",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "despite",
+      "pos": "postposition",
+      "meaning": "in spite of",
+      "to": [
+        "होते हुए भी"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "वर्षा के बावजूद मेला लगा।",
+      "sense": "despite"
+    },
+    {
+      "text": "इसके बावजूद भी मेला लगा।",
+      "sense": "despite"
+    }
+  ],
+  "counterexamples": [
+    "वर्षा होते हुए भी मेला लगा।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

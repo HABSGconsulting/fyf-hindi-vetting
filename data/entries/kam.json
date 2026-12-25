@@ -1,0 +1,30 @@
+{
+  "id": "kam",
+  "kind": "word",
+  "lemma": "कम",
+  "origin": "persian",
+  "paradigm": "invariable",
+  "senses": [
+    {
+      "id": "little",
+      "pos": "adjective",
+      "meaning": "less, little",
+      "to": [
+        "अल्प",
+        "न्यून"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "कम जोखिम वाली योजना चुनें।",
+      "sense": "little"
+    }
+  ],
+  "counterexamples": [
+    "कमल खिला है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

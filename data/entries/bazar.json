@@ -1,0 +1,52 @@
+{
+  "id": "bazar",
+  "kind": "word",
+  "lemma": "बाज़ार",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "senses": [
+    {
+      "id": "market",
+      "pos": "noun",
+      "meaning": "market for goods or securities",
+      "to": [
+        "विपणि"
+      ],
+      "english_gloss": {
+        "text": "Market",
+        "rule": "rare_hindi"
+      }
+    },
+    {
+      "id": "local",
+      "pos": "noun",
+      "meaning": "weekly or village market",
+      "to": [
+        "हाट"
+      ],
+      "before": [
+        "सब्ज़ी का",
+        "साप्ताहिक",
+        "गाँव का",
+        "मछली"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "बाज़ार में मंदी आई।",
+      "sense": "market"
+    },
+    {
+      "text": "साप्ताहिक बाज़ार कल लगेगा।",
+      "sense": "local"
+    }
+  ],
+  "counterexamples": [
+    "शेयर बाज़ार गिरा।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

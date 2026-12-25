@@ -1,0 +1,32 @@
+{
+  "id": "duniya",
+  "kind": "word",
+  "lemma": "दुनिया",
+  "origin": "arabic",
+  "paradigm": "f_ya",
+  "gender": "f",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "world",
+      "pos": "noun",
+      "meaning": "world",
+      "to": [
+        "संसार",
+        "जगत"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "दुनिया बड़ी है।",
+      "sense": "world"
+    }
+  ],
+  "counterexamples": [
+    "संसार बड़ा है।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

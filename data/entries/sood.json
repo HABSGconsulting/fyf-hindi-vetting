@@ -1,0 +1,31 @@
+{
+  "id": "sood",
+  "kind": "word",
+  "lemma": "सूद",
+  "origin": "persian",
+  "paradigm": "m_unmarked",
+  "gender": "m",
+  "singular_only": true,
+  "senses": [
+    {
+      "id": "interest",
+      "pos": "noun",
+      "meaning": "interest on money",
+      "to": [
+        "ब्याज"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "महाजन भारी सूद लेता है।",
+      "sense": "interest"
+    }
+  ],
+  "counterexamples": [
+    "सूद परिवार ने भवन बनवाया।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

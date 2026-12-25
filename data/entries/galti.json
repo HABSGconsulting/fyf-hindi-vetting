@@ -1,0 +1,31 @@
+{
+  "id": "galti",
+  "kind": "word",
+  "lemma": "ग़लती",
+  "origin": "arabic",
+  "paradigm": "f_i",
+  "gender": "f",
+  "senses": [
+    {
+      "id": "mistake",
+      "pos": "noun",
+      "meaning": "mistake",
+      "to": [
+        "भूल",
+        "त्रुटि"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "उससे ग़लती हुई।",
+      "sense": "mistake"
+    }
+  ],
+  "counterexamples": [
+    "उससे भूल हुई।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}

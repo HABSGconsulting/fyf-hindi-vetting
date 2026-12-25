@@ -1,0 +1,30 @@
+{
+  "id": "gair-sarkari",
+  "kind": "prefix_compound",
+  "lemma": "गैर-सरकारी",
+  "origin": "mixed",
+  "paradigm": "invariable",
+  "allow_gap_tokens": false,
+  "senses": [
+    {
+      "id": "private",
+      "pos": "adjective",
+      "meaning": "non-government",
+      "to": [
+        "अशासकीय"
+      ]
+    }
+  ],
+  "examples": [
+    {
+      "text": "गैर-सरकारी संस्था से पूछें।",
+      "sense": "private"
+    }
+  ],
+  "counterexamples": [
+    "गैर-बैंकिंग संस्था से पूछें।"
+  ],
+  "review": {
+    "status": "unreviewed"
+  }
+}
