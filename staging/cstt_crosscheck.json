@@ -1,0 +1,5419 @@
+[
+ {
+  "lemma": "OTM",
+  "english": "out of the money",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अंडरलाइंग",
+  "english": "underlying",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] अधःस्थ",
+   "[geography] अधःशायी"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अकाउंटेंट",
+  "english": "accountant",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] लेखापाल",
+   "[administration] कनिष्ठ लेखापाल"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "लेखापाल"
+  ],
+  "draft_matched_in_subject": [
+   "लेखापाल"
+  ]
+ },
+ {
+  "lemma": "अनइंस्टॉल",
+  "english": "uninstall",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अनक्लेम्ड",
+  "english": "unclaimed",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अनफ़िल्टर्ड",
+  "english": "unfiltered",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अनबॉक्सिंग",
+  "english": "unboxing",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अनसब्सक्राइब",
+  "english": "unsubscribe",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] ग्राहकी बंद करना"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अनसिक्योर्ड",
+  "english": "unsecured",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अपडेट",
+  "english": "update",
+  "level": "exact",
+  "cstt_ocr": [
+   "[space-science] संपूरणन",
+   "[space-science] अद्यतन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अलर्ट",
+  "english": "alert",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] सचेत"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "अल्गोरिदम",
+  "english": "algorithm",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] कलनविधि प्रतीकगणित",
+   "[computer-science] कलन विधि",
+   "[computer-science] एल्गोरिथ्म",
+   "[linguistics] कलनविधि",
+   "[linguistics] ऐल्गोरिथ्म",
+   "[linguistics] प्रतीकगणित"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "कलन-विधि"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "आईपीओ",
+  "english": "initial public offering",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "आर्काइव",
+  "english": "archive",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[administration] शासकीय आलेखागार",
+   "[information-technology] पुरालेख"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "आर्किटेक्चर",
+  "english": "architecture",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] वास्तुकला",
+   "[computer-science] स्थापत्यकला",
+   "[history] वास्तुकला",
+   "[history] स्थापत्यकला",
+   "[home-science] वास्तुकला",
+   "[home-science] स्थापत्यकला"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "आर्डर",
+  "english": "order",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] आदेश क्रम",
+   "[linguistics] क्रम"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "आर्बिट्रेज",
+  "english": "arbitrage",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इंजीनियर",
+  "english": "engineer",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] भभियंता",
+   "[administration] इंजीनियर",
+   "[administration] अभियंता",
+   "[administration] इंजी नियर"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "अभियंता"
+  ],
+  "draft_matched_in_subject": [
+   "अभियंता"
+  ]
+ },
+ {
+  "lemma": "इंटरनेट",
+  "english": "internet",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] इंटरनेट"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इंटरफ़ेस",
+  "english": "interface",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] अंतरापृष्ठ",
+   "[space-science] अंतरापृष्ठ",
+   "[space-science] पार्थक्य पृष्ठ"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "अंतरापृष्ठ"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इंटरव्यू",
+  "english": "interview",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इंटरेस्ट",
+  "english": "interest",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] ग्रंतर्गु बद ब्याज",
+   "[commerce] सूद",
+   "[commerce] ब्याज",
+   "[commerce] सुद",
+   "[mathematics] ब्याज",
+   "[sociology] विसंबंधकारी हित"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "ब्याज"
+  ],
+  "draft_matched_in_subject": [
+   "ब्याज"
+  ]
+ },
+ {
+  "lemma": "इंट्राडे",
+  "english": "intraday",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इंडिकेटर",
+  "english": "indicator",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] सकेतक",
+   "[administration] सूचक",
+   "[archives] सकेतक",
+   "[archives] सूचक",
+   "[botany] सुचक",
+   "[chemistry] सुचक"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "सूचक"
+  ],
+  "draft_matched_in_subject": [
+   "सूचक"
+  ]
+ },
+ {
+  "lemma": "इंडेक्स",
+  "english": "index",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] घातांक",
+   "[linguistics] शब्द सूची",
+   "[linguistics] सूचक",
+   "[physics] घातांक",
+   "[space-science] घातांक सूचक सूचकांक",
+   "[education] सामाजिक स्थिति सूचकांक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इंसुला",
+  "english": "insula",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इंसेंटिव",
+  "english": "incentive",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] प्रोत्साहन",
+   "[administration] प्रेरणा",
+   "[commerce] प्रोत्साहन",
+   "[commerce] प्रेरणा"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "प्रोत्साहन"
+  ],
+  "draft_matched_in_subject": [
+   "प्रोत्साहन"
+  ]
+ },
+ {
+  "lemma": "इकोनॉमिक्स",
+  "english": "economics",
+  "level": "exact",
+  "cstt_ocr": [
+   "[economics] अर्थशास्त्र अर्थतंत्न",
+   "[mathematics] अर्थशास्त्र"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "अर्थशास्त्र"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इक्विटी",
+  "english": "equity",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] ईक्विटी साम्या",
+   "[economics] ईक्विटी साम्या"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इनपुट",
+  "english": "input",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] निविष्ट",
+   "[space-science] निवेश"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इन्स्टॉल",
+  "english": "install",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[administration] पदारूढ़ करना",
+   "[administration] संस्थापित करना"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इन्स्ट्रूमेंट",
+  "english": "instrument",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] लिखत",
+   "[administration] प्रपत्न",
+   "[chemistry] यंत्र",
+   "[linguistics] उपकरण",
+   "[linguistics] यंत्र",
+   "[physics] यंत्र"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "लिखत"
+  ],
+  "draft_matched_in_subject": [
+   "लिखत"
+  ]
+ },
+ {
+  "lemma": "इमोजी",
+  "english": "emoji",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इम्प्लाइड",
+  "english": "implied",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इलिक्विडिटी",
+  "english": "illiquidity",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इल्यूजन",
+  "english": "illusion",
+  "level": "exact",
+  "cstt_ocr": [
+   "[psychology] श्रम"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इवेंट",
+  "english": "event",
+  "level": "exact",
+  "cstt_ocr": [
+   "[physics] M1१ घटना",
+   "[physics] अनुवृत्त"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "इश्यू",
+  "english": "issue",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] वाद-पद",
+   "[administration] प्रश्‍न"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ईएमआई",
+  "english": "equated monthly instalment",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ईमेल",
+  "english": "email",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एंट्री",
+  "english": "entry",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] प्रविष्टि",
+   "[linguistics] प्रविष्टि",
+   "[physics] प्रविष्टि"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "प्रविष्टि"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एंसिलरी",
+  "english": "ancillary",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] ग्रानुषंगिक लेपत्न",
+   "[humanities] अनुषंगी",
+   "[humanities] आनुषंगिक"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एक्जीक्यूट",
+  "english": "execute",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] निष्पादन करना कार्यान्वयन करना फांसी देना",
+   "[computer-science] निष्पादन"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एक्सचेंज",
+  "english": "exchange",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] केंद्र",
+   "[chemistry] विनिमय",
+   "[physics] विनिमय",
+   "[space-science] विनिमय"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एक्सपायरी",
+  "english": "expiry",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एनएवी",
+  "english": "net asset value",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एलोकेशन",
+  "english": "allocation",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] विनिधान",
+   "[humanities] बंटवारा",
+   "[chemistry] नियतन",
+   "[linguistics] संबंध विभक्ति",
+   "[mathematics] नियतन",
+   "[space-science] नियतन"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "नियतन"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एसआईपी",
+  "english": "systematic investment plan",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "एस्टीमेट",
+  "english": "estimate",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] की आकलन",
+   "[administration] प्राक्कलन (vb.) आंकना",
+   "[administration] कूतना",
+   "[home-science] आंकलन करना",
+   "[home-science] आकलित",
+   "[space-science] आकल"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऐप",
+  "english": "application",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] शेयर आवेदन घौर आबंटन पंजी",
+   "[humanities] शेयर भावेदन और आवंटन रजिस्टर शेयर पूंजी शेयर पूजी लेखापरीक्षा नकद वटाईदार शेयर पत्र",
+   "[chemistry] आच्छा पृष्ठ अनुप्रयोग",
+   "[geology] आच्छा पृष्ठ अनुप्रयोग",
+   "[linguistics] मुख्यार्थ अनुप्रयोग",
+   "[linguistics] अनुप्रयोग"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "अनुप्रयोग"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऐल्गोरिदम",
+  "english": "algorithm",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] कलनविधि प्रतीकगणित",
+   "[computer-science] कलन विधि",
+   "[computer-science] एल्गोरिथ्म",
+   "[linguistics] कलनविधि",
+   "[linguistics] ऐल्गोरिथ्म",
+   "[linguistics] प्रतीकगणित"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "कलन-विधि"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑक्सीजन",
+  "english": "oxygen",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] ऑक्सीजन",
+   "[chemistry] ऑक्सीजन उपभोग",
+   "[space-science] ऑक्सीजन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑटो",
+  "english": "auto",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] स्व",
+   "[chemistry] स्वतः"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑटो-पायलट",
+  "english": "auto pilot",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑडिट",
+  "english": "audit",
+  "level": "exact",
+  "cstt_ocr": [
+   "[accountancy] लेखापरीक्षा"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑनलाइन",
+  "english": "online",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑपरेटर",
+  "english": "operator",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] प्रचालक ऑपरेटर",
+   "[computer-science] संकारक",
+   "[linguistics] प्रचालक",
+   "[linguistics] संकारक",
+   "[linguistics] निपात (उलमन)",
+   "[linguistics] संकारक निपात (उलमन)"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑपरेटिंग",
+  "english": "operating",
+  "level": "exact",
+  "cstt_ocr": [
+   "[space-science] प्रचालन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "प्रचालन"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑप्शन",
+  "english": "option",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] विकल्प",
+   "[computer-science] विकल्प",
+   "[linguistics] विकल्प"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ऑफ़लाइन",
+  "english": "offline",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ओपन इंटरेस्ट",
+  "english": "open interest",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कंपनी",
+  "english": "company",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] कंपनी"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कमीशन",
+  "english": "commission",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] आयोग",
+   "[commerce] लोटाऊ कमीशन",
+   "[accountancy] भूल विकर्म-दोष",
+   "[space-science] कमीशन",
+   "[ethics] भूल विकर्म-दोष"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कमेटियाँ",
+  "english": "committee",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] समिति"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कम्पेरिजन",
+  "english": "comparison",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] तुलना",
+   "[humanities] मिलान",
+   "[home-science] तुलना",
+   "[linguistics] तुलना",
+   "[linguistics] लघुतावादी तुलना",
+   "[physics] तुलना"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "तुलना"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "करेक्शन",
+  "english": "correction",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] सुधार",
+   "[humanities] शोधन",
+   "[humanities] शुद्धि",
+   "[humanities] भूल-सुधार",
+   "[computer-science] संशोधन",
+   "[space-science] संशुदधि"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कसीनो",
+  "english": "casino",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कस्टम",
+  "english": "customs",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] सीमाशुल्क",
+   "[geography] सीमा शुल्क",
+   "[home-science] सीमा शुल्क"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कस्टमाइज़ेशन",
+  "english": "customisation",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कस्टमाइज़्ड",
+  "english": "customised",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "काउंटर",
+  "english": "counter",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] प्रत्यपाय",
+   "[chemistry] गणित्र",
+   "[computer-science] गणित्र",
+   "[mathematics] गणित्र",
+   "[space-science] काउंटर",
+   "[space-science] गणित्र"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कीबोर्ड",
+  "english": "keyboard",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] न्यूनन क्षमता कुंजीपटल",
+   "[computer-science] कुंजीपटल अवषिद्रित्र",
+   "[computer-science] कुंजीपटल प्रेषण प्राप्ति"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "केस",
+  "english": "case",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] कारक",
+   "[linguistics] विभक्ति",
+   "[linguistics] कारक विभमक्ति"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "केस स्टडी",
+  "english": "case study",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] व्यक्ति अध्ययन",
+   "[sciences] केस अध्ययन",
+   "[sciences] वस्तुस्थिति अध्ययन"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कैंडल",
+  "english": "candle",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] मोमबत्ती",
+   "[chemistry] कैंडल",
+   "[home-science] मोमबत्ती",
+   "[home-science] कैंडल"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कैंडलस्टिक",
+  "english": "candlestick",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कैपिटुलेशन",
+  "english": "capitulation",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] आत्मसमपंण",
+   "[history] आत्मसमपंण"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कैफ़े",
+  "english": "cafe",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कॉकपिट",
+  "english": "cockpit",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] कोकपिट"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कॉन्टैक्ट",
+  "english": "contact",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geology] संस्पर्श",
+   "[geology] संपर्क",
+   "[geology] स्पर्श",
+   "[linguistics] संस्पर्श",
+   "[linguistics] संपर्क",
+   "[mathematics] संस्पर्श"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "संपर्क"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कॉफ़ी",
+  "english": "coffee",
+  "level": "exact",
+  "cstt_ocr": [
+   "[botany] कॉफी",
+   "[home-science] कॉफी"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कॉर्टिसोल",
+  "english": "cortisol",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] कॉर्टिसॉल"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कॉल",
+  "english": "call",
+  "level": "exact",
+  "cstt_ocr": [
+   "[accountancy] मांग",
+   "[computer-science] आह्वान",
+   "[education] उपस्थिति लेना",
+   "[mathematics] उद्घोष आह्वान कॉल",
+   "[mathematics] वार्ता",
+   "[physics] उद्घोष आह्वान कॉल"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कॉल ऑप्शन",
+  "english": "call option",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "कॉलम",
+  "english": "column",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] खाना",
+   "[humanities] स्तंभ",
+   "[humanities] कॉलम",
+   "[computer-science] स्तंभ",
+   "[space-science] कालम",
+   "[space-science] स्तंभ"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "स्तंभ"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "क्रेडिट स्कोर",
+  "english": "credit score",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "क्रैश",
+  "english": "crash",
+  "level": "exact",
+  "cstt_ocr": [
+   "[home-science] क्रैश (खेस)"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "क्लिक",
+  "english": "click",
+  "level": "exact",
+  "cstt_ocr": [
+   "[journalism] क्लिक",
+   "[linguistics] क्लिक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गारंटी",
+  "english": "guarantee",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] प्रत्याभूति",
+   "[administration] गारन्टी"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "प्रत्याभूति"
+  ],
+  "draft_matched_in_subject": [
+   "प्रत्याभूति"
+  ]
+ },
+ {
+  "lemma": "गारंटीड",
+  "english": "guaranteed",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] गारन्टित",
+   "[humanities] प्रत्याभूत"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "प्रत्याभूत"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गार्डन",
+  "english": "garden",
+  "level": "exact",
+  "cstt_ocr": [
+   "[sciences] उपान"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गियर",
+  "english": "gear",
+  "level": "exact",
+  "cstt_ocr": [
+   "[physics] भू-अपनति गिअर",
+   "[space-science] गिअर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गुड्स",
+  "english": "goods",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] माल",
+   "[commerce] पण्य",
+   "[commerce] वस्तु",
+   "[commerce] पदार्थ",
+   "[transport] माल",
+   "[transport] पण्य"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गेंस",
+  "english": "gains",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[chemistry] लाभ",
+   "[chemistry] लब्धि",
+   "[physics] लाभ",
+   "[physics] लब्धि"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "लाभ"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गेट्स",
+  "english": "gates",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[humanities] पिछला द्वार टि",
+   "[chemistry] द्वार इलैक्ट्रोड द्वार",
+   "[chemistry] कपाट",
+   "[chemistry] गेट दहन परिसर",
+   "[computer-science] द्वार",
+   "[information-technology] द्वार"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गेन",
+  "english": "gain",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] लाभ",
+   "[chemistry] लब्धि",
+   "[physics] लाभ",
+   "[physics] लब्धि"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "लाभ"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गेम",
+  "english": "game",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] खल्‌",
+   "[geography] आखेट",
+   "[geography] शिकार",
+   "[geography] खेल"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "खेल"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गैप",
+  "english": "gap",
+  "level": "exact",
+  "cstt_ocr": [
+   "[anthropology] अंतराल",
+   "[anthropology] लुप्तांश",
+   "[linguistics] रिक्ति",
+   "[space-science] अंतराल रिक्ति"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "अंतराल"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "गोल्ड",
+  "english": "gold",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "स्वर्ण"
+  ],
+  "draft_matched_in_subject": [
+   "स्वर्ण"
+  ]
+ },
+ {
+  "lemma": "ग्राफ़िक्स",
+  "english": "graphics",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] लेखविज्ञान"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ग्रुप",
+  "english": "group",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] ग्रावासी बंधु-समूह्‌",
+   "[linguistics] समूह",
+   "[linguistics] गुप",
+   "[linguistics] वर्ग",
+   "[linguistics] ग्रुप",
+   "[sociology] समूह अन्योन्य क्रिया"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "समूह"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ग्रेजुएशन",
+  "english": "graduation",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] स्नातकता स्नातकोत्सव",
+   "[chemistry] अंशांकन समानयन निशान",
+   "[chemistry] अंश-चिह्न",
+   "[geography] अंशांकन समानयन निशान",
+   "[geography] अंश-चिह्न"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ग्रेवी",
+  "english": "gravy",
+  "level": "exact",
+  "cstt_ocr": [
+   "[home-science] रसा",
+   "[home-science] शोरवा"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ग्रोथ",
+  "english": "growth",
+  "level": "exact",
+  "cstt_ocr": [
+   "[sciences] वृदधि"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ग्लिच",
+  "english": "glitch",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] घ्वनिक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "चार्ज",
+  "english": "charge",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] प्रभार",
+   "[administration] खर्च",
+   "[commerce] प्रथम प्रभार",
+   "[space-science] आवेश",
+   "[space-science] चार्ज भरण प्रभार"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "प्रभार"
+  ],
+  "draft_matched_in_subject": [
+   "प्रभार"
+  ]
+ },
+ {
+  "lemma": "चार्ट",
+  "english": "chart",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] चार्ट",
+   "[computer-science] संचित्र",
+   "[space-science] चार्ट",
+   "[space-science] संचित्र"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "चार्ट्स",
+  "english": "charts",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[administration] चार्ट",
+   "[computer-science] संचित्र",
+   "[information-technology] संचित्र",
+   "[space-science] चार्ट",
+   "[space-science] संचित्र"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "संचित्र"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "चेकलिस्ट",
+  "english": "checklist",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "जर्नल",
+  "english": "journal",
+  "level": "exact",
+  "cstt_ocr": [
+   "[accountancy] नकल बही",
+   "[accountancy] जनल",
+   "[computer-science] यथारूप",
+   "[sciences] जर्नल"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ज़ीएमपी",
+  "english": "grey market premium",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ज़ोन",
+  "english": "zone",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] खंड",
+   "[chemistry] प्रदेश",
+   "[chemistry] क्षेत्र",
+   "[chemistry] मंडल",
+   "[chemistry] जोन संस्तर",
+   "[chemistry] स्थिति"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "क्षेत्र"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टर्म",
+  "english": "term",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] पद शब्द",
+   "[linguistics] पारिभाषिक शब्द पद शब्द",
+   "[linguistics] पशु चित्र",
+   "[linguistics] पशु. चित्रण",
+   "[linguistics] पशु रूप",
+   "[linguistics] जीवाकृति जीवारोपित शब्द"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टर्म इंश्योरेंस",
+  "english": "term insurance",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टाइमर",
+  "english": "timer",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] कालद",
+   "[chemistry] कालमापित्र",
+   "[home-science] कालद",
+   "[home-science] कालमापित्र",
+   "[space-science] कालमापित्र",
+   "[space-science] कालद"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टाइमिंग",
+  "english": "timing",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] काल मापन",
+   "[geography] काल मापन",
+   "[journalism] काल-संयोजन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टिकर",
+  "english": "ticker",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] टिकर स योजन",
+   "[humanities] टिकर कनेक्शन"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टिप",
+  "english": "tip",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geology] टिप"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टी",
+  "english": "tea",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टेक्सटाइल",
+  "english": "textile",
+  "level": "exact",
+  "cstt_ocr": [
+   "[home-science] वस्त्र"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टेक्स्ट",
+  "english": "text",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] टैक्सट",
+   "[information-technology] पाठ्य/सामग्री"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टेम्प्लेट",
+  "english": "template",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geology] फर्मा",
+   "[geology] टेम्पलेट",
+   "[linguistics] रूपदा"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टेलीविज़न",
+  "english": "television",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] दूरदर्शन",
+   "[chemistry] टेलीविजन",
+   "[journalism] दुरदर्शन",
+   "[journalism] टेलीविजन रेडियोवीक्षणं",
+   "[physics] दूरदर्शन",
+   "[physics] टेलीविजन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "दूरदर्शन"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टेस्ट",
+  "english": "test",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geology] परीक्षण",
+   "[mathematics] परीक्षण",
+   "[mathematics] वाल्ड-वुल्फोवित्स परीक्षण",
+   "[space-science] परीक्षण"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टैक्स-हार्वेस्टिंग",
+  "english": "tax harvesting",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "टैब",
+  "english": "tab",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ट्रांसफर",
+  "english": "transfer",
+  "level": "exact",
+  "cstt_ocr": [
+   "[economics] अनिवार्यं स्थानांतरण",
+   "[economics] बदली",
+   "[chemistry] स्थानांतरण",
+   "[chemistry] अंतरण",
+   "[geography] स्थानांतरण",
+   "[geography] अंतरण"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "अंतरण",
+   "स्थानांतरण",
+   "स्थानांतरण"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ट्रिगर",
+  "english": "trigger",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] टिगर",
+   "[chemistry] विमोचक",
+   "[physics] टिगर",
+   "[physics] विमोचक",
+   "[space-science] विमोचक",
+   "[space-science] टिगर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ट्रिप",
+  "english": "trip",
+  "level": "exact",
+  "cstt_ocr": [
+   "[communications] फेरा",
+   "[home-science] फैरा",
+   "[home-science] चालू करना",
+   "[home-science] प्रवृत्त करना",
+   "[physics] फैरा",
+   "[physics] चालू करना"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ट्रेडर",
+  "english": "trader",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] व्यापारी"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "व्यापारी"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ट्रेडर्स",
+  "english": "traders",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[geography] व्यापारी"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "व्यापारी"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ट्रैफिक",
+  "english": "traffic",
+  "level": "exact",
+  "cstt_ocr": [
+   "[communications] बाधा",
+   "[communications] गड़बड़ अंत:आमान यातायात",
+   "[geography] यातायात",
+   "[transport] बाधा",
+   "[transport] गड़बड़ अंत:आमान यातायात"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "यातायात"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डंप",
+  "english": "dump",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] सन्निक्षेप",
+   "[chemistry] इम्प",
+   "[computer-science] सन्निक्षेप",
+   "[mathematics] सन्निक्षेप",
+   "[mathematics] इम्प",
+   "[space-science] सन्निक्षेप"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डाइनिंग",
+  "english": "dining",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डायनामिक",
+  "english": "dynamic",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] गतिशील",
+   "[humanities] गतिक",
+   "[humanities] गत्यात्मक",
+   "[space-science] गतिक"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "गतिशील"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डायरी",
+  "english": "diary",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "दैनंदिनी"
+  ],
+  "draft_matched_in_subject": [
+   "दैनंदिनी"
+  ]
+ },
+ {
+  "lemma": "डिजिटल",
+  "english": "digital",
+  "level": "exact",
+  "cstt_ocr": [
+   "[space-science] अंकीय"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "अंकीय"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डिटॉक्स",
+  "english": "detox",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डिलीवरी",
+  "english": "delivery",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] सुपुदेगी",
+   "[home-science] प्रसव"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डिस्पोज़िशन",
+  "english": "disposition",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डीकपलिंग",
+  "english": "decoupling",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डीमैट",
+  "english": "dematerialisation",
+  "level": "exact",
+  "cstt_ocr": [
+   "[physics] विद्रव्यी भवन",
+   "[physics] द्रव्य विलोपन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डेटा",
+  "english": "data",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] आधार-सामग्री",
+   "[humanities] आंकडे",
+   "[chemistry] दत्त",
+   "[chemistry] उपात्त",
+   "[computer-science] आंकड़े",
+   "[history] खड"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "आँकड़े"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डेरिवेटिव",
+  "english": "derivative",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] व्युत्पन्न",
+   "[home-science] व्युत्पन्न",
+   "[linguistics] व्युत्पन्न (शब्द)",
+   "[linguistics] साधित (शब्द) 2-ब्युत्पादी",
+   "[linguistics] साधक",
+   "[linguistics] (शब्द)"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डेली",
+  "english": "daily",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "डेस्क",
+  "english": "desk",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ड्यूटी",
+  "english": "duty",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[administration] ड्यूटी"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ड्राफ्ट",
+  "english": "draft",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] प्रारूप",
+   "[administration] मसौदा",
+   "[humanities] संविधि मसौदा",
+   "[history] प्रारूप"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "प्रारूप"
+  ],
+  "draft_matched_in_subject": [
+   "प्रारूप"
+  ]
+ },
+ {
+  "lemma": "थीमैटिक",
+  "english": "thematic",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] विकरणयुक्त",
+   "[linguistics] सविकरण",
+   "[linguistics] विकरणयुक्‍त",
+   "[linguistics] युक्त"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "थ्रेड्स",
+  "english": "threads",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] सूत्र"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "नोटबुक",
+  "english": "notebook",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "नोटिफिकेशन",
+  "english": "notification",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] अधिसूचना",
+   "[home-science] अधिसूचना"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "परफेक्ट",
+  "english": "perfect",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] यथातथ",
+   "[mathematics] यथातथ",
+   "[mathematics] परिपूर्ण क्षेत्र",
+   "[physics] परिपूर्ण क्षेत्र"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पवेलियन",
+  "english": "pavilion",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] मंडप"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पाइपलाइन",
+  "english": "pipeline",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] संपंक्ति संसाधन",
+   "[geography] पाइप लाइन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पार्टी",
+  "english": "party",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] पार्दी",
+   "[home-science] पार्दी"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पावर",
+  "english": "power",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] प्रभावी देश",
+   "[humanities] प्रभावी शक्ति प्रभावी गुण",
+   "[geography] सामर्थ्य",
+   "[geography] क्षमता",
+   "[geography] शक्ति",
+   "[linguistics] शक्ति"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "शक्ति"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पासबुक",
+  "english": "passbook",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पासवर्ड",
+  "english": "password",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] पारण शब्द"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "पारण शब्द"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पी/ई रेश्यो",
+  "english": "price earnings ratio",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] मूल्य आय अनुपात"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पुट ऑप्शन",
+  "english": "put option",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पेनी स्टॉक",
+  "english": "penny stock",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पेपर",
+  "english": "paper",
+  "level": "exact",
+  "cstt_ocr": [
+   "[journalism] विस्फोटन",
+   "[journalism] कागज",
+   "[journalism] पत्र लेख समाचारपत्न",
+   "[journalism] पत्र-पद्भिका",
+   "[printing] रोधी कागज",
+   "[printing] विद्युतू- रोधी कागज"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पॉकेट",
+  "english": "pocket",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] संचयिका",
+   "[home-science] कोटरिका"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पॉज़",
+  "english": "pause",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] विराम",
+   "[linguistics] यति",
+   "[space-science] विश्राम"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "विराम"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पॉलिसी",
+  "english": "policy",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] (बीमा) पॉलिसी"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पोजीशन",
+  "english": "position",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] स्थिति",
+   "[linguistics] स्थान",
+   "[linguistics] स्थल",
+   "[linguistics] थीटा स्थान",
+   "[linguistics] स्थल अंगस्थिति",
+   "[mathematics] स्थिति"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पोर्टफोलियो",
+  "english": "portfolio",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] पोर्टफोलियो",
+   "[information-technology] /पदभार"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "पोस्टपार्टम",
+  "english": "postpartum",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "प्रमोटर",
+  "english": "promoter",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geology] वर्धक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "प्री",
+  "english": "pre",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[humanities] प्रति विनिमय"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "प्रीमियम",
+  "english": "premium",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "अधिमूल्य",
+   "अधिमूल्य"
+  ],
+  "draft_matched_in_subject": [
+   "अधिमूल्य",
+   "अधिमूल्य"
+  ]
+ },
+ {
+  "lemma": "प्रेजेंटेशन",
+  "english": "presentation",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "प्लेटफॉर्म",
+  "english": "platform",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] मंच",
+   "[geography] वेदी",
+   "[geography] प्लेटफार्म",
+   "[geology] वेदी",
+   "[geology] प्लेटफार्म",
+   "[space-science] प्लेटफार्म"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "मंच"
+  ],
+  "draft_matched_in_subject": [
+   "मंच"
+  ]
+ },
+ {
+  "lemma": "फंड",
+  "english": "fund",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] निधि",
+   "[economics] निधि"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "निधि",
+   "निधि"
+  ],
+  "draft_matched_in_subject": [
+   "निधि",
+   "निधि"
+  ]
+ },
+ {
+  "lemma": "फ़िल्टर",
+  "english": "filter",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] फिल्टर",
+   "[chemistry] निस्यंदक",
+   "[chemistry] छन्ना (सं.)",
+   "[linguistics] फिल्टर",
+   "[physics] सूक्ष्म तरंगे फिल्टर",
+   "[sciences] मूर फिल्टर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फ़ोन",
+  "english": "telephone",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] टः",
+   "[communications] टेलीफोन",
+   "[home-science] टेलीफोन",
+   "[physics] टेलीफोन"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फ़्रीक्वेंसी",
+  "english": "frequency",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] आवृत्ति परीक्षण",
+   "[communications] मध्य आवृत्ति",
+   "[computer-science] आवृति",
+   "[computer-science] बारंबारता",
+   "[linguistics] बारंबारता",
+   "[linguistics] आवृत्ति"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "आवृत्ति"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फाइलिंग",
+  "english": "filing",
+  "level": "exact",
+  "cstt_ocr": [
+   "[physics] रतन संचिकायन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फार्मा",
+  "english": "pharmaceutical",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] औषध",
+   "[chemistry] औषधि",
+   "[chemistry] भैषजिक",
+   "[home-science] औषध",
+   "[home-science] औषधि",
+   "[home-science] भैषजिक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फिक्स्ड",
+  "english": "fixed",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] यौगिकीकृत",
+   "[chemistry] संयुक्त स्थिर",
+   "[chemistry] निश्‍चित",
+   "[chemistry] नियत अवाष्पशील बदध",
+   "[physics] यौगिकीकृत",
+   "[physics] संयुक्त स्थिर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फिक्स्ड डिपॉजिट",
+  "english": "fixed deposit",
+  "level": "exact",
+  "cstt_ocr": [
+   "[accountancy] सावधि जमा लेखा",
+   "[commerce] सावधि जमा",
+   "[commerce] ग्रावधिक निक्षेप",
+   "[commerce] मियादी जमा",
+   "[economics] सावधि जमा",
+   "[economics] ग्रावधिक निक्षेप"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फीडबैक",
+  "english": "feedback",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फीलिंग",
+  "english": "feeling",
+  "level": "exact",
+  "cstt_ocr": [
+   "[literary-criticism] भाव",
+   "[literary-criticism] भावना",
+   "[sociology] भाव",
+   "[sociology] भावना"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "भावना"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फेडरल",
+  "english": "federal",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फॉर्मूला",
+  "english": "formula",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] सूत्र सूत्रोक्ति",
+   "[linguistics] सूत्रवत्‌ उक्ति",
+   "[linguistics] सूत्रोक्ति",
+   "[sciences] सूत्र",
+   "[space-science] सूत्र"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "सूत्र"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फ्यूचर्स",
+  "english": "futures",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[linguistics] भविष्यत्‌"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फ्री",
+  "english": "free",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] मुक्त",
+   "[administration] निर्वाध",
+   "[linguistics] मुक्त",
+   "[linguistics] स्वतंत्र",
+   "[sciences] अलग्न",
+   "[sciences] मुकत"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फ्लैश",
+  "english": "flash",
+  "level": "exact",
+  "cstt_ocr": [
+   "[space-science] क्षणदीप्ति",
+   "[space-science] दमक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "फ्लो",
+  "english": "flow",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] प्रवाह",
+   "[physics] प्रवाह",
+   "[space-science] प्रवाहिका",
+   "[space-science] प्रवाह"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "प्रवाह"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बजट",
+  "english": "budget",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] दोहूरान पुराद न्ती क्‌ पुनरीक्षण करता",
+   "[administration] परिशोधित प्रू पुतरीक्षित री वन जट",
+   "[administration] संशोधित आय व्यक",
+   "[administration] बजट",
+   "[administration] आय-व्ययक",
+   "[economics] संतुलित बजट"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "आय-व्ययक"
+  ],
+  "draft_matched_in_subject": [
+   "आय-व्ययक"
+  ]
+ },
+ {
+  "lemma": "बटन",
+  "english": "button",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] बटन",
+   "[geology] बटन",
+   "[home-science] बटन"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बफ़र",
+  "english": "buffer",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] बफर",
+   "[humanities] प्रतिरोधी अंतर्रोधी",
+   "[humanities] अंतःस्थ",
+   "[computer-science] चयक",
+   "[space-science] बफर",
+   "[space-science] उभयप्रतिरोधी"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बफ़े",
+  "english": "buffet",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बल्कहेड्स",
+  "english": "bulkhead",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बाइनरी",
+  "english": "binary",
+  "level": "exact",
+  "cstt_ocr": [
+   "[linguistics] द्विक",
+   "[linguistics] द्विआधारी",
+   "[linguistics] द्विचर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बाउंड्री",
+  "english": "boundary",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] परिसीमा",
+   "[geography] परिसीमा",
+   "[geography] सीमा (सं.)",
+   "[geography] सीमांत",
+   "[geology] परिसीमा",
+   "[geology] सीमा (सं.)"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "सीमा"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बायोमेट्रिक",
+  "english": "biometric",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बास्केट",
+  "english": "basket",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] चटाई बुनती",
+   "[chemistry] बास्केट",
+   "[chemistry] कंड",
+   "[sciences] चटाई बुनती",
+   "[sciences] बास्केट",
+   "[sciences] करंड"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बुक",
+  "english": "book",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] पुस्तक बजट पुस्तक खरीद पुस्तक-धारिता पुस्तक वाहन पुस्तक कार्ड पुस्तक वाहन पुस्तक केस पुस्तक सूची",
+   "[computer-science] पृष्ठित स्मृति",
+   "[library-science] निषिद्ध पुस्तक",
+   "[library-science] काष्ठब्लॉक-मुद्रित ।क्‍ पुस्तक",
+   "[library-science] नाट कक मुद्रित"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बेस",
+  "english": "base",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] आधार",
+   "[linguistics] प्रकृति",
+   "[linguistics] अंग प्रातिपदिक आधार रूप",
+   "[linguistics] अंग प्रातिपदिक आधार रुप",
+   "[space-science] आधार बेस क्षारक मूल"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "आधार"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बैंक",
+  "english": "bank",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geology] व्यूह",
+   "[geology] पुंज",
+   "[physics] व्यूह",
+   "[physics] पुंज"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बैरियर",
+  "english": "barrier",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] रोक",
+   "[political-science] नाका बैरिस्टर",
+   "[geology] रोध",
+   "[geology] रोधिका",
+   "[linguistics] रोक",
+   "[linguistics] अवरोध"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "रोध"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बैलेंस शीट",
+  "english": "balance sheet",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] तुलनपत्र",
+   "[commerce] वित्तीय स्थिति-विवरंण",
+   "[commerce] पक्का चिट्ठा",
+   "[commerce] बैलेन्स शीट"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बॉटलनेक",
+  "english": "bottleneck",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बॉन्ड",
+  "english": "bond",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] बंध",
+   "[chemistry] बंधन आबन्ध बन्ध पत्र",
+   "[chemistry] बॉण्ड",
+   "[home-science] बंध",
+   "[home-science] बंधन आबन्ध बन्ध पत्र",
+   "[home-science] बॉण्ड"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "बोनस",
+  "english": "bonus",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] बोनस"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ब्रेक",
+  "english": "break",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] विच्छेद",
+   "[literary-criticism] तोड़",
+   "[literary-criticism] भंग",
+   "[literary-criticism] विच्छेद)"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ब्रेकआउट",
+  "english": "breakout",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ब्रोकर",
+  "english": "broker",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] दलाल"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ब्रोकिंग",
+  "english": "broking",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ब्लू-चिप",
+  "english": "blue chip",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] ब्लू चिप"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "ब्लैंक-स्लेट",
+  "english": "blank slate",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मर्चेंट",
+  "english": "merchant",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] वणिक्‌",
+   "[commerce] व्यापारी",
+   "[commerce] सोदाग"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "व्यापारी"
+  ],
+  "draft_matched_in_subject": [
+   "व्यापारी"
+  ]
+ },
+ {
+  "lemma": "मर्चेंडाइज",
+  "english": "merchandise",
+  "level": "exact",
+  "cstt_ocr": [
+   "[history] वाणिज्य वस्तु",
+   "[history] माल",
+   "[history] सौदा"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मल्टीबैगर्स",
+  "english": "multibagger",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मशीन",
+  "english": "machine",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] मशीन",
+   "[chemistry] यंत्र",
+   "[chemistry] कल",
+   "[geography] मशीन",
+   "[geography] यंत्र",
+   "[geography] कल"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "यंत्र"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "माउस",
+  "english": "mouse",
+  "level": "exact",
+  "cstt_ocr": [
+   "[zoology] मूषक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मायोपिक",
+  "english": "myopic",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मार्केटिंग",
+  "english": "marketing",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] विपणन",
+   "[commerce] क्रय-विक्रय",
+   "[economics] विपणन",
+   "[economics] क्रय-विक्रय"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "विपणन"
+  ],
+  "draft_matched_in_subject": [
+   "विपणन"
+  ]
+ },
+ {
+  "lemma": "मार्जिन",
+  "english": "margin",
+  "level": "exact",
+  "cstt_ocr": [
+   "[architecture] प्रांत पट्टी",
+   "[chemistry] सीमा",
+   "[chemistry] तट",
+   "[chemistry] कोर",
+   "[chemistry] उप",
+   "[linguistics] उपांत"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मार्जिन कॉल",
+  "english": "margin call",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मास्क",
+  "english": "mask",
+  "level": "exact",
+  "cstt_ocr": [
+   "[history] मुखच्छद",
+   "[history] नकाब",
+   "[history] परदा",
+   "[space-science] मास्क",
+   "[space-science] आवरण"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मास्टर्स",
+  "english": "masters",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[administration] प्रधान अध्यापक",
+   "[administration] अध्यापक मास्टर",
+   "[computer-science] प्रधान",
+   "[education] अध्यापक निष्णात",
+   "[information-technology] प्रधान"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैकेनिक",
+  "english": "mechanic",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] मिस्त्री"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "मिस्त्री"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैक्रो",
+  "english": "macro",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] स्थूल",
+   "[chemistry] महा",
+   "[chemistry] दीर्घ",
+   "[chemistry] गुरु",
+   "[computer-science] स्थूल अनुदेश",
+   "[geology] स्थूल"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "स्थूल"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैनुअल",
+  "english": "manual",
+  "level": "exact",
+  "cstt_ocr": [
+   "[accountancy] शारीरिक"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैनेजमेंट",
+  "english": "management",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] सहभागी प्रबंध",
+   "[computer-science] प्रबंध",
+   "[computer-science] प्रबंध विज्ञान भैन्चेस्टर कूटलेखन अनिवार्य गूढ़लेखी सत्र"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैनेजर",
+  "english": "manager",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[administration] प्रबंधक",
+   "[administration] मैनेजर",
+   "[administration] व्यवस्थापक"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "प्रबंधक"
+  ],
+  "draft_matched_in_subject": [
+   "प्रबंधक"
+  ]
+ },
+ {
+  "lemma": "मैन्युफैक्चरिंग",
+  "english": "manufacturing",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] विनिर्माण",
+   "[geography] विनिर्माण",
+   "[geography] निर्माण-नगर"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "विनिर्माण"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैप",
+  "english": "map",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] नक्शा",
+   "[geography] मानचित्र",
+   "[geography] प्रतिचित्र",
+   "[geology] नक्शा",
+   "[geology] मानचित्र",
+   "[geology] प्रतिचित्र"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "मानचित्र"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैरिज",
+  "english": "marriage",
+  "level": "exact",
+  "cstt_ocr": [
+   "[anthropology] विवाह"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "विवाह"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मैसेज",
+  "english": "message",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] बैरंग संदेश बरंग प्रेस ता",
+   "[communications] संदेश",
+   "[linguistics] संदिश",
+   "[linguistics] संदेश",
+   "[mathematics] संदेश",
+   "[physics] संदेश"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "संदेश"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "मॉडल्स",
+  "english": "models",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[commerce] प्रतिरूप",
+   "[commerce] मॉडल",
+   "[architecture] प्रतिरूप",
+   "[architecture] मॉडल",
+   "[history] मॉडल",
+   "[history] नमूना"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "प्रतिरूप"
+  ],
+  "draft_matched_in_subject": [
+   "प्रतिरूप"
+  ]
+ },
+ {
+  "lemma": "मॉर्टम",
+  "english": "mortem",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "म्यूचुअल",
+  "english": "mutual",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "म्यूचुअल फंड",
+  "english": "mutual fund",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] साझा कोष",
+   "[information-technology] म्यूचुअल फंड"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "म्यूच्यूअल",
+  "english": "mutual",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "यूनिट्स",
+  "english": "units",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[administration] एकक",
+   "[administration] इकाई",
+   "[humanities] एकक",
+   "[humanities] ऐंकांश इकाई",
+   "[humanities] माक यूतिट",
+   "[humanities] इकाइयां"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "एकक"
+  ],
+  "draft_matched_in_subject": [
+   "एकक"
+  ]
+ },
+ {
+  "lemma": "रडार",
+  "english": "radar",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] रेडार",
+   "[space-science] रैडार",
+   "[physics] निकट नियंत्रण रेडार"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रिकवरी",
+  "english": "recovery",
+  "level": "exact",
+  "cstt_ocr": [
+   "[space-science] पुनः प्राप्ति उपलब्धि"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रिकॉर्ड",
+  "english": "record",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geology] रिकार्ड",
+   "[geology] अभिलेख (सं.)",
+   "[geology] दर्ज",
+   "[home-science] रिकार्ड",
+   "[home-science] अभिलेख (सं.)",
+   "[home-science] दर्ज"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रिजल्टिंग",
+  "english": "resulting",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रिटर्न",
+  "english": "return",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] निवल प्रतिफल",
+   "[chemistry] प्रतिध्वनि प्रतिगमन",
+   "[chemistry] प्रतिधाव",
+   "[computer-science] प्रतिगमन",
+   "[physics] प्रतिध्वनि प्रतिगमन",
+   "[physics] प्रतिधाव"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रियल",
+  "english": "real",
+  "level": "exact",
+  "cstt_ocr": [
+   "[botany] वास्तविक",
+   "[chemistry] वास्तविक",
+   "[metaphysics] सत्‌",
+   "[metaphysics] वास्तविक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "वास्तविक"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रीटेस्ट",
+  "english": "retest",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[sciences] वियर्षण"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रीडिंग",
+  "english": "reading",
+  "level": "exact",
+  "cstt_ocr": [
+   "[archives] मृस्तेदी ला",
+   "[computer-science] पठन",
+   "[computer-science] पाठ्यांक",
+   "[geography] पाठ्यांक पठन",
+   "[linguistics] पठन",
+   "[physics] पाठ्यांक पठन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "पठन"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रीसेट",
+  "english": "reset",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] पुनः आरंभन",
+   "[physics] पुनः नियोजन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रूम",
+  "english": "room",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रूले",
+  "english": "roulette",
+  "level": "exact",
+  "cstt_ocr": [
+   "[mathematics] वेललज",
+   "[mathematics] सलेट"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रेगुलेशन",
+  "english": "regulation",
+  "level": "exact",
+  "cstt_ocr": [
+   "[botany] नियामक नियमन",
+   "[zoology] नियामक नियमन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रेजिस्टेंस",
+  "english": "resistance",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] रासायनिक प्रतिरोध",
+   "[geography] प्रतिरोधक",
+   "[geography] प्रतिरोध",
+   "[home-science] प्रतिरोधक",
+   "[home-science] प्रतिरोध",
+   "[journalism] त्राटक चपंण प्रतिरोध"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रेश्यो",
+  "english": "ratio",
+  "level": "exact",
+  "cstt_ocr": [
+   "[economics] अनुपात",
+   "[chemistry] अनुपात",
+   "[physics] अनुपात"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "अनुपात"
+  ],
+  "draft_matched_in_subject": [
+   "अनुपात"
+  ]
+ },
+ {
+  "lemma": "रेसिपी",
+  "english": "recipe",
+  "level": "exact",
+  "cstt_ocr": [
+   "[home-science] पाकयोग",
+   "[home-science] रैसीपी"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रैंडम",
+  "english": "random",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] यादृच्छिक",
+   "[mathematics] यादृच्छिक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "यादृच्छिक"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रैली",
+  "english": "rally",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] रैली संमिलन"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "रैशनल",
+  "english": "rational",
+  "level": "exact",
+  "cstt_ocr": [
+   "[history] तर्कगापरक",
+   "[history] बुद्धिवादी",
+   "[mathematics] परिमेय",
+   "[physics] परिमेय"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लग्ज़री",
+  "english": "luxury",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लाइन",
+  "english": "line",
+  "level": "exact",
+  "cstt_ocr": [
+   "[commerce] व्यवसाय",
+   "[commerce] धंधा",
+   "[communications] निजी तार",
+   "[communications] गर-सरकारी तार निजी टेलीफोन लाइन",
+   "[computer-science] लाइन 2-रेखा",
+   "[physics] वापसी लाइन"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लाइव",
+  "english": "live",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] जीवंत",
+   "[humanities] सजीव",
+   "[humanities] सशक्त",
+   "[humanities] सक्रिय साक्षात्‌"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लाइसेंस",
+  "english": "licence",
+  "level": "exact",
+  "cstt_ocr": [
+   "[communications] सामुदायिक रेडियो"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लार्ज",
+  "english": "large",
+  "level": "exact",
+  "cstt_ocr": [
+   "[music] दीघंतम स्वर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लार्जकैप",
+  "english": "large cap",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लिंक",
+  "english": "link",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] कड़ी",
+   "[chemistry] बंध",
+   "[chemistry] कडी",
+   "[chemistry] शृंखला",
+   "[chemistry] ग्रंथिका",
+   "[physics] बंध"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "कड़ी"
+  ],
+  "draft_matched_in_subject": [
+   "कड़ी"
+  ]
+ },
+ {
+  "lemma": "लिफ्ट",
+  "english": "lift",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] लिफ्ट",
+   "[chemistry] उत्थापक",
+   "[mathematics] लिफ्ट",
+   "[mathematics] उत्थापक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लिवर",
+  "english": "liver",
+  "level": "exact",
+  "cstt_ocr": [
+   "[sciences] यकृत",
+   "[sciences] जिगर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "यकृत"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लिविंग",
+  "english": "living",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लिस्ट",
+  "english": "list",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] लिस्ट",
+   "[chemistry] सूची",
+   "[physics] लिस्ट",
+   "[physics] सूची",
+   "[space-science] सूची"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "सूची"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लिस्टिंग",
+  "english": "listing",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] सूचीकरण",
+   "[mathematics] सूचीकरण"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "सूचीकरण"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लीग",
+  "english": "league",
+  "level": "exact",
+  "cstt_ocr": [
+   "[history] संघ लीग"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लीवरेज",
+  "english": "leverage",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लेजर",
+  "english": "ledger",
+  "level": "exact",
+  "cstt_ocr": [
+   "[accountancy] जमा खाता"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लैपटॉप",
+  "english": "laptop",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] लैपटॉप"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लॉक",
+  "english": "lock",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] लॉक",
+   "[chemistry] जलपाश",
+   "[computer-science] तालकन तालक",
+   "[geography] लॉक",
+   "[geography] जलपाश",
+   "[transport] ताला"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लॉक-इन",
+  "english": "lock in",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लॉकआउट",
+  "english": "lockout",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] तालाबंदी",
+   "[economics] तालाबंदी",
+   "[history] तालाबंदी",
+   "[history] लॉकआउट"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "लोन",
+  "english": "loan",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "वाई-फाई",
+  "english": "wifi",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "विंडो",
+  "english": "window",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] गवाक्ष",
+   "[physics] गवाक्ष"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "वीडियो",
+  "english": "video",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "वेबसाइट",
+  "english": "website",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "वैरिएंस",
+  "english": "variance",
+  "level": "exact",
+  "cstt_ocr": [
+   "[mathematics] प्रसरण"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "प्रसरण"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "वॉटरटाइट",
+  "english": "watertight",
+  "level": "exact",
+  "cstt_ocr": [
+   "[transport] जलरोधी",
+   "[transport] जलरुद्ध"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "वॉल्यूम",
+  "english": "volume",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] भायतन परिमाण",
+   "[administration] माता",
+   "[botany] आयतन",
+   "[home-science] आयतन",
+   "[space-science] प्रबलता आयतन"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "व्यू",
+  "english": "view",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] दृश्य"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "व्हाइटबोर्ड",
+  "english": "whiteboard",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शटडाउन",
+  "english": "shutdown",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] काम-बंद",
+   "[mathematics] काम-बंद"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शर्ट",
+  "english": "shirt",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शेड्यूल",
+  "english": "schedule",
+  "level": "exact",
+  "cstt_ocr": [
+   "[space-science] दृश्य गुणता कार्यक्रम"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शेप",
+  "english": "shape",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] आकृति",
+   "[geography] आकार",
+   "[physics] आकृति",
+   "[physics] आकार",
+   "[space-science] आकार"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शेयर",
+  "english": "share",
+  "level": "exact",
+  "cstt_ocr": [
+   "[home-science] अंश",
+   "[home-science] भाग (सं.) भागी होना",
+   "[home-science] साझी होना (क्रि.)",
+   "[mathematics] अंश",
+   "[mathematics] भाग (सं.) भागी होना",
+   "[mathematics] साझी होना (क्रि.)"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "अंश"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शेयरहोल्डिंग",
+  "english": "shareholding",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] शेयर-धारण"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शेल्फ",
+  "english": "shelf",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] उपतट",
+   "[chemistry] खाना",
+   "[chemistry] शेल्फ",
+   "[geology] उपतट",
+   "[geology] खाना",
+   "[geology] शेल्फ"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शॉट",
+  "english": "shot",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] शॉट",
+   "[home-science] शॉट"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शॉर्ट सेलिंग",
+  "english": "short selling",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शॉर्टकट",
+  "english": "shortcut",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शॉर्टफॉल",
+  "english": "shortfall",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "शोरूम",
+  "english": "showroom",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सपोर्ट",
+  "english": "support",
+  "level": "exact",
+  "cstt_ocr": [
+   "[physics] टैक",
+   "[physics] आधार"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सबमिट",
+  "english": "submit",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] प्रस्तुत करना"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सर्किट",
+  "english": "circuit",
+  "level": "exact",
+  "cstt_ocr": [
+   "[communications] परिपथ",
+   "[computer-science] परिषथ",
+   "[geology] परिपथ",
+   "[physics] परिपथ"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "परिपथ"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सर्किट ब्रेकर",
+  "english": "circuit breaker",
+  "level": "exact",
+  "cstt_ocr": [
+   "[humanities] परिपथ वियोजक",
+   "[chemistry] परिपथ विच्छेदक",
+   "[computer-science] परिषथ विच्छेदक",
+   "[physics] परिपथ विच्छेदक",
+   "[space-science] परिषथ विच्छेदक"
+  ],
+  "subject_match": false,
+  "general_only": true,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सर्कुलर",
+  "english": "circular",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] गएती चिट्ठी",
+   "[linguistics] कालानुक्रम",
+   "[linguistics] कालक्रम चक्रिल",
+   "[linguistics] चक्रिल",
+   "[space-science] वृत्तीय",
+   "[space-science] वृत्ताकार"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सर्जरी",
+  "english": "surgery",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] रूपविघायी दृश्यावली प्लास्टिक शल्य- चिकित्सा",
+   "[home-science] शल्यकर्म",
+   "[home-science] शल्यविज्ञान",
+   "[zoology] शल्यकर्म",
+   "[zoology] शल्यविज्ञान"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सर्वर",
+  "english": "server",
+  "level": "exact",
+  "cstt_ocr": [
+   "[computer-science] परिसेकक"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "साइज़िंग",
+  "english": "sizing",
+  "level": "exact",
+  "cstt_ocr": [
+   "[archives] सञज्जीकरण",
+   "[computer-science] आमापन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सिस्टम",
+  "english": "system",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] पद्धति",
+   "[political-science] प्रणालौ प्रथा व्यवस्था",
+   "[political-science] तंत्र",
+   "[chemistry] अशक्षुब्ध तंत्र",
+   "[computer-science] तंत्र क्रमादेशक",
+   "[computer-science] तंत्र क्रमादेशन भाषा"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "तंत्र"
+  ],
+  "draft_matched_in_subject": [
+   "तंत्र"
+  ]
+ },
+ {
+  "lemma": "सिस्टमैटिक",
+  "english": "systematic",
+  "level": "exact",
+  "cstt_ocr": [
+   "[botany] क्रमबद्ध",
+   "[botany] वर्गीकरणी",
+   "[geography] क्रमबद्ध",
+   "[geography] वर्गीकरणी"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "क्रमबद्ध"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सील",
+  "english": "seal",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] बंद करना",
+   "[geography] मोहर लगाना",
+   "[home-science] बंद करना",
+   "[home-science] मोहर लगाना",
+   "[space-science] सील",
+   "[space-science] मोहर बंद करना"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सेंटर",
+  "english": "centre",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] केन्द्र*",
+   "[home-science] केन्द्र*",
+   "[linguistics] केंद्र",
+   "[linguistics] मध्य",
+   "[space-science] केंद्र"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [
+   "केंद्र"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सेक्टर",
+  "english": "sector",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] अवखंड",
+   "[chemistry] त्रिज्यखंड",
+   "[chemistry] सेक्टर",
+   "[physics] अवखंड",
+   "[physics] त्रिज्यखंड",
+   "[physics] सेक्टर"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सेटअप",
+  "english": "setup",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] व्यवस्था"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "सोशल मीडिया",
+  "english": "social media",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्कूल",
+  "english": "school",
+  "level": "exact",
+  "cstt_ocr": [
+   "[political-science] महानगर-राजनीति मेटरनिख राजनय विचारधारा",
+   "[humanities] विद्यालय सहायता",
+   "[education] सर्वेजनीन विद्यालय",
+   "[education] सामान्य विद्यालय",
+   "[education] विद्यालय",
+   "[education] स्तू क"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "विद्यालय"
+  ],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्केल",
+  "english": "scale",
+  "level": "exact",
+  "cstt_ocr": [
+   "[accountancy] समरूप समय-मान",
+   "[accountancy] एकरूप समय-मान",
+   "[physics] मापनी",
+   "[physics] स्केल",
+   "[physics] पैमाना",
+   "[sociology] मापनी पना"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्क्रीन",
+  "english": "screen",
+  "level": "exact",
+  "cstt_ocr": [
+   "[chemistry] छन्‍नी",
+   "[chemistry] चालनी सं.)",
+   "[computer-science] प्रपट्ट",
+   "[physics] छन्‍नी",
+   "[physics] चालनी सं.)"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्क्रीनशॉट",
+  "english": "screenshot",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्क्रॉल",
+  "english": "scroll",
+  "level": "exact",
+  "cstt_ocr": [
+   "[home-science] कुंडलित अलंकार",
+   "[home-science] स्क्रॉल",
+   "[home-science] अविकासनीय पृष्ठ"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्टीयरिंग",
+  "english": "steering",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्टेटस",
+  "english": "status",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] हेसियत",
+   "[administration] स्थिति",
+   "[computer-science] अवस्थिति",
+   "[linguistics] स्तर",
+   "[linguistics] स्थिति प्रतिष्ठा",
+   "[linguistics] स्थिति"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [
+   "स्थिति"
+  ],
+  "draft_matched_in_subject": [
+   "स्थिति"
+  ]
+ },
+ {
+  "lemma": "स्टेशन",
+  "english": "station",
+  "level": "exact",
+  "cstt_ocr": [
+   "[administration] स्टेशन",
+   "[administration] केंद्र",
+   "[administration] स्थल",
+   "[humanities] स्टेशन डाक-थला",
+   "[chemistry] प्रेक्षणस्थल",
+   "[geography] प्रेक्षणस्थल"
+  ],
+  "subject_match": true,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्टॉप-लॉस",
+  "english": "stop loss",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्टॉपलॉस",
+  "english": "stop loss",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्ट्राइक",
+  "english": "strike",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[geology] अनुद्दैर्ध्य दिशा",
+   "[geography] नतिलंब",
+   "[geology] नतिलंब"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्ट्राइक प्राइस",
+  "english": "strike price",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्प्रेडशीट",
+  "english": "spreadsheet",
+  "level": "normalized",
+  "cstt_ocr": [
+   "[information-technology] विस्तृत स्प्रेडशीट"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्मार्टफोन",
+  "english": "smartphone",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्मॉल",
+  "english": "small",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्मॉलकैप",
+  "english": "small cap",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्लिपेज",
+  "english": "slippage",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] विसर्पण",
+   "[geography] फिसलन"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्लेट",
+  "english": "slate",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] स्लेट",
+   "[geology] स्लेट"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "स्वाइप",
+  "english": "swipe",
+  "level": "none",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हाइड",
+  "english": "hide",
+  "level": "exact",
+  "cstt_ocr": [
+   "[history] जोत पशुचम"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हेज",
+  "english": "hedge",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] बाइ",
+   "[home-science] बाइ"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हेजिंग",
+  "english": "hedging",
+  "level": "exact",
+  "cstt_ocr": [
+   "[geography] बाड़ पंक्ति",
+   "[geography] क्षुपावलि वाइ रोपण"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हेडलाइन",
+  "english": "headline",
+  "level": "exact",
+  "cstt_ocr": [
+   "[journalism] ताळा"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हेरिंग",
+  "english": "herring",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हैंडल",
+  "english": "handle",
+  "level": "exact",
+  "cstt_ocr": [
+   "[architecture] दस्ता",
+   "[architecture] मूठ",
+   "[architecture] हत्या संभालना",
+   "[sciences] दस्ता",
+   "[sciences] मूठ",
+   "[sciences] हत्त्या"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हॉट",
+  "english": "hot",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": false,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "हॉल",
+  "english": "hall",
+  "level": "substring",
+  "cstt_ocr": [],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": false,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "होल्ड",
+  "english": "hold",
+  "level": "exact",
+  "cstt_ocr": [
+   "[space-science] धारण"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ },
+ {
+  "lemma": "होल्डिंग",
+  "english": "holding",
+  "level": "exact",
+  "cstt_ocr": [
+   "[archives] धारित सामग्री ण",
+   "[geography] जोत",
+   "[geography] जोत-क्षेत्र"
+  ],
+  "subject_match": false,
+  "general_only": false,
+  "wrong_subject_risk": true,
+  "drafted": true,
+  "draft_matched": [],
+  "draft_matched_in_subject": []
+ }
+]

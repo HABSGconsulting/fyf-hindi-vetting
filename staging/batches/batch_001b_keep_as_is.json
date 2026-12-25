@@ -1,0 +1,3460 @@
+[
+ {
+  "lemma": "अफ़वाह",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अफ़वाह.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "अफ़वाह",
+      "अपुष्ट समाचार"
+     ],
+     [
+      "अफ़वाहें",
+      "अपुष्ट समाचार"
+     ],
+     [
+      "अफ़वाहों",
+      "अपुष्ट समाचारों"
+     ]
+    ],
+    "alternatives": [
+     "जनश्रुति",
+     "भ्रामक समाचार"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "अफ़वाह पर पैसा न लगाएँ।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "आदत",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "आदत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "आदत डालना",
+      "आदत डालता",
+      "आदत डालती",
+      "आदत डालते",
+      "आदत डाला",
+      "आदत डाली",
+      "आदत डाले",
+      "आदत डालें",
+      "आदत डालो",
+      "आदत से मजबूर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आदत",
+      "बान"
+     ],
+     [
+      "आदतें",
+      "बानें"
+     ],
+     [
+      "आदतों",
+      "बानों"
+     ]
+    ],
+    "alternatives": [
+     "स्वभाव",
+     "अभ्यास"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यह आदत अच्छी है।"
+    ],
+    "counterexamples": [
+     "बचत की आदत डालें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "आदत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "आदत डालना",
+      "बान डालना"
+     ],
+     [
+      "आदत डालता",
+      "बान डालता"
+     ],
+     [
+      "आदत डालती",
+      "बान डालती"
+     ],
+     [
+      "आदत डालते",
+      "बान डालते"
+     ],
+     [
+      "आदत डाला",
+      "बान डाला"
+     ],
+     [
+      "आदत डाली",
+      "बान डाली"
+     ],
+     [
+      "आदत डाले",
+      "बान डाले"
+     ],
+     [
+      "आदत डालें",
+      "बान डालें"
+     ],
+     [
+      "आदत डालो",
+      "बान डालो"
+     ]
+    ],
+    "alternatives": [
+     "अभ्यास करना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बचत की आदत डालें।"
+    ],
+    "counterexamples": [
+     "बुरी आदत छोड़ें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "आदत.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आदत से मजबूर",
+      "स्वभाव से विवश"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह आदत से मजबूर है।"
+    ],
+    "counterexamples": [
+     "यह आदत अच्छी है।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "आराम",
+  "origin": "fa",
+  "homograph": true,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "आराम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "आराम से"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आराम",
+      "विश्राम"
+     ],
+     [
+      "आरामों",
+      "विश्रामों"
+     ]
+    ],
+    "alternatives": [
+     "चैन",
+     "सुविधा"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "काम के बाद आराम करें।"
+    ],
+    "counterexamples": [
+     "किश्त आराम से भर सकते हैं।"
+    ]
+   },
+   {
+    "id": "आराम.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "आराम से",
+      "सरलता से"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यह राशि आराम से जमा हो जाती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "indic_homograph": true
+ },
+ {
+  "lemma": "आवाज़",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "आवाज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "उठाएँ"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "आवाज़",
+      "स्वर"
+     ],
+     [
+      "आवाज़ें",
+      "स्वर"
+     ],
+     [
+      "आवाज़ों",
+      "स्वरों"
+     ]
+    ],
+    "alternatives": [
+     "ध्वनि",
+     "वाणी"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "फ़ोन पर अनजान आवाज़ से सावधान रहें।"
+    ],
+    "counterexamples": [
+     "गलत शुल्क पर आवाज़ उठाएँ।"
+    ],
+    "block_notes": {
+     "उठाएँ": "other meaning, see counterexample: गलत शुल्क पर आवाज़ उठाएँ।"
+    }
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "औसत",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "economy"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "औसत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "निवेशक",
+      "परिवार",
+      "प्रदर्शन"
+     ],
+     "not_within": [
+      "औसत दर्जे",
+      "औसत प्रतिफल",
+      "औसत व्यय",
+      "औसत लागत",
+      "औसत व्यक्ति"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "औसत",
+      "माध्य"
+     ],
+     [
+      "औसतों",
+      "माध्यों"
+     ]
+    ],
+    "alternatives": [
+     "मध्यमान"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "खर्च का औसत निकालें।"
+    ],
+    "counterexamples": [
+     "औसत व्यक्ति इतना जोखिम नहीं उठाता।"
+    ]
+   },
+   {
+    "id": "औसत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "व्यक्ति",
+      "निवेशक",
+      "परिवार",
+      "प्रदर्शन"
+     ],
+     "not_within": [
+      "औसत दर्जे",
+      "औसत प्रतिफल",
+      "औसत व्यय",
+      "औसत लागत",
+      "औसत व्यक्ति"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "औसत",
+      "सामान्य"
+     ]
+    ],
+    "alternatives": [
+     "साधारण"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "औसत निवेशक जल्दी घबरा जाता है।"
+    ],
+    "counterexamples": [
+     "खर्च का औसत निकालें।"
+    ]
+   },
+   {
+    "id": "औसत.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "औसत दर्जे",
+      "साधारण स्तर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सेवा औसत दर्जे की थी।"
+    ],
+    "counterexamples": [
+     "खर्च का औसत निकालें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "औसत.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "औसत प्रतिफल",
+      "माध्य प्रतिफल"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "औसत प्रतिफल देखें।"
+    ],
+    "counterexamples": [
+     "खर्च का औसत निकालें।"
+    ]
+   },
+   {
+    "id": "औसत.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "औसत व्यय",
+      "माध्य व्यय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "औसत व्यय देखें।"
+    ],
+    "counterexamples": [
+     "खर्च का औसत निकालें।"
+    ]
+   },
+   {
+    "id": "औसत.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "औसत लागत",
+      "माध्य लागत"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "औसत लागत देखें।"
+    ],
+    "counterexamples": [
+     "खर्च का औसत निकालें।"
+    ]
+   },
+   {
+    "id": "औसत.7",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "औसत व्यक्ति",
+      "सामान्य व्यक्ति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "औसत व्यक्ति देखें।"
+    ],
+    "counterexamples": [
+     "खर्च का औसत निकालें।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कानूनी",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "policy",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कानूनी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "कानूनी नोटिस"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "कानूनी",
+      "विधिक"
+     ]
+    ],
+    "alternatives": [
+     "वैधानिक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यह कानूनी अधिकार है।"
+    ],
+    "counterexamples": [
+     "वसूली के लिए कानूनी नोटिस भेजा।"
+    ]
+   },
+   {
+    "id": "कानूनी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कानूनी नोटिस",
+      "विधिक सूचना-पत्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "वसूली के लिए कानूनी नोटिस भेजा।"
+    ],
+    "counterexamples": [
+     "यह कानूनी अधिकार है।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "किराया",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "किराया.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "किराये का मकान"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "किराया",
+      "भाड़ा"
+     ],
+     [
+      "किराये",
+      "भाड़े"
+     ],
+     [
+      "किराए",
+      "भाड़े"
+     ],
+     [
+      "किरायों",
+      "भाड़ों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर महीने किराया देना पड़ता है।"
+    ],
+    "counterexamples": [
+     "वह किराये का मकान खोज रहा है।"
+    ]
+   },
+   {
+    "id": "किराया.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "किराये का मकान",
+      "भाड़े का घर"
+     ]
+    ],
+    "alternatives": [
+     "भाटक का घर"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "वह किराये का मकान खोज रहा है।"
+    ],
+    "counterexamples": [
+     "हर महीने किराया देना पड़ता है।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "कुर्सी",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "कुर्सी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "बचाने"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "कुर्सी",
+      "आसन"
+     ],
+     [
+      "कुर्सियाँ",
+      "आसन"
+     ],
+     [
+      "कुर्सियों",
+      "आसनों"
+     ]
+    ],
+    "alternatives": [
+     "पीठिका"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "वह कुर्सी पर बैठा है।"
+    ],
+    "counterexamples": [
+     "वह कुर्सी बचाने में लगा रहा।"
+    ],
+    "block_notes": {
+     "बचाने": "other meaning, see counterexample: वह कुर्सी बचाने में लगा रहा।"
+    }
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "किस्त",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "किस्त.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "किस्त चूकना",
+      "किस्तों पर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "किस्त",
+      "भाग-भुगतान"
+     ],
+     [
+      "किस्तें",
+      "भाग-भुगतान"
+     ],
+     [
+      "किस्तों",
+      "भाग-भुगतानों"
+     ],
+     [
+      "किश्त",
+      "भाग-भुगतान"
+     ],
+     [
+      "किश्तें",
+      "भाग-भुगतान"
+     ],
+     [
+      "किश्तों",
+      "भाग-भुगतानों"
+     ]
+    ],
+    "alternatives": [
+     "अंशिका"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "बीमे की किस्त भर दी।"
+    ],
+    "counterexamples": [
+     "किस्त चूकना साख घटाता है।"
+    ]
+   },
+   {
+    "id": "किस्त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "किस्त चूकना",
+      "भाग-भुगतान चूकना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "किस्त चूकना साख घटाता है।"
+    ],
+    "counterexamples": [
+     "बीमे की किस्त भर दी।"
+    ]
+   },
+   {
+    "id": "किस्त.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "किस्तों पर",
+      "भागों में भुगतान पर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने दूरदर्शन किस्तों पर लिया।"
+    ],
+    "counterexamples": [
+     "बीमे की किस्त भर दी।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [
+   "किश्त"
+  ],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़रीद",
+  "origin": "fa",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़रीद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_next_any": [
+      "ले",
+      "लेना",
+      "लेने",
+      "लेते",
+      "लिया",
+      "लें",
+      "पाए",
+      "पाएँ",
+      "पाएँगे",
+      "पाएँगी",
+      "पाएगा",
+      "पाएगी",
+      "पाता",
+      "पाती",
+      "पाते",
+      "पा",
+      "पाया",
+      "पाई",
+      "पाने"
+     ],
+     "not_within": [
+      "ख़रीद फ़रोख़्त",
+      "ख़रीद बिक्री"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़रीद",
+      "क्रय"
+     ]
+    ],
+    "alternatives": [
+     "मोल लेना"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "घर की ख़रीद बड़ा निर्णय है।"
+    ],
+    "counterexamples": [
+     "अंशों की ख़रीद फ़रोख़्त बढ़ी।"
+    ]
+   },
+   {
+    "id": "ख़रीद.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़रीद फ़रोख़्त",
+      "क्रय-विक्रय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अंशों की ख़रीद फ़रोख़्त बढ़ी।"
+    ],
+    "counterexamples": [
+     "घर की ख़रीद बड़ा निर्णय है।"
+    ]
+   },
+   {
+    "id": "ख़रीद.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़रीद बिक्री",
+      "क्रय-विक्रय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "शेयरों की ख़रीद-बिक्री पर शुल्क लगता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़रीदना",
+  "origin": "fa",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़रीदना.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "ख़रीदने की ताक़त"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़रीदना",
+      "क्रय करना"
+     ],
+     [
+      "ख़रीदने",
+      "क्रय करने"
+     ],
+     [
+      "ख़रीदता",
+      "क्रय करता"
+     ],
+     [
+      "ख़रीदती",
+      "क्रय करती"
+     ],
+     [
+      "ख़रीदते",
+      "क्रय करते"
+     ],
+     [
+      "ख़रीदा",
+      "क्रय किया"
+     ],
+     [
+      "ख़रीदी",
+      "क्रय की"
+     ],
+     [
+      "ख़रीदे",
+      "क्रय किए"
+     ],
+     [
+      "ख़रीदीं",
+      "क्रय कीं"
+     ],
+     [
+      "ख़रीदें",
+      "क्रय करें"
+     ],
+     [
+      "ख़रीदो",
+      "क्रय करो"
+     ],
+     [
+      "ख़रीदेगा",
+      "क्रय करेगा"
+     ],
+     [
+      "ख़रीदेगी",
+      "क्रय करेगी"
+     ],
+     [
+      "ख़रीदेंगे",
+      "क्रय करेंगे"
+     ],
+     [
+      "ख़रीदेंगी",
+      "क्रय करेंगी"
+     ],
+     [
+      "ख़रीदकर",
+      "क्रय करके"
+     ],
+     [
+      "ख़रीद कर",
+      "क्रय करके"
+     ],
+     [
+      "ख़रीद सकता",
+      "क्रय कर सकता"
+     ],
+     [
+      "ख़रीद सकती",
+      "क्रय कर सकती"
+     ],
+     [
+      "ख़रीद सकते",
+      "क्रय कर सकते"
+     ],
+     [
+      "ख़रीद रहा",
+      "क्रय कर रहा"
+     ],
+     [
+      "ख़रीद रही",
+      "क्रय कर रही"
+     ],
+     [
+      "ख़रीद रहे",
+      "क्रय कर रहे"
+     ],
+     [
+      "ख़रीद चुका",
+      "क्रय कर चुका"
+     ],
+     [
+      "ख़रीद चुकी",
+      "क्रय कर चुकी"
+     ],
+     [
+      "ख़रीद चुके",
+      "क्रय कर चुके"
+     ]
+    ],
+    "alternatives": [
+     "मोल लेना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सोना ख़रीदना महँगा पड़ा।"
+    ],
+    "counterexamples": [
+     "घबराकर कुछ भी ख़रीद लेना ठीक नहीं।"
+    ],
+    "unattested_forms": [
+     "कर",
+     "सकता",
+     "सकती",
+     "सकते",
+     "रहा",
+     "रही",
+     "रहे",
+     "चुका",
+     "चुकी",
+     "चुके"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "ख़रीदना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़रीद लेना",
+      "क्रय कर लेना"
+     ],
+     [
+      "ख़रीद लेने",
+      "क्रय कर लेने"
+     ],
+     [
+      "ख़रीद लेता",
+      "क्रय कर लेता"
+     ],
+     [
+      "ख़रीद लेती",
+      "क्रय कर लेती"
+     ],
+     [
+      "ख़रीद लेते",
+      "क्रय कर लेते"
+     ],
+     [
+      "ख़रीद लिया",
+      "क्रय कर लिया"
+     ],
+     [
+      "ख़रीद ली",
+      "क्रय कर ली"
+     ],
+     [
+      "ख़रीद लिए",
+      "क्रय कर लिए"
+     ],
+     [
+      "ख़रीद लीं",
+      "क्रय कर लीं"
+     ],
+     [
+      "ख़रीद लें",
+      "क्रय कर लें"
+     ],
+     [
+      "ख़रीद लो",
+      "क्रय कर लो"
+     ],
+     [
+      "ख़रीद लेगा",
+      "क्रय कर लेगा"
+     ],
+     [
+      "ख़रीद लेगी",
+      "क्रय कर लेगी"
+     ],
+     [
+      "ख़रीद लेंगे",
+      "क्रय कर लेंगे"
+     ],
+     [
+      "ख़रीद लेंगी",
+      "क्रय कर लेंगी"
+     ],
+     [
+      "ख़रीद लेकर",
+      "क्रय कर लेकर"
+     ],
+     [
+      "ख़रीद ले",
+      "क्रय कर ले"
+     ]
+    ],
+    "alternatives": [
+     "मोल ले लेना"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "घबराकर कुछ भी ख़रीद लेना ठीक नहीं।"
+    ],
+    "counterexamples": [
+     "सोना ख़रीदना महँगा पड़ा।"
+    ]
+   },
+   {
+    "id": "ख़रीदना.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "ख़रीदने की ताक़त",
+      "क्रय-शक्ति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई से ख़रीदने की ताक़त घटती है।"
+    ],
+    "counterexamples": [
+     "सोना ख़रीदना महँगा पड़ा।"
+    ]
+   },
+   {
+    "id": "ख़रीदना.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़रीद पाए",
+      "क्रय कर पाए"
+     ],
+     [
+      "ख़रीद पाएँ",
+      "क्रय कर पाएँ"
+     ],
+     [
+      "ख़रीद पाएँगे",
+      "क्रय कर पाएँगे"
+     ],
+     [
+      "ख़रीद पाएँगी",
+      "क्रय कर पाएँगी"
+     ],
+     [
+      "ख़रीद पाएगा",
+      "क्रय कर पाएगा"
+     ],
+     [
+      "ख़रीद पाएगी",
+      "क्रय कर पाएगी"
+     ],
+     [
+      "ख़रीद पाता",
+      "क्रय कर पाता"
+     ],
+     [
+      "ख़रीद पाती",
+      "क्रय कर पाती"
+     ],
+     [
+      "ख़रीद पाते",
+      "क्रय कर पाते"
+     ],
+     [
+      "ख़रीद पा",
+      "क्रय कर पा"
+     ],
+     [
+      "ख़रीद पाया",
+      "क्रय कर पाया"
+     ],
+     [
+      "ख़रीद पाई",
+      "क्रय कर पाई"
+     ],
+     [
+      "ख़रीद पाने",
+      "क्रय कर पाने"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "इतने रुपयों में हम कम सामान ख़रीद पाएँगे।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ख़ाली",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ख़ाली.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "ख़ाली करना",
+      "ख़ाली करने",
+      "ख़ाली करता",
+      "ख़ाली करती",
+      "ख़ाली करते",
+      "ख़ाली किया",
+      "ख़ाली की",
+      "ख़ाली किए",
+      "ख़ाली कीं",
+      "ख़ाली करें",
+      "ख़ाली करो",
+      "ख़ाली करेगा",
+      "ख़ाली करेगी",
+      "ख़ाली करेंगे",
+      "ख़ाली करेंगी",
+      "ख़ाली करके",
+      "ख़ाली कर",
+      "ख़ाली हाथ",
+      "प्याला ख़ाली करना",
+      "प्याला ख़ाली करने",
+      "प्याला ख़ाली करता",
+      "प्याला ख़ाली करती",
+      "प्याला ख़ाली करते",
+      "प्याला ख़ाली किया",
+      "प्याला ख़ाली की",
+      "प्याला ख़ाली किए",
+      "प्याला ख़ाली कीं",
+      "प्याला ख़ाली करें",
+      "प्याला ख़ाली करो",
+      "प्याला ख़ाली करेगा",
+      "प्याला ख़ाली करेगी",
+      "प्याला ख़ाली करेंगे",
+      "प्याला ख़ाली करेंगी",
+      "प्याला ख़ाली करके",
+      "प्याला ख़ाली कर"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ख़ाली",
+      "रिक्त"
+     ]
+    ],
+    "alternatives": [
+     "रीता"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बटुआ ख़ाली है।"
+    ],
+    "counterexamples": [
+     "एक भूल खाता ख़ाली कर सकती है।"
+    ]
+   },
+   {
+    "id": "ख़ाली.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "प्याला ख़ाली करना",
+      "प्याला ख़ाली करने",
+      "प्याला ख़ाली करता",
+      "प्याला ख़ाली करती",
+      "प्याला ख़ाली करते",
+      "प्याला ख़ाली किया",
+      "प्याला ख़ाली की",
+      "प्याला ख़ाली किए",
+      "प्याला ख़ाली कीं",
+      "प्याला ख़ाली करें",
+      "प्याला ख़ाली करो",
+      "प्याला ख़ाली करेगा",
+      "प्याला ख़ाली करेगी",
+      "प्याला ख़ाली करेंगे",
+      "प्याला ख़ाली करेंगी",
+      "प्याला ख़ाली करके",
+      "प्याला ख़ाली कर"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "ख़ाली करना",
+      "रिक्त करना"
+     ],
+     [
+      "ख़ाली करने",
+      "रिक्त करने"
+     ],
+     [
+      "ख़ाली करता",
+      "रिक्त करता"
+     ],
+     [
+      "ख़ाली करती",
+      "रिक्त करती"
+     ],
+     [
+      "ख़ाली करते",
+      "रिक्त करते"
+     ],
+     [
+      "ख़ाली किया",
+      "रिक्त किया"
+     ],
+     [
+      "ख़ाली की",
+      "रिक्त की"
+     ],
+     [
+      "ख़ाली किए",
+      "रिक्त किए"
+     ],
+     [
+      "ख़ाली कीं",
+      "रिक्त कीं"
+     ],
+     [
+      "ख़ाली करें",
+      "रिक्त करें"
+     ],
+     [
+      "ख़ाली करो",
+      "रिक्त करो"
+     ],
+     [
+      "ख़ाली करेगा",
+      "रिक्त करेगा"
+     ],
+     [
+      "ख़ाली करेगी",
+      "रिक्त करेगी"
+     ],
+     [
+      "ख़ाली करेंगे",
+      "रिक्त करेंगे"
+     ],
+     [
+      "ख़ाली करेंगी",
+      "रिक्त करेंगी"
+     ],
+     [
+      "ख़ाली करके",
+      "रिक्त करके"
+     ],
+     [
+      "ख़ाली कर",
+      "रिक्त कर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "किरायेदार को घर ख़ाली करना पड़ा।"
+    ],
+    "counterexamples": [
+     "बटुआ ख़ाली है।"
+    ]
+   },
+   {
+    "id": "ख़ाली.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ख़ाली हाथ",
+      "रीते हाथ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह ख़ाली हाथ लौटा।"
+    ],
+    "counterexamples": [
+     "बटुआ ख़ाली है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "ख़ाली.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "प्याला ख़ाली करना",
+      "प्याला रिक्त करना"
+     ],
+     [
+      "प्याला ख़ाली करने",
+      "प्याला रिक्त करने"
+     ],
+     [
+      "प्याला ख़ाली करता",
+      "प्याला रिक्त करता"
+     ],
+     [
+      "प्याला ख़ाली करती",
+      "प्याला रिक्त करती"
+     ],
+     [
+      "प्याला ख़ाली करते",
+      "प्याला रिक्त करते"
+     ],
+     [
+      "प्याला ख़ाली किया",
+      "प्याला रिक्त किया"
+     ],
+     [
+      "प्याला ख़ाली की",
+      "प्याला रिक्त की"
+     ],
+     [
+      "प्याला ख़ाली किए",
+      "प्याला रिक्त किए"
+     ],
+     [
+      "प्याला ख़ाली कीं",
+      "प्याला रिक्त कीं"
+     ],
+     [
+      "प्याला ख़ाली करें",
+      "प्याला रिक्त करें"
+     ],
+     [
+      "प्याला ख़ाली करो",
+      "प्याला रिक्त करो"
+     ],
+     [
+      "प्याला ख़ाली करेगा",
+      "प्याला रिक्त करेगा"
+     ],
+     [
+      "प्याला ख़ाली करेगी",
+      "प्याला रिक्त करेगी"
+     ],
+     [
+      "प्याला ख़ाली करेंगे",
+      "प्याला रिक्त करेंगे"
+     ],
+     [
+      "प्याला ख़ाली करेंगी",
+      "प्याला रिक्त करेंगी"
+     ],
+     [
+      "प्याला ख़ाली करके",
+      "प्याला रिक्त करके"
+     ],
+     [
+      "प्याला ख़ाली कर",
+      "प्याला रिक्त कर"
+     ]
+    ],
+    "alternatives": [
+     "पी लेना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसने प्याला खाली किया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "गिरवी",
+  "origin": "fa",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "गिरवी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "गिरवी रखना",
+      "गिरवी रखा",
+      "गिरवी रखे",
+      "गिरवी रखी"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "गिरवी",
+      "बंधक"
+     ],
+     [
+      "गिरवियाँ",
+      "बंधक"
+     ],
+     [
+      "गिरवियों",
+      "बंधकों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "घर गिरवी रखकर ऋण लिया।"
+    ],
+    "counterexamples": [
+     "किसान को खेत गिरवी रखना पड़ा।"
+    ]
+   },
+   {
+    "id": "गिरवी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "गिरवी रखना",
+      "बंधक रखना"
+     ],
+     [
+      "गिरवी रखा",
+      "बंधक रखा"
+     ],
+     [
+      "गिरवी रखे",
+      "बंधक रखे"
+     ],
+     [
+      "गिरवी रखी",
+      "बंधक रखी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "किसान को खेत गिरवी रखना पड़ा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "जमा",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "जमा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "राशि",
+      "पर",
+      "खाते",
+      "खाता"
+     ],
+     "not_within": [
+      "जमा करना",
+      "जमा करें",
+      "जमा किया",
+      "जमा करने",
+      "जमा करता",
+      "जमा करती",
+      "जमा करते",
+      "जमा कर",
+      "जमा की",
+      "जमा किए",
+      "जमा करो",
+      "सावधि जमा",
+      "जमा होना",
+      "जमा होने",
+      "जमा होता",
+      "जमा होती",
+      "जमा होते",
+      "जमा हुआ",
+      "जमा हुए",
+      "जमा हुई",
+      "जमा की गई",
+      "जमा की गईं",
+      "जमा की जाती",
+      "जमा की जा",
+      "जमा की थी",
+      "जमा की सीमा",
+      "जमा की राशि",
+      "जमा की दर",
+      "जमा की अवधि"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जमा",
+      "निक्षेप"
+     ],
+     [
+      "जमे",
+      "निक्षेप"
+     ],
+     [
+      "जमों",
+      "निक्षेपों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक जमा पर ब्याज देता है।"
+    ],
+    "counterexamples": [
+     "सर्दी में पानी जमा हुआ था।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "जमा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_prev_any": [
+      "आँकड़े",
+      "आंकड़े",
+      "डेटा",
+      "जानकारी",
+      "विवरण",
+      "सूचना"
+     ],
+     "not_within": [
+      "जमा की गई",
+      "जमा की गईं",
+      "जमा की जाती",
+      "जमा की जा",
+      "जमा की थी",
+      "जमा की सीमा",
+      "जमा की राशि",
+      "जमा की दर",
+      "जमा की अवधि"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जमा करना",
+      "डालना"
+     ],
+     [
+      "जमा करें",
+      "डालें"
+     ],
+     [
+      "जमा किया",
+      "डाला"
+     ],
+     [
+      "जमा करने",
+      "डालने"
+     ],
+     [
+      "जमा करता",
+      "डालता"
+     ],
+     [
+      "जमा करती",
+      "डालती"
+     ],
+     [
+      "जमा करते",
+      "डालते"
+     ],
+     [
+      "जमा कर",
+      "डाल"
+     ],
+     [
+      "जमा की",
+      "डाली"
+     ],
+     [
+      "जमा किए",
+      "डाले"
+     ],
+     [
+      "जमा करो",
+      "डालो"
+     ]
+    ],
+    "alternatives": [
+     "भरना",
+     "निक्षेप करना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "हर महीने पैसे जमा करें।"
+    ],
+    "counterexamples": [
+     "बैंक जमा पर ब्याज देता है।"
+    ]
+   },
+   {
+    "id": "जमा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सावधि जमा",
+      "सावधि निक्षेप (Fixed Deposit)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सावधि जमा सुरक्षित मानी जाती है।"
+    ],
+    "counterexamples": [
+     "बैंक जमा पर ब्याज देता है।"
+    ]
+   },
+   {
+    "id": "जमा.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जमा होना",
+      "इकट्ठा होना"
+     ],
+     [
+      "जमा होने",
+      "इकट्ठा होने"
+     ],
+     [
+      "जमा होता",
+      "इकट्ठा होता"
+     ],
+     [
+      "जमा होती",
+      "इकट्ठा होती"
+     ],
+     [
+      "जमा होते",
+      "इकट्ठा होते"
+     ],
+     [
+      "जमा हुआ",
+      "इकट्ठा हुआ"
+     ],
+     [
+      "जमा हुए",
+      "इकट्ठा हुए"
+     ],
+     [
+      "जमा हुई",
+      "इकट्ठा हुई"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "भीड़ जमा होना शुरू हुई।"
+    ],
+    "counterexamples": [
+     "बैंक जमा पर ब्याज देता है।"
+    ]
+   },
+   {
+    "id": "जमा.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जमा की गई",
+      "डाली गई"
+     ],
+     [
+      "जमा की गईं",
+      "डाली गईं"
+     ],
+     [
+      "जमा की जाती",
+      "डाली जाती"
+     ],
+     [
+      "जमा की जा",
+      "डाली जा"
+     ],
+     [
+      "जमा की थी",
+      "डाली थी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "मासिक किस्त समय पर जमा की गई।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "जमा.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जमा की सीमा",
+      "निक्षेप की सीमा"
+     ],
+     [
+      "जमा की राशि",
+      "निक्षेप की राशि"
+     ],
+     [
+      "जमा की दर",
+      "निक्षेप की दर"
+     ],
+     [
+      "जमा की अवधि",
+      "निक्षेप की अवधि"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ग्राहक की जमा की सीमा तय है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "जमा.7",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "आँकड़े",
+      "आंकड़े",
+      "डेटा",
+      "जानकारी",
+      "विवरण",
+      "सूचना"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जमा करना",
+      "एकत्र करना"
+     ],
+     [
+      "जमा करें",
+      "एकत्र करें"
+     ],
+     [
+      "जमा किया",
+      "एकत्र किया"
+     ],
+     [
+      "जमा किए",
+      "एकत्र किए"
+     ],
+     [
+      "जमा करने",
+      "एकत्र करने"
+     ],
+     [
+      "जमा करता",
+      "एकत्र करता"
+     ],
+     [
+      "जमा करती",
+      "एकत्र करती"
+     ],
+     [
+      "जमा करते",
+      "एकत्र करते"
+     ],
+     [
+      "जमा कर",
+      "एकत्र कर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "विभाग हर महीने आँकड़े जमा करता है।"
+    ],
+    "counterexamples": [
+     "बैंक जमा पर ब्याज देता है।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "ज़ब्त",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "ज़ब्त.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "ज़ब्त",
+      "अधिहृत"
+     ]
+    ],
+    "alternatives": [
+     "राज्यसात"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बकाया न देने पर संपत्ति ज़ब्त हो सकती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "दस्तावेज़",
+  "origin": "fa",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "दस्तावेज़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "दस्तावेज़ लेखक"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दस्तावेज़",
+      "प्रलेख"
+     ],
+     [
+      "दस्तावेज़ों",
+      "प्रलेखों"
+     ]
+    ],
+    "alternatives": [
+     "अभिलेख"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "निवेश से पहले दस्तावेज़ पढ़ें।"
+    ],
+    "counterexamples": [
+     "दस्तावेज़ लेखक कचहरी के बाहर बैठता है।"
+    ]
+   },
+   {
+    "id": "दस्तावेज़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दस्तावेज़ लेखक",
+      "प्रलेख लेखक"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दस्तावेज़ लेखक कचहरी के बाहर बैठता है।"
+    ],
+    "counterexamples": [
+     "निवेश से पहले दस्तावेज़ पढ़ें।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नक़द",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नक़द.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "नक़द भुगतान",
+      "नक़द कराना"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "नक़द",
+      "रोकड़"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "₹2,000 नक़द रखें।"
+    ],
+    "counterexamples": [
+     "दुकान पर नक़द भुगतान करें।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "नक़द.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "नक़द भुगतान",
+      "रोकड़ भुगतान"
+     ]
+    ],
+    "alternatives": [
+     "तुरंत भुगतान"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "दुकान पर नक़द भुगतान करें।"
+    ],
+    "counterexamples": [
+     "₹2,000 नक़द रखें।"
+    ]
+   },
+   {
+    "id": "नक़द.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "नक़द कराना",
+      "भुनाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "धनादेश को नक़द कराना पड़ा।"
+    ],
+    "counterexamples": [
+     "₹2,000 नक़द रखें।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नशा",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नशा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "नशे की लत",
+      "नशे की आदत",
+      "नशा मुक्ति"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नशा",
+      "मादकता"
+     ],
+     [
+      "नशे",
+      "मादकता"
+     ]
+    ],
+    "alternatives": [
+     "व्यसन"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "तेज़ लाभ का नशा ख़तरनाक है।"
+    ],
+    "counterexamples": [
+     "नशे की लत से बचत घटती है।"
+    ]
+   },
+   {
+    "id": "नशा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नशे की लत",
+      "व्यसन"
+     ],
+     [
+      "नशे की आदत",
+      "व्यसन"
+     ],
+     [
+      "नशा मुक्ति",
+      "व्यसन मुक्ति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "नशे की लत से बचत घटती है।"
+    ],
+    "counterexamples": [
+     "तेज़ लाभ का नशा ख़तरनाक है।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नीयत",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नीयत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नीयत",
+      "मनोभाव"
+     ],
+     [
+      "नीयतें",
+      "मनोभाव"
+     ],
+     [
+      "नीयतों",
+      "मनोभावों"
+     ]
+    ],
+    "alternatives": [
+     "आशय",
+     "अभिप्राय"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "बेचने वाले की नीयत परखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नौकरी",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नौकरी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नौकरी",
+      "जीविका"
+     ],
+     [
+      "नौकरियाँ",
+      "जीविकाएँ"
+     ],
+     [
+      "नौकरियों",
+      "जीविकाओं"
+     ]
+    ],
+    "alternatives": [
+     "नियोजन (Job)",
+     "वेतनभोगी कार्य"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "नौकरी जाने पर आपात निधि काम आती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पेशेवर",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पेशेवर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "पेशेवर",
+      "व्यावसायिक"
+     ]
+    ],
+    "alternatives": [
+     "वृत्तिक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पेशेवर सलाह लें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बजाय",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बजाय.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "के बजाय",
+      "के स्थान पर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सोने के बजाय निधि चुनें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बनाम",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बनाम.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "बनाम",
+      "विरुद्ध"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "राज्य बनाम रमेश का वाद चला।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बहाना",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बहाना.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_prev_any": [
+      "पसीना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बहाना",
+      "टालमटोल"
+     ],
+     [
+      "बहाने",
+      "टालमटोल"
+     ],
+     [
+      "बहानों",
+      "टालमटोलों"
+     ]
+    ],
+    "alternatives": [
+     "मिस"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "बचत न करने का बहाना न बनाएँ।"
+    ],
+    "counterexamples": [
+     "खून पसीना बहाना पड़ता है।"
+    ],
+    "needs_review": true,
+    "block_notes": {
+     "पसीना": "other meaning, see counterexample: खून पसीना बहाना पड़ता है।"
+    }
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बीमा",
+  "origin": "fa",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "economy"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बीमा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "बीमा कराना",
+      "बीमा कराता",
+      "बीमा कराती",
+      "बीमा कराते",
+      "बीमा कराया",
+      "बीमा कराई",
+      "बीमा कराए",
+      "बीमा कराएँ",
+      "बीमा कराओ",
+      "जीवन बीमा",
+      "स्वास्थ्य बीमा"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बीमा",
+      "सुरक्षा-अनुबंध (Insurance)"
+     ],
+     [
+      "बीमे",
+      "सुरक्षा-अनुबंध (Insurance)"
+     ],
+     [
+      "बीमों",
+      "सुरक्षा-अनुबंधों (Insurance)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बीमा समय पर नया कराएँ।"
+    ],
+    "counterexamples": [
+     "हर वाहन का बीमा कराना अनिवार्य है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बीमा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बीमा कराना",
+      "सुरक्षा-अनुबंध कराना"
+     ],
+     [
+      "बीमा कराता",
+      "सुरक्षा-अनुबंध कराता"
+     ],
+     [
+      "बीमा कराती",
+      "सुरक्षा-अनुबंध कराती"
+     ],
+     [
+      "बीमा कराते",
+      "सुरक्षा-अनुबंध कराते"
+     ],
+     [
+      "बीमा कराया",
+      "सुरक्षा-अनुबंध कराया"
+     ],
+     [
+      "बीमा कराई",
+      "सुरक्षा-अनुबंध कराई"
+     ],
+     [
+      "बीमा कराए",
+      "सुरक्षा-अनुबंध कराए"
+     ],
+     [
+      "बीमा कराएँ",
+      "सुरक्षा-अनुबंध कराएँ"
+     ],
+     [
+      "बीमा कराओ",
+      "सुरक्षा-अनुबंध कराओ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "हर वाहन का बीमा कराना अनिवार्य है।"
+    ],
+    "counterexamples": [
+     "बीमा समय पर नया कराएँ।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बीमा.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जीवन बीमा",
+      "जीवन सुरक्षा-अनुबंध (Life Insurance)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कमाने वाले का जीवन बीमा हो।"
+    ],
+    "counterexamples": [
+     "बीमा समय पर नया कराएँ।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बीमा.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्वास्थ्य बीमा",
+      "स्वास्थ्य सुरक्षा-अनुबंध (Health Insurance)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "परिवार का स्वास्थ्य बीमा लें।"
+    ],
+    "counterexamples": [
+     "बीमा समय पर नया कराएँ।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "gov_glossary_check": "pending_manual_rbi_tax_legal"
+ },
+ {
+  "lemma": "लिफाफा",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "लिफाफा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "लिफाफा",
+      "पत्र-कोष"
+     ],
+     [
+      "लिफाफे",
+      "पत्र-कोष"
+     ],
+     [
+      "लिफाफों",
+      "पत्र-कोषों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "खर्च के लिए अलग लिफाफा रखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "शतरंज",
+  "origin": "fa",
+  "homograph": false,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "शतरंज.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शतरंज",
+      "चतुरंग"
+     ],
+     [
+      "शतरंजों",
+      "चतुरंगों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेश शतरंज की तरह है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "indic_homograph": true
+ },
+ {
+  "lemma": "शर्त",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "policy"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "शर्त.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "शर्त लगाना",
+      "शर्त लगाता",
+      "शर्त लगाती",
+      "शर्त लगाते",
+      "शर्त लगाया",
+      "शर्त लगाई",
+      "शर्त लगाए",
+      "शर्त लगाएँ",
+      "शर्त लगाओ"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शर्त",
+      "प्रतिबंध"
+     ],
+     [
+      "शर्तें",
+      "प्रतिबंध"
+     ],
+     [
+      "शर्तों",
+      "प्रतिबंधों"
+     ]
+    ],
+    "alternatives": [
+     "अनुबंध-नियम"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "योजना की शर्त पढ़ें।"
+    ],
+    "counterexamples": [
+     "उसने शर्त लगाई।"
+    ]
+   },
+   {
+    "id": "शर्त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "शर्त लगाना",
+      "दाँव लगाना"
+     ],
+     [
+      "शर्त लगाता",
+      "दाँव लगाता"
+     ],
+     [
+      "शर्त लगाती",
+      "दाँव लगाती"
+     ],
+     [
+      "शर्त लगाते",
+      "दाँव लगाते"
+     ],
+     [
+      "शर्त लगाया",
+      "दाँव लगाया"
+     ],
+     [
+      "शर्त लगाई",
+      "दाँव लगाई"
+     ],
+     [
+      "शर्त लगाए",
+      "दाँव लगाए"
+     ],
+     [
+      "शर्त लगाएँ",
+      "दाँव लगाएँ"
+     ],
+     [
+      "शर्त लगाओ",
+      "दाँव लगाओ"
+     ]
+    ],
+    "alternatives": [
+     "होड़ करना"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "बाज़ार गिरने पर शर्त लगाना जोखिम भरा है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बाज़ार",
+  "origin": "fa",
+  "homograph": true,
+  "domain": [
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बाज़ार.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "सब्ज़ी का बाज़ार",
+      "सब्ज़ी बाज़ार",
+      "साप्ताहिक बाज़ार",
+      "गाँव का बाज़ार",
+      "मछली बाज़ार",
+      "शेयर बाज़ार",
+      "शेयर बाज़ारों",
+      "बाज़ार भाव",
+      "बाज़ार भावों",
+      "काला बाज़ार",
+      "काले बाज़ार"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बाज़ार",
+      "विपणि (Market)"
+     ],
+     [
+      "बाज़ारों",
+      "विपणियों (Market)"
+     ]
+    ],
+    "alternatives": [
+     "पण्य-क्षेत्र"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "बाज़ार में मंदी आई।"
+    ],
+    "counterexamples": [
+     "सब्ज़ी का बाज़ार पास है।"
+    ]
+   },
+   {
+    "id": "बाज़ार.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सब्ज़ी का बाज़ार",
+      "शाक का हाट"
+     ],
+     [
+      "सब्ज़ी बाज़ार",
+      "शाक हाट"
+     ],
+     [
+      "साप्ताहिक बाज़ार",
+      "साप्ताहिक हाट"
+     ],
+     [
+      "गाँव का बाज़ार",
+      "गाँव का हाट"
+     ],
+     [
+      "मछली बाज़ार",
+      "मछली हाट"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सब्ज़ी का बाज़ार पास है।"
+    ],
+    "counterexamples": [
+     "बाज़ार में मंदी आई।"
+    ]
+   },
+   {
+    "id": "बाज़ार.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शेयर बाज़ार",
+      "अंश विपणि (Stock Market)"
+     ],
+     [
+      "शेयर बाज़ारों",
+      "अंश विपणियों (Stock Market)"
+     ]
+    ],
+    "alternatives": [
+     "प्रतिभूति विपणि"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "शेयर बाज़ार में जोखिम है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "बाज़ार.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बाज़ार भाव",
+      "विपणि मूल्य (Market Price)"
+     ],
+     [
+      "बाज़ार भावों",
+      "विपणि मूल्यों (Market Price)"
+     ]
+    ],
+    "alternatives": [
+     "प्रचलित भाव"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "बाज़ार भाव गिरा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "बाज़ार.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "काला बाज़ार",
+      "अवैध विपणि (Black Market)"
+     ],
+     [
+      "काले बाज़ार",
+      "अवैध विपणि (Black Market)"
+     ]
+    ],
+    "alternatives": [
+     "काला विपणि"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "काला बाज़ार रोकें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": false,
+   "date": "2026-12-22"
+  }
+ }
+]

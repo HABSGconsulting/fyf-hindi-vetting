@@ -1,0 +1,63 @@
+[
+ {
+  "line": 4,
+  "term": "साल",
+  "found": "साल",
+  "suggestion": "वर्ष",
+  "category": "urdu_to_hindi",
+  "tier": 1,
+  "severity": "error",
+  "status": "approved"
+ },
+ {
+  "line": 4,
+  "term": "ज़रूरी",
+  "found": "जरूरी",
+  "suggestion": "आवश्यक",
+  "category": "urdu_to_hindi",
+  "tier": 1,
+  "severity": "error",
+  "status": "approved"
+ },
+ {
+  "line": 5,
+  "term": "क़ीमत",
+  "found": "कीमत",
+  "suggestion": "मूल्य",
+  "category": "urdu_to_hindi",
+  "tier": 1,
+  "severity": "error",
+  "status": "approved"
+ },
+ {
+  "line": 5,
+  "term": "लेकिन",
+  "found": "लेकिन",
+  "suggestion": "पर / किंतु",
+  "category": "urdu_to_hindi",
+  "tier": 1,
+  "severity": "error",
+  "status": "approved"
+ },
+ {
+  "line": 7,
+  "term": "गैर-कानूनी",
+  "found": "गैर-कानूनी",
+  "suggestion": "अवैध",
+  "category": "contextual",
+  "rule_id": "gair-kanuni",
+  "tier": 2,
+  "severity": "error",
+  "status": "approved"
+ },
+ {
+  "line": 7,
+  "term": "फर्क",
+  "found": "फर्क",
+  "suggestion": "अंतर",
+  "category": "urdu_to_hindi",
+  "tier": 1,
+  "severity": "error",
+  "status": "approved"
+ }
+]

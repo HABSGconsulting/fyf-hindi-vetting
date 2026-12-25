@@ -1,0 +1,5111 @@
+[
+ {
+  "lemma": "मोर्चा",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मोर्चा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "मोर्चा खोलना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मोर्चा",
+      "अग्रभाग"
+     ]
+    ],
+    "alternatives": [
+     "गठबंधन"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "महँगाई के मोर्चा पर राहत मिली।"
+    ],
+    "counterexamples": [
+     "निवेशकों ने कंपनी के विरुद्ध मोर्चा खोलना तय किया।"
+    ],
+    "inflection_gap": "gender unknown: अग्रभाग"
+   },
+   {
+    "id": "मोर्चा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "मोर्चा खोलना",
+      "अभियान छेड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "निवेशकों ने कंपनी के विरुद्ध मोर्चा खोलना तय किया।"
+    ],
+    "counterexamples": [
+     "महँगाई के मोर्चा पर राहत मिली।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "शिकायत",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "शिकायत.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "शिकायत पेटी"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शिकायत",
+      "परिवाद"
+     ],
+     [
+      "शिकायतें",
+      "परिवाद"
+     ],
+     [
+      "शिकायतों",
+      "परिवादों"
+     ]
+    ],
+    "alternatives": [
+     "आपत्ति"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "ग्राहक की शिकायत दर्ज हुई।"
+    ],
+    "counterexamples": [
+     "शाखा में शिकायत पेटी रखी है।"
+    ]
+   },
+   {
+    "id": "शिकायत.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "शिकायत पेटी",
+      "परिवाद-पेटिका"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "शाखा में शिकायत पेटी रखी है।"
+    ],
+    "counterexamples": [
+     "ग्राहक की शिकायत दर्ज हुई।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "बदला",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "बदला.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "लेना",
+      "लेने",
+      "लिया",
+      "लेता",
+      "लेती",
+      "लेते",
+      "लेंगे",
+      "लूँगा",
+      "चुकाना",
+      "चुकाया"
+     ],
+     "not_within": [
+      "बदला जाता",
+      "बदला जाना",
+      "बदला जा",
+      "बदला गया",
+      "बदला हुआ"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बदला",
+      "प्रतिशोध"
+     ]
+    ],
+    "alternatives": [
+     "प्रतिकार"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उसने बदला लेने की बात की।"
+    ],
+    "counterexamples": [
+     "इस साल पाठ्यक्रम बदला।"
+    ]
+   },
+   {
+    "id": "बदला.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ],
+     "not_prev_any": [
+      "में"
+     ],
+     "not_next_any": [
+      "लेना",
+      "लेने",
+      "लिया",
+      "लेता",
+      "लेती",
+      "लेते",
+      "लेंगे",
+      "लूँगा",
+      "चुकाना",
+      "चुकाया"
+     ],
+     "not_within": [
+      "बदला जाता",
+      "बदला जाना",
+      "बदला जा",
+      "बदला गया",
+      "बदला हुआ"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदला",
+      "परिवर्तित हुआ"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस साल पाठ्यक्रम बदला।"
+    ],
+    "counterexamples": [
+     "उसने बदला लेने की बात की।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदला.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदला जाता",
+      "परिवर्तित किया जाता"
+     ],
+     [
+      "बदला जाना",
+      "परिवर्तित किया जाना"
+     ],
+     [
+      "बदला जा",
+      "परिवर्तित किया जा"
+     ],
+     [
+      "बदला गया",
+      "परिवर्तित किया गया"
+     ],
+     [
+      "बदले जाते",
+      "परिवर्तित किए जाते"
+     ],
+     [
+      "बदली जाती",
+      "परिवर्तित की जाती"
+     ],
+     [
+      "बदले जा",
+      "परिवर्तित किए जा"
+     ],
+     [
+      "बदली जा",
+      "परिवर्तित की जा"
+     ],
+     [
+      "बदले गए",
+      "परिवर्तित किए गए"
+     ],
+     [
+      "बदली गई",
+      "परिवर्तित की गई"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "आँकड़ों को कैसे बदला जाता है।"
+    ],
+    "counterexamples": [
+     "उसने बदला लेने की बात की।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदला.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "ने",
+      "को",
+      "इसे",
+      "उसे",
+      "इन्हें",
+      "उन्हें"
+     ],
+     "not_next_any": [
+      "लेना",
+      "लेने",
+      "लिया",
+      "लेता",
+      "लेती",
+      "लेते",
+      "लेंगे",
+      "लूँगा",
+      "चुकाना",
+      "चुकाया"
+     ],
+     "not_within": [
+      "बदला जाता",
+      "बदला जाना",
+      "बदला जा",
+      "बदला गया",
+      "बदला हुआ"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदला",
+      "परिवर्तित किया"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक ने ब्याज को बदला।"
+    ],
+    "counterexamples": [
+     "उसने बदला लेने की बात की।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदला.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "में"
+     ],
+     "not_next_any": [
+      "लेना",
+      "लेने",
+      "लिया",
+      "लेता",
+      "लेती",
+      "लेते",
+      "लेंगे",
+      "लूँगा",
+      "चुकाना",
+      "चुकाया"
+     ],
+     "not_within": [
+      "बदला जाता",
+      "बदला जाना",
+      "बदला जा",
+      "बदला गया",
+      "बदला हुआ"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "बदला",
+      "परिवर्तित किया"
+     ]
+    ],
+    "alternatives": [
+     "रूपांतरित किया"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उन्होंने रुपया डॉलर में बदला।"
+    ],
+    "counterexamples": [
+     "उसने बदला लेने की बात की।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "बदला.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "बदला हुआ",
+      "परिवर्तित"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अब नियम बदला हुआ है।"
+    ],
+    "counterexamples": [
+     "उसने बदला लेने की बात की।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "जेब",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "जेब.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "जेब खर्च",
+      "जेब काटना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जेब",
+      "थैली"
+     ],
+     [
+      "जेबें",
+      "थैलियाँ"
+     ],
+     [
+      "जेबों",
+      "थैलियों"
+     ]
+    ],
+    "alternatives": [
+     "गोलक"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "खर्च का भार जेब पर पड़ा।"
+    ],
+    "counterexamples": [
+     "बच्चे को जेब खर्च दें।"
+    ]
+   },
+   {
+    "id": "जेब.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "जेब खर्च",
+      "निजी व्यय (Pocket Money)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बच्चे को जेब खर्च दें।"
+    ],
+    "counterexamples": [
+     "खर्च का भार जेब पर पड़ा।"
+    ]
+   },
+   {
+    "id": "जेब.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "जेब काटना",
+      "अधिक दाम वसूलना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "छिपे शुल्क जेब काटना जानते हैं।"
+    ],
+    "counterexamples": [
+     "खर्च का भार जेब पर पड़ा।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पर्चा",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पर्चा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "चुनाव पर्चा"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पर्चा",
+      "पत्रक"
+     ],
+     [
+      "पर्चे",
+      "पत्रक"
+     ],
+     [
+      "पर्चों",
+      "पत्रकों"
+     ]
+    ],
+    "alternatives": [
+     "पत्र"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पर्चा पर शुल्क लिखा था।"
+    ],
+    "counterexamples": [
+     "उम्मीदवार ने चुनाव पर्चा भरा।"
+    ]
+   },
+   {
+    "id": "पर्चा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "चुनाव पर्चा",
+      "नामांकन-पत्र"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उम्मीदवार ने चुनाव पर्चा भरा।"
+    ],
+    "counterexamples": [
+     "पर्चा पर शुल्क लिखा था।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सिक्का",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सिक्का.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "सिक्का जमाना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सिक्का",
+      "मुद्रा"
+     ],
+     [
+      "सिक्के",
+      "मुद्राएँ"
+     ],
+     [
+      "सिक्कों",
+      "मुद्राओं"
+     ]
+    ],
+    "alternatives": [
+     "टंक"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "पुराना सिक्का मिला।"
+    ],
+    "counterexamples": [
+     "कंपनी ने विपणि में सिक्का जमाना चाहा।"
+    ]
+   },
+   {
+    "id": "सिक्का.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सिक्का जमाना",
+      "प्रभुत्व स्थापित करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी ने विपणि में सिक्का जमाना चाहा।"
+    ],
+    "counterexamples": [
+     "पुराना सिक्का मिला।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "दौरान",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "दौरान.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "इस दौरान",
+      "के दौरान"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "दौरान",
+      "अवधि में"
+     ]
+    ],
+    "alternatives": [
+     "समय"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "उस दौरान भाव गिरे।"
+    ],
+    "counterexamples": [
+     "इस दौरान भाव गिरे।"
+    ]
+   },
+   {
+    "id": "दौरान.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "इस दौरान",
+      "इस बीच"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस दौरान भाव गिरे।"
+    ],
+    "counterexamples": [
+     "उस दौरान भाव गिरे।"
+    ]
+   },
+   {
+    "id": "दौरान.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "postposition",
+    "replace": [
+     [
+      "के दौरान",
+      "के समय"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "यात्रा के दौरान सावधानी रखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सुस्त",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सुस्त.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "सुस्त पड़ना"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "सुस्त",
+      "मंद"
+     ]
+    ],
+    "alternatives": [
+     "शिथिल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "माँग सुस्त रही।"
+    ],
+    "counterexamples": [
+     "त्योहार के पश्चात माँग का सुस्त पड़ना स्वाभाविक है।"
+    ]
+   },
+   {
+    "id": "सुस्त.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सुस्त पड़ना",
+      "धीमा पड़ना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "त्योहार के पश्चात माँग का सुस्त पड़ना स्वाभाविक है।"
+    ],
+    "counterexamples": [
+     "माँग सुस्त रही।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सुस्ती",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सुस्ती.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_earlier_any": [
+      "बिक्री",
+      "बाज़ार",
+      "विपणि",
+      "अर्थव्यवस्था",
+      "माँग",
+      "कारोबार"
+     ],
+     "not_within": [
+      "सुस्ती दूर करना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सुस्ती",
+      "आलस्य"
+     ]
+    ],
+    "alternatives": [
+     "शिथिलता"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "दोपहर में सुस्ती आती है।"
+    ],
+    "counterexamples": [
+     "बिक्री में सुस्ती रही।"
+    ]
+   },
+   {
+    "id": "सुस्ती.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "earlier_any": [
+      "बिक्री",
+      "बाज़ार",
+      "विपणि",
+      "अर्थव्यवस्था",
+      "माँग",
+      "कारोबार"
+     ],
+     "not_within": [
+      "सुस्ती दूर करना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सुस्ती",
+      "मंदी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बिक्री में सुस्ती रही।"
+    ],
+    "counterexamples": [
+     "दोपहर में सुस्ती आती है।"
+    ]
+   },
+   {
+    "id": "सुस्ती.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सुस्ती दूर करना",
+      "आलस्य हटाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "चाय से सुस्ती दूर करना चाहा।"
+    ],
+    "counterexamples": [
+     "बिक्री में सुस्ती रही।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "निगरानी",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "निगरानी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "निगरानी सूची"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "निगरानी",
+      "पर्यवेक्षण"
+     ],
+     [
+      "निगरानियाँ",
+      "पर्यवेक्षण"
+     ],
+     [
+      "निगरानियों",
+      "पर्यवेक्षणों"
+     ]
+    ],
+    "alternatives": [
+     "देखरेख"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "खातों की निगरानी रखें।"
+    ],
+    "counterexamples": [
+     "अंश को निगरानी सूची में रखें।"
+    ]
+   },
+   {
+    "id": "निगरानी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "निगरानी सूची",
+      "पर्यवेक्षण सूची (Watchlist)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "अंश को निगरानी सूची में रखें।"
+    ],
+    "counterexamples": [
+     "खातों की निगरानी रखें।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "दाख़िल",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "दाख़िल.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "दाख़िल होना",
+      "दाख़िल ख़ारिज"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "दाख़िल",
+      "प्रस्तुत"
+     ]
+    ],
+    "alternatives": [
+     "प्रविष्ट"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "दाख़िल आवेदन जाँचा गया।"
+    ],
+    "counterexamples": [
+     "सभा में दाख़िल होना मना था।"
+    ]
+   },
+   {
+    "id": "दाख़िल.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "दाख़िल होना",
+      "प्रवेश करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सभा में दाख़िल होना मना था।"
+    ],
+    "counterexamples": [
+     "दाख़िल आवेदन जाँचा गया।"
+    ]
+   },
+   {
+    "id": "दाख़िल.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "दाख़िल ख़ारिज",
+      "नामांतरण (Mutation)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "भूमि का दाख़िल ख़ारिज कराएँ।"
+    ],
+    "counterexamples": [
+     "दाख़िल आवेदन जाँचा गया।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पेशकश",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पेशकश.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "पेशकश ठुकराना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पेशकश",
+      "प्रस्ताव"
+     ],
+     [
+      "पेशकशों",
+      "प्रस्तावों"
+     ]
+    ],
+    "alternatives": [
+     "अर्पण"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी की पेशकश आकर्षक लगी।"
+    ],
+    "counterexamples": [
+     "उसने पेशकश ठुकराना उचित समझा।"
+    ]
+   },
+   {
+    "id": "पेशकश.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "पेशकश ठुकराना",
+      "प्रस्ताव अस्वीकार करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने पेशकश ठुकराना उचित समझा।"
+    ],
+    "counterexamples": [
+     "कंपनी की पेशकश आकर्षक लगी।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पहलू",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पहलू.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पहलू",
+      "पक्ष"
+     ],
+     [
+      "पहलु",
+      "पक्ष"
+     ],
+     [
+      "पहलुओं",
+      "पक्षों"
+     ]
+    ],
+    "alternatives": [
+     "आयाम"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "जोखिम का यह पहलू देखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [
+   "पहलु"
+  ],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तंग",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तंग.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "तंग करना",
+      "हाथ तंग"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "तंग",
+      "संकीर्ण"
+     ]
+    ],
+    "alternatives": [
+     "कसा हुआ"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "गली तंग है।"
+    ],
+    "counterexamples": [
+     "वसूली वाले तंग करना बंद करें।"
+    ]
+   },
+   {
+    "id": "तंग.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तंग करना",
+      "उत्पीड़न करना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वसूली वाले तंग करना बंद करें।"
+    ],
+    "counterexamples": [
+     "गली तंग है।"
+    ]
+   },
+   {
+    "id": "तंग.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adjective",
+    "replace": [
+     [
+      "हाथ तंग",
+      "धन का अभाव"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "इस महीने हाथ तंग है।"
+    ],
+    "counterexamples": [
+     "गली तंग है।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "रास्ता",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रास्ता.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "रास्ता निकालना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रास्ता",
+      "मार्ग"
+     ],
+     [
+      "रास्ते",
+      "मार्ग"
+     ],
+     [
+      "रास्तों",
+      "मार्गों"
+     ]
+    ],
+    "alternatives": [
+     "पथ"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "घर का रास्ता लंबा है।"
+    ],
+    "counterexamples": [
+     "कर्ज़ से निकलने का रास्ता निकालना होगा।"
+    ]
+   },
+   {
+    "id": "रास्ता.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "रास्ता निकालना",
+      "उपाय खोजना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कर्ज़ से निकलने का रास्ता निकालना होगा।"
+    ],
+    "counterexamples": [
+     "घर का रास्ता लंबा है।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "किनारा",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "किनारा.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "किनारा करना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "किनारा",
+      "तट"
+     ],
+     [
+      "किनारे",
+      "तट"
+     ],
+     [
+      "किनारों",
+      "तटों"
+     ]
+    ],
+    "alternatives": [
+     "छोर"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "नदी का किनारा सुंदर है।"
+    ],
+    "counterexamples": [
+     "उसने जोखिम से किनारा करना चुना।"
+    ]
+   },
+   {
+    "id": "किनारा.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "किनारा करना",
+      "विमुख होना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसने जोखिम से किनारा करना चुना।"
+    ],
+    "counterexamples": [
+     "नदी का किनारा सुंदर है।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "अंदर",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "अंदर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "अंदर करना"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "अंदर",
+      "भीतर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "सीमा के अंदर रहें।"
+    ],
+    "counterexamples": [
+     "पुलिस ने उसे अंदर करना चाहा।"
+    ]
+   },
+   {
+    "id": "अंदर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "अंदर करना",
+      "बंदी बनाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुलिस ने उसे अंदर करना चाहा।"
+    ],
+    "counterexamples": [
+     "सीमा के अंदर रहें।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "तौर",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "तौर.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "तौर तरीक़े"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तौर",
+      "रूप"
+     ]
+    ],
+    "alternatives": [
+     "प्रकार"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "अग्रिम के तौर पर राशि दी।"
+    ],
+    "counterexamples": [
+     "कामकाज के तौर तरीक़े बदले।"
+    ]
+   },
+   {
+    "id": "तौर.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "तौर तरीक़े",
+      "रीति-नीति"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कामकाज के तौर तरीक़े बदले।"
+    ],
+    "counterexamples": [
+     "अग्रिम के तौर पर राशि दी।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नमूना",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नमूना.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "नमूना सर्वेक्षण"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नमूना",
+      "प्रतिदर्श"
+     ],
+     [
+      "नमूने",
+      "प्रतिदर्श"
+     ],
+     [
+      "नमूनों",
+      "प्रतिदर्शों"
+     ]
+    ],
+    "alternatives": [
+     "बानगी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "कपड़े का नमूना देखें।"
+    ],
+    "counterexamples": [
+     "नमूना सर्वेक्षण से आय आँकी गई।"
+    ]
+   },
+   {
+    "id": "नमूना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नमूना सर्वेक्षण",
+      "प्रतिदर्श सर्वेक्षण (Sample Survey)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "नमूना सर्वेक्षण से आय आँकी गई।"
+    ],
+    "counterexamples": [
+     "कपड़े का नमूना देखें।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "पैमाना",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "पैमाना.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "बड़े पैमाने पर"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पैमाना",
+      "मापक्रम"
+     ],
+     [
+      "पैमाने",
+      "मापक्रम"
+     ],
+     [
+      "पैमानों",
+      "मापक्रमों"
+     ]
+    ],
+    "alternatives": [
+     "मापनी"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सफलता का पैमाना क्या है?"
+    ],
+    "counterexamples": [
+     "बड़े पैमाने पर उत्पादन सस्ता पड़ता है।"
+    ]
+   },
+   {
+    "id": "पैमाना.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "बड़े पैमाने पर",
+      "व्यापक स्तर पर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बड़े पैमाने पर उत्पादन सस्ता पड़ता है।"
+    ],
+    "counterexamples": [
+     "सफलता का पैमाना क्या है?"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मद",
+  "origin": "ar",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "इस",
+      "उस",
+      "किस",
+      "किसी",
+      "एक",
+      "हर",
+      "जिस",
+      "खर्च",
+      "व्यय"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मद",
+      "शीर्ष"
+     ],
+     [
+      "मदों",
+      "शीर्षों"
+     ]
+    ],
+    "alternatives": [
+     "लेखा-शीर्ष",
+     "अंश"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "यह खर्च किस मद में गया?"
+    ],
+    "counterexamples": [
+     "वह धन के मद में चूर था।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  },
+  "indic_homograph": true
+ },
+ {
+  "lemma": "रसद",
+  "origin": "fa-cls",
+  "homograph": false,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "रसद.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "रसद",
+      "खाद्य आपूर्ति"
+     ]
+    ],
+    "alternatives": [
+     "भंडार"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "गाँव तक रसद पहुँची।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वज़न",
+  "origin": "ar",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वज़न.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "बात में वज़न"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वज़न",
+      "भार"
+     ],
+     [
+      "वज़नों",
+      "भारों"
+     ]
+    ],
+    "alternatives": [
+     "तौल"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "थैले का वज़न जाँचें।"
+    ],
+    "counterexamples": [
+     "उसकी बात में वज़न है।"
+    ]
+   },
+   {
+    "id": "वज़न.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "बात में वज़न",
+      "बात में दम"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसकी बात में वज़न है।"
+    ],
+    "counterexamples": [
+     "थैले का वज़न जाँचें।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "मिज़ाज",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "मिज़ाज.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "मिज़ाज पुर्सी"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मिज़ाज",
+      "स्वभाव"
+     ],
+     [
+      "मिज़ाजों",
+      "स्वभावों"
+     ]
+    ],
+    "alternatives": [
+     "प्रकृति"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "विपणि का मिज़ाज बदला।"
+    ],
+    "counterexamples": [
+     "वह मिज़ाज पुर्सी को आया।"
+    ]
+   },
+   {
+    "id": "मिज़ाज.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "मिज़ाज पुर्सी",
+      "हालचाल पूछना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "वह मिज़ाज पुर्सी को आया।"
+    ],
+    "counterexamples": [
+     "विपणि का मिज़ाज बदला।"
+    ],
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "नज़रिया",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "नज़रिया.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "नज़रिया रखना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "नज़रिया",
+      "दृष्टिकोण"
+     ],
+     [
+      "नज़रिये",
+      "दृष्टिकोण"
+     ],
+     [
+      "नज़रियों",
+      "दृष्टिकोणों"
+     ]
+    ],
+    "alternatives": [
+     "दृष्टि"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "निवेश पर नज़रिया बदलें।"
+    ],
+    "counterexamples": [
+     "दीर्घ अवधि का नज़रिया रखना लाभ देता है।"
+    ]
+   },
+   {
+    "id": "नज़रिया.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "नज़रिया रखना",
+      "दृष्टिकोण रखना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "दीर्घ अवधि का नज़रिया रखना लाभ देता है।"
+    ],
+    "counterexamples": [
+     "निवेश पर नज़रिया बदलें।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "सुराग़",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "सुराग़.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "सुराग़ लगाना"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सुराग़",
+      "संकेत"
+     ],
+     [
+      "सुराग़ों",
+      "संकेतों"
+     ]
+    ],
+    "alternatives": [
+     "सूत्र"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "ठग का सुराग़ मिला।"
+    ],
+    "counterexamples": [
+     "पुलिस सुराग़ लगाना चाहती है।"
+    ]
+   },
+   {
+    "id": "सुराग़.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "सुराग़ लगाना",
+      "पता लगाना"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुलिस सुराग़ लगाना चाहती है।"
+    ],
+    "counterexamples": [
+     "ठग का सुराग़ मिला।"
+    ]
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वापसी",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वापसी.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "धन वापसी",
+      "प्रतिदान"
+     ],
+     [
+      "धनवापसी",
+      "प्रतिदान"
+     ]
+    ],
+    "alternatives": [
+     "प्रतिदाय (Refund)"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "रद्द टिकट पर धन वापसी होती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true
+   },
+   {
+    "id": "वापसी.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "कर की",
+      "शुल्क की",
+      "राशि की",
+      "रकम की",
+      "पैसे की",
+      "कर",
+      "शुल्क",
+      "मूलधन की"
+     ],
+     "not_within": [
+      "धन वापसी",
+      "निवेश पर वापसी",
+      "पर वापसी",
+      "सामान्य स्तर पर वापसी",
+      "स्तर पर वापसी का",
+      "स्तर पर वापसी की",
+      "स्तर पर वापसी के"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वापसी",
+      "प्रतिदान"
+     ],
+     [
+      "वापसियाँ",
+      "प्रतिदान"
+     ],
+     [
+      "वापसियों",
+      "प्रतिदानों"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "कर की वापसी देर से मिली।"
+    ],
+    "counterexamples": [
+     "रद्द टिकट पर धन वापसी होती है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "निवेश की",
+      "निधि की",
+      "यूनिटों की",
+      "जमा की",
+      "पूँजी",
+      "निकाले गए धन",
+      "धन"
+     ],
+     "not_within": [
+      "धन वापसी",
+      "निवेश पर वापसी",
+      "पर वापसी",
+      "सामान्य स्तर पर वापसी",
+      "स्तर पर वापसी का",
+      "स्तर पर वापसी की",
+      "स्तर पर वापसी के"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वापसी",
+      "निकासी"
+     ]
+    ],
+    "alternatives": [
+     "आहरण"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "निवेश की वापसी पर कर लगता है।"
+    ],
+    "counterexamples": [
+     "रद्द टिकट पर धन वापसी होती है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "बाज़ार की",
+      "भाव की",
+      "भावों की",
+      "कीमतों की",
+      "सूचकांक की",
+      "अंशों की",
+      "शेयरों की",
+      "तेज़ी की"
+     ],
+     "not_within": [
+      "धन वापसी",
+      "निवेश पर वापसी",
+      "पर वापसी",
+      "सामान्य स्तर पर वापसी",
+      "स्तर पर वापसी का",
+      "स्तर पर वापसी की",
+      "स्तर पर वापसी के"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वापसी",
+      "पुनर्प्राप्ति"
+     ]
+    ],
+    "alternatives": [
+     "सुधार"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "बाज़ार की वापसी तेज़ रही।"
+    ],
+    "counterexamples": [
+     "रद्द टिकट पर धन वापसी होती है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "prev_any": [
+      "निवेशकों की",
+      "पूँजी की",
+      "विदेश से उसकी",
+      "उनकी",
+      "लोगों की"
+     ],
+     "not_within": [
+      "धन वापसी",
+      "निवेश पर वापसी",
+      "पर वापसी",
+      "सामान्य स्तर पर वापसी",
+      "स्तर पर वापसी का",
+      "स्तर पर वापसी की",
+      "स्तर पर वापसी के"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वापसी",
+      "पुनरागमन"
+     ]
+    ],
+    "alternatives": [
+     "प्रत्यावर्तन"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "विदेशी निवेशकों की वापसी हुई।"
+    ],
+    "counterexamples": [
+     "रद्द टिकट पर धन वापसी होती है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "निवेश पर वापसी",
+      "निवेश पर प्रतिफल (Return)"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "निवेश पर वापसी घटी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.7",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "next_any": [
+      "के आँकड़े"
+     ],
+     "not_within": [
+      "धन वापसी",
+      "निवेश पर वापसी",
+      "पर वापसी",
+      "सामान्य स्तर पर वापसी",
+      "स्तर पर वापसी का",
+      "स्तर पर वापसी की",
+      "स्तर पर वापसी के"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "वापसी",
+      "निकासी"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "मासिक वापसी के आँकड़े देखें।"
+    ],
+    "counterexamples": [
+     "रद्द टिकट पर धन वापसी होती है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.8",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "निवेश पर वापसी",
+      "सामान्य स्तर पर वापसी",
+      "स्तर पर वापसी का",
+      "स्तर पर वापसी की",
+      "स्तर पर वापसी के"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "पर वापसी",
+      "पर लौटना"
+     ]
+    ],
+    "alternatives": [
+     "पर लौटें"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "पाठ पर वापसी"
+    ],
+    "counterexamples": [
+     "रद्द टिकट पर धन वापसी होती है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.9",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "सामान्य स्तर पर वापसी",
+      "सामान्य स्तर पर लौटना"
+     ]
+    ],
+    "alternatives": [
+     "पुनर्प्राप्ति"
+    ],
+    "agreement_check": true,
+    "examples": [
+     "भाव की सामान्य स्तर पर वापसी धीमी थी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापसी.10",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "noun",
+    "replace": [
+     [
+      "स्तर पर वापसी का",
+      "स्तर पर पुनर्प्राप्ति का"
+     ],
+     [
+      "स्तर पर वापसी की",
+      "स्तर पर पुनर्प्राप्ति की"
+     ],
+     [
+      "स्तर पर वापसी के",
+      "स्तर पर पुनर्प्राप्ति के"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "भाव की पुराने दौर के स्तर पर वापसी की गति धीमी थी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ },
+ {
+  "lemma": "वापस",
+  "origin": "fa-cls",
+  "homograph": true,
+  "domain": [
+   "finance",
+   "everyday"
+  ],
+  "status": "draft",
+  "senses": [
+   {
+    "id": "वापस.1",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस आना",
+      "लौटना"
+     ],
+     [
+      "वापस आने",
+      "लौटने"
+     ],
+     [
+      "वापस आता",
+      "लौटता"
+     ],
+     [
+      "वापस आती",
+      "लौटती"
+     ],
+     [
+      "वापस आते",
+      "लौटते"
+     ],
+     [
+      "वापस आया",
+      "लौटा"
+     ],
+     [
+      "वापस आई",
+      "लौटी"
+     ],
+     [
+      "वापस आए",
+      "लौटे"
+     ],
+     [
+      "वापस आईं",
+      "लौटीं"
+     ],
+     [
+      "वापस आएँ",
+      "लौटें"
+     ],
+     [
+      "वापस आओ",
+      "लौटो"
+     ],
+     [
+      "वापस आएगा",
+      "लौटेगा"
+     ],
+     [
+      "वापस आएगी",
+      "लौटेगी"
+     ],
+     [
+      "वापस आएँगे",
+      "लौटेंगे"
+     ],
+     [
+      "वापस आएँगी",
+      "लौटेंगी"
+     ],
+     [
+      "वापस आकर",
+      "लौटकर"
+     ],
+     [
+      "वापस आ",
+      "लौट"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह शाम को घर वापस आता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.2",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस लौटना",
+      "लौटना"
+     ],
+     [
+      "वापस लौटने",
+      "लौटने"
+     ],
+     [
+      "वापस लौटता",
+      "लौटता"
+     ],
+     [
+      "वापस लौटती",
+      "लौटती"
+     ],
+     [
+      "वापस लौटते",
+      "लौटते"
+     ],
+     [
+      "वापस लौटा",
+      "लौटा"
+     ],
+     [
+      "वापस लौटी",
+      "लौटी"
+     ],
+     [
+      "वापस लौटे",
+      "लौटे"
+     ],
+     [
+      "वापस लौटीं",
+      "लौटीं"
+     ],
+     [
+      "वापस लौटें",
+      "लौटें"
+     ],
+     [
+      "वापस लौटो",
+      "लौटो"
+     ],
+     [
+      "वापस लौटेगा",
+      "लौटेगा"
+     ],
+     [
+      "वापस लौटेगी",
+      "लौटेगी"
+     ],
+     [
+      "वापस लौटेंगे",
+      "लौटेंगे"
+     ],
+     [
+      "वापस लौटेंगी",
+      "लौटेंगी"
+     ],
+     [
+      "वापस लौटकर",
+      "लौटकर"
+     ],
+     [
+      "वापस लौट",
+      "लौट"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "धन वापस लौटता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.3",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस लौटाना",
+      "लौटाना"
+     ],
+     [
+      "वापस लौटाने",
+      "लौटाने"
+     ],
+     [
+      "वापस लौटाता",
+      "लौटाता"
+     ],
+     [
+      "वापस लौटाती",
+      "लौटाती"
+     ],
+     [
+      "वापस लौटाते",
+      "लौटाते"
+     ],
+     [
+      "वापस लौटाया",
+      "लौटाया"
+     ],
+     [
+      "वापस लौटाई",
+      "लौटाई"
+     ],
+     [
+      "वापस लौटाए",
+      "लौटाए"
+     ],
+     [
+      "वापस लौटाईं",
+      "लौटाईं"
+     ],
+     [
+      "वापस लौटाएँ",
+      "लौटाएँ"
+     ],
+     [
+      "वापस लौटाओ",
+      "लौटाओ"
+     ],
+     [
+      "वापस लौटाएगा",
+      "लौटाएगा"
+     ],
+     [
+      "वापस लौटाएगी",
+      "लौटाएगी"
+     ],
+     [
+      "वापस लौटाएँगे",
+      "लौटाएँगे"
+     ],
+     [
+      "वापस लौटाएँगी",
+      "लौटाएँगी"
+     ],
+     [
+      "वापस लौटाकर",
+      "लौटाकर"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "राशि वापस लौटाने का वचन है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.4",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस माँगना",
+      "पुनः माँगना"
+     ],
+     [
+      "वापस माँगने",
+      "पुनः माँगने"
+     ],
+     [
+      "वापस माँगता",
+      "पुनः माँगता"
+     ],
+     [
+      "वापस माँगती",
+      "पुनः माँगती"
+     ],
+     [
+      "वापस माँगते",
+      "पुनः माँगते"
+     ],
+     [
+      "वापस माँगा",
+      "पुनः माँगा"
+     ],
+     [
+      "वापस माँगी",
+      "पुनः माँगी"
+     ],
+     [
+      "वापस माँगे",
+      "पुनः माँगे"
+     ],
+     [
+      "वापस माँगीं",
+      "पुनः माँगीं"
+     ],
+     [
+      "वापस माँगें",
+      "पुनः माँगें"
+     ],
+     [
+      "वापस माँगो",
+      "पुनः माँगो"
+     ],
+     [
+      "वापस माँगेगा",
+      "पुनः माँगेगा"
+     ],
+     [
+      "वापस माँगेगी",
+      "पुनः माँगेगी"
+     ],
+     [
+      "वापस माँगेंगे",
+      "पुनः माँगेंगे"
+     ],
+     [
+      "वापस माँगेंगी",
+      "पुनः माँगेंगी"
+     ],
+     [
+      "वापस माँगकर",
+      "पुनः माँगकर"
+     ],
+     [
+      "वापस माँग",
+      "पुनः माँग"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "ग्राहक अपनी नकदी वापस माँग सकते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.5",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस भेजना",
+      "पुनः भेजना"
+     ],
+     [
+      "वापस भेजने",
+      "पुनः भेजने"
+     ],
+     [
+      "वापस भेजता",
+      "पुनः भेजता"
+     ],
+     [
+      "वापस भेजती",
+      "पुनः भेजती"
+     ],
+     [
+      "वापस भेजते",
+      "पुनः भेजते"
+     ],
+     [
+      "वापस भेजा",
+      "पुनः भेजा"
+     ],
+     [
+      "वापस भेजी",
+      "पुनः भेजी"
+     ],
+     [
+      "वापस भेजे",
+      "पुनः भेजे"
+     ],
+     [
+      "वापस भेजीं",
+      "पुनः भेजीं"
+     ],
+     [
+      "वापस भेजें",
+      "पुनः भेजें"
+     ],
+     [
+      "वापस भेजो",
+      "पुनः भेजो"
+     ],
+     [
+      "वापस भेजेगा",
+      "पुनः भेजेगा"
+     ],
+     [
+      "वापस भेजेगी",
+      "पुनः भेजेगी"
+     ],
+     [
+      "वापस भेजेंगे",
+      "पुनः भेजेंगे"
+     ],
+     [
+      "वापस भेजेंगी",
+      "पुनः भेजेंगी"
+     ],
+     [
+      "वापस भेजकर",
+      "पुनः भेजकर"
+     ],
+     [
+      "वापस भेज",
+      "पुनः भेज"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "प्रपत्र वापस भेज दें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.6",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस रखना",
+      "पुनः रखना"
+     ],
+     [
+      "वापस रखने",
+      "पुनः रखने"
+     ],
+     [
+      "वापस रखता",
+      "पुनः रखता"
+     ],
+     [
+      "वापस रखती",
+      "पुनः रखती"
+     ],
+     [
+      "वापस रखते",
+      "पुनः रखते"
+     ],
+     [
+      "वापस रखा",
+      "पुनः रखा"
+     ],
+     [
+      "वापस रखी",
+      "पुनः रखी"
+     ],
+     [
+      "वापस रखे",
+      "पुनः रखे"
+     ],
+     [
+      "वापस रखीं",
+      "पुनः रखीं"
+     ],
+     [
+      "वापस रखें",
+      "पुनः रखें"
+     ],
+     [
+      "वापस रखो",
+      "पुनः रखो"
+     ],
+     [
+      "वापस रखेगा",
+      "पुनः रखेगा"
+     ],
+     [
+      "वापस रखेगी",
+      "पुनः रखेगी"
+     ],
+     [
+      "वापस रखेंगे",
+      "पुनः रखेंगे"
+     ],
+     [
+      "वापस रखेंगी",
+      "पुनः रखेंगी"
+     ],
+     [
+      "वापस रखकर",
+      "पुनः रखकर"
+     ],
+     [
+      "वापस रख",
+      "पुनः रख"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुस्तक वापस रखें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.7",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस जोड़ना",
+      "पुनः जोड़ना"
+     ],
+     [
+      "वापस जोड़ने",
+      "पुनः जोड़ने"
+     ],
+     [
+      "वापस जोड़ता",
+      "पुनः जोड़ता"
+     ],
+     [
+      "वापस जोड़ती",
+      "पुनः जोड़ती"
+     ],
+     [
+      "वापस जोड़ते",
+      "पुनः जोड़ते"
+     ],
+     [
+      "वापस जोड़ा",
+      "पुनः जोड़ा"
+     ],
+     [
+      "वापस जोड़ी",
+      "पुनः जोड़ी"
+     ],
+     [
+      "वापस जोड़े",
+      "पुनः जोड़े"
+     ],
+     [
+      "वापस जोड़ीं",
+      "पुनः जोड़ीं"
+     ],
+     [
+      "वापस जोड़ें",
+      "पुनः जोड़ें"
+     ],
+     [
+      "वापस जोड़ो",
+      "पुनः जोड़ो"
+     ],
+     [
+      "वापस जोड़ेगा",
+      "पुनः जोड़ेगा"
+     ],
+     [
+      "वापस जोड़ेगी",
+      "पुनः जोड़ेगी"
+     ],
+     [
+      "वापस जोड़ेंगे",
+      "पुनः जोड़ेंगे"
+     ],
+     [
+      "वापस जोड़ेंगी",
+      "पुनः जोड़ेंगी"
+     ],
+     [
+      "वापस जोड़कर",
+      "पुनः जोड़कर"
+     ],
+     [
+      "वापस जोड़",
+      "पुनः जोड़"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह ब्याज को मूल राशि में वापस जोड़ता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.8",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस पहुँचना",
+      "पुनः पहुँचना"
+     ],
+     [
+      "वापस पहुँचने",
+      "पुनः पहुँचने"
+     ],
+     [
+      "वापस पहुँचता",
+      "पुनः पहुँचता"
+     ],
+     [
+      "वापस पहुँचती",
+      "पुनः पहुँचती"
+     ],
+     [
+      "वापस पहुँचते",
+      "पुनः पहुँचते"
+     ],
+     [
+      "वापस पहुँचा",
+      "पुनः पहुँचा"
+     ],
+     [
+      "वापस पहुँची",
+      "पुनः पहुँची"
+     ],
+     [
+      "वापस पहुँचे",
+      "पुनः पहुँचे"
+     ],
+     [
+      "वापस पहुँचीं",
+      "पुनः पहुँचीं"
+     ],
+     [
+      "वापस पहुँचें",
+      "पुनः पहुँचें"
+     ],
+     [
+      "वापस पहुँचो",
+      "पुनः पहुँचो"
+     ],
+     [
+      "वापस पहुँचेगा",
+      "पुनः पहुँचेगा"
+     ],
+     [
+      "वापस पहुँचेगी",
+      "पुनः पहुँचेगी"
+     ],
+     [
+      "वापस पहुँचेंगे",
+      "पुनः पहुँचेंगे"
+     ],
+     [
+      "वापस पहुँचेंगी",
+      "पुनः पहुँचेंगी"
+     ],
+     [
+      "वापस पहुँचकर",
+      "पुनः पहुँचकर"
+     ],
+     [
+      "वापस पहुँच",
+      "पुनः पहुँच"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उसी स्तर पर वापस पहुँचने में समय लगा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.9",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस बुलाना",
+      "पुनः बुलाना"
+     ],
+     [
+      "वापस बुलाने",
+      "पुनः बुलाने"
+     ],
+     [
+      "वापस बुलाता",
+      "पुनः बुलाता"
+     ],
+     [
+      "वापस बुलाती",
+      "पुनः बुलाती"
+     ],
+     [
+      "वापस बुलाते",
+      "पुनः बुलाते"
+     ],
+     [
+      "वापस बुलाया",
+      "पुनः बुलाया"
+     ],
+     [
+      "वापस बुलाई",
+      "पुनः बुलाई"
+     ],
+     [
+      "वापस बुलाए",
+      "पुनः बुलाए"
+     ],
+     [
+      "वापस बुलाईं",
+      "पुनः बुलाईं"
+     ],
+     [
+      "वापस बुलाएँ",
+      "पुनः बुलाएँ"
+     ],
+     [
+      "वापस बुलाओ",
+      "पुनः बुलाओ"
+     ],
+     [
+      "वापस बुलाएगा",
+      "पुनः बुलाएगा"
+     ],
+     [
+      "वापस बुलाएगी",
+      "पुनः बुलाएगी"
+     ],
+     [
+      "वापस बुलाएँगे",
+      "पुनः बुलाएँगे"
+     ],
+     [
+      "वापस बुलाएँगी",
+      "पुनः बुलाएँगी"
+     ],
+     [
+      "वापस बुलाकर",
+      "पुनः बुलाकर"
+     ],
+     [
+      "वापस बुला",
+      "पुनः बुला"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी ने उत्पाद वापस बुलाया।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.10",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस पाना",
+      "पुनः पाना"
+     ],
+     [
+      "वापस पाने",
+      "पुनः पाने"
+     ],
+     [
+      "वापस पाता",
+      "पुनः पाता"
+     ],
+     [
+      "वापस पाती",
+      "पुनः पाती"
+     ],
+     [
+      "वापस पाते",
+      "पुनः पाते"
+     ],
+     [
+      "वापस पाया",
+      "पुनः पाया"
+     ],
+     [
+      "वापस पाई",
+      "पुनः पाई"
+     ],
+     [
+      "वापस पाए",
+      "पुनः पाए"
+     ],
+     [
+      "वापस पाईं",
+      "पुनः पाईं"
+     ],
+     [
+      "वापस पाएँ",
+      "पुनः पाएँ"
+     ],
+     [
+      "वापस पाओ",
+      "पुनः पाओ"
+     ],
+     [
+      "वापस पाएगा",
+      "पुनः पाएगा"
+     ],
+     [
+      "वापस पाएगी",
+      "पुनः पाएगी"
+     ],
+     [
+      "वापस पाएँगे",
+      "पुनः पाएँगे"
+     ],
+     [
+      "वापस पाएँगी",
+      "पुनः पाएँगी"
+     ],
+     [
+      "वापस पाकर",
+      "पुनः पाकर"
+     ],
+     [
+      "वापस पा",
+      "पुनः पा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "पुराना स्तर वापस पाने में समय लगा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.11",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस लाना",
+      "पुनः लाना"
+     ],
+     [
+      "वापस लाने",
+      "पुनः लाने"
+     ],
+     [
+      "वापस लाता",
+      "पुनः लाता"
+     ],
+     [
+      "वापस लाती",
+      "पुनः लाती"
+     ],
+     [
+      "वापस लाते",
+      "पुनः लाते"
+     ],
+     [
+      "वापस लाया",
+      "पुनः लाया"
+     ],
+     [
+      "वापस लाई",
+      "पुनः लाई"
+     ],
+     [
+      "वापस लाए",
+      "पुनः लाए"
+     ],
+     [
+      "वापस लाईं",
+      "पुनः लाईं"
+     ],
+     [
+      "वापस लाएँ",
+      "पुनः लाएँ"
+     ],
+     [
+      "वापस लाओ",
+      "पुनः लाओ"
+     ],
+     [
+      "वापस लाएगा",
+      "पुनः लाएगा"
+     ],
+     [
+      "वापस लाएगी",
+      "पुनः लाएगी"
+     ],
+     [
+      "वापस लाएँगे",
+      "पुनः लाएँगे"
+     ],
+     [
+      "वापस लाएँगी",
+      "पुनः लाएँगी"
+     ],
+     [
+      "वापस लाकर",
+      "पुनः लाकर"
+     ],
+     [
+      "वापस ला",
+      "पुनः ला"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उधार दी गई पुस्तक वापस लाना न भूलें।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.12",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस ख़रीद ली",
+      "पुनः क्रय कर ली"
+     ],
+     [
+      "वापस ख़रीद लिया",
+      "पुनः क्रय कर लिया"
+     ],
+     [
+      "वापस ख़रीद लिए",
+      "पुनः क्रय कर लिए"
+     ],
+     [
+      "वापस ख़रीद लें",
+      "पुनः क्रय कर लें"
+     ],
+     [
+      "वापस ख़रीद लेते",
+      "पुनः क्रय कर लेते"
+     ],
+     [
+      "वापस ख़रीद लेता",
+      "पुनः क्रय कर लेता"
+     ],
+     [
+      "वापस ख़रीद लेती",
+      "पुनः क्रय कर लेती"
+     ],
+     [
+      "वापस ख़रीद लेना",
+      "पुनः क्रय कर लेना"
+     ],
+     [
+      "वापस ख़रीद लेने",
+      "पुनः क्रय कर लेने"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": true,
+    "examples": [
+     "शाम तक वही इकाई वापस ख़रीद ली जाए।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.13",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "तरलता वापस लेना",
+      "तरलता निकालना"
+     ],
+     [
+      "तरलता वापस लेने",
+      "तरलता निकालने"
+     ],
+     [
+      "तरलता वापस लेता",
+      "तरलता निकालता"
+     ],
+     [
+      "तरलता वापस लेती",
+      "तरलता निकालती"
+     ],
+     [
+      "तरलता वापस लेते",
+      "तरलता निकालते"
+     ],
+     [
+      "तरलता वापस लिया",
+      "तरलता निकाला"
+     ],
+     [
+      "तरलता वापस ली",
+      "तरलता निकाली"
+     ],
+     [
+      "तरलता वापस लिए",
+      "तरलता निकाले"
+     ],
+     [
+      "तरलता वापस लीं",
+      "तरलता निकालीं"
+     ],
+     [
+      "तरलता वापस लें",
+      "तरलता निकालें"
+     ],
+     [
+      "तरलता वापस लो",
+      "तरलता निकालो"
+     ],
+     [
+      "तरलता वापस लेगा",
+      "तरलता निकालेगा"
+     ],
+     [
+      "तरलता वापस लेगी",
+      "तरलता निकालेगी"
+     ],
+     [
+      "तरलता वापस लेंगे",
+      "तरलता निकालेंगे"
+     ],
+     [
+      "तरलता वापस लेंगी",
+      "तरलता निकालेंगी"
+     ],
+     [
+      "तरलता वापस लेकर",
+      "तरलता निकालकर"
+     ],
+     [
+      "तरलता वापस ले",
+      "तरलता निकाल"
+     ]
+    ],
+    "alternatives": [
+     "तरलता समेटना",
+     "तरलता अवशोषण"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "नीति का उद्देश्य तरलता वापस लेना है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.14",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "धन वापस ले जाना",
+      "धन निकाल ले जाना"
+     ],
+     [
+      "धन वापस ले जाने",
+      "धन निकाल ले जाने"
+     ],
+     [
+      "धन वापस ले जाता",
+      "धन निकाल ले जाता"
+     ],
+     [
+      "धन वापस ले जाती",
+      "धन निकाल ले जाती"
+     ],
+     [
+      "धन वापस ले जाते",
+      "धन निकाल ले जाते"
+     ],
+     [
+      "धन वापस ले गया",
+      "धन निकाल ले गया"
+     ],
+     [
+      "धन वापस ले गई",
+      "धन निकाल ले गई"
+     ],
+     [
+      "धन वापस ले गए",
+      "धन निकाल ले गए"
+     ],
+     [
+      "धन वापस ले गईं",
+      "धन निकाल ले गईं"
+     ],
+     [
+      "धन वापस ले जाएँ",
+      "धन निकाल ले जाएँ"
+     ],
+     [
+      "धन वापस ले जाओ",
+      "धन निकाल ले जाओ"
+     ],
+     [
+      "धन वापस ले जाएगा",
+      "धन निकाल ले जाएगा"
+     ],
+     [
+      "धन वापस ले जाएगी",
+      "धन निकाल ले जाएगी"
+     ],
+     [
+      "धन वापस ले जाएँगे",
+      "धन निकाल ले जाएँगे"
+     ],
+     [
+      "धन वापस ले जाएँगी",
+      "धन निकाल ले जाएँगी"
+     ],
+     [
+      "धन वापस ले जाकर",
+      "धन निकाल ले जाकर"
+     ],
+     [
+      "धन वापस ले जा",
+      "धन निकाल ले जा"
+     ],
+     [
+      "पूँजी वापस ले जाना",
+      "पूँजी निकाल ले जाना"
+     ],
+     [
+      "पूँजी वापस ले जाने",
+      "पूँजी निकाल ले जाने"
+     ],
+     [
+      "पूँजी वापस ले जाता",
+      "पूँजी निकाल ले जाता"
+     ],
+     [
+      "पूँजी वापस ले जाती",
+      "पूँजी निकाल ले जाती"
+     ],
+     [
+      "पूँजी वापस ले जाते",
+      "पूँजी निकाल ले जाते"
+     ],
+     [
+      "पूँजी वापस ले गया",
+      "पूँजी निकाल ले गया"
+     ],
+     [
+      "पूँजी वापस ले गई",
+      "पूँजी निकाल ले गई"
+     ],
+     [
+      "पूँजी वापस ले गए",
+      "पूँजी निकाल ले गए"
+     ],
+     [
+      "पूँजी वापस ले गईं",
+      "पूँजी निकाल ले गईं"
+     ],
+     [
+      "पूँजी वापस ले जाएँ",
+      "पूँजी निकाल ले जाएँ"
+     ],
+     [
+      "पूँजी वापस ले जाओ",
+      "पूँजी निकाल ले जाओ"
+     ],
+     [
+      "पूँजी वापस ले जाएगा",
+      "पूँजी निकाल ले जाएगा"
+     ],
+     [
+      "पूँजी वापस ले जाएगी",
+      "पूँजी निकाल ले जाएगी"
+     ],
+     [
+      "पूँजी वापस ले जाएँगे",
+      "पूँजी निकाल ले जाएँगे"
+     ],
+     [
+      "पूँजी वापस ले जाएँगी",
+      "पूँजी निकाल ले जाएँगी"
+     ],
+     [
+      "पूँजी वापस ले जाकर",
+      "पूँजी निकाल ले जाकर"
+     ],
+     [
+      "पूँजी वापस ले जा",
+      "पूँजी निकाल ले जा"
+     ]
+    ],
+    "alternatives": [
+     "धन पुनः ले जाना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "निवेशक धन वापस ले जाते हैं।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.15",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "वापस आना",
+      "वापस आने",
+      "वापस आता",
+      "वापस आती",
+      "वापस आते",
+      "वापस आया",
+      "वापस आई",
+      "वापस आए",
+      "वापस आईं",
+      "वापस आएँ",
+      "वापस आओ",
+      "वापस आएगा",
+      "वापस आएगी",
+      "वापस आएँगे",
+      "वापस आएँगी",
+      "वापस आकर",
+      "वापस आ",
+      "वापस लौटना",
+      "वापस लौटने",
+      "वापस लौटता",
+      "वापस लौटती",
+      "वापस लौटते",
+      "वापस लौटा",
+      "वापस लौटी",
+      "वापस लौटे",
+      "वापस लौटीं",
+      "वापस लौटें",
+      "वापस लौटो",
+      "वापस लौटेगा",
+      "वापस लौटेगी",
+      "वापस लौटेंगे",
+      "वापस लौटेंगी",
+      "वापस लौटकर",
+      "वापस लौट",
+      "वापस लौटाना",
+      "वापस लौटाने",
+      "वापस लौटाता",
+      "वापस लौटाती",
+      "वापस लौटाते",
+      "वापस लौटाया",
+      "वापस लौटाई",
+      "वापस लौटाए",
+      "वापस लौटाईं",
+      "वापस लौटाएँ",
+      "वापस लौटाओ",
+      "वापस लौटाएगा",
+      "वापस लौटाएगी",
+      "वापस लौटाएँगे",
+      "वापस लौटाएँगी",
+      "वापस लौटाकर",
+      "वापस माँगना",
+      "वापस माँगने",
+      "वापस माँगता",
+      "वापस माँगती",
+      "वापस माँगते",
+      "वापस माँगा",
+      "वापस माँगी",
+      "वापस माँगे",
+      "वापस माँगीं",
+      "वापस माँगें",
+      "वापस माँगो",
+      "वापस माँगेगा",
+      "वापस माँगेगी",
+      "वापस माँगेंगे",
+      "वापस माँगेंगी",
+      "वापस माँगकर",
+      "वापस माँग",
+      "वापस भेजना",
+      "वापस भेजने",
+      "वापस भेजता",
+      "वापस भेजती",
+      "वापस भेजते",
+      "वापस भेजा",
+      "वापस भेजी",
+      "वापस भेजे",
+      "वापस भेजीं",
+      "वापस भेजें",
+      "वापस भेजो",
+      "वापस भेजेगा",
+      "वापस भेजेगी",
+      "वापस भेजेंगे",
+      "वापस भेजेंगी",
+      "वापस भेजकर",
+      "वापस भेज",
+      "वापस रखना",
+      "वापस रखने",
+      "वापस रखता",
+      "वापस रखती",
+      "वापस रखते",
+      "वापस रखा",
+      "वापस रखी",
+      "वापस रखे",
+      "वापस रखीं",
+      "वापस रखें",
+      "वापस रखो",
+      "वापस रखेगा",
+      "वापस रखेगी",
+      "वापस रखेंगे",
+      "वापस रखेंगी",
+      "वापस रखकर",
+      "वापस रख",
+      "वापस जोड़ना",
+      "वापस जोड़ने",
+      "वापस जोड़ता",
+      "वापस जोड़ती",
+      "वापस जोड़ते",
+      "वापस जोड़ा",
+      "वापस जोड़ी",
+      "वापस जोड़े",
+      "वापस जोड़ीं",
+      "वापस जोड़ें",
+      "वापस जोड़ो",
+      "वापस जोड़ेगा",
+      "वापस जोड़ेगी",
+      "वापस जोड़ेंगे",
+      "वापस जोड़ेंगी",
+      "वापस जोड़कर",
+      "वापस जोड़",
+      "वापस पहुँचना",
+      "वापस पहुँचने",
+      "वापस पहुँचता",
+      "वापस पहुँचती",
+      "वापस पहुँचते",
+      "वापस पहुँचा",
+      "वापस पहुँची",
+      "वापस पहुँचे",
+      "वापस पहुँचीं",
+      "वापस पहुँचें",
+      "वापस पहुँचो",
+      "वापस पहुँचेगा",
+      "वापस पहुँचेगी",
+      "वापस पहुँचेंगे",
+      "वापस पहुँचेंगी",
+      "वापस पहुँचकर",
+      "वापस पहुँच",
+      "वापस बुलाना",
+      "वापस बुलाने",
+      "वापस बुलाता",
+      "वापस बुलाती",
+      "वापस बुलाते",
+      "वापस बुलाया",
+      "वापस बुलाई",
+      "वापस बुलाए",
+      "वापस बुलाईं",
+      "वापस बुलाएँ",
+      "वापस बुलाओ",
+      "वापस बुलाएगा",
+      "वापस बुलाएगी",
+      "वापस बुलाएँगे",
+      "वापस बुलाएँगी",
+      "वापस बुलाकर",
+      "वापस बुला",
+      "वापस पाना",
+      "वापस पाने",
+      "वापस पाता",
+      "वापस पाती",
+      "वापस पाते",
+      "वापस पाया",
+      "वापस पाई",
+      "वापस पाए",
+      "वापस पाईं",
+      "वापस पाएँ",
+      "वापस पाओ",
+      "वापस पाएगा",
+      "वापस पाएगी",
+      "वापस पाएँगे",
+      "वापस पाएँगी",
+      "वापस पाकर",
+      "वापस पा",
+      "वापस लाना",
+      "वापस लाने",
+      "वापस लाता",
+      "वापस लाती",
+      "वापस लाते",
+      "वापस लाया",
+      "वापस लाई",
+      "वापस लाए",
+      "वापस लाईं",
+      "वापस लाएँ",
+      "वापस लाओ",
+      "वापस लाएगा",
+      "वापस लाएगी",
+      "वापस लाएँगे",
+      "वापस लाएँगी",
+      "वापस लाकर",
+      "वापस ला",
+      "वापस ख़रीद ली",
+      "वापस ख़रीद लिया",
+      "वापस ख़रीद लिए",
+      "वापस ख़रीद लें",
+      "वापस ख़रीद लेते",
+      "वापस ख़रीद लेता",
+      "वापस ख़रीद लेती",
+      "वापस ख़रीद लेना",
+      "वापस ख़रीद लेने",
+      "तरलता वापस लेना",
+      "तरलता वापस लेने",
+      "तरलता वापस लेता",
+      "तरलता वापस लेती",
+      "तरलता वापस लेते",
+      "तरलता वापस लिया",
+      "तरलता वापस ली",
+      "तरलता वापस लिए",
+      "तरलता वापस लीं",
+      "तरलता वापस लें",
+      "तरलता वापस लो",
+      "तरलता वापस लेगा",
+      "तरलता वापस लेगी",
+      "तरलता वापस लेंगे",
+      "तरलता वापस लेंगी",
+      "तरलता वापस लेकर",
+      "तरलता वापस ले",
+      "धन वापस ले जाना",
+      "धन वापस ले जाने",
+      "धन वापस ले जाता",
+      "धन वापस ले जाती",
+      "धन वापस ले जाते",
+      "धन वापस ले गया",
+      "धन वापस ले गई",
+      "धन वापस ले गए",
+      "धन वापस ले गईं",
+      "धन वापस ले जाएँ",
+      "धन वापस ले जाओ",
+      "धन वापस ले जाएगा",
+      "धन वापस ले जाएगी",
+      "धन वापस ले जाएँगे",
+      "धन वापस ले जाएँगी",
+      "धन वापस ले जाकर",
+      "धन वापस ले जा",
+      "पूँजी वापस ले जाना",
+      "पूँजी वापस ले जाने",
+      "पूँजी वापस ले जाता",
+      "पूँजी वापस ले जाती",
+      "पूँजी वापस ले जाते",
+      "पूँजी वापस ले गया",
+      "पूँजी वापस ले गई",
+      "पूँजी वापस ले गए",
+      "पूँजी वापस ले गईं",
+      "पूँजी वापस ले जाएँ",
+      "पूँजी वापस ले जाओ",
+      "पूँजी वापस ले जाएगा",
+      "पूँजी वापस ले जाएगी",
+      "पूँजी वापस ले जाएँगे",
+      "पूँजी वापस ले जाएँगी",
+      "पूँजी वापस ले जाकर",
+      "पूँजी वापस ले जा",
+      "वापस जाना",
+      "वापस जाने",
+      "वापस जाता",
+      "वापस जाती",
+      "वापस जाते",
+      "वापस गया",
+      "वापस गई",
+      "वापस गए",
+      "वापस गईं",
+      "वापस जाएँ",
+      "वापस जाओ",
+      "वापस जाएगा",
+      "वापस जाएगी",
+      "वापस जाएँगे",
+      "वापस जाएँगी",
+      "वापस जाकर",
+      "वापस जा",
+      "वापस देना",
+      "वापस देने",
+      "वापस देता",
+      "वापस देती",
+      "वापस देते",
+      "वापस दिया",
+      "वापस दी",
+      "वापस दिए",
+      "वापस दीं",
+      "वापस दें",
+      "वापस दो",
+      "वापस देगा",
+      "वापस देगी",
+      "वापस देंगे",
+      "वापस देंगी",
+      "वापस देकर",
+      "वापस दे",
+      "वापस करना",
+      "वापस करने",
+      "वापस करता",
+      "वापस करती",
+      "वापस करते",
+      "वापस किया",
+      "वापस की",
+      "वापस किए",
+      "वापस कीं",
+      "वापस करें",
+      "वापस करो",
+      "वापस करेगा",
+      "वापस करेगी",
+      "वापस करेंगे",
+      "वापस करेंगी",
+      "वापस करके",
+      "वापस कर",
+      "वापस लेना",
+      "वापस लेने",
+      "वापस लेता",
+      "वापस लेती",
+      "वापस लेते",
+      "वापस लिया",
+      "वापस ली",
+      "वापस लिए",
+      "वापस लीं",
+      "वापस लें",
+      "वापस लो",
+      "वापस लेगा",
+      "वापस लेगी",
+      "वापस लेंगे",
+      "वापस लेंगी",
+      "वापस लेकर",
+      "वापस ले",
+      "वापस मिलना",
+      "वापस मिलने",
+      "वापस मिलता",
+      "वापस मिलती",
+      "वापस मिलते",
+      "वापस मिला",
+      "वापस मिली",
+      "वापस मिले",
+      "वापस मिलीं",
+      "वापस मिलें",
+      "वापस मिलो",
+      "वापस मिलेगा",
+      "वापस मिलेगी",
+      "वापस मिलेंगे",
+      "वापस मिलेंगी",
+      "वापस मिलकर",
+      "वापस मिल",
+      "वापस ख़रीदना",
+      "वापस ख़रीदने",
+      "वापस ख़रीदता",
+      "वापस ख़रीदती",
+      "वापस ख़रीदते",
+      "वापस ख़रीदा",
+      "वापस ख़रीदी",
+      "वापस ख़रीदे",
+      "वापस ख़रीदीं",
+      "वापस ख़रीदें",
+      "वापस ख़रीदो",
+      "वापस ख़रीदेगा",
+      "वापस ख़रीदेगी",
+      "वापस ख़रीदेंगे",
+      "वापस ख़रीदेंगी",
+      "वापस ख़रीदकर"
+     ]
+    },
+    "pos": "adverb",
+    "replace": [
+     [
+      "वापस",
+      "पुनः"
+     ]
+    ],
+    "alternatives": [
+     "फिर से"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "आँकड़ा वापस औसत की ओर मुड़ा।"
+    ],
+    "counterexamples": [
+     "वह शाम को घर वापस आता है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापस.16",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस जाना",
+      "लौट जाना"
+     ],
+     [
+      "वापस जाने",
+      "लौट जाने"
+     ],
+     [
+      "वापस जाता",
+      "लौट जाता"
+     ],
+     [
+      "वापस जाती",
+      "लौट जाती"
+     ],
+     [
+      "वापस जाते",
+      "लौट जाते"
+     ],
+     [
+      "वापस गया",
+      "लौट गया"
+     ],
+     [
+      "वापस गई",
+      "लौट गई"
+     ],
+     [
+      "वापस गए",
+      "लौट गए"
+     ],
+     [
+      "वापस गईं",
+      "लौट गईं"
+     ],
+     [
+      "वापस जाएँ",
+      "लौट जाएँ"
+     ],
+     [
+      "वापस जाओ",
+      "लौट जाओ"
+     ],
+     [
+      "वापस जाएगा",
+      "लौट जाएगा"
+     ],
+     [
+      "वापस जाएगी",
+      "लौट जाएगी"
+     ],
+     [
+      "वापस जाएँगे",
+      "लौट जाएँगे"
+     ],
+     [
+      "वापस जाएँगी",
+      "लौट जाएँगी"
+     ],
+     [
+      "वापस जाकर",
+      "लौट जाकर"
+     ],
+     [
+      "वापस जा",
+      "लौट जा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "वह गाँव वापस जाता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.17",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस देना",
+      "लौटाना"
+     ],
+     [
+      "वापस देने",
+      "लौटाने"
+     ],
+     [
+      "वापस देता",
+      "लौटाता"
+     ],
+     [
+      "वापस देती",
+      "लौटाती"
+     ],
+     [
+      "वापस देते",
+      "लौटाते"
+     ],
+     [
+      "वापस दिया",
+      "लौटाया"
+     ],
+     [
+      "वापस दी",
+      "लौटाई"
+     ],
+     [
+      "वापस दिए",
+      "लौटाए"
+     ],
+     [
+      "वापस दीं",
+      "लौटाईं"
+     ],
+     [
+      "वापस दें",
+      "लौटाएँ"
+     ],
+     [
+      "वापस दो",
+      "लौटाओ"
+     ],
+     [
+      "वापस देगा",
+      "लौटाएगा"
+     ],
+     [
+      "वापस देगी",
+      "लौटाएगी"
+     ],
+     [
+      "वापस देंगे",
+      "लौटाएँगे"
+     ],
+     [
+      "वापस देंगी",
+      "लौटाएँगी"
+     ],
+     [
+      "वापस देकर",
+      "लौटाकर"
+     ],
+     [
+      "वापस दे",
+      "लौटा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "उधार वापस देना होगा।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.18",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस करना",
+      "लौटाना"
+     ],
+     [
+      "वापस करने",
+      "लौटाने"
+     ],
+     [
+      "वापस करता",
+      "लौटाता"
+     ],
+     [
+      "वापस करती",
+      "लौटाती"
+     ],
+     [
+      "वापस करते",
+      "लौटाते"
+     ],
+     [
+      "वापस किया",
+      "लौटाया"
+     ],
+     [
+      "वापस की",
+      "लौटाई"
+     ],
+     [
+      "वापस किए",
+      "लौटाए"
+     ],
+     [
+      "वापस कीं",
+      "लौटाईं"
+     ],
+     [
+      "वापस करें",
+      "लौटाएँ"
+     ],
+     [
+      "वापस करो",
+      "लौटाओ"
+     ],
+     [
+      "वापस करेगा",
+      "लौटाएगा"
+     ],
+     [
+      "वापस करेगी",
+      "लौटाएगी"
+     ],
+     [
+      "वापस करेंगे",
+      "लौटाएँगे"
+     ],
+     [
+      "वापस करेंगी",
+      "लौटाएँगी"
+     ],
+     [
+      "वापस करके",
+      "लौटाकर"
+     ],
+     [
+      "वापस कर",
+      "लौटा"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "बैंक शुल्क वापस करता है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.19",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ],
+     "not_within": [
+      "तरलता वापस लेना",
+      "तरलता वापस लेने",
+      "तरलता वापस लेता",
+      "तरलता वापस लेती",
+      "तरलता वापस लेते",
+      "तरलता वापस लिया",
+      "तरलता वापस ली",
+      "तरलता वापस लिए",
+      "तरलता वापस लीं",
+      "तरलता वापस लें",
+      "तरलता वापस लो",
+      "तरलता वापस लेगा",
+      "तरलता वापस लेगी",
+      "तरलता वापस लेंगे",
+      "तरलता वापस लेंगी",
+      "तरलता वापस लेकर",
+      "तरलता वापस ले",
+      "धन वापस ले जाना",
+      "धन वापस ले जाने",
+      "धन वापस ले जाता",
+      "धन वापस ले जाती",
+      "धन वापस ले जाते",
+      "धन वापस ले गया",
+      "धन वापस ले गई",
+      "धन वापस ले गए",
+      "धन वापस ले गईं",
+      "धन वापस ले जाएँ",
+      "धन वापस ले जाओ",
+      "धन वापस ले जाएगा",
+      "धन वापस ले जाएगी",
+      "धन वापस ले जाएँगे",
+      "धन वापस ले जाएँगी",
+      "धन वापस ले जाकर",
+      "धन वापस ले जा",
+      "पूँजी वापस ले जाना",
+      "पूँजी वापस ले जाने",
+      "पूँजी वापस ले जाता",
+      "पूँजी वापस ले जाती",
+      "पूँजी वापस ले जाते",
+      "पूँजी वापस ले गया",
+      "पूँजी वापस ले गई",
+      "पूँजी वापस ले गए",
+      "पूँजी वापस ले गईं",
+      "पूँजी वापस ले जाएँ",
+      "पूँजी वापस ले जाओ",
+      "पूँजी वापस ले जाएगा",
+      "पूँजी वापस ले जाएगी",
+      "पूँजी वापस ले जाएँगे",
+      "पूँजी वापस ले जाएँगी",
+      "पूँजी वापस ले जाकर",
+      "पूँजी वापस ले जा"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस लेना",
+      "लौटा लेना"
+     ],
+     [
+      "वापस लेने",
+      "लौटा लेने"
+     ],
+     [
+      "वापस लेता",
+      "लौटा लेता"
+     ],
+     [
+      "वापस लेती",
+      "लौटा लेती"
+     ],
+     [
+      "वापस लेते",
+      "लौटा लेते"
+     ],
+     [
+      "वापस लिया",
+      "लौटा लिया"
+     ],
+     [
+      "वापस ली",
+      "लौटा ली"
+     ],
+     [
+      "वापस लिए",
+      "लौटा लिए"
+     ],
+     [
+      "वापस लीं",
+      "लौटा लीं"
+     ],
+     [
+      "वापस लें",
+      "लौटा लें"
+     ],
+     [
+      "वापस लो",
+      "लौटा लो"
+     ],
+     [
+      "वापस लेगा",
+      "लौटा लेगा"
+     ],
+     [
+      "वापस लेगी",
+      "लौटा लेगी"
+     ],
+     [
+      "वापस लेंगे",
+      "लौटा लेंगे"
+     ],
+     [
+      "वापस लेंगी",
+      "लौटा लेंगी"
+     ],
+     [
+      "वापस लेकर",
+      "लौटा लेकर"
+     ],
+     [
+      "वापस ले",
+      "लौटा ले"
+     ]
+    ],
+    "alternatives": [
+     "प्रत्याहरित करना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "सरकार ने नियम वापस लेना माना।"
+    ],
+    "counterexamples": [
+     "वह शाम को घर वापस आता है।"
+    ],
+    "needs_review": true
+   },
+   {
+    "id": "वापस.20",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस मिलना",
+      "पुनः मिलना"
+     ],
+     [
+      "वापस मिलने",
+      "पुनः मिलने"
+     ],
+     [
+      "वापस मिलता",
+      "पुनः मिलता"
+     ],
+     [
+      "वापस मिलती",
+      "पुनः मिलती"
+     ],
+     [
+      "वापस मिलते",
+      "पुनः मिलते"
+     ],
+     [
+      "वापस मिला",
+      "पुनः मिला"
+     ],
+     [
+      "वापस मिली",
+      "पुनः मिली"
+     ],
+     [
+      "वापस मिले",
+      "पुनः मिले"
+     ],
+     [
+      "वापस मिलीं",
+      "पुनः मिलीं"
+     ],
+     [
+      "वापस मिलें",
+      "पुनः मिलें"
+     ],
+     [
+      "वापस मिलो",
+      "पुनः मिलो"
+     ],
+     [
+      "वापस मिलेगा",
+      "पुनः मिलेगा"
+     ],
+     [
+      "वापस मिलेगी",
+      "पुनः मिलेगी"
+     ],
+     [
+      "वापस मिलेंगे",
+      "पुनः मिलेंगे"
+     ],
+     [
+      "वापस मिलेंगी",
+      "पुनः मिलेंगी"
+     ],
+     [
+      "वापस मिलकर",
+      "पुनः मिलकर"
+     ],
+     [
+      "वापस मिल",
+      "पुनः मिल"
+     ]
+    ],
+    "alternatives": [
+     "प्रतिदान मिलना"
+    ],
+    "agreement_check": false,
+    "examples": [
+     "पूरी राशि वापस मिलेगी।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   },
+   {
+    "id": "वापस.21",
+    "when": {
+     "allow_gap_tokens": [
+      "ही",
+      "भी",
+      "नहीं",
+      "तो"
+     ]
+    },
+    "pos": "verb",
+    "replace": [
+     [
+      "वापस ख़रीदना",
+      "पुनः क्रय करना"
+     ],
+     [
+      "वापस ख़रीदने",
+      "पुनः क्रय करने"
+     ],
+     [
+      "वापस ख़रीदता",
+      "पुनः क्रय करता"
+     ],
+     [
+      "वापस ख़रीदती",
+      "पुनः क्रय करती"
+     ],
+     [
+      "वापस ख़रीदते",
+      "पुनः क्रय करते"
+     ],
+     [
+      "वापस ख़रीदा",
+      "पुनः क्रय किया"
+     ],
+     [
+      "वापस ख़रीदी",
+      "पुनः क्रय की"
+     ],
+     [
+      "वापस ख़रीदे",
+      "पुनः क्रय किए"
+     ],
+     [
+      "वापस ख़रीदीं",
+      "पुनः क्रय कीं"
+     ],
+     [
+      "वापस ख़रीदें",
+      "पुनः क्रय करें"
+     ],
+     [
+      "वापस ख़रीदो",
+      "पुनः क्रय करो"
+     ],
+     [
+      "वापस ख़रीदेगा",
+      "पुनः क्रय करेगा"
+     ],
+     [
+      "वापस ख़रीदेगी",
+      "पुनः क्रय करेगी"
+     ],
+     [
+      "वापस ख़रीदेंगे",
+      "पुनः क्रय करेंगे"
+     ],
+     [
+      "वापस ख़रीदेंगी",
+      "पुनः क्रय करेंगी"
+     ],
+     [
+      "वापस ख़रीदकर",
+      "पुनः क्रय करके"
+     ]
+    ],
+    "alternatives": [],
+    "agreement_check": false,
+    "examples": [
+     "कंपनी अपने अंश वापस ख़रीदती है।"
+    ],
+    "counterexamples": [],
+    "counterexample_needed": true,
+    "needs_review": true
+   }
+  ],
+  "variants": [],
+  "provenance": {
+   "source": "drafted under EDITORIAL_POLICY.md, not yet human-reviewed",
+   "license": "MIT; internally written text",
+   "etymology_verified": true,
+   "date": "2026-12-22"
+  }
+ }
+]

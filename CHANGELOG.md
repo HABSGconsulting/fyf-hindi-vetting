@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.10.0
+- Context engine (`hindi_vetting/engine.py`) with 550 approved Wave A words in `hindi_vetting/lexicon/`. Lexicon
+  findings are warnings only and never fail a run; a word the register reports is left to the register.
+- `--no-lexicon` runs the register alone. `--lexicon DIR` tries another lexicon. `--validate-register` also checks it.
+- `scripts/lexicon/promote.py` promotes only entries approved in `staging/approvals.tsv`.
+- Register cleanup, so suggestions use no Urdu, Persian or borrowed words: `Fixed Deposit`, `Recurring Deposit`,
+  `बिल्कुल`, `चश्मा`, `रोज़मर्रा`, `तब्दील`, `अक़लमंदी`, `कदर`, `कैद`, `फुर्सत`, `बदतर`, `ख़ामी`, `बावजूद`,
+  `संज्ञानात्मक`, `विवेकपूर्ण` have new suggestions.
+- Register rules removed: `कमीज़` (suggested `शर्ट`), `प्रवृत्ति` and `पूर्णतः` (both are pure Hindi).
+- `गैर-बैंकिंग` is allowed as written; its warning is gone.
+
 ## 1.9.0
 - Add context-aware tiered replacement and preserve rules, selective nukta matching, and register integrity validation.
 - Keep learner-generated pending words in their existing warning-only format while supporting structured draft rules.

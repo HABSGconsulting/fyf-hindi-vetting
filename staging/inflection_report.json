@@ -1,0 +1,428 @@
+[
+ {
+  "batch": "batch_001c_keep_as_is_and_mixed.json",
+  "lemma": "हिस्सेदारी",
+  "sense": "हिस्सेदारी.1",
+  "reason": "gender unknown: सहभागिता"
+ },
+ {
+  "batch": "batch_012.json",
+  "lemma": "मज़बूती",
+  "sense": "मज़बूती.1",
+  "reason": "gender unknown: मज़बूती"
+ },
+ {
+  "batch": "batch_012.json",
+  "lemma": "लम्हा",
+  "sense": "लम्हा.1",
+  "reason": "gender unknown: लम्हा"
+ },
+ {
+  "batch": "batch_013.json",
+  "lemma": "क़यास",
+  "sense": "क़यास.1",
+  "reason": "gender unknown: क़यास"
+ },
+ {
+  "batch": "batch_013.json",
+  "lemma": "रिश्तेदार",
+  "sense": "रिश्तेदार.1",
+  "reason": "gender unknown: संबंधी"
+ },
+ {
+  "batch": "batch_015.json",
+  "lemma": "चीज़",
+  "sense": "चीज़.1",
+  "reason": "gender unknown: चीज़"
+ },
+ {
+  "batch": "batch_015.json",
+  "lemma": "चश्मदीद",
+  "sense": "चश्मदीद.1",
+  "reason": "gender unknown: चश्मदीद"
+ },
+ {
+  "batch": "batch_015.json",
+  "lemma": "फ़ौज",
+  "sense": "फ़ौज.1",
+  "reason": "gender unknown: सेना"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "मसौदा",
+  "sense": "मसौदा.1",
+  "reason": "gender unknown: मसौदा"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "कारखाना",
+  "sense": "कारखाना.1",
+  "reason": "gender unknown: उद्योगशाला"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "मरीज",
+  "sense": "मरीज.1",
+  "reason": "gender unknown: मरीज, रोगी"
+ },
+ {
+  "batch": "batch_016.json",
+  "lemma": "शाम",
+  "sense": "शाम.1",
+  "reason": "gender unknown: शाम"
+ },
+ {
+  "batch": "batch_017.json",
+  "lemma": "खात्मा",
+  "sense": "खात्मा.1",
+  "reason": "gender unknown: खात्मा"
+ },
+ {
+  "batch": "batch_017.json",
+  "lemma": "सरोकार",
+  "sense": "सरोकार.1",
+  "reason": "gender unknown: सरोकार"
+ },
+ {
+  "batch": "batch_017.json",
+  "lemma": "अलामत",
+  "sense": "अलामत.1",
+  "reason": "gender unknown: अलामत"
+ },
+ {
+  "batch": "batch_english_bracketed.json",
+  "lemma": "बॉन्ड",
+  "sense": "बॉन्ड.1",
+  "reason": "gender unknown: बंधपत्र (Bond)"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "lemma": "पॉज़",
+  "sense": "पॉज़.1",
+  "reason": "gender unknown: पॉज़"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "lemma": "ऑक्सीजन",
+  "sense": "ऑक्सीजन.1",
+  "reason": "gender unknown: ऑक्सीजन"
+ },
+ {
+  "batch": "batch_english_bracketed_02.json",
+  "lemma": "सर्जरी",
+  "sense": "सर्जरी.1",
+  "reason": "gender unknown: सर्जरी"
+ },
+ {
+  "batch": "batch_english_domain_01.json",
+  "lemma": "डिलीवरी",
+  "sense": "डिलीवरी.1",
+  "reason": "gender unknown: परिदान (Delivery)"
+ },
+ {
+  "batch": "batch_rulings_03.json",
+  "lemma": "बंदूक़",
+  "sense": "बंदूक़.1",
+  "reason": "gender unknown: बंदूक़"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "ज़मींदार",
+  "sense": "ज़मींदार.1",
+  "reason": "gender unknown: ज़मींदार, भूस्वामी"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "किफ़ायत",
+  "sense": "किफ़ायत.1",
+  "reason": "gender unknown: मितव्यय"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "मुद्दई",
+  "sense": "मुद्दई.1",
+  "reason": "gender unknown: वादी"
+ },
+ {
+  "batch": "batch_wave2_001.json",
+  "lemma": "बकायेदार",
+  "sense": "बकायेदार.1",
+  "reason": "gender unknown: बकायेदार, चूककर्ता"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "बेईमानी",
+  "sense": "बेईमानी.1",
+  "reason": "gender unknown: कपट"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "हमसफ़र",
+  "sense": "हमसफ़र.1",
+  "reason": "gender unknown: सहयात्री"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "किरदार",
+  "sense": "किरदार.1",
+  "reason": "gender unknown: किरदार"
+ },
+ {
+  "batch": "batch_wave2_002.json",
+  "lemma": "दस्तक",
+  "sense": "दस्तक.1",
+  "reason": "gender unknown: खटखटाहट"
+ },
+ {
+  "batch": "batch_wave2_003.json",
+  "lemma": "मोर्चा",
+  "sense": "मोर्चा.1",
+  "reason": "gender unknown: अग्रभाग"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "किरायेदार",
+  "sense": "किरायेदार.1",
+  "reason": "gender unknown: भाटकधारी"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "मुल्ज़िम",
+  "sense": "मुल्ज़िम.1",
+  "reason": "gender unknown: मुल्ज़िम"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "पैरवी",
+  "sense": "पैरवी.1",
+  "reason": "gender unknown: पैरवी"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "महसूल",
+  "sense": "महसूल.1",
+  "reason": "gender unknown: महसूल"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "देनदार",
+  "sense": "देनदार.1",
+  "reason": "gender unknown: देनदार"
+ },
+ {
+  "batch": "batch_wave2_004.json",
+  "lemma": "लेनदार",
+  "sense": "लेनदार.1",
+  "reason": "gender unknown: लेनदार"
+ },
+ {
+  "batch": "batch_wave2_008.json",
+  "lemma": "दंगा",
+  "sense": "दंगा.1",
+  "reason": "gender unknown: उपद्रव"
+ },
+ {
+  "batch": "batch_wave2_008.json",
+  "lemma": "गिरफ़्तारी",
+  "sense": "गिरफ़्तारी.1",
+  "reason": "gender unknown: बंदीकरण"
+ },
+ {
+  "batch": "batch_wave2_008.json",
+  "lemma": "जासूस",
+  "sense": "जासूस.1",
+  "reason": "gender unknown: गुप्तचर"
+ },
+ {
+  "batch": "batch_wave2_009.json",
+  "lemma": "तकरार",
+  "sense": "तकरार.1",
+  "reason": "gender unknown: कहा-सुनी"
+ },
+ {
+  "batch": "batch_wave2_011.json",
+  "lemma": "शरारत",
+  "sense": "शरारत.1",
+  "reason": "gender unknown: नटखटपन"
+ },
+ {
+  "batch": "batch_wave2_011.json",
+  "lemma": "शराफ़त",
+  "sense": "शराफ़त.1",
+  "reason": "gender unknown: भलमनसी"
+ },
+ {
+  "batch": "batch_wave2_011.json",
+  "lemma": "जुदाई",
+  "sense": "जुदाई.1",
+  "reason": "gender unknown: विरह"
+ },
+ {
+  "batch": "batch_wave2_012.json",
+  "lemma": "अलविदा",
+  "sense": "अलविदा.1",
+  "reason": "gender unknown: विदाई"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "दहलीज़",
+  "sense": "दहलीज़.1",
+  "reason": "gender unknown: देहरी"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "पहरा",
+  "sense": "पहरा.1",
+  "reason": "gender unknown: चौकसी"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "मुंशी",
+  "sense": "मुंशी.1",
+  "reason": "gender unknown: लिपिक"
+ },
+ {
+  "batch": "batch_wave2_013.json",
+  "lemma": "रंज",
+  "sense": "रंज.1",
+  "reason": "gender unknown: दुख"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "गर्दिश",
+  "sense": "गर्दिश.1",
+  "reason": "gender unknown: दुर्दिन"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "तौबा",
+  "sense": "तौबा.1",
+  "reason": "gender unknown: पश्चाताप"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "ताज़गी",
+  "sense": "ताज़गी.1",
+  "reason": "gender unknown: स्फूर्ति"
+ },
+ {
+  "batch": "batch_wave2_014.json",
+  "lemma": "वाक़िया",
+  "sense": "वाक़िया.1",
+  "reason": "gender unknown: वाक़िया"
+ },
+ {
+  "batch": "batch_wave2_015.json",
+  "lemma": "जंग",
+  "sense": "जंग.1",
+  "reason": "gender unknown: जंग"
+ },
+ {
+  "batch": "batch_wave2_015.json",
+  "lemma": "शह",
+  "sense": "शह.1",
+  "reason": "gender unknown: शह"
+ },
+ {
+  "batch": "batch_wave2_015.json",
+  "lemma": "दरवान",
+  "sense": "दरवान.1",
+  "reason": "gender unknown: द्वारपाल"
+ },
+ {
+  "batch": "batch_wave2_016.json",
+  "lemma": "गंद",
+  "sense": "गंद.1",
+  "reason": "gender unknown: कूड़ा-करकट"
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "lemma": "अदा",
+  "sense": "अदा.1",
+  "reason": "gender unknown: भंगिमा"
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "lemma": "शराकत",
+  "sense": "शराकत.1",
+  "reason": "gender unknown: सहभागिता"
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "lemma": "वसीक़ा",
+  "sense": "वसीक़ा.1",
+  "reason": "gender unknown: विलेख"
+ },
+ {
+  "batch": "batch_wave2_017.json",
+  "lemma": "क़ब्ज़",
+  "sense": "क़ब्ज़.1",
+  "reason": "gender unknown: मलावरोध (Constipation)"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "इख़लास",
+  "sense": "इख़लास.1",
+  "reason": "gender unknown: निष्कपटता"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "ख़ुराफ़ात",
+  "sense": "ख़ुराफ़ात.1",
+  "reason": "gender unknown: उपद्रव"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "नख़रा",
+  "sense": "नख़रा.1",
+  "reason": "gender unknown: चोंचला"
+ },
+ {
+  "batch": "batch_wave2_018.json",
+  "lemma": "मसख़रा",
+  "sense": "मसख़रा.1",
+  "reason": "gender unknown: विदूषक"
+ },
+ {
+  "batch": "batch_wave2_019.json",
+  "lemma": "सिफ़ारिश",
+  "sense": "सिफ़ारिश.1",
+  "reason": "gender unknown: अनुशंसा"
+ },
+ {
+  "batch": "batch_wave2_020.json",
+  "lemma": "औलाद",
+  "sense": "औलाद.1",
+  "reason": "gender unknown: संतान"
+ },
+ {
+  "batch": "batch_wave2_021.json",
+  "lemma": "कशमकश",
+  "sense": "कशमकश.1",
+  "reason": "gender unknown: उधेड़बुन"
+ },
+ {
+  "batch": "batch_wave2_021.json",
+  "lemma": "तकल्लुफ़",
+  "sense": "तकल्लुफ़.1",
+  "reason": "gender unknown: औपचारिकता"
+ },
+ {
+  "batch": "batch_wave2_021.json",
+  "lemma": "ज़मीर",
+  "sense": "ज़मीर.1",
+  "reason": "gender unknown: अंतरात्मा"
+ },
+ {
+  "batch": "batch_wave2_022.json",
+  "lemma": "आलिम",
+  "sense": "आलिम.1",
+  "reason": "gender unknown: आलिम"
+ },
+ {
+  "batch": "batch_wave2_022.json",
+  "lemma": "तालिब",
+  "sense": "तालिब.1",
+  "reason": "gender unknown: जिज्ञासु"
+ }
+]
