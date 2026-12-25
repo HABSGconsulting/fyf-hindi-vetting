@@ -1,0 +1,202 @@
+[
+ {
+  "id": "saal",
+  "lemma": "साल",
+  "paradigm": "m",
+  "status": "approved",
+  "level": "error",
+  "senses": [
+   {
+    "meaning": "year",
+    "to": [
+     {
+      "lemma": "वर्ष",
+      "paradigm": "m"
+     }
+    ]
+   }
+  ],
+  "protect": [
+   "साल का पेड़"
+  ]
+ },
+ {
+  "id": "vada",
+  "lemma": "वादा",
+  "paradigm": "m_aa",
+  "status": "approved",
+  "level": "error",
+  "senses": [
+   {
+    "meaning": "promise",
+    "to": [
+     {
+      "lemma": "वचन",
+      "paradigm": "m"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "galti",
+  "lemma": "ग़लती",
+  "paradigm": "f_ii",
+  "status": "approved",
+  "level": "error",
+  "senses": [
+   {
+    "meaning": "mistake",
+    "to": [
+     {
+      "lemma": "भूल",
+      "paradigm": "f"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "intezar",
+  "lemma": "इंतज़ार",
+  "paradigm": "m",
+  "status": "approved",
+  "level": "error",
+  "senses": [
+   {
+    "meaning": "waiting",
+    "to": [
+     {
+      "lemma": "प्रतीक्षा",
+      "paradigm": "f_aa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "chand",
+  "lemma": "चाँद",
+  "paradigm": "m",
+  "status": "approved",
+  "level": "info",
+  "senses": [
+   {
+    "meaning": "moon",
+    "to": [
+     {
+      "lemma": "चंद्रमा",
+      "paradigm": "m_aa"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "jama",
+  "lemma": "जामा",
+  "paradigm": "m_aa",
+  "status": "approved",
+  "level": "warning",
+  "senses": [
+   {
+    "meaning": "garment",
+    "to": [
+     {
+      "lemma": "आवरण",
+      "paradigm": "m"
+     }
+    ]
+   }
+  ],
+  "protect": [
+   "जामा मस्जिद"
+  ]
+ },
+ {
+  "id": "zamanat",
+  "lemma": "ज़मानत",
+  "paradigm": "f",
+  "status": "approved",
+  "level": "warning",
+  "senses": [
+   {
+    "meaning": "pledged money or property",
+    "to": [
+     {
+      "lemma": "प्रतिभूति",
+      "paradigm": "f"
+     }
+    ],
+    "cues": [
+     "राशि",
+     "रुपये",
+     "ऋण"
+    ]
+   },
+   {
+    "meaning": "bail bond",
+    "to": [
+     {
+      "lemma": "बंधपत्र",
+      "paradigm": "m"
+     }
+    ],
+    "cues": [
+     "न्यायालय",
+     "अदालत",
+     "अभियुक्त"
+    ]
+   },
+   {
+    "meaning": "spoken assurance",
+    "to": [
+     {
+      "lemma": "आश्वासन",
+      "paradigm": "m"
+     }
+    ],
+    "cues": [
+     "बात",
+     "क्या"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "ilaj",
+  "lemma": "इलाज",
+  "paradigm": "m",
+  "status": "approved",
+  "level": "warning",
+  "senses": [
+   {
+    "meaning": "medical treatment",
+    "to": [
+     {
+      "lemma": "उपचार",
+      "paradigm": "m"
+     }
+    ],
+    "cues": [
+     "रोग",
+     "रोगी",
+     "घाव",
+     "अस्पताल"
+    ]
+   },
+   {
+    "meaning": "remedy for a problem",
+    "to": [
+     {
+      "lemma": "निवारण",
+      "paradigm": "m"
+     }
+    ],
+    "cues": [
+     "समस्या"
+    ]
+   }
+  ]
+ }
+]
