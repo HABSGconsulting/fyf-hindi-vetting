@@ -100,14 +100,14 @@ def main(argv=None):
         print(f"Wrote {args.export_legacy}")
         return
     local = Path(args.local_config or LOCAL_NAME)
-    levels, keep, notes = {}, (), []
+    levels, keep, notes, fields = {}, (), [], ()
     try:
         if args.local_config or local.is_file():
-            levels, keep, notes = load_local(local, data, profile)
+            levels, keep, notes, fields = load_local(local, data, profile)
     except ConfigError as error:
         print(*(f"ERROR: {line}" for line in str(error).splitlines()), sep="\n", file=sys.stderr)
         sys.exit(2)
-    checker = Checker(data, profile, levels, keep)
+    checker = Checker(data, profile, levels, keep, fields)
     # Overrides are never silent. They go to stderr, so that --json output stays clean.
     for note in notes:
         print(f"LOCAL OVERRIDE: {note}", file=sys.stderr)

@@ -384,6 +384,18 @@ class CommandLine(unittest.TestCase):
             self.assertEqual(code, 2, local)
             self.assertIn(message, err)
 
+    def test_extra_front_matter_fields(self):
+        Path(self.page).write_text("---\nhero_text: हर साल\nslug: साल\n---\nठीक", encoding="utf-8")
+        self.assertEqual(run("--json", self.page)[1].count('"found"'), 0)
+        code, out, err = run("--json", self.page, local={"extra_front_matter_fields": ["Hero_Text"]})
+        findings = next(iter(json.loads(out)["files"].values()))
+        self.assertEqual((code, [(f["line"], f["found"]) for f in findings]), (0, [(2, "साल")]))
+        self.assertIn("front matter: 'Hero_Text' is read too", err)
+        for bad in ("hero", [1], [""], ["  "], {"a": 1}, None):
+            code, _, err = run(self.page, local={"extra_front_matter_fields": bad})
+            self.assertEqual(code, 2, bad)
+            self.assertIn("must be a list of non-empty strings", err)
+
     def test_error_to_warning(self):
         """Lowering an approved error is allowed; the exit status follows it."""
         from hindi_vetting.v2.config import load_local
@@ -391,7 +403,7 @@ class CommandLine(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             path = Path(folder) / "l.json"
             path.write_text('{"levels": {"kitab": "warn"}}', encoding="utf-8")
-            levels, keep, notes = load_local(path, data, PURE)
+            levels, keep, notes, _ = load_local(path, data, PURE)
         self.assertEqual(notes, ["किताब (kitab): error -> warning"])
         self.assertEqual(Checker(data, PURE).check("किताब")[0]["level"], "error")
         self.assertEqual(Checker(data, PURE, levels, keep).check("किताब")[0]["level"], "warning")

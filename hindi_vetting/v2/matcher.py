@@ -95,8 +95,9 @@ def _state(sense, keys, start, end, gaps):
 class Checker:
     """Entries, targets and names compiled under one profile. `local` holds a repository's own settings."""
 
-    def __init__(self, data, profile, levels=None, keep=()):
+    def __init__(self, data, profile, levels=None, keep=(), front_fields=()):
         self.data, self.profile = data, profile
+        self.front_fields = tuple(front_fields)
         keep_loose, self.kept = {words(w): w for w in keep}, {}
         self.decisions = {}
         self._index, self._compiled, self._lemmas = {}, {}, {}
@@ -187,8 +188,8 @@ class Checker:
 
     def check(self, text, format="markdown"):
         """Findings in document order."""
-        document = read(text, format)
-        findings, introduced, run = [], set(), []
+        document = read(text, format, self.front_fields)
+        findings, introduced, run, in_body = [], set(), [], False
         for token in (*document.tokens, None):
             if run and (token is None or not token.joined):
                 keys, accepted = self._run(run, document.waivers)
@@ -196,6 +197,10 @@ class Checker:
                     # English inside brackets explains the Hindi before it.
                     if run[candidate.start].bracketed and run[candidate.start].text.isascii():
                         continue
+                    # The body introduces its English terms afresh: a title or description is not the article.
+                    if not in_body and run[candidate.start].start >= document.body:
+                        introduced.clear()
+                        in_body = True
                     findings.append(self._finding(document, run, keys, candidate, introduced))
                 run = []
             if token:
@@ -226,7 +231,8 @@ class Checker:
                 if gloss:
                     gloss_rules.append(gloss["rule"])
                     shown = f"({gloss['text']})"
-                    if (lemma, shown) not in introduced and shown not in document.text[:end + len(shown) + 2]:
+                    since = document.body if start >= document.body else 0
+                    if (lemma, shown) not in introduced and shown not in document.text[since:end + len(shown) + 2]:
                         form += " " + shown
                     introduced.add((lemma, shown))
                 options.append(form)

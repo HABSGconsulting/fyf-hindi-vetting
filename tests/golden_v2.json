@@ -1736,6 +1736,42 @@
           "text": "चांद"
         }
       ]
+    },
+    {
+      "id": "gloss-front-matter-does-not-consume-body",
+      "area": "Glosses",
+      "text": "---\ndescription: फंड चुनें\n---\nहर फंड अलग है।",
+      "must_flag": [
+        {
+          "text": "फंड",
+          "nth": 1,
+          "suggestion": "निधि (Fund)"
+        },
+        {
+          "text": "फंड",
+          "nth": 2,
+          "suggestion": "निधि (Fund)"
+        }
+      ],
+      "must_not_flag": []
+    },
+    {
+      "id": "gloss-front-matter-then-body-once",
+      "area": "Glosses",
+      "text": "---\ntitle: फंड (Fund)\n---\nफंड देखें। फंड चुनें।",
+      "must_flag": [
+        {
+          "text": "फंड",
+          "nth": 2,
+          "suggestion": "निधि (Fund)"
+        },
+        {
+          "text": "फंड",
+          "nth": 3,
+          "suggestion": "निधि"
+        }
+      ],
+      "must_not_flag": []
     }
   ]
 }

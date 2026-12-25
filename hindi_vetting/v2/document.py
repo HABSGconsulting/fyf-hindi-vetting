@@ -19,7 +19,7 @@ COMMENT = re.compile(r"<!--.*?-->", re.S)
 WAIVER = re.compile(r"<!--\s*hindi-ok:(.*?)-->", re.S)
 NEWLINE = re.compile(r"\r\n|\r|\n")
 Token = namedtuple("Token", "text start end line joined bracketed")
-Document = namedtuple("Document", "tokens waivers text line_starts")
+Document = namedtuple("Document", "tokens waivers text line_starts body")  # body: where front matter ends
 
 
 class Buffer:
@@ -76,15 +76,18 @@ FRONT_KEY = {
 FRONT_FIELDS = frozenset(("title", "description", "subtitle", "summary", "linktitle"))
 
 
-def _front_matter(buffer):
-    """(raw block or None, its readable values, the rest). Only a closed block that looks like metadata counts."""
+def _front_matter(buffer, fields=FRONT_FIELDS):
+    """(raw block or None, its readable values, the rest, where the rest starts in the source).
+
+    Only a closed block that looks like metadata counts.
+    """
     for fence, pattern in FRONT.items():
         match = pattern.match(buffer.text)
         if match and FRONT_KEY[fence].match(match.group(1)):
             block = buffer.slice(*match.span(1))
-            values = (_yaml if fence == "---" else _toml)(block, FRONT_FIELDS)
-            return block, values, buffer.slice(match.end(), len(buffer.text))
-    return None, [], buffer
+            values = (_yaml if fence == "---" else _toml)(block, fields)
+            return block, values, buffer.slice(match.end(), len(buffer.text)), match.end()
+    return None, [], buffer, 0
 
 
 FENCE = re.compile(r"^ {0,3}(?:>[ \t]?|[-*+][ \t]+|[0-9]+[.)][ \t]+)*[ \t]*(`{3,}|~{3,})([^\r\n]*)", re.M)
@@ -352,14 +355,18 @@ def _line(line_starts, offset):
     return bisect_right(line_starts, offset)
 
 
-def read(source, format="markdown"):
-    """Tokens of the prose in `source`, with their source offsets, and the waivers by line."""
+def read(source, format="markdown", extra_fields=()):
+    """Tokens of the prose in `source`, with their source offsets, and the waivers by line.
+
+    `extra_fields` are front-matter keys that are read besides FRONT_FIELDS.
+    """
     if format not in FORMATS.values():
         raise ValueError(f"unknown format {format!r}")
     line_starts = [0] + [m.end() for m in NEWLINE.finditer(source)]
-    whole, front, values = Buffer(source), None, []
+    whole, front, values, body = Buffer(source), None, [], 0
     if format == "markdown":
-        front, values, whole = _front_matter(whole)
+        fields = FRONT_FIELDS.union(name.strip().lower() for name in extra_fields)
+        front, values, whole, body = _front_matter(whole, fields)
         whole = _code(whole)
     waivers = _waivers(source, _join([front, whole]) if front else whole, line_starts)
     if format in ("json", "yaml"):
@@ -369,7 +376,7 @@ def read(source, format="markdown"):
     buffer = _prose(whole, format)
     if values:
         buffer = _join([_prose(_code(value), format) for value in values] + [buffer])
-    return Document(_tokens(buffer, line_starts), waivers, source, line_starts)
+    return Document(_tokens(buffer, line_starts), waivers, source, line_starts, body)
 
 
 def _prose(buffer, format):
