@@ -208,3 +208,28 @@ Decided: `staging/corpus_priority.json` keeps exact counts (no prose, no file na
 - `नौबत -> ऐसी अवस्था` (`दुर्दशा`).
 - `इत्मीनान -> आश्वस्ति` (`निश्चिंतता`), with `इत्मीनान हुआ -> आश्वस्ति हुई`; `इत्मीनान से -> धैर्यपूर्वक`.
 - `जारी करना` keeps offering both choices when there is no clue.
+
+## Design review rulings (2026-12-25)
+
+### The seven questions from the design review
+| # | Question | Status | Ruling |
+|---|---|---|---|
+| 1 | FYF policy only, or a general tool with profiles? | Decided in part | Policy lives in profiles; `profiles/pure.json` is the FYF profile. |
+| 2 | May unreviewed words be warnings during the move? | Open | Not ruled. |
+| 3 | Who reviews the Hindi, and may a word be approved without review? | Open | Not ruled. |
+| 4 | Should other repositories drop their own register copies? | Open | Not ruled. |
+| 5 | May private-repository material enter this public repository? | Decided | No. Private counts stay in `.cache/`. |
+| 6 | CSTT term strings in public files | Decided | Removed. Keep match flags and counts only. |
+| 7 | Pull request #5 | Decided | Closed without merging; 1.10.1 replaces it. Its useful terms enter the v2 data directly. |
+
+### v2.0 architecture (Decided)
+- Data is JSON, with no new dependencies. No YAML.
+- Facts live in `data/entries/`; policy (levels) lives in `profiles/pure.json`. `--explain` says why a word got its level.
+- A hard validator cap: a word with several senses, or an Indic homograph, can never be an error.
+- Lean paradigms that describe word forms only, plus `singular_only` and `forms_override`.
+- Gender is stored on the lemma; part of speech on each sense.
+- `strict_nukta` per entry; safe folding of half-nasals and chandrabindu.
+- Match precedence: protected name, then longest active entry, then leftmost. A test covers a disabled entry masking a shorter one.
+- English-term glosses and rare-Hindi glosses are separate rules. Neither suppresses a finding after the first mention.
+- `FYF-guides` gets a baseline in Stage 5.
+- A frozen golden test set (must flag, must not flag) is agreed before building, and differences are reviewed before release.
