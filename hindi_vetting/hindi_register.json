@@ -2272,7 +2272,7 @@
   },
   "context_choice_rules": {
     "Surety / Guarantee": {"options": [{"hi": "प्रतिभूति", "when": "Financial security, collateral or surety."}, {"hi": "प्रतिभू", "when": "The person who stands surety for another's loan."}, {"hi": "बंधपत्र", "when": "A formal bail bond or surety bond document."}, {"hi": "अवमुक्ति / मुक्तता", "when": "The release from custody itself."}, {"hi": "आश्वासन / विश्वास", "when": "Figurative guarantee or assurance (इस बात का क्या आश्वासन है?)."}]},
-    "Treatment / Cure": {"options": [{"hi": "उपचार", "when": "Medical treatment or therapy; the everyday choice."}, {"hi": "चिकित्सा", "when": "Formal medical care or a system of medicine."}, {"hi": "निदान", "when": "Diagnosis, or finding the root of a problem."}, {"hi": "निवारण / समाधान", "when": "Figurative remedy for a non-medical problem."}]},
+    "Treatment / Cure": {"options": [{"hi": "उपचार", "when": "A remedy or act of treating a specific problem, including non-medical (मिट्टी का उपचार); the everyday choice."}, {"hi": "चिकित्सा", "when": "Clinical care of a living being, or the science or system of medicine (शल्य चिकित्सा, चिकित्सा अवकाश, चिकित्साधीन)."}, {"hi": "निदान", "when": "Diagnosis, or finding the root of a problem."}, {"hi": "निवारण / समाधान", "when": "Figurative remedy for a non-medical problem."}]},
     "Return": {
       "options": [
         {
