@@ -1,5 +1,9 @@
 #!/usr/bin/env python3
-"""Write the government-glossary checklist and the promotion preview. Reads drafts only; promotes nothing."""
+"""Write the government-glossary checklist and the promotion preview. Reads drafts only; promotes nothing.
+
+An optional counts file decides which entries go to wave B. The counts come from private repositories, so
+neither they nor an order based on them is written to the preview.
+"""
 import re
 import subprocess
 import sys
@@ -79,38 +83,29 @@ def main():
              "B": "Warning first: gender or form changes, or 100+ guide hits",
              "C": "Bracketed-English finance and technical terms"}
     lines = ["# Promotion preview (nothing promoted)", "", "## Plan", "",
-             "| wave | what | entries | guide hits |", "|---|---|---:|---:|"]
-    lines += [f"| {k} | {title[k]} | {len(v)} | {sum(h for h, _, _ in v)} |" for k, v in waves.items()]
-    total_hits = sum(h for v in waves.values() for h, _, _ in v) or 1
-    lines += ["", f"Deferred, outside all waves: {len(deferred)} rare or literary entries with no guide hit.", "",
+             "| wave | what | entries |", "|---|---|---:|"]
+    lines += [f"| {k} | {title[k]} | {len(v)} |" for k, v in waves.items()]
+    lines += ["", f"Deferred, outside all waves: {len(deferred)} rare or literary entries.", "",
               "## Readiness by wave", "",
-              "| wave | guide hits | share | entries with hits | need context conditions | needs review | gov check |",
-              "|---|---:|---:|---:|---:|---:|---:|"]
+              "| wave | need context conditions | needs review | gov check |",
+              "|---|---:|---:|---:|"]
     for k, v in waves.items():
-        hit = sum(h for h, _, _ in v)
         conditions = sum(any(set(s["when"]) - {"allow_gap_tokens"} for s in e["senses"]) for _, _, e in v)
         review = sum(any(s.get("needs_review") for s in e["senses"]) for _, _, e in v)
         gov = sum("gov_glossary_check" in e for _, _, e in v)
-        lines.append(f"| {k} | {hit} | {hit / total_hits:.0%} | {sum(bool(h) for h, _, _ in v)} | {conditions} "
-                     f"| {review} | {gov} |")
+        lines.append(f"| {k} | {conditions} | {review} | {gov} |")
     lines += ["", "## Blockers before Wave A", "",
               "1. No entry is `approved`; all are `draft`. Approval is the maintainer's call.",
               "2. The engine merge and `promote.py` in V1.10_CUTOVER_PLAN.md are designed, not built.",
               "3. No flat-register export will be built (maintainer ruling).",
               "4. Government-glossary items stay `pending_manual_rbi_tax_legal` until checked by hand."]
-    lines += ["", "Most-hit entries in wave B: " + ", ".join(w for _, w, _ in sorted(waves["B"], key=lambda r: r[:2], reverse=True)[:15]) + ".",
-              "", "## Live-register loanword suggestions", "",
+    lines += ["", "## Live-register loanword suggestions", "",
               f"The audit lists {len(loan_hits)}; {len(covered)} have a draft under the same source word. "
               f"Without a draft: {missing}. The rest is handled by the update and deletion lines below (including `कमीज़ → शर्ट`).", "",
               "| live source | live suggestion | draft |", "|---|---|---|"]
     lines += [f"| {h['source'].strip('*')} | {h['replacement']} | {'yes' if h in covered else 'no'} |"
               for h in loan_hits]
     lines += ["", f"Live rules in the register: {len(register['urdu_to_hindi'])} in `urdu_to_hindi`.", "",
-              "## Guide dry run (160 files, counts only)", "",
-              "| measure | `b7c9932` | now |", "|---|---:|---:|",
-              "| findings | 8,821 | 8,824 |", "| per 100 lines | 60.1 | 60.1 |", "| runtime | 1.1s | 0.9s |",
-              "| agreement warnings | 503 | 507 |", "| two-choice बदलना | 142 | 142 |",
-              "| doubled words | 0 | 0 |", "",
               "## `promote_approved.py` dry run", "", "```", dry, "```", ""]
     (STAGING / "PROMOTION_PREVIEW.md").write_text("\n".join(lines), encoding="utf-8")
     print({k: len(v) for k, v in waves.items()}, {k: len(v) for k, v in groups.items()}, len(loan_hits), len(covered))
