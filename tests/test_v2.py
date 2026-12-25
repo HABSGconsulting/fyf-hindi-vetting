@@ -2,6 +2,7 @@
 import copy
 import io
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -415,6 +416,27 @@ class CommandLine(unittest.TestCase):
     def test_module_entry_point(self):
         done = subprocess.run([sys.executable, "-m", "hindi_vetting.v2", "--validate"], capture_output=True, text=True, cwd=ROOT)
         self.assertEqual((done.returncode, done.stderr), (0, ""))
+
+
+class Converted(unittest.TestCase):
+    def test_data_is_what_the_sources_give_whatever_the_hash_seed(self):
+        for seed in ("1", "2"):
+            done = subprocess.run([sys.executable, str(ROOT / "scripts/v2/convert_v1_to_v2.py"), "--check"], cwd=ROOT,
+                                  capture_output=True, text=True, env={**os.environ, "PYTHONHASHSEED": seed})
+            self.assertEqual(done.returncode, 0, done.stdout + done.stderr)
+
+    def test_every_converted_entry_is_unreviewed_and_capped(self):
+        converted = [e for e in DATA.entries.values() if "converted" in e["review"].get("flags", ())]
+        self.assertGreater(len(converted), 2000)
+        for entry in converted:
+            self.assertEqual(entry["review"]["status"], "unreviewed", entry["id"])
+            self.assertIn(level_of(entry, PURE).level, ("off", "warning"), entry["id"])
+
+    def test_advice_and_earlier_context(self):
+        finding = vet_text("के बजाय")[0]
+        self.assertEqual(finding["suggestion"], "")
+        self.assertIn("के स्थान पर", " ".join(finding["advisories"]))
+        self.assertEqual(vet_text("पुलिस ने मौक़े पर जाँच की")[0]["suggestion"], "घटनास्थल पर")
 
 
 class Legacy(unittest.TestCase):

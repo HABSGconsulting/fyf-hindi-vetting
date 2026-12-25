@@ -662,7 +662,7 @@ def fit_targets(builder):
                 regular = {cell: form for form, cell in verb_cells(lemma).items()}
                 regular.update({cell + "_b": form for cell, form in list(regular.items())})
                 if facts["paradigm"] == "invariable" and not cells - have - set(regular):
-                    facts.setdefault("forms_override", {}).update({c: regular[c] for c in cells - have})
+                    facts.setdefault("forms_override", {}).update({c: regular[c] for c in sorted(cells - have)})
                 elif rank:
                     sense["to"].remove(lemma)
                     builder.report.add("alternative dropped: it lacks a form of the source",
