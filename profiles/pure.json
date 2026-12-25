@@ -1,0 +1,58 @@
+{
+  "id": "pure",
+  "description": "Fund Your Freedom: strict pure Hindi. The default profile.",
+  "rules": [
+    {
+      "when": {
+        "origin": [
+          "indic"
+        ]
+      },
+      "level": "off",
+      "because": "Indic words are pure Hindi"
+    },
+    {
+      "when": {
+        "review": [
+          "rejected"
+        ]
+      },
+      "level": "off",
+      "because": "the maintainer rejected this entry"
+    },
+    {
+      "when": {
+        "review": [
+          "unreviewed"
+        ]
+      },
+      "level": "warning",
+      "because": "no person has checked its gender and senses yet"
+    },
+    {
+      "when": {
+        "homograph": true
+      },
+      "level": "warning",
+      "because": "an Indic word is spelled the same"
+    },
+    {
+      "when": {
+        "multi_sense": true
+      },
+      "level": "warning",
+      "because": "it has several senses"
+    },
+    {
+      "when": {
+        "gov_glossary_note": [
+          "pending_manual_check"
+        ]
+      },
+      "level": "warning",
+      "because": "the government-glossary check is pending"
+    }
+  ],
+  "default_level": "error",
+  "overrides": {}
+}

@@ -1,0 +1,132 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Word entry",
+  "description": "Linguistic and governance facts about one source word or phrase. Policy (levels) lives in profiles/. Unknown keys are rejected.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["id", "kind", "lemma", "origin", "paradigm", "senses", "examples", "counterexamples", "review"],
+  "properties": {
+    "id": { "$ref": "#/$defs/id" },
+    "kind": { "enum": ["word", "phrase", "prefix_compound"] },
+    "lemma": { "$ref": "#/$defs/text" },
+    "variants": {
+      "description": "Other spellings the normalizer does not already fold together.",
+      "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/text" }
+    },
+    "origin": { "enum": ["arabic", "english", "indic", "mixed", "persian", "portuguese", "turkic"] },
+    "paradigm": { "$ref": "#/$defs/paradigm" },
+    "gender": { "$ref": "#/$defs/gender" },
+    "singular_only": { "const": true },
+    "forms_override": { "$ref": "#/$defs/forms" },
+    "strict_nukta": {
+      "description": "Match only with the nukta as spelled in the lemma: ज़रा is not जरा.",
+      "const": true
+    },
+    "allow_gap_tokens": {
+      "description": "false: ही, भी, नहीं and तो may not stand inside the phrase or between it and a context word.",
+      "const": false
+    },
+    "homographs": {
+      "description": "Ids of entries that share a form with this one on purpose.",
+      "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/id" }
+    },
+    "senses": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "pos", "meaning", "to"],
+        "properties": {
+          "id": { "$ref": "#/$defs/id" },
+          "pos": { "enum": ["adjective", "adverb", "conjunction", "noun", "postposition", "verb"] },
+          "meaning": { "$ref": "#/$defs/meaning" },
+          "to": {
+            "description": "Replacements from data/targets.json, the preferred one first. Empty only for an Indic word.",
+            "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/text" }
+          },
+          "english_gloss": { "$ref": "#/$defs/gloss" },
+          "before": { "$ref": "#/$defs/context" },
+          "after": { "$ref": "#/$defs/context" },
+          "not_before": { "$ref": "#/$defs/context" },
+          "not_after": { "$ref": "#/$defs/context" },
+          "not_within": { "$ref": "#/$defs/context" }
+        }
+      }
+    },
+    "protected_senses": {
+      "description": "Indic words spelled the same. Their presence makes the entry a homograph, which can never be an error.",
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["meaning"],
+        "properties": {
+          "meaning": { "$ref": "#/$defs/meaning" },
+          "before": { "$ref": "#/$defs/context" },
+          "after": { "$ref": "#/$defs/context" },
+          "not_before": { "$ref": "#/$defs/context" },
+          "not_after": { "$ref": "#/$defs/context" }
+        }
+      }
+    },
+    "english_gloss": { "$ref": "#/$defs/gloss" },
+    "gov_glossary_note": {
+      "description": "Result of the manual government-glossary check. Never the glossary's own wording.",
+      "enum": ["differs", "matches", "pending_manual_check"]
+    },
+    "examples": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["text", "sense"],
+        "properties": { "text": { "$ref": "#/$defs/sentence" }, "sense": { "$ref": "#/$defs/id" } }
+      }
+    },
+    "counterexamples": { "type": "array", "uniqueItems": true, "items": { "$ref": "#/$defs/sentence" } },
+    "review": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["status"],
+      "properties": {
+        "status": { "enum": ["approved", "rejected", "unreviewed"] },
+        "by": { "type": "string", "minLength": 1, "maxLength": 40 },
+        "on": { "type": "string", "pattern": "^20[0-9]{2}-[01][0-9]-[0-3][0-9]$" },
+        "gender_checked": { "type": "boolean" },
+        "senses_checked": { "type": "boolean" },
+        "fingerprint": {
+          "description": "Digest of the facts that were approved. Editing them afterwards voids the approval.",
+          "type": "string", "pattern": "^[0-9a-f]{12}$"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$" },
+    "text": { "type": "string", "minLength": 1, "maxLength": 60, "pattern": "^\\S+( \\S+)*$" },
+    "meaning": { "description": "A few words of our own, never a dictionary gloss.", "type": "string", "minLength": 2, "maxLength": 60 },
+    "sentence": { "description": "Written for this file, never copied from a private repository.", "type": "string", "minLength": 2, "maxLength": 160 },
+    "context": { "type": "array", "minItems": 1, "uniqueItems": true, "items": { "$ref": "#/$defs/text" } },
+    "gender": { "enum": ["f", "m"] },
+    "paradigm": { "enum": ["adj_marked", "f_i", "f_unmarked", "f_ya", "invariable", "m_marked", "m_unmarked", "m_unmarked_a", "u_shortening"] },
+    "forms": {
+      "description": "Cell to form. Replaces a generated cell or adds a named one; the target supplies the same cell. null leaves out a form that is also another word: सजाएँ, arrange.",
+      "type": "object", "minProperties": 1,
+      "propertyNames": { "pattern": "^[a-z]+(_[a-z]+)*$" },
+      "additionalProperties": { "type": ["string", "null"], "minLength": 1, "pattern": "^\\S+( \\S+)*$", "maxLength": 60 }
+    },
+    "gloss": {
+      "description": "Shown in brackets at the first mention in a file.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["text", "rule"],
+      "properties": {
+        "text": { "type": "string", "pattern": "^[A-Za-z][A-Za-z0-9 /&.-]*$", "maxLength": 40 },
+        "rule": {
+          "description": "english_term: the source is an English term. rare_hindi: the pure-Hindi word itself is unfamiliar.",
+          "enum": ["english_term", "rare_hindi"]
+        }
+      }
+    }
+  }
+}
