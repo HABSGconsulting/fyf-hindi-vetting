@@ -96,22 +96,76 @@ def proposal(source, pos, to, origin, **more):
     return base
 
 
-def from_batches(report):
+def inflects(form, base):
+    """Is `form` the same words as `base`, differing only in their endings?"""
+    left, right = loose(form).replace("-", " ").split(), loose(base).replace("-", " ").split()
+    if len(left) != len(right):
+        return False
+    for a, b in zip(left, right):
+        shared = next((i for i, (x, y) in enumerate(zip(a, b)) if x != y), min(len(a), len(b)))
+        if shared < max(1, min(len(a), len(b)) - 2):
+            return False
+    return True
+
+
+def phrases_of(sense):
+    """A draft sense may list several phrases, each with its own replacement. [[pair, ...], ...], the first one first."""
+    pairs = [(a.strip(), b.strip()) for a, b in sense["replace"]]
+    if sense["pos"] == "verb":  # every verb form keeps its own replacement
+        return [pairs]
+    groups = []
+    for a, b in pairs:
+        group = next((g for g in groups if inflects(a, g[0][0]) and inflects(split_target(b)[0], split_target(g[0][1])[0])), None)
+        if group:
+            group.append((a, b))
+        else:
+            groups.append([(a, b)])
+    return groups
+
+
+def changed_words(pair):
+    """What a replacement changes: the words left after dropping those both sides begin or end with."""
+    source, target = pair[0].split(), split_target(pair[1])[0].split()
+    while source and target and source[0] == target[0]:
+        del source[0], target[0]
+    while source and target and source[-1] == target[-1]:
+        del source[-1], target[-1]
+    return source, target
+
+
+def phrases_in(lemma, sense, seed_to):
+    """The draft sense, cut into the phrases that need an entry of their own."""
+    if lemma in tables.INDIC_DRAFTS:
+        return [[(a.strip(), b.strip()) for a, b in sense["replace"]]]
+    first, *others = phrases_of(sense)
+    # "इसके अलावा → इसके अतिरिक्त" says nothing that the word "अलावा" does not, if that word is matched anywhere.
+    plain = not {k for k in sense.get("when", {}) if k != "allow_gap_tokens"}
+    base = changed_words(first[0])
+    if not (plain and base[0] == [lemma] and (lemma in seed_to or first[0][0] == lemma)):
+        return [first, *others]
+    if " ".join(base[1]) in seed_to.get(lemma, ()):  # the hand-built word entry says all of it, the first phrase too
+        first = None if first[0][0] != lemma else first
+    groups = [g for g in others if changed_words(g[0]) != base]
+    return [first, *groups] if first else groups
+
+
+def from_batches(report, seed_to):
     waves = {e["lemma"]: e for e in read(WAVE_A)}
     for path in sorted(BATCHES.glob("*.json")):
         for entry in read(path):
             if entry["lemma"] in waves and waves[entry["lemma"]]["senses"] != entry["senses"]:
                 report.add("wave A differs from its draft", entry["lemma"])
             waves.pop(entry["lemma"], None)
-            for sense in entry["senses"]:
-                pairs = [(a.strip(), b.strip()) for a, b in sense["replace"]]
+            for sense, number, pairs in ((s, n, g) for s in entry["senses"] for n, g in enumerate(phrases_in(entry["lemma"], s, seed_to))):
                 source, first = pairs[0]
                 if source in tables.REMOVED:
                     report.add("senses removed by an editorial decision", f"{source} → {first}: {tables.REMOVED[source]}")
                     continue
                 target, gloss, more, slash = split_target(first)
                 alternatives, flags = list(more), set()
-                for text in sense.get("alternatives", []):
+                if number:
+                    report.add("phrase listed inside another sense: converted with its own replacement", f"{source} → {first}")
+                for text in sense.get("alternatives", []) if not number else []:
                     head, _, rest, _ = split_target(text)
                     alternatives += [head, *rest]
                 if slash:
@@ -128,7 +182,7 @@ def from_batches(report):
                     flags.add("origin_unverified")
                 when = sense.get("when", {})
                 context = {new: list(dict.fromkeys(when[old])) for old, new in CONTEXT.items() if when.get(old)}
-                reword = lambda key: [tables.REWORDED.get(t, t) for t in sense.get(key, [])]
+                reword = lambda key: [tables.REWORDED.get(t, t) for t in sense.get(key, [])] if not number else []
                 yield proposal(source, sense["pos"], [target, *alternatives], origin,
                                pairs=[(a, split_target(b)[0]) for a, b in pairs], context=context, gloss=gloss,
                                examples=reword("examples"), counterexamples=reword("counterexamples"), flags=flags,
@@ -633,6 +687,38 @@ def purify(builder):
             del targets[lemma]
 
 
+def drop_genitives(builder):
+    """`ख़र्च की` is "did spend" and also "of the expense": the verb may not claim it."""
+    dropped = set()
+    for entry in builder.entries.values():
+        if "converted" not in entry["review"].get("flags", ()) or not entry["lemma"].endswith(" करना"):
+            continue
+        genitive = entry["lemma"][: -len("करना")] + "की"
+        override = entry.get("forms_override", {})
+        for cell in [c for c, form in override.items() if form == genitive]:
+            del override[cell]
+            dropped.add(genitive)
+            builder.report.add("verb form left out: it is also a genitive", genitive)
+    for entry in builder.entries.values():  # the noun was told to leave these to the verb, which no longer takes them
+        if "converted" not in entry["review"].get("flags", ()):
+            continue
+        for sense in entry["senses"]:
+            if "not_within" in sense:
+                sense["not_within"] = [p for p in sense["not_within"] if p not in dropped]
+                if not sense["not_within"]:
+                    del sense["not_within"]
+
+
+def hold_for_ruling(builder):
+    """Words the maintainer has not ruled on are kept, and switched off until then."""
+    for entry in builder.entries.values():
+        flags = entry["review"].get("flags", ())
+        head, _, rest = entry["lemma"].partition(" ")
+        if "converted" in flags and (entry["lemma"] in tables.AWAITING or (rest and head in tables.AWAITING_VERBS)):
+            entry["review"]["flags"] = sorted({*flags, "awaiting_ruling"})
+            builder.report.add("held for your ruling (kept, off)", entry["lemma"])
+
+
 def leave_to_seeds(builder):
     """Verb forms that a hand-built noun entry already answers, as the golden set expects."""
     for entry in builder.entries.values():
@@ -853,7 +939,7 @@ def convert():
     for entry in seeds:
         for form, _ in source_forms(entry):
             note(form, [t for s in entry["senses"] for t in s["to"]], " / ".join(t for s in entry["senses"] for t in s["to"]))
-    drafts = list(from_batches(report))
+    drafts = list(from_batches(report, {e["lemma"]: {t for s in e["senses"] for t in s["to"]} for e in seeds}))
     for p in drafts:
         for spelling in [p["source"], *p["variants"]]:
             if not (words(spelling) in known and any(words(f) == words(spelling) for e in seeds for f, _ in source_forms(e))):
@@ -886,6 +972,8 @@ def convert():
             entry["review"]["flags"] = sorted(set(entry["review"]["flags"]) | {"v1_conflict"})
     overrides = keep_as_is(register, builder, names)
     leave_to_seeds(builder)
+    drop_genitives(builder)
+    hold_for_ruling(builder)
     fit_targets(builder)
     purify(builder)
     respect_seeds(builder, names)

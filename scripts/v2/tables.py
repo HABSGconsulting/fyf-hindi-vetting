@@ -38,6 +38,7 @@ STRICT_NUKTA = frozenset("ज़रा राज़ ज़ात ज़मान
 # Senses the maintainer's decisions say to remove: (source phrase, why)
 REMOVED = {"आम का पेड़": "replaces the Indic fruit word", "मद में चूर": "this मद is Sanskrit pride, not the Arabic word",
            "गैर": "ruled: never a standalone गैर → पराए; compounds are drafted whole"}
+AWAITING_VERBS = frozenset(("बदल",))  # "बदल देना" and the like wait with बदलना
 AWAITING = frozenset("बदलना बदल चाय टी कॉफ़ी सेब अचार गिलास प्याज़ जनवरी शर्ट अलमारी कैंची कैंडल तौलिया बाल्टी लिफ़्ट स्टेशन रडार माउस हज़ार दिवालिया".split())
 # Documented exceptions: kept off by a profile override when a draft exists, protected as written otherwise.
 EXCEPTIONS = "जनवरी हज़ार हज़ारों चाय कॉफ़ी सेब प्याज़ अचार अलमारी शर्ट रडार माउस".split()
